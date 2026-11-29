@@ -31,7 +31,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="en_US">
   <meta property="article:published_time" content="2026-11-16">
-  <meta property="article:modified_time" content="2026-11-16">
+  <meta property="article:modified_time" content="2026-11-29">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Photo Vault App That Hides Its Icon: Noxium&#x27;s Icons">
   <meta name="twitter:description" content="Noxium Pro can look like a Calculator, Notes or Weather app on your Home Screen. How to change the icon, use a custom shortcut, and what it can&#x27;t hide.">
@@ -80,7 +80,7 @@
         "mainEntityOfPage": "https://getnoxium.app/features/custom-app-icons",
         "image": "https://getnoxium.app/assets/og/noxium-og.png",
         "datePublished": "2026-11-16",
-        "dateModified": "2026-11-16",
+        "dateModified": "2026-11-29",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -127,7 +127,7 @@
             "name": "Is there a photo vault app that hides its icon?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Several vault apps can change their icon to look like something else. Noxium Pro offers Calculator, Notes and Weather lookalikes. No app can remove its name from Settings or the App Store."
+              "text": "Yes. Several vault apps can change their icon. Noxium Pro offers Calculator, Notes and Weather lookalikes. To remove an app from the Home Screen entirely, use iOS's Hide feature, which works with any app you downloaded."
             }
           },
           {
@@ -135,7 +135,7 @@
             "name": "Does the Calculator icon work as a calculator?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. In Noxium, every icon opens the lock screen, where you draw your pattern."
+              "text": "No. In Noxium, the Calculator icon is only a picture. Tapping it opens Noxium's lock, where you draw your pattern."
             }
           },
           {
@@ -143,7 +143,7 @@
             "name": "Can I change the name under the icon?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Not for the app itself: iOS always shows \"Noxium\". Make a Home Screen shortcut with the \"Open Noxium\" action and give it any name you like."
+              "text": "Not for the app itself: the name stays Noxium. Make a Home Screen shortcut in the Shortcuts app that opens Noxium, and give it any name you like."
             }
           },
           {
@@ -151,7 +151,7 @@
             "name": "Will my photos show in the app switcher?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. The app switcher shows a plain panel with the word \"Noxium\". This works on the free plan too."
+              "text": "No. Noxium hides vault content in the app switcher and during screen recording."
             }
           }
         ]
@@ -218,75 +218,74 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Feature</p>
         <h1>Custom app icons: make your photo vault look ordinary</h1>
         <!-- build:byline -->
-        <p class="byline"><span>By <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Last updated <time datetime="2026-11-16">16 November 2026</time></span></p>
+        <p class="byline"><span>By <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Published <time datetime="2026-11-16">16 November 2026</time></span><span aria-hidden="true">·</span><span>Last updated <time datetime="2026-11-29">29 November 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Short answer</span>
-          <p>With Noxium Pro, you can swap the app's icon for a Calculator, Notes or Weather lookalike in <span class="path">Settings › App settings › Change app icon</span>. Every icon still opens Noxium's lock screen. The name under the icon stays "Noxium"; for any name and picture, make a Home Screen shortcut with the "Open Noxium" action.</p>
+          <p>Yes. Noxium Pro can change its Home Screen icon to a Calculator, Notes or Weather lookalike, and Noxium hides vault content in the app switcher and during screen recording. The icon is a disguise, not a lock: the name under the icon and the App Store still say Noxium, and tapping it opens Noxium's pattern lock. For any name, add a Shortcuts shortcut to the Home Screen; to take the app off the Home Screen entirely, use iOS's own Hide feature.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>A photo vault's icon tells everyone what it is. A plain one doesn't. Noxium, the photo vault we make, offers three plain-looking icons, plus a Shortcuts action for a fully custom one. This page shows how to change the icon, what else Noxium hides on screen, and where the disguise ends. A disguise is the outer layer; the protection is the <a href="/features/on-device-encryption">encryption</a> and the <a href="/features/pattern-lock">pattern</a> behind it.</p>
+        <p>Noxium, the photo vault we make, can hide its icon behind a Calculator, Notes or Weather lookalike with Noxium Pro. This page is for anyone who doesn't want a photo vault icon on their Home Screen: which icons Noxium offers, how to give it any name with Shortcuts, how to hide the app completely with iOS, and where a disguise stops helping. A disguise is only the outer layer. The protection is the <a href="/features/on-device-encryption">encryption</a> and the <a href="/features/pattern-lock">pattern</a> behind it.</p>
 
-        <h2 id="how">Which icons can you choose?</h2>
-        <p>Four: Noxium's own icon and three lookalikes.</p>
+        <h2 id="how">Which icons can Noxium use?</h2>
+        <p>Three lookalikes, plus Noxium's own icon.</p>
         <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="icons-caption">
           <table class="data-table">
-            <caption id="icons-caption">The icons in Settings › App settings › Change app icon, Noxium Pro.</caption>
-            <thead><tr><th scope="col">Name in the picker</th><th scope="col">Looks like</th></tr></thead>
+            <caption id="icons-caption">Noxium's icon choices (lookalikes need Noxium Pro)</caption>
+            <thead><tr><th scope="col">Icon</th><th scope="col">Plan</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Noxium</th><td>Noxium's own icon (the default)</td></tr>
-              <tr><th scope="row">Numbers</th><td>A calculator</td></tr>
-              <tr><th scope="row">Memo</th><td>A notes app</td></tr>
-              <tr><th scope="row">Sunrise</th><td>A weather app</td></tr>
+              <tr><th scope="row">Noxium's own icon</th><td>Every plan</td></tr>
+              <tr><th scope="row">Calculator lookalike</th><td>Pro</td></tr>
+              <tr><th scope="row">Notes lookalike</th><td>Pro</td></tr>
+              <tr><th scope="row">Weather lookalike</th><td>Pro</td></tr>
             </tbody>
           </table>
         </div>
-        <p>Whichever you pick, tapping it opens Noxium's lock screen, and the vault still needs your pattern. Unlike a <a href="/guides/calculator-vault-apps">calculator vault app</a>, the lookalike isn't a working calculator: it changes how Noxium looks on the Home Screen, not how it opens.</p>
+        <p>Whichever you pick, it changes how Noxium looks, not how it opens: you still draw your pattern, or use Face ID for the main vault. Unlike a <a href="/guides/calculator-vault-apps">calculator vault app</a>, the Calculator lookalike is a picture, not a calculator.</p>
 
         <h2 id="setup">How do you change Noxium's icon?</h2>
-        <p>Open the vault, go to <span class="path">Settings › App settings › Change app icon</span>, and tap an icon.</p>
+        <p>With Noxium Pro, you choose the icon inside Noxium. iOS then confirms the change.</p>
         <ol class="steps">
-          <li><strong>Open your vault</strong> and tap <span class="path">Settings</span>.</li>
-          <li><strong>Tap <span class="path">App settings</span></strong>, then <span class="path">Change app icon</span> under <span class="path">Privacy</span>. It shows a Pro badge on the free plan.</li>
-          <li><strong>Tap the icon you want.</strong> iOS shows a short message confirming that the icon changed.</li>
-          <li><strong>To switch back,</strong> come back and tap <span class="path">Noxium</span>.</li>
+          <li><strong>Open Noxium.</strong> The icon choice is inside the app.</li>
+          <li><strong>Choose the Calculator, Notes or Weather lookalike.</strong> On the free plan, this is one of the Pro features.</li>
+          <li><strong>Read the iOS alert.</strong> Apple's documentation says the system automatically shows an alert when an app changes its icon, so a short message appears. That is iOS, not an error.</li>
+          <li><strong>Check the Home Screen.</strong> Apple's documentation says the new icon appears on the Home Screen, in Spotlight and elsewhere in the system (<a href="https://developer.apple.com/documentation/xcode/configuring-your-app-to-use-alternate-app-icons" rel="noopener">Apple Developer: alternate app icons</a>).</li>
         </ol>
+        <p>Apple's alternate icon system changes the picture only. The app's name under the icon still reads Noxium.</p>
 
         <h2 id="shortcut">How do you give Noxium any name and picture?</h2>
-        <p>Use the Shortcuts app. Noxium adds an "Open Noxium" action that opens the lock screen and never unlocks anything.</p>
+        <p>Use Apple's Shortcuts app. A shortcut on the Home Screen can have any name and any picture you choose, and it can open Noxium.</p>
         <ol class="steps">
-          <li><strong>Open the Shortcuts app</strong> and create a new shortcut.</li>
-          <li><strong>Add the "Open Noxium" action.</strong></li>
-          <li><strong>Add it to your Home Screen</strong> with the name and picture you like, from the shortcut's share or details options.</li>
-          <li><strong>Move the real Noxium icon</strong> off your Home Screen into the App Library, so only your shortcut shows.</li>
+          <li><strong>Open Shortcuts</strong> and make a new shortcut that opens Noxium.</li>
+          <li><strong>Open the shortcut's details</strong> and tap <span class="path">Add to Home Screen</span>.</li>
+          <li><strong>Pick a name and an icon.</strong> Apple lets you take a photo, choose one from Photos, or pick a file for the icon, and type any name (<a href="https://support.apple.com/guide/shortcuts/apd735880972/ios" rel="noopener">Apple Support: Add a shortcut to the Home Screen</a>).</li>
+          <li><strong>Tap <span class="path">Add</span>.</strong> Then move the real Noxium icon off the Home Screen, so only your shortcut shows.</li>
         </ol>
-        <p>Noxium also adds a "Close Noxium" action that locks it at once. You can put it on the Action button on iPhone models that have one.</p>
+        <p>This works on any plan, because it is an iOS feature, not a Noxium one. Tapping the shortcut opens Noxium's lock, like the real icon does.</p>
 
-        <h2 id="screen">What else does Noxium hide on screen?</h2>
-        <p>Your photos stay off the screen whenever the screen could be seen by someone else's device.</p>
-        <ul>
-          <li><strong>The app switcher.</strong> Swipe up and you see a plain panel with the word "Noxium", not your photos.</li>
-          <li><strong>Screen recording and mirroring.</strong> While the screen is recorded, mirrored or shared, Noxium shows a notice instead of vault content.</li>
-          <li><strong>Lock when face down.</strong> In <span class="path">Settings › App settings</span>, turn on <span class="path">Lock when face down</span> to lock Noxium when you put the phone down on its face.</li>
-        </ul>
+        <h2 id="hide">Can you hide Noxium from the Home Screen completely?</h2>
+        <p>Yes, with iOS itself. On current versions of iOS, iPhone can lock or hide apps you downloaded (not the apps that come with iOS): touch and hold the icon, tap <span class="path">Require Face ID</span>, then <span class="path">Hide</span>, and confirm with <span class="path">Hide App</span>. A hidden app moves to the Hidden folder at the bottom of the App Library, which opens only with Face ID, Touch ID or your passcode (<a href="https://support.apple.com/guide/personal-safety/ipsd0be4c185/web" rel="noopener">Apple Personal Safety User Guide: Lock or hide apps</a>).</p>
+        <p>Apple is clear about the limits. A hidden app's name can still appear in <span class="path">Settings › Apps › Hidden Apps</span>, in Screen Time, in Battery Health &amp; Charging, and in your App Store purchase history. Hiding also applies only to that device; it doesn't sync through iCloud. Hiding and a custom icon are two different tools: one removes the icon, the other changes it.</p>
+
+        <h2 id="screen">What else does Noxium keep off the screen?</h2>
+        <p>Noxium hides vault content in the app switcher and during screen recording. Swipe up to switch apps and your photos aren't shown in Noxium's preview. Start a screen recording and the vault's content isn't captured. These cover glances and casual recordings, not spyware on a compromised phone.</p>
 
         <h2 id="limits">What doesn't a custom icon hide?</h2>
-        <p>The icon only changes the picture on your Home Screen. Everywhere iOS lists apps by name, it still says Noxium.</p>
+        <p>The icon changes the picture on your Home Screen. Many other places still show the app's real name.</p>
         <ul>
-          <li><strong>The name under the icon.</strong> iOS keeps the app's name, "Noxium", under any icon. Only a Shortcuts icon can carry a different name.</li>
-          <li><strong>Settings, search and the App Library.</strong> Searching for "Noxium" finds it, and iOS lists it by name in Settings and in <span class="path">Settings › General › iPhone Storage</span>.</li>
-          <li><strong>Your App Store purchases,</strong> which list Noxium by its store name.</li>
-          <li><strong>Someone who taps it.</strong> They see Noxium's lock screen. They still need your pattern, but they'll know it's a vault. A <a href="/features/decoy-vault">decoy vault</a> gives you something to open.</li>
-          <li><strong>Photos still in your camera roll.</strong> Delete the originals after importing, then empty <span class="path">Recently Deleted</span>.</li>
+          <li><strong>The name under the icon.</strong> It stays Noxium. Only a Shortcuts icon can carry a different name.</li>
+          <li><strong>Settings, Screen Time and your App Store purchases.</strong> These list apps by name. Apple says this is true even for apps you hide.</li>
+          <li><strong>Someone who taps it.</strong> They see Noxium's lock, not a calculator. They still need your pattern, but they'll know it's a vault. A <a href="/guides/what-is-a-decoy-vault">decoy vault</a> gives you something harmless to open.</li>
+          <li><strong>Photos still in your camera roll.</strong> After importing, delete the originals in Photos and then from Recently Deleted.</li>
+          <li><strong>Someone who knows Noxium.</strong> A lookalike icon fools a glance, not a person who knows what to look for.</li>
         </ul>
 
         <h2 id="plans">Is it free or Pro?</h2>
-        <p>Custom icons are part of Noxium Pro. The Shortcuts actions, app switcher cover and screen-recording protection work on every plan.</p>
-        <p>The free plan includes 150 photos, 10 videos, unlimited notes, 1 decoy vault, and full iCloud backup and restore. See <a href="/#pricing">pricing</a>.</p>
+        <p>Custom icons are part of Noxium Pro, with unlimited items, emergency erase, iPhone and iPad sync, album patterns and shared vaults. The free plan includes 150 photos, 10 videos, unlimited notes, 1 decoy vault, and full iCloud backup and restore. iOS's Shortcuts and Hide features are free on any iPhone.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">A vault that doesn't look like one</p>
@@ -301,22 +300,30 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Is there a photo vault app that hides its icon?</span></span></summary>
-            <div class="faq-body"><p>Several vault apps can change their icon to look like something else. Noxium Pro offers Calculator, Notes and Weather lookalikes. No app can remove its name from Settings or the App Store.</p></div>
+            <div class="faq-body"><p>Yes. Several vault apps can change their icon. Noxium Pro offers Calculator, Notes and Weather lookalikes. To remove an app from the Home Screen entirely, use iOS's Hide feature, which works with any app you downloaded.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Does the Calculator icon work as a calculator?</span></span></summary>
-            <div class="faq-body"><p>No. In Noxium, every icon opens the lock screen, where you draw your pattern.</p></div>
+            <div class="faq-body"><p>No. In Noxium, the Calculator icon is only a picture. Tapping it opens Noxium's lock, where you draw your pattern.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Can I change the name under the icon?</span></span></summary>
-            <div class="faq-body"><p>Not for the app itself: iOS always shows "Noxium". Make a Home Screen shortcut with the "Open Noxium" action and give it any name you like.</p></div>
+            <div class="faq-body"><p>Not for the app itself: the name stays Noxium. Make a Home Screen shortcut in the Shortcuts app that opens Noxium, and give it any name you like.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Will my photos show in the app switcher?</span></span></summary>
-            <div class="faq-body"><p>No. The app switcher shows a plain panel with the word "Noxium". This works on the free plan too.</p></div>
+            <div class="faq-body"><p>No. Noxium hides vault content in the app switcher and during screen recording.</p></div>
           </details>
         </div>
 
+        <h2 id="sources">Sources</h2>
+        <ul>
+          <li><a href="https://developer.apple.com/documentation/xcode/configuring-your-app-to-use-alternate-app-icons">Apple Developer: Configuring your app to use alternate app icons</a>: the system shows an alert when an app changes its icon; the icon appears on the Home Screen, in Spotlight and elsewhere. Checked 29 November 2026.</li>
+          <li><a href="https://support.apple.com/guide/shortcuts/apd735880972/ios">Apple Support: Add a shortcut to the Home Screen on iPhone or iPad</a>: a custom name and a photo or file as the icon. Checked 29 November 2026.</li>
+          <li><a href="https://support.apple.com/guide/personal-safety/ipsd0be4c185/web">Apple Personal Safety User Guide: Lock or hide apps on your iPhone</a>: the Hidden folder, and where a hidden app's name still appears. Checked 29 November 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.</em></p>
         <p><em>Something wrong or out of date? Email <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> and we'll fix it.</em></p>
       </article>
 
@@ -324,13 +331,14 @@
         <nav class="toc" aria-label="Table of contents">
           <p class="toc-title">On this page</p>
           <ol>
-            <li><a href="#how">The icons</a></li>
+            <li><a href="#how">Which icons</a></li>
             <li><a href="#setup">Change the icon</a></li>
             <li><a href="#shortcut">Any name and picture</a></li>
-            <li><a href="#screen">Hidden on screen</a></li>
+            <li><a href="#hide">Hide the app</a></li>
+            <li><a href="#screen">Kept off the screen</a></li>
             <li><a href="#limits">What it doesn't hide</a></li>
-            <li><a href="#plans">Free or Pro</a></li>
             <li><a href="#faq">Questions people ask</a></li>
+            <li><a href="#sources">Sources</a></li>
           </ol>
         </nav>
         <!-- build:related -->

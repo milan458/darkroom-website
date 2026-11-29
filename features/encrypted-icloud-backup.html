@@ -31,7 +31,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="en_US">
   <meta property="article:published_time" content="2026-11-13">
-  <meta property="article:modified_time" content="2026-11-13">
+  <meta property="article:modified_time" content="2026-11-29">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Photo Vault iCloud Backup, Encrypted: How Noxium Does It">
   <meta name="twitter:description" content="Noxium backs up an encrypted copy of your vault to your own iCloud. What&#x27;s uploaded, how to restore on a new iPhone, and what the backup can&#x27;t do.">
@@ -80,7 +80,7 @@
         "mainEntityOfPage": "https://getnoxium.app/features/encrypted-icloud-backup",
         "image": "https://getnoxium.app/assets/guides/noxium-backup.jpg",
         "datePublished": "2026-11-13",
-        "dateModified": "2026-11-13",
+        "dateModified": "2026-11-29",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -127,7 +127,7 @@
             "name": "Do photo vault apps back up to iCloud?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Some do, some use their own cloud, and some keep photos only on the phone. Check the app's settings for a backup section before you rely on it. Noxium backs up to your own iCloud, encrypted."
+              "text": "Some do, some use their own cloud, and some keep photos only on the phone. Check the app's settings and help pages before you rely on it. Noxium backs up to your own iCloud, encrypted on the iPhone first."
             }
           },
           {
@@ -135,7 +135,7 @@
             "name": "Will my vault photos show up in iCloud Photos?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Noxium's backup sits in its own private CloudKit space, not in iCloud Photos, and it is encrypted. Nothing appears in the Photos app or on iCloud.com. Apple's Hidden album is a different case: see is the iPhone Hidden album private?"
+              "text": "No. Noxium's backup is stored through CloudKit, separate from your iCloud Photos library, and it is encrypted. Apple's Hidden album is a different case: see is the iPhone Hidden album private?"
             }
           },
           {
@@ -143,7 +143,7 @@
             "name": "Does the backup use my iCloud storage?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. It counts toward your iCloud plan. Settings › iCloud backup shows how much it uses, and Noxium tells you if iCloud is full."
+              "text": "Yes. Apple's CloudKit documentation says data in an app's private database counts toward your iCloud storage quota."
             }
           },
           {
@@ -151,7 +151,7 @@
             "name": "Can I restore with a different Apple Account?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. The backup lives in the iCloud of the Apple Account that made it, so the new iPhone must be signed in to that account."
+              "text": "No. The backup lives in the private iCloud of the Apple Account that made it, so the new iPhone must be signed in to that account."
             }
           },
           {
@@ -159,7 +159,7 @@
             "name": "Do I need Advanced Data Protection?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Not for Noxium's backup, which is encrypted before upload either way. Advanced Data Protection is still worth turning on for the rest of your iCloud, such as Photos and device backups."
+              "text": "Not for Noxium's backup, which is encrypted before upload either way. It is still worth turning on for the rest of your iCloud, such as Photos and device backups."
             }
           }
         ]
@@ -226,81 +226,84 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Feature</p>
         <h1>Encrypted iCloud backup: your vault, in your iCloud, unreadable to anyone else</h1>
         <!-- build:byline -->
-        <p class="byline"><span>By <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Last updated <time datetime="2026-11-13">13 November 2026</time></span></p>
+        <p class="byline"><span>By <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Published <time datetime="2026-11-13">13 November 2026</time></span><span aria-hidden="true">·</span><span>Last updated <time datetime="2026-11-29">29 November 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Short answer</span>
-          <p>Noxium backs up an encrypted copy of your vault to your own private iCloud (CloudKit). Only encrypted data leaves the iPhone, so Apple stores it but can't read it. On a new iPhone, draw your pattern and the vault restores. Backup and restore are included in the free plan.</p>
+          <p>Yes, Noxium backs up to iCloud: an encrypted copy of your vault goes to your own private iCloud (CloudKit), and only encrypted data leaves the iPhone. On a new iPhone, you draw your pattern and the vault restores. Backup and restore are part of the free plan. If you forget your pattern and lose your recovery phrase, nobody can open the backup.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>A photo vault without a backup is one dropped phone away from losing everything. A backup that isn't encrypted defeats the point of a vault. Noxium, the vault we make, does both: it keeps its own backup in your iCloud, and everything in it is encrypted on your iPhone first. There is no Noxium account and no Noxium server in between. This page shows what is uploaded, how restoring works, and what the backup can't do.</p>
+        <p>Noxium, the photo vault we make, backs up an encrypted copy of your vault to your own private iCloud, and only encrypted data ever leaves your iPhone. This page is for anyone who wants a photo vault with an iCloud backup that stays private: what is uploaded, how it differs from Apple's own iCloud Backup, how to restore on a new iPhone, and what the backup can't do.</p>
 
-        <h2 id="how">How does the encrypted backup work?</h2>
-        <p>Noxium encrypts each item on the iPhone, then uploads only that encrypted data to the private CloudKit database in your iCloud. Apple's servers hold it, but the keys stay with your pattern.</p>
+        <h2 id="how">How does Noxium's encrypted backup work?</h2>
+        <p>Noxium encrypts everything on the iPhone first, then puts that encrypted data in your own iCloud through Apple's CloudKit. There is no Noxium account and no Noxium server in between.</p>
         <ol class="steps">
-          <li><strong>Encrypt first.</strong> Every photo, video, note and thumbnail is already encrypted with AES-256-GCM by the time it is stored (see <a href="/features/on-device-encryption">on-device encryption</a>). The backup reuses that ciphertext.</li>
-          <li><strong>Upload to your iCloud.</strong> Each vault gets its own space in your private iCloud database. It holds the vault's sealed key, its encrypted details, and its encrypted items.</li>
-          <li><strong>Keep going while locked.</strong> Because the backup only handles encrypted data, uploads continue after you lock the vault.</li>
-          <li><strong>Restore with your pattern.</strong> On a new iPhone, your pattern rebuilds the key that opens the vault key in iCloud. Nothing else can.</li>
+          <li><strong>Encrypt first.</strong> Photos, videos and notes, and their names, dates and places, are encrypted on the device with AES-256-GCM, using keys that come from your pattern (see <a href="/features/on-device-encryption">on-device encryption</a>).</li>
+          <li><strong>Upload to your private iCloud.</strong> The encrypted data goes to CloudKit. Apple's documentation says an app's private database belongs to one iCloud account, and only that user can access it by default; the app's developer can't see that data in Apple's developer tools (<a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase" rel="noopener">CloudKit privateCloudDatabase</a>).</li>
+          <li><strong>Restore with your pattern.</strong> On a new iPhone, you draw your pattern and the vault restores. Your pattern is never stored, so it never goes to iCloud either.</li>
         </ol>
-        <p>The backup is separate from the iPhone's own iCloud Backup. Noxium deliberately leaves its vault files out of the device backup and Quick Start transfers, so private photos don't sit in an ordinary backup. Its own encrypted backup is what brings them back.</p>
+        <p>So the backup has two layers of protection: Apple's own protection of your iCloud account, and Noxium's encryption, which Apple has no key for. The second layer is the one that keeps your photos private even from Apple.</p>
+        <figure class="shot">
+          <img src="/assets/guides/noxium-backup.jpg" alt="Noxium's setup screen for iCloud backup: photos, videos, notes and albums marked as backed up, with the line Encrypted on your iPhone, then backed up privately to your own iCloud" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>Only encrypted data leaves the iPhone. It goes to your own private iCloud.</figcaption>
+        </figure>
 
         <h2 id="what">What goes to iCloud, and what doesn't?</h2>
+        <p>Only encrypted data goes up. Here is what that means item by item:</p>
         <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="up-caption">
           <table class="data-table">
-            <caption id="up-caption">What Noxium uploads to your private iCloud</caption>
+            <caption id="up-caption">What Noxium's backup puts in your private iCloud</caption>
             <thead><tr><th scope="col">Data</th><th scope="col">In iCloud?</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Photos, videos, notes, thumbnails</th><td>Yes, encrypted</td></tr>
-              <tr><th scope="row">Names, dates, places, album names</th><td>Yes, encrypted</td></tr>
-              <tr><th scope="row">Each vault's key</th><td>Only sealed by your pattern (and recovery phrase)</td></tr>
-              <tr><th scope="row">The salt and Argon2id settings</th><td>Yes, so a new iPhone can rebuild your key</td></tr>
-              <tr><th scope="row">Your pattern or recovery phrase</th><td>No, never</td></tr>
-              <tr><th scope="row">Face ID key</th><td>No, it stays in this iPhone's Keychain</td></tr>
+              <tr><th scope="row">Photos, videos and notes</th><td>Yes, encrypted on the iPhone first</td></tr>
+              <tr><th scope="row">Names, dates and places</th><td>Yes, encrypted on the iPhone first</td></tr>
+              <tr><th scope="row">Anything unencrypted</th><td>No. Only encrypted data leaves the device</td></tr>
+              <tr><th scope="row">Your pattern</th><td>No. It is never stored anywhere</td></tr>
+              <tr><th scope="row">Your face data (Face ID)</th><td>No. Apple says it never leaves the device</td></tr>
             </tbody>
           </table>
         </div>
-        <p>This holds with or without Apple's Advanced Data Protection. With standard iCloud protection, Apple can decrypt your iCloud Backup and iCloud Photos (Apple lists the categories in its <a href="https://support.apple.com/en-us/102651" rel="noopener">iCloud data security overview</a>). Noxium's backup is different: Apple only ever receives data that is already encrypted with a key it doesn't have.</p>
+        <p>The Face ID row is Apple's rule, not ours: Apple says Face ID data doesn't leave your device and is never backed up to iCloud or anywhere else (<a href="https://support.apple.com/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>).</p>
 
-        <h2 id="setup">How do you set it up and check it?</h2>
-        <p>Turn it on during setup, then check it before you change phones.</p>
-        <ol class="steps">
-          <li><strong>Turn it on.</strong> During setup, choose <span class="path">Back up to iCloud</span>. Your iPhone must be signed in to iCloud. You can turn it on later in <span class="path">Settings › iCloud backup › Back up this vault</span>.</li>
-          <li><strong>Check the status.</strong> <span class="path">Settings › iCloud backup</span> shows when the vault was last backed up and how many items are waiting. Tap <span class="path">Back up now</span> to start right away.</li>
-          <li><strong>Choose how videos upload.</strong> <span class="path">Wi-Fi only for videos</span> is on by default, so large videos wait for Wi-Fi.</li>
-          <li><strong>Back up each vault.</strong> A decoy vault has its own backup switch. The status only counts the vault you're in, so it never reveals that other vaults exist.</li>
-          <li><strong>Watch your storage.</strong> The backup counts toward your iCloud storage. <span class="path">Used in iCloud</span> shows how much. If iCloud is full, Noxium pauses and tells you about how much more space it needs.</li>
-        </ol>
-        <figure class="shot">
-          <img src="/assets/guides/noxium-backup.jpg" alt="Noxium's backup screen: the vault is encrypted on the iPhone and backed up privately to the user's iCloud" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>Only encrypted data leaves the iPhone. It is stored in your private iCloud.</figcaption>
-        </figure>
+        <h2 id="icloud">How is this different from iCloud Backup and iCloud Photos?</h2>
+        <p>Apple holds the keys to standard iCloud Backup and iCloud Photos. It doesn't hold a key to Noxium's backup.</p>
+        <p>Apple's iCloud data security overview says that with standard data protection, iCloud Backup and Photos are encrypted in transit and on Apple's servers, but with keys Apple keeps. They become end-to-end encrypted only when you turn on Advanced Data Protection. The same page says third-party app data in CloudKit is encrypted in transit and on the server, and that with Advanced Data Protection, CloudKit's encrypted fields and assets are end-to-end encrypted (<a href="https://support.apple.com/en-us/102651" rel="noopener">Apple Support: iCloud data security overview</a>).</p>
+        <p>Noxium doesn't depend on either setting. Because the data is encrypted on your iPhone before it is uploaded, Apple only ever receives data it can't read, with or without Advanced Data Protection. Advanced Data Protection is still worth turning on for the rest of your iCloud.</p>
 
-        <h2 id="restore">How do you restore on a new iPhone?</h2>
-        <p>Sign in to the same Apple Account, open Noxium, and draw your pattern. The full checklist is in <a href="/guides/move-photo-vault-to-new-iphone">how to move a photo vault to a new iPhone</a>.</p>
+        <h2 id="restore">How do you restore your vault on a new iPhone?</h2>
+        <p>Sign in to the same Apple Account, install Noxium, and draw your pattern. The vault restores from your iCloud.</p>
         <ol class="steps">
-          <li><strong>Find the backup.</strong> On first launch, Noxium looks for a backup in your iCloud and shows <span class="path">Restore your vault</span>.</li>
-          <li><strong>Draw your pattern.</strong> Draw the pattern you used on your old iPhone, or choose <span class="path">Restore with recovery phrase</span>.</li>
-          <li><strong>Browse right away.</strong> Details and thumbnails arrive first. Choose whether full-size photos download <span class="path">Now</span> or <span class="path">When I open them</span>.</li>
-          <li><strong>Open the other vaults.</strong> Other vaults, such as a decoy, stay in iCloud until you draw their patterns. Later, use <span class="path">Settings › iCloud backup › Restore from iCloud</span>.</li>
+          <li><strong>Use the same Apple Account.</strong> A private CloudKit database belongs to one iCloud account, so the new iPhone has to be signed in to the account that made the backup.</li>
+          <li><strong>Install Noxium.</strong> It needs iOS 17 or later.</li>
+          <li><strong>Draw your pattern.</strong> The same one you used on the old iPhone. The vault restores.</li>
+          <li><strong>Forgot the pattern?</strong> The <a href="/features/recovery-phrase">recovery phrase</a> you wrote down at setup opens your vault. Nobody can reset a pattern: not us, not Apple.</li>
         </ol>
-        <p>Short on space? <span class="path">Free up space</span> removes full-size copies that are already backed up. Previews stay, and the originals download again when you open them.</p>
+        <p>The full checklist, including what to do before you erase the old phone, is in <a href="/guides/move-photo-vault-to-new-iphone">how to move a photo vault to a new iPhone</a>.</p>
+
+        <h2 id="check">How do you check your backup before you switch phones?</h2>
+        <p>Prove the restore works before you erase anything.</p>
+        <ol class="steps">
+          <li><strong>Make sure iCloud has room.</strong> Apple's documentation says data in an app's private CloudKit database counts toward your iCloud storage quota. To see your storage, open <span class="path">Settings › [your name] › iCloud</span> (<a href="https://support.apple.com/108922" rel="noopener">Apple Support: Manage your iCloud storage</a>).</li>
+          <li><strong>Keep the old iPhone as it is</strong> until the new one has your vault.</li>
+          <li><strong>Restore on the new iPhone</strong> and open a few photos, a video and a note.</li>
+          <li><strong>Then erase the old iPhone,</strong> once you've seen your items open on the new one.</li>
+        </ol>
 
         <h2 id="limits">What doesn't the backup protect?</h2>
         <ul>
-          <li><strong>Forgetting both keys.</strong> If you lose your pattern and your <a href="/features/recovery-phrase">recovery phrase</a>, nobody can open the backup: not us, not Apple.</li>
-          <li><strong>Someone in your iCloud with time to guess.</strong> Your iCloud holds the sealed keys and the salt. A person who gets into your Apple Account could try patterns offline. Argon2id makes every guess slow, but a short or obvious pattern can still fall. Protect your Apple Account with a strong password and two-factor authentication.</li>
-          <li><strong>What Apple can see.</strong> Apple can see that Noxium stores data in your iCloud, and roughly how much. It can't see the photos or their details.</li>
-          <li><strong>Deleting the backup.</strong> The backup lives in your iCloud. If the Apple Account is lost or the data is deleted, the backup is gone too. Turning off <span class="path">Back up this vault</span> stops new uploads; what's already in iCloud stays.</li>
-          <li><strong>Live sync.</strong> The backup restores a vault; keeping an iPhone and an iPad in step is a separate Pro feature.</li>
+          <li><strong>Forgetting both keys.</strong> If you lose your pattern and your recovery phrase, nobody can open the backup: not us, not Apple.</li>
+          <li><strong>Someone in your Apple Account with time to guess.</strong> The backup is encrypted with keys from your pattern, so it is only as strong as your pattern against guessing. Argon2id makes each guess slow, but a short or obvious pattern can still fall. Protect your Apple Account with a strong password and two-factor authentication.</li>
+          <li><strong>Losing the Apple Account.</strong> The backup lives in your iCloud. If you lose the account, or the data there is deleted, the backup goes with it.</li>
+          <li><strong>Copies outside the vault.</strong> Originals left in iCloud Photos, screenshots and exports are covered by Apple's settings, not by Noxium.</li>
+          <li><strong>Live sync.</strong> The backup restores a vault. Keeping an iPhone and an iPad in step is a separate Pro feature, iPhone and iPad sync.</li>
         </ul>
 
-        <h2 id="plans">Is it free or Pro?</h2>
-        <p>Full iCloud backup and restore is part of the free plan, which holds 150 photos, 10 videos, unlimited notes and 1 decoy vault. Noxium Pro adds unlimited items and <a href="/features/iphone-ipad-sync">iPhone and iPad sync</a>, among other things. If Pro ends, you keep full access to view, export and back up everything already in your vault.</p>
+        <h2 id="plans">Is the iCloud backup free or Pro?</h2>
+        <p>Full iCloud backup and restore is part of the free plan, which holds 150 photos, 10 videos, unlimited notes and 1 decoy vault. Noxium Pro adds unlimited items and iPhone and iPad sync, among other things. If Pro ends, you keep full access to view, export and back up everything already in your vault.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">New phone? Everything comes back.</p>
@@ -315,26 +318,35 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Do photo vault apps back up to iCloud?</span></span></summary>
-            <div class="faq-body"><p>Some do, some use their own cloud, and some keep photos only on the phone. Check the app's settings for a backup section before you rely on it. Noxium backs up to your own iCloud, encrypted.</p></div>
+            <div class="faq-body"><p>Some do, some use their own cloud, and some keep photos only on the phone. Check the app's settings and help pages before you rely on it. Noxium backs up to your own iCloud, encrypted on the iPhone first.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Will my vault photos show up in iCloud Photos?</span></span></summary>
-            <div class="faq-body"><p>No. Noxium's backup sits in its own private CloudKit space, not in iCloud Photos, and it is encrypted. Nothing appears in the Photos app or on iCloud.com. Apple's Hidden album is a different case: see <a href="/guides/is-iphone-hidden-album-private">is the iPhone Hidden album private?</a></p></div>
+            <div class="faq-body"><p>No. Noxium's backup is stored through CloudKit, separate from your iCloud Photos library, and it is encrypted. Apple's Hidden album is a different case: see <a href="/guides/is-iphone-hidden-album-private">is the iPhone Hidden album private?</a></p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Does the backup use my iCloud storage?</span></span></summary>
-            <div class="faq-body"><p>Yes. It counts toward your iCloud plan. Settings › iCloud backup shows how much it uses, and Noxium tells you if iCloud is full.</p></div>
+            <div class="faq-body"><p>Yes. Apple's CloudKit documentation says data in an app's private database counts toward your iCloud storage quota.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Can I restore with a different Apple Account?</span></span></summary>
-            <div class="faq-body"><p>No. The backup lives in the iCloud of the Apple Account that made it, so the new iPhone must be signed in to that account.</p></div>
+            <div class="faq-body"><p>No. The backup lives in the private iCloud of the Apple Account that made it, so the new iPhone must be signed in to that account.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Do I need Advanced Data Protection?</span></span></summary>
-            <div class="faq-body"><p>Not for Noxium's backup, which is encrypted before upload either way. Advanced Data Protection is still worth turning on for the rest of your iCloud, such as Photos and device backups.</p></div>
+            <div class="faq-body"><p>Not for Noxium's backup, which is encrypted before upload either way. It is still worth turning on for the rest of your iCloud, such as Photos and device backups.</p></div>
           </details>
         </div>
 
+        <h2 id="sources">Sources</h2>
+        <ul>
+          <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple Developer: CloudKit privateCloudDatabase</a>: only the user can access their private database by default, it isn't visible in the developer portal, and it counts toward the user's iCloud storage quota. Checked 29 November 2026.</li>
+          <li><a href="https://support.apple.com/en-us/102651">Apple Support: iCloud data security overview</a>: who holds the keys for iCloud Backup, Photos and third-party CloudKit data, with and without Advanced Data Protection. Checked 29 November 2026.</li>
+          <li><a href="https://support.apple.com/102381">Apple Support: About Face ID advanced technology</a>: Face ID data never leaves the device or goes to iCloud. Checked 29 November 2026.</li>
+          <li><a href="https://support.apple.com/108922">Apple Support: Manage your iCloud storage</a>: where to see your iCloud storage on iPhone. Checked 29 November 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.</em></p>
         <p><em>Something wrong or out of date? Email <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> and we'll fix it.</em></p>
       </article>
 
@@ -344,11 +356,12 @@
           <ol>
             <li><a href="#how">How it works</a></li>
             <li><a href="#what">What goes to iCloud</a></li>
-            <li><a href="#setup">Set it up</a></li>
+            <li><a href="#icloud">Compared with iCloud Backup</a></li>
             <li><a href="#restore">Restore on a new iPhone</a></li>
+            <li><a href="#check">Check before you switch</a></li>
             <li><a href="#limits">What it doesn't protect</a></li>
-            <li><a href="#plans">Free or Pro</a></li>
             <li><a href="#faq">Questions people ask</a></li>
+            <li><a href="#sources">Sources</a></li>
           </ol>
         </nav>
         <!-- build:related -->
