@@ -31,7 +31,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="en_US">
   <meta property="article:published_time" content="2026-11-13">
-  <meta property="article:modified_time" content="2026-11-13">
+  <meta property="article:modified_time" content="2026-11-29">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Photo Vault Recovery Phrase: Noxium&#x27;s Spare Key">
   <meta name="twitter:description" content="Forgot your pattern? Noxium&#x27;s recovery phrase opens your vault, and nobody can reset it for you. How it works, how to store it, and its limits.">
@@ -80,7 +80,7 @@
         "mainEntityOfPage": "https://getnoxium.app/features/recovery-phrase",
         "image": "https://getnoxium.app/assets/guides/noxium-recovery.jpg",
         "datePublished": "2026-11-13",
-        "dateModified": "2026-11-13",
+        "dateModified": "2026-11-29",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -124,34 +124,26 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is a recovery phrase in a photo vault?",
+            "name": "I forgot my vault password. What can I do?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A set of words you save at setup that can open the vault if you forget your code. Unlike an email reset, only the person holding the words can use it."
+              "text": "In Noxium, use the recovery phrase you wrote down at setup; it opens your vault. In another vault app, check that app's help pages for its recovery method. Apple's Hidden album opens with Face ID or Touch ID."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I see my recovery phrase again later?",
+            "name": "Can a vault password be reset?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Noxium doesn't store it, so it can't show it again. If you've lost your copy, make a new one in Settings › Recovery phrase while you can still open the vault."
+              "text": "Not in Noxium. Nobody can reset a pattern: not the developer, not Apple. Apps that do offer a reset, often by email, can also let in whoever controls that email."
             }
           },
           {
             "@type": "Question",
-            "name": "Does changing my pattern change the phrase?",
+            "name": "How do I find out my vault password?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. The pattern and the phrase are two separate keys to the same vault. Changing one leaves the other working."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it the same as a crypto wallet seed phrase?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It uses the same BIP-39 word list, but it isn't a wallet seed and can't be used for one. Treat it with the same care."
+              "text": "You can't look it up. Noxium never stores your pattern, so nobody can show it to you. Use your recovery phrase instead."
             }
           },
           {
@@ -159,7 +151,15 @@
             "name": "Can Noxium's developer recover my vault?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. We never have your pattern, your phrase or your keys. That's why the phrase matters."
+              "text": "No. Noxium has no accounts and collects no data, and your pattern is never stored. That's why the phrase matters."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a recovery phrase in a photo vault?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Words you write down at setup that can open the vault if you forget your code. Unlike an email reset, only the person holding the words can use them."
             }
           }
         ]
@@ -226,71 +226,65 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Feature</p>
         <h1>Recovery phrase: the spare key only you hold</h1>
         <!-- build:byline -->
-        <p class="byline"><span>By <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Last updated <time datetime="2026-11-13">13 November 2026</time></span></p>
+        <p class="byline"><span>By <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Published <time datetime="2026-11-13">13 November 2026</time></span><span aria-hidden="true">·</span><span>Last updated <time datetime="2026-11-29">29 November 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Short answer</span>
-          <p>At setup, Noxium gives you a recovery phrase to write down. If you forget your pattern, the phrase opens your main vault, on this iPhone or a new one. Nobody can reset a pattern: not the developer, not Apple. So the phrase is the only spare key.</p>
+          <p>If you forgot your vault pattern in Noxium, the recovery phrase you wrote down at setup opens your vault. There is no password reset: nobody can reset a pattern, not the developer and not Apple, so the phrase is your only spare key. Keep it on paper, away from the phone. In other vault apps, recovery depends on the app, so check its own help pages.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>A vault that can be reset by email is a vault someone else can open. A vault with no way back punishes one bad day of memory. Noxium, the photo vault we make, sits in between: there is no reset, but there is a spare key that only you hold. This page explains how the recovery phrase works, how to make and store it, and what happens if you lose it.</p>
+        <p>If you forgot your vault password in Noxium, the photo vault we make, type in the recovery phrase you wrote down at setup: it opens your vault. Nobody can reset a Noxium pattern, not us and not Apple, so that phrase is the only spare key. This page is for anyone locked out of a vault or setting one up: what to do if you forgot your vault password, how the recovery phrase works, where to keep it, and what it can't do.</p>
 
-        <h2 id="how">How does the recovery phrase work?</h2>
-        <p>The phrase is a second way to make the key that opens your vault. Your pattern and your phrase each seal the same vault key, so either one opens it.</p>
+        <h2 id="forgot">What can you do if you forgot your vault password?</h2>
+        <p>It depends on the vault. Find out which kind of lock you have, then use the matching way back in.</p>
         <ol class="steps">
-          <li><strong>A generated phrase is 8 words.</strong> Noxium picks them at random from the 2,048-word BIP-39 English list, the same list many crypto wallets use. That's 88 bits of randomness, far more than any pattern.</li>
-          <li><strong>It becomes a key the same way your pattern does.</strong> Argon2id (libsodium) stretches it, with 64 MiB of memory and 3 passes, into a key that seals your vault key with AES-256-GCM.</li>
-          <li><strong>It is never stored.</strong> Like your <a href="/features/pattern-lock">pattern</a>, the phrase isn't kept anywhere by Noxium. Only the sealed vault key is, on your iPhone and in your <a href="/features/encrypted-icloud-backup">encrypted iCloud backup</a>.</li>
-          <li><strong>Case and spacing don't matter.</strong> "Author Tuition" and "author  tuition" are read the same, so a phrase copied from paper still works.</li>
+          <li><strong>Noxium:</strong> use the recovery phrase you wrote down at setup. It opens your vault.</li>
+          <li><strong>Apple's Hidden album:</strong> there is no separate password. On iPhone and iPad, the Hidden album is locked by default and opens with Face ID or Touch ID (<a href="https://support.apple.com/en-us/104987" rel="noopener">Apple Support: the Hidden album</a>).</li>
+          <li><strong>Another vault app:</strong> look in that app's own help pages for its recovery method. Some reset by email, some use a recovery code, and some can't recover at all. Our guide <a href="/guides/forgot-photo-vault-password">forgot your photo vault password</a> goes through the common cases.</li>
         </ol>
-        <p>Because the phrase opens the vault key itself, it works without the old phone, and without us. For how keys inside keys work, see <a href="/guides/how-encrypted-photo-vaults-work">how encrypted photo vaults work</a>.</p>
-
-        <h2 id="setup">How do you set it up?</h2>
-        <p>The phrase is the last step of setup, and you can replace it any time.</p>
-        <ol class="steps">
-          <li><strong>Get your phrase.</strong> On <span class="path">Recovery phrase</span>, keep <span class="path">Generated</span> to use 8 random words. Tap <span class="path">New phrase</span> if you'd like different ones.</li>
-          <li><strong>Or choose your own.</strong> Tap <span class="path">Your own</span> and type 6 to 9 words, at least 20 characters in all. A phrase you make up is easier to remember and easier to guess, so avoid song lyrics and quotes.</li>
-          <li><strong>Write it down on paper.</strong> <span class="path">Copy</span> and <span class="path">Save to Files</span> exist, but a copied phrase leaves the clipboard after 2 minutes and a saved file isn't encrypted.</li>
-          <li><strong>Pass the quick check.</strong> Tap <span class="path">I've saved it</span>. For a generated phrase, Noxium asks for a word or two, such as "Which is word 3 of your phrase?", so you know your copy is right.</li>
-          <li><strong>Replace it later.</strong> Inside the vault, open <span class="path">Settings › Recovery phrase</span> and tap <span class="path">Make a new recovery phrase</span> or <span class="path">Choose my own phrase</span>. The new phrase replaces the old one, which stops working.</li>
-        </ol>
+        <p>Be careful with tools or websites that promise to "recover" a vault password. If an app's encryption is done properly, nobody without the key can open it, and a tool that says otherwise is either wrong or asking for something it shouldn't have.</p>
         <figure class="shot">
-          <img src="/assets/guides/noxium-recovery.jpg" alt="Noxium's recovery phrase screen at step 5 of 5: eight generated words, with Copy and Save to Files buttons and an I've saved it button" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>Step 5 of setup: eight random words. Write them down on paper.</figcaption>
+          <img src="/assets/guides/noxium-recovery.jpg" alt="Noxium's setup screen, step 5 of 5: Recovery phrase, with generated words, a New phrase button, Copy and Save to Files buttons, and an I've saved it button" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>The recovery phrase screen at setup. Write the words down on paper.</figcaption>
         </figure>
 
-        <h2 id="use">How do you use it if you forget your pattern?</h2>
-        <p>Tap <span class="path">Forgot your pattern?</span> on the lock screen and type the phrase. It opens your main vault.</p>
-        <ol class="steps">
-          <li><strong>On the same iPhone:</strong> on the lock screen, tap <span class="path">Forgot your pattern?</span>, enter the phrase in <span class="path">Use your recovery phrase</span>, and the main vault opens.</li>
-          <li><strong>Set a new pattern:</strong> once you're in, go to <span class="path">Settings › Change pattern</span>.</li>
-          <li><strong>On a new iPhone:</strong> sign in to the same Apple Account, open Noxium, and on <span class="path">Restore your vault</span> choose <span class="path">Restore with recovery phrase</span>.</li>
-        </ol>
-        <p>Locked out of a different app? Our guide on what to do if you <a href="/guides/forgot-photo-vault-password">forgot your photo vault password</a> covers how other vaults handle it.</p>
+        <h2 id="how">How does Noxium's recovery phrase work?</h2>
+        <p>It is a second way in that only you hold. You write it down at setup, and it opens your vault if you forget your pattern.</p>
+        <p>Noxium can't reset your pattern because it never has it. Your keys come from your pattern through Argon2id, and the pattern itself is never stored (see <a href="/features/on-device-encryption">on-device encryption</a>). An app that can reset your password by email must keep a way to open your data without your password, and whoever controls that email can use it. Noxium has no accounts and no email, so there is nothing to reset, and the phrase you hold replaces the reset link.</p>
+        <p>This is the same idea as the saved recovery codes in NIST's digital identity guidelines: secrets that you store yourself and use only if your usual way in is lost (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</p>
 
-        <h2 id="store">Where should you keep it?</h2>
-        <p>On paper, somewhere safe, away from the phone. Some practical choices:</p>
+        <h2 id="know">Can you look up your vault password?</h2>
+        <p>No. Noxium never stores your pattern, so there is nothing to look up, on the iPhone, in iCloud or with us. The only copy is in your memory.</p>
         <ul>
-          <li><strong>A place you'd keep a passport.</strong> A drawer or a document folder at home, not your wallet or phone case.</li>
-          <li><strong>A password manager, if you already use one well.</strong> It's encrypted and backed up. Don't put it in a plain note, an email to yourself, or a photo.</li>
+          <li><strong>Your pattern</strong> can't be shown, sent or emailed to you, because it isn't kept anywhere.</li>
+          <li><strong>Your recovery phrase</strong> is the copy you wrote down at setup. Treat that paper as the original.</li>
+          <li><strong>Nobody else can tell you either.</strong> Not us, not Apple. If someone claims they can, they can't.</li>
+        </ul>
+
+        <h2 id="store">Where should you keep your recovery phrase?</h2>
+        <p>On paper, somewhere safe, away from the phone.</p>
+        <ul>
+          <li><strong>Where you'd keep a passport.</strong> A drawer or a document folder at home, not your wallet or phone case.</li>
+          <li><strong>A password manager, if you already use one well.</strong> It is encrypted and backed up. Don't put the phrase in a plain note, an email to yourself, or a photo.</li>
           <li><strong>Not inside the vault.</strong> The phrase is for when you can't get in.</li>
-          <li><strong>Never share it.</strong> Anyone with the phrase can open your main vault without your pattern.</li>
+          <li><strong>Never share it.</strong> Anyone with the phrase can open your vault without your pattern.</li>
+          <li><strong>Not on a screenshot.</strong> A screenshot is saved in your Photos library, outside the vault, which is exactly where you don't want it.</li>
         </ul>
 
         <h2 id="limits">What doesn't the recovery phrase protect?</h2>
         <ul>
-          <li><strong>Losing both.</strong> If you forget your pattern and lose the phrase, nobody can open the vault: not us, not Apple. That's the cost of a vault no one else can open.</li>
-          <li><strong>A phrase someone finds.</strong> A phrase on paper is only as safe as where you keep it. If you think someone saw it, make a new one.</li>
-          <li><strong>Other vaults.</strong> The phrase from setup opens your main vault only. A <a href="/guides/what-is-a-decoy-vault">decoy vault</a> opens with its own pattern, or with a phrase you make for it in that vault's Settings.</li>
-          <li><strong>A deleted app with no backup.</strong> The phrase opens a vault that still exists, on the phone or in iCloud. If the app is deleted and there's no backup, there's nothing left to open.</li>
+          <li><strong>Losing both.</strong> If you forget your pattern and lose the phrase, nobody can open the vault: not us, not Apple. That is the cost of a vault no one else can open.</li>
+          <li><strong>A phrase someone finds.</strong> A phrase on paper is only as safe as the place you keep it.</li>
+          <li><strong>A decoy vault.</strong> A <a href="/guides/what-is-a-decoy-vault">decoy vault</a> opens with its own, second pattern. Remember that pattern separately.</li>
+          <li><strong>A deleted app with no backup.</strong> The phrase opens a vault that still exists. If the app is deleted and there is no encrypted iCloud backup, there is nothing left to open.</li>
         </ul>
 
-        <h2 id="plans">Is it free or Pro?</h2>
-        <p>The recovery phrase is part of every Noxium vault, free and Pro. The free plan includes 150 photos, 10 videos, unlimited notes, 1 decoy vault, and full iCloud backup and restore.</p>
+        <h2 id="plans">Is the recovery phrase free or Pro?</h2>
+        <p>You write one down at setup on every plan, free and Pro. The free plan includes 150 photos, 10 videos, unlimited notes, 1 decoy vault, and full iCloud backup and restore.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">Never locked out, never reset by anyone else</p>
@@ -304,27 +298,34 @@
         <h2 id="faq">Questions people ask</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>What is a recovery phrase in a photo vault?</span></span></summary>
-            <div class="faq-body"><p>A set of words you save at setup that can open the vault if you forget your code. Unlike an email reset, only the person holding the words can use it.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>I forgot my vault password. What can I do?</span></span></summary>
+            <div class="faq-body"><p>In Noxium, use the recovery phrase you wrote down at setup; it opens your vault. In another vault app, check that app's help pages for its recovery method. Apple's Hidden album opens with Face ID or Touch ID.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Can I see my recovery phrase again later?</span></span></summary>
-            <div class="faq-body"><p>No. Noxium doesn't store it, so it can't show it again. If you've lost your copy, make a new one in Settings › Recovery phrase while you can still open the vault.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Can a vault password be reset?</span></span></summary>
+            <div class="faq-body"><p>Not in Noxium. Nobody can reset a pattern: not the developer, not Apple. Apps that do offer a reset, often by email, can also let in whoever controls that email.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Does changing my pattern change the phrase?</span></span></summary>
-            <div class="faq-body"><p>No. The pattern and the phrase are two separate keys to the same vault. Changing one leaves the other working.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Is it the same as a crypto wallet seed phrase?</span></span></summary>
-            <div class="faq-body"><p>It uses the same BIP-39 word list, but it isn't a wallet seed and can't be used for one. Treat it with the same care.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>How do I find out my vault password?</span></span></summary>
+            <div class="faq-body"><p>You can't look it up. Noxium never stores your pattern, so nobody can show it to you. Use your recovery phrase instead.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Can Noxium's developer recover my vault?</span></span></summary>
-            <div class="faq-body"><p>No. We never have your pattern, your phrase or your keys. That's why the phrase matters.</p></div>
+            <div class="faq-body"><p>No. Noxium has no accounts and collects no data, and your pattern is never stored. That's why the phrase matters.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>What is a recovery phrase in a photo vault?</span></span></summary>
+            <div class="faq-body"><p>Words you write down at setup that can open the vault if you forget your code. Unlike an email reset, only the person holding the words can use them.</p></div>
           </details>
         </div>
 
+        <h2 id="sources">Sources</h2>
+        <ul>
+          <li><a href="https://support.apple.com/en-us/104987">Apple Support: Hide photos with the Hidden album</a>: the Hidden album is locked by default and opens with Face ID or Touch ID on iPhone and iPad. Checked 29 November 2026.</li>
+          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>: saved recovery codes kept by the user for when another way in is lost. Checked 29 November 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.</em></p>
         <p><em>Something wrong or out of date? Email <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> and we'll fix it.</em></p>
       </article>
 
@@ -332,13 +333,13 @@
         <nav class="toc" aria-label="Table of contents">
           <p class="toc-title">On this page</p>
           <ol>
-            <li><a href="#how">How it works</a></li>
-            <li><a href="#setup">Set it up</a></li>
-            <li><a href="#use">Use it</a></li>
+            <li><a href="#forgot">Forgot your vault password</a></li>
+            <li><a href="#how">How the phrase works</a></li>
+            <li><a href="#know">Can you look it up?</a></li>
             <li><a href="#store">Where to keep it</a></li>
             <li><a href="#limits">What it doesn't protect</a></li>
-            <li><a href="#plans">Free or Pro</a></li>
             <li><a href="#faq">Questions people ask</a></li>
+            <li><a href="#sources">Sources</a></li>
           </ol>
         </nav>
         <!-- build:related -->

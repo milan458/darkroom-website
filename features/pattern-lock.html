@@ -31,7 +31,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="en_US">
   <meta property="article:published_time" content="2026-11-13">
-  <meta property="article:modified_time" content="2026-11-13">
+  <meta property="article:modified_time" content="2026-11-29">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Pattern Lock Photo Vault: How Noxium&#x27;s 5×5 Lock Works">
   <meta name="twitter:description" content="Noxium opens with a pattern across 6+ of 25 bolts. How the pattern becomes your key, how many patterns exist, and how to pick a strong one.">
@@ -80,7 +80,7 @@
         "mainEntityOfPage": "https://getnoxium.app/features/pattern-lock",
         "image": "https://getnoxium.app/assets/guides/noxium-lock.jpg",
         "datePublished": "2026-11-13",
-        "dateModified": "2026-11-13",
+        "dateModified": "2026-11-29",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -127,7 +127,7 @@
             "name": "Is a pattern lock safer than a PIN?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "It can be. A 6-bolt pattern on Noxium's 5×5 plate has about 19 million possibilities, against 10,000 for a 4-digit PIN. But people pick predictable patterns, so a long, irregular pattern is what makes it safer."
+              "text": "It can be, if the pattern is long and irregular. Six bolts in order from 25 allow at most 127,512,000 sequences, against 10,000 for a 4-digit PIN. But studies show people pick predictable patterns, and a predictable pattern is weaker than a random PIN."
             }
           },
           {
@@ -135,15 +135,7 @@
             "name": "Is my pattern stored on the phone?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Noxium keeps only the vault key sealed with a key made from your pattern. When you draw, it rebuilds that key and tries to open the seal."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens if I draw the wrong pattern?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Nothing opens. After 5 wrong tries Noxium makes you wait 30 seconds, then 5 minutes after 10, and 30 minutes after 15."
+              "text": "No. Noxium never stores your pattern. It turns the pattern into keys through Argon2id each time you draw it, and only the right pattern makes keys that decrypt the vault."
             }
           },
           {
@@ -151,15 +143,23 @@
             "name": "What if I forget my pattern?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Tap Forgot your pattern? on the lock screen and enter your recovery phrase. Nobody can reset a pattern: not us, not Apple. More in forgot your photo vault password ."
+              "text": "Use the recovery phrase you wrote down at setup; it opens your vault. Nobody can reset a pattern: not us, not Apple. For other apps, see forgot your photo vault password ."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I use the same pattern on a new iPhone?",
+            "name": "Can I use Face ID instead of a pattern?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. On a new iPhone signed in to the same Apple Account, choose Restore your vault and draw the same pattern. Face ID has to be turned on again there."
+              "text": "For the main vault, yes: Face ID can open it. You still need a pattern, because the pattern is what your keys come from, and a decoy vault opens with its own pattern."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need the same pattern on a new iPhone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Noxium backs up an encrypted copy of your vault to your own iCloud. On a new iPhone, you draw your pattern and the vault restores."
             }
           }
         ]
@@ -226,85 +226,82 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Feature</p>
         <h1>Pattern lock: how Noxium opens with a shape, not a PIN</h1>
         <!-- build:byline -->
-        <p class="byline"><span>By <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Last updated <time datetime="2026-11-13">13 November 2026</time></span></p>
+        <p class="byline"><span>By <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Published <time datetime="2026-11-13">13 November 2026</time></span><span aria-hidden="true">·</span><span>Last updated <time datetime="2026-11-29">29 November 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Short answer</span>
-          <p>Noxium opens when you draw a pattern across at least 6 bolts on a 5×5 plate of 25 bolts. The pattern isn't a screen in front of your photos: it is turned into the key that decrypts them, and it is never stored. Face ID can open the main vault once you've set it up.</p>
+          <p>Noxium opens when you draw a pattern across at least 6 bolts on a 5×5 plate of 25 bolts. The pattern isn't a screen in front of your photos: Noxium turns it into the keys that decrypt them, through Argon2id, and the pattern itself is never stored. Face ID can open the main vault. A pattern is only as strong as it is unpredictable, so use more than 6 bolts and avoid letters and simple shapes.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Most photo vault apps ask for a 4-digit PIN. That's 10,000 codes, and people pick birthdays and years. Noxium, the photo vault we make, uses a pattern on a larger grid instead. It is quick to draw with one thumb, hard to guess, and it is the only thing that can unlock your vault. This page explains how the pattern lock works, how to pick a strong one, and what it can't do.</p>
+        <p>A pattern lock photo vault opens when you draw a shape instead of typing a PIN. In Noxium, the photo vault we make, that shape is drawn across at least 6 of 25 bolts, and it is turned into the encryption keys for your vault rather than checked against a saved copy. This page is for anyone deciding whether a pattern is safe enough for private photos: how Noxium's lock works, how to pick a strong pattern, and what a pattern can't protect.</p>
 
-        <h2 id="how">How does the pattern lock work?</h2>
-        <p>Your pattern is turned into an encryption key on the iPhone, and that key unlocks the vault. Nothing compares your pattern to a saved copy, because there is no saved copy.</p>
+        <h2 id="how">How does Noxium's pattern lock work?</h2>
+        <p>Your pattern becomes a key on the iPhone, and that key decrypts the vault. Noxium never stores the pattern, so there is no saved copy to compare against or to steal.</p>
         <ol class="steps">
-          <li><strong>You draw.</strong> The plate has 25 bolts in 5 rows of 5. A pattern must touch at least 6 of them. If your line passes straight over a bolt you haven't used yet, that bolt is added for you, as on Android pattern locks.</li>
-          <li><strong>The pattern becomes a key.</strong> Noxium runs the pattern through Argon2id (from libsodium) with 64 MiB of memory and 3 passes. This is slow on purpose, so every guess costs time and memory.</li>
-          <li><strong>The key opens the vault key.</strong> Each vault has its own random key, sealed with the pattern key using AES-256-GCM. If the seal opens, you're in. If it doesn't, nothing opens and nothing is shown.</li>
+          <li><strong>You draw.</strong> The plate has 25 bolts in 5 rows of 5. A pattern has to cross at least 6 of them.</li>
+          <li><strong>The pattern becomes a key.</strong> Noxium runs it through Argon2id, using the libsodium library. Argon2id is a password-hashing function built to be slow and to need a lot of memory, so every guess costs an attacker real time and hardware (<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>). libsodium describes the same function as a way to derive a key from a low-entropy input such as a password (<a href="https://doc.libsodium.org/password_hashing/default_phf" rel="noopener">libsodium documentation</a>).</li>
+          <li><strong>The key opens your files.</strong> Everything in the vault is sealed with AES-256-GCM from Apple's CryptoKit. With the right key, your photos open. With the wrong one, nothing decrypts.</li>
         </ol>
-        <p>Because the check is "does this key open a vault?", one lock screen can serve several vaults. A <a href="/guides/what-is-a-decoy-vault">decoy vault</a> simply has its own pattern. Noxium tries every vault each time, so a wrong pattern looks the same however many vaults exist. For the cryptography in plain English, see <a href="/guides/how-encrypted-photo-vaults-work">how encrypted photo vaults work</a> and our page on <a href="/features/on-device-encryption">on-device encryption</a>.</p>
+        <p>That is the difference from a lock screen that only hides ordinary files: a copy of Noxium's data is useless without the key your pattern makes. For the ideas behind this in plain English, read <a href="/guides/how-encrypted-photo-vaults-work">how encrypted photo vaults work</a>.</p>
+        <figure class="shot">
+          <img src="/assets/guides/noxium-lock.jpg" alt="Noxium's lock screen: a 5×5 plate of bolts with a 6-bolt pattern drawn across it in red" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>The lock screen: draw across at least 6 of the 25 bolts. This screenshot was taken before the app was renamed from Darkroom.</figcaption>
+        </figure>
 
         <h2 id="strength">How many patterns are there?</h2>
-        <p>On Noxium's 5×5 plate there are 19,174,112 different patterns that touch exactly 6 bolts. We counted them with the same drawing rules the app uses. Longer patterns add far more:</p>
+        <p>More than any 4-digit PIN can offer, in theory. Choosing 6 different bolts in order from 25 gives 25 × 24 × 23 × 22 × 21 × 20 = 127,512,000 sequences. Not every sequence can be drawn as one line, so the real number of 6-bolt patterns is lower than that ceiling. Each extra bolt multiplies the ceiling again:</p>
         <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="count-caption">
           <table class="data-table">
-            <caption id="count-caption">Possible codes by lock type</caption>
+            <caption id="count-caption">Possible codes by lock type (simple arithmetic; pattern rows are upper limits)</caption>
             <thead><tr><th scope="col">Lock</th><th scope="col">Possible codes</th></tr></thead>
             <tbody>
-              <tr><th scope="row">4-digit PIN</th><td>10,000</td></tr>
-              <tr><th scope="row">6-digit PIN</th><td>1,000,000</td></tr>
-              <tr><th scope="row">Android 3×3 pattern (4 to 9 dots)</th><td>389,112</td></tr>
-              <tr><th scope="row">Noxium 5×5, exactly 6 bolts</th><td>19,174,112</td></tr>
-              <tr><th scope="row">Noxium 5×5, exactly 7 bolts</th><td>261,248,096</td></tr>
-              <tr><th scope="row">Noxium 5×5, exactly 8 bolts</th><td>3,428,210,784</td></tr>
+              <tr><th scope="row">4-digit PIN</th><td>10,000 (10<sup>4</sup>)</td></tr>
+              <tr><th scope="row">6-digit PIN</th><td>1,000,000 (10<sup>6</sup>)</td></tr>
+              <tr><th scope="row">6 of 25 bolts, in order</th><td>At most 127,512,000</td></tr>
+              <tr><th scope="row">7 of 25 bolts, in order</th><td>At most 2,422,728,000</td></tr>
+              <tr><th scope="row">8 of 25 bolts, in order</th><td>At most 43,609,104,000</td></tr>
             </tbody>
           </table>
         </div>
-        <p>These are counts of what's possible, not what people choose. Studies of Android pattern locks found that most people draw short shapes that start in a corner and move left to right and top to bottom. A shape like that is guessed long before the big numbers matter. The count only protects you if your pattern isn't an obvious one.</p>
+        <p>These are counts of what is possible, not of what people choose. A study of Android's 3×3 pattern lock found that people's real patterns were about as easy to crack as a random 3-digit PIN, for half of the patterns collected, and that the upper-left corner was a common place to start (<a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf" rel="noopener">Aviv, Maguire and Luning Prak, USEC 2016</a>). Noxium's plate is bigger, but people are the same. A predictable shape is guessed long before the big numbers matter.</p>
 
         <h2 id="choose">How do you pick a strong pattern?</h2>
-        <p>Use more than 6 bolts, change direction, and avoid letters and simple shapes. A few rules of thumb:</p>
+        <p>Use more than 6 bolts, change direction, and avoid anything someone could guess from knowing you.</p>
         <ul>
-          <li><strong>Go to 8 or more bolts.</strong> Each extra bolt multiplies the number of possible patterns by roughly 13.</li>
-          <li><strong>Don't start in a corner.</strong> The top-left corner is the most common start on any pattern lock.</li>
-          <li><strong>Cross your own line.</strong> Diagonals and knight-like jumps (two across, one down) are rarer than straight runs.</li>
-          <li><strong>Skip letters, initials and outlines.</strong> An L, a Z, a square or your initial are the first things someone tries.</li>
-          <li><strong>Make it different from your iPhone passcode and any decoy pattern.</strong> Noxium refuses a pattern that already opens another vault.</li>
+          <li><strong>Go to 8 or more bolts.</strong> Each extra bolt multiplies the number of possible patterns.</li>
+          <li><strong>Don't start in the top-left corner.</strong> It is a common starting point in studies of pattern locks.</li>
+          <li><strong>Change direction and cross your own line.</strong> Straight runs left to right and top to bottom are the first things people try.</li>
+          <li><strong>Skip letters, initials and outlines.</strong> An L, a Z, a square or your initial are obvious guesses. NIST's password guidance makes the same point for text passwords: common and expected values should be refused (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</li>
+          <li><strong>Use a different pattern for each vault.</strong> A <a href="/guides/what-is-a-decoy-vault">decoy vault</a> opens with a second pattern, so make the two look nothing alike.</li>
+          <li><strong>Don't reuse your iPhone passcode shape.</strong> If someone learns one, they shouldn't learn the other.</li>
         </ul>
 
-        <h2 id="setup">How do you set it up?</h2>
-        <p>You draw your pattern the first time you open Noxium, and you can change it any time from inside the vault.</p>
+        <h2 id="setup">How do you set it up, and where does Face ID fit?</h2>
+        <p>You choose your pattern when you set up Noxium, and setup ends with a recovery phrase that you write down.</p>
         <ol class="steps">
-          <li><strong>Draw your pattern.</strong> On <span class="path">Set your pattern</span>, draw across at least 6 bolts. If you use fewer, Noxium tells you how many you drew.</li>
-          <li><strong>Draw it again.</strong> Step 2 of 2 asks for the same pattern. If the two don't match, you start over.</li>
-          <li><strong>Save your recovery phrase.</strong> Setup ends with a <a href="/features/recovery-phrase">recovery phrase</a>, the spare key if you forget your pattern.</li>
-          <li><strong>Change it later.</strong> Open the vault, tap <span class="path">Settings › Change pattern</span>, and draw the new one. Only the vault key's seal changes; your photos aren't re-encrypted.</li>
+          <li><strong>Draw your pattern.</strong> Cross at least 6 bolts. Longer is better.</li>
+          <li><strong>Write down your recovery phrase.</strong> If you ever forget your pattern, the <a href="/features/recovery-phrase">recovery phrase</a> opens your vault. Nobody can reset a pattern: not us, not Apple.</li>
+          <li><strong>Decide on Face ID.</strong> Face ID can open the main vault, so you don't have to draw your pattern every time someone could be watching.</li>
         </ol>
-        <figure class="shot">
-          <img src="/assets/guides/noxium-lock.jpg" alt="Noxium's lock screen: a 5×5 plate of bolts with a pattern drawn across it" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>The lock screen: draw across at least 6 of the 25 bolts.</figcaption>
-        </figure>
-
-        <h2 id="faceid">How does Face ID fit in?</h2>
-        <p>Face ID is a shortcut to the main vault, not a replacement for the pattern. When you turn it on in <span class="path">Settings › Lock</span>, Noxium keeps the main vault's key in the iPhone's Keychain, locked to Face ID on this device only. It never syncs to iCloud. If someone adds a new face to your iPhone, the saved key stops working and you draw your pattern again. Decoy vaults never use Face ID: they open only with their own patterns. To lock other apps and the Photos app with Face ID, see <a href="/guides/lock-photos-iphone-face-id">how to lock photos on iPhone</a>.</p>
+        <p>Face ID is a convenience, not a replacement for the pattern. Apple says Face ID data doesn't leave the device and is never backed up to iCloud. Apple also lists times when the iPhone asks for the passcode instead, such as after a restart, after 48 hours without unlocking, or after 5 failed face matches (<a href="https://support.apple.com/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>). Your pattern is still the key behind the vault, so choose it as if Face ID didn't exist. A decoy vault opens with its own pattern.</p>
 
         <h2 id="limits">What doesn't the pattern lock protect?</h2>
-        <p>A pattern is only as private as the moment you draw it. Be honest with yourself about these limits:</p>
+        <p>A pattern is only as private as the moment you draw it. These are its limits:</p>
         <ul>
-          <li><strong>Someone watching.</strong> Patterns are easier to see over a shoulder than a PIN. Draw it with the screen angled away, or use Face ID in public.</li>
-          <li><strong>Smudges.</strong> A greasy screen can show the path of a pattern you draw often. Wipe the screen now and then.</li>
-          <li><strong>A short or obvious pattern.</strong> The 19 million figure means nothing if your pattern is a Z.</li>
-          <li><strong>Being forced to open it.</strong> No lock stops someone who makes you draw it. That's what a <a href="/features/decoy-vault">decoy vault</a> is for.</li>
-          <li><strong>An unlocked phone left open.</strong> While the vault is open, anyone holding the phone can see it. Set <span class="path">Settings › Lock after leaving</span> to Immediately.</li>
+          <li><strong>Someone watching.</strong> A pattern is easier to follow over a shoulder than a PIN. Angle the screen away, or use Face ID in public.</li>
+          <li><strong>Smudges.</strong> Fingerprints on the screen can give away what you enter. NIST's mobile threat catalogue lists this attack and suggests cleaning the screen often (<a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html" rel="noopener">NIST Mobile Threat Catalogue, AUT-4</a>).</li>
+          <li><strong>A short or obvious pattern.</strong> Argon2id makes each guess slow, but a Z is still one of the first guesses.</li>
+          <li><strong>Being forced to open it.</strong> No lock stops someone who makes you draw it. That is what a decoy vault is for.</li>
+          <li><strong>An open vault.</strong> While the vault is unlocked, anyone holding the phone sees what you see. Don't hand the phone over with the vault open.</li>
+          <li><strong>Copies outside the vault.</strong> Originals left in the Photos app, screenshots and exported files aren't protected by your pattern.</li>
         </ul>
-        <p>Wrong guesses are slowed down too. After 5 wrong patterns Noxium waits 30 seconds before the next try, after 10 it waits 5 minutes, and after 15 it waits 30 minutes.</p>
 
-        <h2 id="plans">Is it free or Pro?</h2>
-        <p>The pattern lock is part of every Noxium vault, free and Pro. The free plan includes 150 photos, 10 videos, unlimited notes, 1 decoy vault, and full iCloud backup and restore. Noxium Pro adds unlimited items and <a href="/features/album-patterns">album patterns</a>, which put a separate pattern on a single album.</p>
+        <h2 id="plans">Is the pattern lock free or Pro?</h2>
+        <p>Every Noxium vault opens with a pattern, on the free plan and on Pro. The free plan includes 150 photos, 10 videos, unlimited notes, 1 decoy vault, and full iCloud backup and restore. Noxium Pro adds unlimited items and album patterns, which put a separate pattern on a single album, along with emergency erase, iPhone and iPad sync, custom icons and shared vaults.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">A lock that is also the key</p>
@@ -319,26 +316,36 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Is a pattern lock safer than a PIN?</span></span></summary>
-            <div class="faq-body"><p>It can be. A 6-bolt pattern on Noxium's 5×5 plate has about 19 million possibilities, against 10,000 for a 4-digit PIN. But people pick predictable patterns, so a long, irregular pattern is what makes it safer.</p></div>
+            <div class="faq-body"><p>It can be, if the pattern is long and irregular. Six bolts in order from 25 allow at most 127,512,000 sequences, against 10,000 for a 4-digit PIN. But studies show people pick predictable patterns, and a predictable pattern is weaker than a random PIN.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Is my pattern stored on the phone?</span></span></summary>
-            <div class="faq-body"><p>No. Noxium keeps only the vault key sealed with a key made from your pattern. When you draw, it rebuilds that key and tries to open the seal.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>What happens if I draw the wrong pattern?</span></span></summary>
-            <div class="faq-body"><p>Nothing opens. After 5 wrong tries Noxium makes you wait 30 seconds, then 5 minutes after 10, and 30 minutes after 15.</p></div>
+            <div class="faq-body"><p>No. Noxium never stores your pattern. It turns the pattern into keys through Argon2id each time you draw it, and only the right pattern makes keys that decrypt the vault.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>What if I forget my pattern?</span></span></summary>
-            <div class="faq-body"><p>Tap <span class="path">Forgot your pattern?</span> on the lock screen and enter your recovery phrase. Nobody can reset a pattern: not us, not Apple. More in <a href="/guides/forgot-photo-vault-password">forgot your photo vault password</a>.</p></div>
+            <div class="faq-body"><p>Use the recovery phrase you wrote down at setup; it opens your vault. Nobody can reset a pattern: not us, not Apple. For other apps, see <a href="/guides/forgot-photo-vault-password">forgot your photo vault password</a>.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Can I use the same pattern on a new iPhone?</span></span></summary>
-            <div class="faq-body"><p>Yes. On a new iPhone signed in to the same Apple Account, choose Restore your vault and draw the same pattern. Face ID has to be turned on again there.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Can I use Face ID instead of a pattern?</span></span></summary>
+            <div class="faq-body"><p>For the main vault, yes: Face ID can open it. You still need a pattern, because the pattern is what your keys come from, and a decoy vault opens with its own pattern.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Do I need the same pattern on a new iPhone?</span></span></summary>
+            <div class="faq-body"><p>Yes. Noxium backs up an encrypted copy of your vault to your own iCloud. On a new iPhone, you draw your pattern and the vault restores.</p></div>
           </details>
         </div>
 
+        <h2 id="sources">Sources</h2>
+        <ul>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>: Argon2id is memory-hard and designed to raise the cost of brute-force guessing. Checked 29 November 2026.</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium documentation, the pwhash API</a>: Argon2id is libsodium's default and derives a key from a low-entropy input. Checked 29 November 2026.</li>
+          <li><a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf">Aviv, Maguire and Luning Prak, "Analyzing the Impact of Collection Methods and Demographics for Android's Pattern Unlock", USEC 2016</a>: user-chosen patterns are about as strong as a random 3-digit PIN for half the dataset; upper-left starts are common. Checked 29 November 2026.</li>
+          <li><a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html">NIST Mobile Threat Catalogue, AUT-4</a> and <a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>: smudge attacks and cleaning the screen; refusing common, expected secrets. Checked 29 November 2026.</li>
+          <li><a href="https://support.apple.com/102381">Apple Support: About Face ID advanced technology</a>: Face ID data stays on the device, and when the iPhone asks for the passcode instead. Checked 29 November 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.</em></p>
         <p><em>Something wrong or out of date? Email <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> and we'll fix it.</em></p>
       </article>
 
@@ -349,11 +356,11 @@
             <li><a href="#how">How it works</a></li>
             <li><a href="#strength">How many patterns</a></li>
             <li><a href="#choose">Pick a strong pattern</a></li>
-            <li><a href="#setup">Set it up</a></li>
-            <li><a href="#faceid">Face ID</a></li>
+            <li><a href="#setup">Setup and Face ID</a></li>
             <li><a href="#limits">What it doesn't protect</a></li>
             <li><a href="#plans">Free or Pro</a></li>
             <li><a href="#faq">Questions people ask</a></li>
+            <li><a href="#sources">Sources</a></li>
           </ol>
         </nav>
         <!-- build:related -->

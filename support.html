@@ -78,7 +78,7 @@
         "isPartOf": {
           "@id": "https://getnoxium.app/#website"
         },
-        "dateModified": "2026-10-26",
+        "dateModified": "2026-11-29",
         "publisher": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -160,42 +160,45 @@
         </nav>
         <!-- /build:breadcrumbs -->
         <h1>Noxium support</h1>
-        <p class="page-lede">Noxium hides photos, videos and notes in encrypted vaults on your iPhone and iPad, opened with a pattern of bolts only you know. Here are answers to the questions people ask most, and how to reach us.</p>
+        <p class="page-lede">Short answers to the questions people ask most about Noxium, the photo vault we make. Forgot your pattern? Your recovery phrase opens the vault. New iPhone? Draw your pattern and the vault restores from your own iCloud. Anything else: <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>.</p>
       </div>
     </div>
 
     <div class="container page-narrow page-body">
       <div class="prose">
-        <h2 id="contact">Contact</h2>
+        <h2 id="forgot-pattern">I forgot my pattern. How do I reset it?</h2>
+        <p>Use your recovery phrase. You write it down at setup, and it opens your vault. There is no password reset: nobody can reset a pattern, not us and not Apple. Noxium never stores your pattern, so there's nothing for anyone to look up or send you.</p>
+        <p>If you've lost both the pattern and the recovery phrase, nobody can open the vault. Keep the phrase somewhere safe, away from your iPhone. How it works: <a href="/features/recovery-phrase">the recovery phrase</a>. Other vault apps handle a forgotten code differently; see <a href="/guides/forgot-photo-vault-password">forgot your photo vault password?</a></p>
+
+        <h2 id="new-iphone">How do I restore my vault on a new iPhone?</h2>
+        <p>Draw your pattern on the new iPhone and the vault restores. Noxium keeps an encrypted backup in your own private iCloud (CloudKit), and only encrypted data leaves the device. Backup and restore are part of the free plan.</p>
+        <ol class="steps">
+          <li><strong>On the new iPhone:</strong> sign in to the same Apple Account and install Noxium. Keep the old iPhone as it is for now.</li>
+          <li><strong>Draw your pattern.</strong> The vault restores. If you've forgotten the pattern, your recovery phrase opens the vault.</li>
+          <li><strong>Check your photos and videos</strong> on the new iPhone before you erase the old one.</li>
+        </ol>
+        <p>Using the vault on an iPhone and an iPad at the same time needs iPhone and iPad sync, which is part of Noxium Pro. Full walkthrough: <a href="/guides/move-photo-vault-to-new-iphone">how to move a photo vault to a new iPhone</a>.</p>
+
+        <h2 id="deleted">I deleted photos in Noxium. Can I get them back?</h2>
+        <p>Yes, within 30 days. Recently Deleted in Noxium keeps items for 30 days, so look there first. If photos went missing some other way, or from another vault app, see <a href="/guides/photo-vault-lost-photos">how to get lost or deleted vault photos back</a>.</p>
+
+        <h2 id="subscriptions">What happens if Pro ends?</h2>
+        <p>Nothing is locked away. If Pro ends, you keep full access to view, export and back up everything already in your vault.</p>
+        <p>To manage or cancel a subscription, open iOS Settings, tap your name, then Subscriptions (<a href="https://support.apple.com/en-us/118428">Apple: cancel a subscription</a>). To get a purchase back on a new device, use the restore option in Noxium while signed in to the Apple Account you bought it with (<a href="https://support.apple.com/en-us/108096">Apple: restore in-app purchases</a>).</p>
+
+        <h2 id="export">How do I get my photos out?</h2>
+        <p>Export them from the vault. Exports keep full quality and the original dates, on the free plan and after Pro has ended.</p>
+
+        <h2 id="icloud-storage">What if my iCloud storage is full?</h2>
+        <p>Make space in iCloud. Noxium's encrypted backup goes to your own private iCloud, so it uses your iCloud storage. To see what's using it, open Settings, tap your name, then iCloud, then Storage or Manage Account Storage (<a href="https://support.apple.com/108922">Apple: manage iCloud storage</a>).</p>
+
+        <h2 id="contact">How do I contact Noxium support?</h2>
         <div class="callout">
-          <p>Email <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>. Please include your app version (in the app, Settings › App settings › About) and your iPhone or iPad model. <strong>Never send us your bolt pattern or recovery phrase.</strong> We will never ask for them.</p>
+          <p>Email <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>. Please include your app version and your iPhone or iPad model. <strong>Never send us your pattern or recovery phrase.</strong> We will never ask for them.</p>
         </div>
 
-        <h2 id="forgot-pattern">I forgot my bolt pattern</h2>
-        <p>Use your recovery phrase. On the lock screen, tap “Forgot your pattern?”, type it in, and your vault opens. You can then set a new pattern. To replace your recovery phrase, make a new one in Settings › Recovery phrase; the old one stops working.</p>
-        <p>Nobody can reset a pattern: not us, not Apple. Noxium never stores your pattern, and your files are encrypted with a key that only your pattern or your recovery phrase can unlock. If both are lost, the vault cannot be opened by anyone.</p>
-
-        <h2 id="new-iphone">Moving to a new iPhone</h2>
-        <p>Install Noxium on the new iPhone, signed in to the same Apple Account, and draw your pattern on the Restore screen. Your vault comes back from your encrypted iCloud backup.</p>
-        <ol class="steps">
-          <li><strong>Before you switch:</strong> on the old iPhone, open Settings › Backup in Noxium and check that nothing is still waiting to back up.</li>
-          <li><strong>On the new iPhone:</strong> sign in to the same Apple Account, install Noxium, and choose Restore your vault.</li>
-          <li><strong>Draw your pattern</strong> (or use Restore with recovery phrase). Thumbnails arrive first; full-size originals download in the background.</li>
-          <li><strong>Other vaults</strong>, such as a decoy vault, stay in iCloud until you draw their patterns.</li>
-        </ol>
-        <p>Noxium's vault files are not part of the iPhone's own device backup or Quick Start transfer. They come back through Noxium's own encrypted iCloud backup. More detail: <a href="/guides/move-photo-vault-to-new-iphone">How to move a photo vault to a new iPhone without losing photos</a>.</p>
-
-        <h2 id="export">Getting photos out</h2>
-        <p>Select items, or a whole album, then Export › Save to Photos or Save to Files. Originals keep their full quality and the date they were taken. This works on the free plan and if Pro has ended.</p>
-
-        <h2 id="icloud-storage">iCloud storage is full</h2>
-        <p>Your backup counts toward your iCloud storage. If it's full, your photos stay safe on the iPhone and back up when there's space again. Free up iCloud storage or upgrade it in iOS Settings › your name › iCloud.</p>
-
-        <h2 id="subscriptions">Subscriptions and purchases</h2>
-        <p>If Pro ends, you keep full access to view, export and back up everything already in your vault. Manage or cancel a subscription in iOS Settings › your name › Subscriptions. To restore a purchase on a new device, open Noxium and go to Settings › App settings › Restore purchases.</p>
-
-        <h2 id="privacy">Privacy</h2>
-        <p>The Noxium app collects no data: no accounts, no ads, no analytics. This website uses Google Analytics to count visits. Read the <a href="/privacy">privacy policy</a>.</p>
+        <h2 id="privacy">Does Noxium collect my data?</h2>
+        <p>No. The Noxium app has no accounts, no ads and no analytics, and its App Store privacy label says Data Not Collected. This website uses Google Analytics to count visits. Read the <a href="/privacy">privacy policy</a>.</p>
       </div>
     </div>
   </main>
