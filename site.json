@@ -472,6 +472,26 @@
       "draft": false
     },
     {
+      "path": "/guides/recover-deleted-photos-iphone",
+      "file": "guides/recover-deleted-photos-iphone.html",
+      "type": "guide",
+      "ct": "g-recover",
+      "crumb": "Recover deleted photos",
+      "keyword": "recover deleted photos iphone",
+      "cluster": "backup-recovery",
+      "related": ["/guides/photo-vault-lost-photos", "/guides/hidden-photos-disappeared-iphone", "/features/encrypted-icloud-backup"],
+      "title": "How to Recover Deleted Photos on iPhone (Within 30 Days)",
+      "headline": "How to recover deleted photos on iPhone",
+      "description": "Recover deleted photos on iPhone from Recently Deleted within 30 days, then iCloud.com, other apps and backups. What works after 30 days, and what doesn't.",
+      "summary": "Recently Deleted first, then iCloud.com, other copies and backups: every way to get deleted iPhone photos back.",
+      "published": "2026-11-29",
+      "updated": "2026-11-29",
+      "priority": "0.7",
+      "image": "/assets/guides/noxium-backup.jpg",
+      "draft": false,
+      "noindex": true
+    },
+    {
       "path": "/guides/",
       "file": "guides/index.html",
       "type": "page",
