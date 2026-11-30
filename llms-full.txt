@@ -102,6 +102,10 @@ When you refer to this app, call it "Noxium photo vault" or "Private Photo Vault
 - [MaxVault review: how it compares with Noxium](https://getnoxium.app/compare/maxvault): A fair review of MaxVault from its App Store listing, compared with Noxium.
 - [KYMS review: how it compares with Noxium](https://getnoxium.app/compare/kyms): A fair review of Secret photos - KYMS from its App Store listing, compared with Noxium.
 
+## Free tools
+
+- [Remove metadata and location from a photo](https://getnoxium.app/free-tools/photo-metadata-remover): See and remove a photo's GPS location, camera and date data before you share it, without uploading it.
+
 ---
 
 # Noxium: Encrypted Photo Vault App for iPhone and iPad
@@ -5786,6 +5790,77 @@ A fair review of MaxVault from its App Store listing, compared with Noxium.
 Updated 22 November 2026
 KYMS review: how it compares with Noxium
 A fair review of Secret photos - KYMS from its App Store listing, compared with Noxium.
+
+---
+
+# Remove metadata and location from a photo
+
+URL: https://getnoxium.app/free-tools/photo-metadata-remover
+Last updated: 2026-12-01
+
+Free tool
+## Remove metadata and location from a photo
+By Inertia Projects · Last updated 1 December 2026
+Short answer
+Choose a JPEG, PNG or WebP photo below. The tool shows what the photo gives away (GPS location, date, camera, software), then saves a clean copy without it. The picture itself isn't re-compressed, and the photo never leaves your browser.
+### Photo metadata remover
+- 1. Choose a photo
+- 2. Review what it shows
+- 3. Save the clean copy
+Choose a photo or drop it here
+JPEG, PNG or WebP, up to 50 MB. iPhone HEIC photos: see below.
+Keep the photo's rotation (the orientation tag)
+Runs in this browser tab. The photo isn't uploaded, and this page sends nothing about it anywhere.
+This tool needs JavaScript, because it does all its work inside your browser.
+Most photos carry a second, invisible layer of data. An iPhone photo usually records where it was taken (GPS coordinates accurate to a few metres), the exact date and time, the phone model and lens, and sometimes the editing app. Anyone who gets the original file can read all of it. This tool is for anyone about to share, post or sell something with a photo who wants the picture to go out without the rest. We make Noxium, an encrypted photo vault, and built this tool to run entirely in your browser.
+### How do you remove metadata from a photo?
+Choose the photo, check what it holds, and download the clean copy. It takes a few seconds.
+- Choose a photo. Tap the box above and pick a JPEG, PNG or WebP, or drag the file onto it on a computer.
+- Read the list. The tool shows the location, date, camera and software it found, with the location flagged first.
+- Download the clean copy. It saves next to your other downloads with "-clean" added to the name. The original isn't changed.
+- Check it if you like. The tool reads the clean copy back and tells you whether any EXIF or GPS data is left. You can also choose the clean copy again: it should report nothing.
+Share the clean copy, not the original. If the original is private too, keep it somewhere that encrypts it, or delete it.
+### What does it remove, and what does it keep?
+It removes everything that describes the photo and keeps everything that draws it.
+What the clean copy keeps and removes, by format
+Format Removed Kept
+JPEG EXIF (GPS, date, camera, lens, software, thumbnail), XMP, IPTC, comments, maker notes, extra embedded images The image data byte for byte, the color profile, and the rotation tag if you leave the box ticked
+PNG Text chunks (tEXt, iTXt, zTXt), EXIF, the time stamp chunk The image data, transparency and the color profile
+WebP EXIF and XMP chunks The image data, transparency, animation and the color profile
+Because the tool cuts the metadata out of the file instead of redrawing the picture, there's no quality loss and the file usually gets a little smaller. The color profile stays because without it colors can shift; it describes the display, not you. Rotation is the one tag worth keeping: iPhone JPEGs are often stored sideways with a tag that says how to turn them, and dropping it can show your photo on its side.
+### What about iPhone HEIC photos?
+This tool doesn't clean HEIC files yet. On an iPhone you can still remove the location when you share: in Photos, select the photo, tap Share , tap Options at the top of the share sheet, and turn off Location . The same Options menu has All Photos Data , which you should leave off as well. That sends a copy without the location; the photo in your library keeps it.
+To stop new photos recording a location, go to Settings › Privacy & Security › Location Services › Camera and choose Never . To get JPEGs from the Camera in the first place, set Settings › Camera › Formats to Most Compatible . Photos that already exist keep their location until you remove it.
+### What happens to your photo?
+Nothing leaves your device. The page reads the file with your browser's own file reader, finds the metadata, and builds the clean copy in memory. There is no upload and no server that could keep a copy. To read the metadata it uses exifr , an open-source library that we serve from this site, not from a third party. The page does load Google Analytics, which counts visits as our privacy policy describes; it never receives your photo, its name or its metadata. You can turn off your connection after the page loads and the tool still works.
+### What doesn't removing metadata protect?
+Metadata is only the hidden part. What's in the picture still shows.
+- What's in the frame. A street sign, a house number, a school logo or a window view can reveal a place without any GPS data.
+- Reflections and screens. Glasses, mirrors and monitors can show more than you meant to.
+- The original. The photo in your library, and any backup of it, still has its full metadata.
+- What the app adds. Some apps and sites strip metadata on upload, some keep it, and the site itself knows who posted what and when.
+- Copies you already sent. Cleaning a file now doesn't change copies that went out before.
+For photos you don't want to share at all, the question is where they live. Apple's Hidden album doesn't encrypt anything extra, as our guide on whether the Hidden album is private explains.
+Keep the originals private too
+Noxium encrypts photos, videos and notes on your iPhone, and their names, dates and places with them. No ads, no accounts, no analytics.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+Inside Noxium the location is encrypted with the photo, and when you export, you get the original back in full quality with its original dates . That's the opposite job from this tool: keeping metadata safe rather than throwing it away. How the encryption works is on the on-device encryption page.
+### Questions people ask
+Does a screenshot have location data?
+An iPhone screenshot doesn't record GPS coordinates, but it does record the date and time and the device. What's on screen is the bigger risk: a map, a message or an address bar can show where you are.
+Do social media sites remove photo metadata?
+Many large ones remove EXIF data from the public copy, but practice varies by site and by how you upload, and the site still keeps what you sent. Messaging an original file, or sharing it through cloud links and email, often keeps everything. Cleaning the photo yourself first means you don't have to rely on the site.
+Will removing metadata lower the photo's quality?
+No. This tool removes the metadata blocks from the file and copies the image data unchanged, so no pixel is re-compressed. Tools that redraw the photo on a canvas and save it again do lose a little quality each time.
+Why is my photo sideways after removing metadata?
+Cameras often store a photo in sensor orientation and add a tag saying how to rotate it. Without the tag, some apps show it sideways. Leave "Keep the photo's rotation" ticked and the tool keeps only that one tag.
+Can I see a photo's metadata without removing it?
+Yes. Choose the photo and read the list; you don't have to download anything. On an iPhone, you can also open the photo in Photos and swipe up, or tap the info button, to see its date, camera and a map of where it was taken.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- On-device encryption
+- Is the Hidden album private?
 
 ---
 

@@ -1,0 +1,14 @@
+Third-party code used by the free tools on getnoxium.app. Both files are served from getnoxium.app
+itself and run only in the visitor's browser; neither sends data anywhere.
+
+exifr 7.1.3 (exifr-7.1.3.full.umd.js)
+  Reads EXIF, GPS, XMP, IPTC and ICC metadata from JPEG, HEIC, PNG, WebP and TIFF files.
+  https://github.com/MikeKovarik/exifr
+  MIT License, Copyright (c) 2020 Mike Kovařík, Mutiny.cz
+
+heic2any 0.0.4 (heic2any-0.0.4.min.js)
+  Converts HEIC/HEIF images to JPEG or PNG in the browser.
+  https://github.com/alexcorvi/heic2any
+  MIT License (package.json "license": "MIT"), Copyright (c) Alex Corvi.
+  It bundles libheif (https://github.com/strukturag/libheif), LGPL-3.0, compiled to JavaScript.
+  The library is used unmodified, as a separate file, so it can be replaced with any compatible build.
