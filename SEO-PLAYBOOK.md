@@ -147,6 +147,8 @@ Goal: close the gap with Vaultaire (256 English pages, 33 languages) by publishi
 
 **From 28 November 2026: 1 new English page a day, hidden from Google.** Milan restarted the daily run at 1 page a day. Until brand searches for "noxium" show the site on page 1 again, every new page goes out with `"noindex": true`, so the site keeps growing for visitors without adding to what Google is holding back. Translations stay paused. Milan decides when new pages, and then translations, go back to indexable.
 
+**Free tools (from 1 December 2026): 12 browser tools, 1 every 3 days.** `/free-tools/` holds free privacy tools (metadata remover, HEIC to JPG, password generator and so on) that run entirely in the visitor's browser: no uploads, no network calls, libraries self-hosted in `assets/tools/vendor/` (licenses in its `NOTICE.txt`). Each tool is a page in `site.json` with `"type": "tool"` and a `"releaseOn"` date (India time). The build keeps a tool a draft, out of the hub list and `llms.txt`, until its date, then publishes it. So the daily run below releases them with no extra work: its build flips the tool due that day and the change rides in that day's "Pages for <date>" PR. A tool doesn't count as the day's page. Like every new page, the tools carry `"noindex": true` until the 28 November rule ends. The `/free-tools/` hub goes live with the third tool (7 December). New tools: copy `templates/tool.html` and give each its own `assets/tools/<slug>.js`.
+
 **The daily run** (a scheduled cloud task does this each morning; anyone can run it by hand):
 
 1. `git switch main && git pull`, then a branch `pages/<YYYY-MM-DD>`.
@@ -160,7 +162,7 @@ Goal: close the gap with Vaultaire (256 English pages, 33 languages) by publishi
 4. Write from the template for the type (`templates/*.html`), add the page to `site.json` (title ≤ 60 with the keyword near the start, description ≤ 155, `keyword`, `cluster`, `published` and `updated` = today, `competitor` on comparisons, `sensitive` on sensitive scenarios). While the 28 November rule above holds, also `"noindex": true`, and say so in the PR. `"expand"` topics improve the existing page instead, and bump its `updated`.
 5. Link it in: 2–3 links in the text to related pages, and add a link to the new page from at least 2 existing pages (the build fills Related boxes from the cluster on its own).
 6. `python3 tools/build.py` (no warnings) and `python3 tools/check_content.py <new and changed files>` (no errors). Check one new page at 375 px.
-7. Set the topic to `"status": "in-review"`, commit, push, and open a PR titled "Pages for <date>" listing each page, its keyword, the Vaultaire page it answers, and anything Milan should check (new facts, sensitive pages, claims you couldn't verify).
+7. Set the topic to `"status": "in-review"`, commit, push, and open a PR titled "Pages for <date>" listing each page, its keyword, the Vaultaire page it answers, and anything Milan should check (new facts, sensitive pages, claims you couldn't verify). If the build printed "released today", list that free tool in the PR too.
 
 **Milan's review** (about 15–20 minutes a page): read it on a phone; check every claim about Noxium; check one menu path against your iPhone; for comparisons, check the competitor is treated fairly; for sensitive scenarios, read the safety box and the help links first. Comment or edit on the PR, then merge. After merging, set the topics to `"live"` (the next daily run does it if you don't), request indexing for the new URLs in Search Console, and IndexNow runs on its own.
 

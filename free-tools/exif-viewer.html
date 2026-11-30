@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
+  <!-- build:meta -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWNMHW99TP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-WWNMHW99TP');
+  </script>
+  <title>EXIF Viewer: See Where and When a Photo Was Taken</title>
+  <meta name="description" content="Read a photo&#x27;s EXIF data: GPS location, date, camera, lens and settings, including iPhone HEIC photos. Runs in your browser; no upload.">
+  <link rel="canonical" href="https://getnoxium.app/free-tools/exif-viewer">
+  <meta name="robots" content="noindex, follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Noxium">
+  <meta property="og:title" content="EXIF Viewer: See Where and When a Photo Was Taken">
+  <meta property="og:description" content="Read a photo&#x27;s EXIF data: GPS location, date, camera, lens and settings, including iPhone HEIC photos. Runs in your browser; no upload.">
+  <meta property="og:url" content="https://getnoxium.app/free-tools/exif-viewer">
+  <meta property="og:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta property="og:locale" content="en_US">
+  <meta property="article:published_time" content="2026-12-16">
+  <meta property="article:modified_time" content="2026-12-16">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EXIF Viewer: See Where and When a Photo Was Taken">
+  <meta name="twitter:description" content="Read a photo&#x27;s EXIF data: GPS location, date, camera, lens and settings, including iPhone HEIC photos. Runs in your browser; no upload.">
+  <meta name="twitter:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta name="twitter:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta name="apple-itunes-app" content="app-id=6824616093">
+  <!-- /build:meta -->
+
+  <link rel="icon" type="image/svg+xml" href="/assets/noxium-logo.svg">
+  <link rel="apple-touch-icon" href="/assets/noxium-icon-180.png">
+
+  <link rel="preload" href="/assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/pages.css">
+  <link rel="stylesheet" href="/assets/tools/tools.css">
+
+  <!-- build:jsonld -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://getnoxium.app/#org",
+        "name": "Inertia Projects",
+        "url": "https://getnoxium.app/about",
+        "email": "business@inertiaprojects.info",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://getnoxium.app/assets/noxium-icon-512.png"
+        },
+        "brand": {
+          "@type": "Brand",
+          "name": "Noxium"
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/apple-store/id6824616093"
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://getnoxium.app/free-tools/exif-viewer#article",
+        "headline": "See where and when a photo was taken",
+        "description": "Read a photo's EXIF data: GPS location, date, camera, lens and settings, including iPhone HEIC photos. Runs in your browser; no upload.",
+        "url": "https://getnoxium.app/free-tools/exif-viewer",
+        "mainEntityOfPage": "https://getnoxium.app/free-tools/exif-viewer",
+        "image": "https://getnoxium.app/assets/og/noxium-og.png",
+        "datePublished": "2026-12-16",
+        "dateModified": "2026-12-16",
+        "author": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "publisher": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "inLanguage": "en-US",
+        "isPartOf": {
+          "@id": "https://getnoxium.app/#website"
+        }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://getnoxium.app/free-tools/exif-viewer#tool",
+        "name": "EXIF Viewer",
+        "url": "https://getnoxium.app/free-tools/exif-viewer",
+        "description": "Read a photo's EXIF data: GPS location, date, camera, lens and settings, including iPhone HEIC photos. Runs in your browser; no upload.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (runs in a web browser)",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Noxium",
+            "item": "https://getnoxium.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Free tools",
+            "item": "https://getnoxium.app/free-tools/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "EXIF viewer",
+            "item": "https://getnoxium.app/free-tools/exif-viewer"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://getnoxium.app/free-tools/exif-viewer#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How can I tell where a photo was taken?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose the photo in the viewer above. If it has GPS data, the coordinates appear at the top, and you can open them on a map with one click. If there's no Location group, the photo doesn't record a place, and only what's visible in the picture can tell you."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do iPhone photos have EXIF data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. iPhone photos, in HEIC or JPG, record the date and time, the iPhone model and lens, the exposure settings, and the location if Location Services is on for the Camera. This viewer reads HEIC files directly, so you don't need to convert them first."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does my photo have no EXIF data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Something removed it, or it was never written. Images saved from many websites and photos sent through some apps arrive without it. Editing apps that save a new file may also leave it out. The original on the device that took the photo usually still has it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can EXIF data be faked or changed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Dates, locations and camera details are plain fields that ordinary software can rewrite. Treat them as a hint about a photo's origin, not as proof."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I remove the location from a photo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For a JPEG, PNG or WebP, use our photo metadata remover, which saves a copy without location, date or camera data. On an iPhone you can also share without it: in the share sheet, tap Options and turn off Location . For a HEIC file, our HEIC to JPG converter makes a JPG with no metadata at all."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /build:jsonld -->
+</head>
+<body>
+  <!-- build:header -->
+  <!-- Shared header (homepage and subpages). Edit partials/header.html, then run python3 tools/build.py. -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <nav class="nav glass" aria-label="Primary">
+        <a href="/" class="wordmark" aria-label="Noxium home">Noxium<span aria-hidden="true">.</span></a>
+
+        <div class="nav-links">
+          <a href="/#features">Features</a>
+          <a href="/#security">Security</a>
+          <a href="/#pricing">Pricing</a>
+          <a href="/compare/">Compare</a>
+          <a href="/guides/">Guides</a>
+        </div>
+
+        <div class="nav-actions">
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-ink btn-nav nav-cta" data-cta="nav" data-label-waitlist="Join the beta" data-label-live="Get Noxium">Get Noxium</a>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menu">
+            <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h14"/></svg>
+            <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <div class="mobile-drawer glass" id="mobile-drawer" hidden>
+      <nav class="mobile-drawer-list" aria-label="Mobile">
+        <a href="/#features">Features</a>
+        <a href="/#security">Security</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="/best-photo-vault-apps-iphone">Compare vault apps</a>
+        <a href="/guides/">Guides</a>
+        <a href="/about">About</a>
+        <a href="/support">Support</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /build:header -->
+
+    <main id="main-content" tabindex="-1">
+    <div class="page-hero">
+      <div class="container">
+        <!-- build:breadcrumbs -->
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Noxium</a></li>
+            <li><a href="/free-tools/">Free tools</a></li>
+            <li aria-current="page">EXIF viewer</li>
+          </ol>
+        </nav>
+        <!-- /build:breadcrumbs -->
+        <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Free tool</p>
+        <h1>See where and when a photo was taken</h1>
+        <!-- build:byline -->
+        <p class="byline"><span>By <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Last updated <time datetime="2026-12-16">16 December 2026</time></span></p>
+        <!-- /build:byline -->
+        <div class="answer">
+          <span class="answer-label">Short answer</span>
+          <p>Choose a photo below to see every piece of metadata it carries: the GPS location as coordinates, the date and time, the camera and lens, the exposure settings and the software. It reads JPEG, HEIC, PNG, WebP and TIFF files in your browser, so the photo is never uploaded.</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="container tool-section" aria-labelledby="tool-title">
+      <div class="tool-panel" data-tool="exif-viewer">
+        <h2 id="tool-title">EXIF viewer</h2>
+        <ol class="tool-steps" aria-label="Steps">
+          <li data-step="1" aria-current="step">1. Choose a photo</li>
+          <li data-step="2">2. Read what it shows</li>
+          <li data-step="3">3. Remove it if you want</li>
+        </ol>
+
+        <label class="drop-zone" id="ev-drop">
+          <input type="file" id="ev-file" accept="image/jpeg,image/heic,image/heif,image/png,image/webp,image/tiff,.jpg,.jpeg,.heic,.heif,.png,.webp,.tif,.tiff">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+          <span class="drop-zone-title">Choose a photo or drop it here</span>
+          <span class="drop-zone-hint">JPEG, HEIC, PNG, WebP or TIFF, up to 100 MB.</span>
+        </label>
+
+        <p class="tool-status" id="ev-status" role="status" aria-live="polite"></p>
+
+        <div class="tool-output" id="ev-result" hidden>
+          <div>
+            <p class="tool-label"><strong id="ev-file-name"></strong> <span class="tool-help" id="ev-file-info"></span></p>
+            <p class="tool-help" id="ev-summary"></p>
+          </div>
+
+          <div class="tool-fields" id="ev-gps" hidden>
+            <p class="tool-status is-error">Location recorded in this photo</p>
+            <p class="tool-result-big" id="ev-gps-decimal"></p>
+            <p class="tool-help" id="ev-gps-dms"></p>
+            <div class="tool-actions">
+              <button type="button" class="btn btn-outline" id="ev-copy">Copy coordinates</button>
+              <a class="btn btn-outline" id="ev-map" href="#" target="_blank" rel="noopener noreferrer">Open in OpenStreetMap</a>
+            </div>
+            <p class="tool-help">Nothing is opened for you. If you click the map link, openstreetmap.org receives these coordinates, like any map search would.</p>
+          </div>
+
+          <div class="tool-fields" id="ev-groups"></div>
+
+          <details id="ev-raw">
+            <summary>All raw fields (<span id="ev-raw-count">0</span>)</summary>
+            <div class="tool-fields" id="ev-raw-body"></div>
+          </details>
+
+          <div class="tool-actions">
+            <a class="btn btn-primary" id="ev-remove" href="/free-tools/photo-metadata-remover">Remove this metadata</a>
+            <button type="button" class="btn btn-outline" id="ev-reset">Check another photo</button>
+          </div>
+          <p class="tool-help" id="ev-remove-help"></p>
+        </div>
+
+        <p class="tool-privacy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <span>Runs in this browser tab. The photo isn't uploaded, and this page sends nothing about it anywhere.</span>
+        </p>
+        <noscript><p class="tool-status is-error">This tool needs JavaScript, because it does all its work inside your browser.</p></noscript>
+      </div>
+    </section>
+
+    <div class="container article-layout">
+      <article class="prose">
+        <p>Every photo from a phone or camera carries a block of hidden text called EXIF data, and often XMP and IPTC data as well. It can say where you stood, to within a few metres, the second the shutter fired, the phone model and lens, and the app that last edited it. You can't see any of it by looking at the picture. This viewer shows all of it, in plain words, before you share a photo or when you want to know where one came from. We make Noxium, an encrypted photo vault, and built this viewer to run entirely in your browser.</p>
+
+        <h2 id="how">How do you see a photo's EXIF data?</h2>
+        <p>Choose the photo above and read the result. Nothing is downloaded or changed.</p>
+        <ol class="steps">
+          <li><strong>Choose a photo.</strong> Tap the box and pick a file, or drag it onto the box on a computer.</li>
+          <li><strong>Check the location first.</strong> If the photo has GPS coordinates, they appear at the top in decimal form (for example 48.858056, 2.294444) and in degrees, minutes and seconds.</li>
+          <li><strong>Read the groups.</strong> Camera and lens, date and time, exposure, and software are listed in plain words. Fields that identify you or a place are highlighted.</li>
+          <li><strong>Open the raw list if you need it.</strong> <span class="path">All raw fields</span> shows every tag exactly as stored, grouped by where it sits in the file.</li>
+          <li><strong>Remove what you don't want shared.</strong> <span class="path">Remove this metadata</span> takes you to our <a href="/free-tools/photo-metadata-remover">photo metadata remover</a>, which saves a clean copy.</li>
+        </ol>
+        <p>On the iPhone itself you can see some of this without any tool: open the photo in Photos, then swipe up or tap the info button, as Apple's <a href="https://support.apple.com/guide/personal-safety/ips0d7a5df82" rel="noopener">guide to managing location metadata in photos</a> shows.</p>
+
+        <h2 id="what">What can a photo's metadata reveal?</h2>
+        <p>More than most people expect. The table shows what each group in the viewer covers and why it matters.</p>
+        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="ev-caption">
+          <table class="data-table">
+            <caption id="ev-caption">Metadata groups and what they give away</caption>
+            <thead><tr><th scope="col">Group</th><th scope="col">Typical fields</th><th scope="col">What someone learns</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Location</th><td>Latitude, longitude, altitude, direction, GPS accuracy, place names</td><td>Where the photo was taken: a home, a school, a hotel room</td></tr>
+              <tr><th scope="row">Date &amp; time</th><td>Taken, digitized, modified, time zone offset, GPS clock in UTC</td><td>When you were there, and your time zone</td></tr>
+              <tr><th scope="row">Camera &amp; lens</th><td>Make, model, lens, focal length, serial numbers, owner name</td><td>Which phone or camera you own; a serial number can link photos to one device</td></tr>
+              <tr><th scope="row">Exposure</th><td>Shutter speed, aperture, ISO, flash, white balance</td><td>How the shot was taken. Useful to photographers, rarely sensitive</td></tr>
+              <tr><th scope="row">Software &amp; device</th><td>Software version, editing app, author, copyright, description</td><td>Your name if an app wrote it in, and which apps you use</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Not every photo has every field. A photo taken with location turned off for the Camera has no GPS block; a screenshot has no exposure data. If the viewer finds nothing at all, the metadata was probably removed already, for example by an app or website it passed through.</p>
+
+        <h2 id="location">How accurate is the location in a photo?</h2>
+        <p>Often accurate enough to find the building. Phones store latitude and longitude to a fraction of a second of arc, and many also record altitude, the direction the camera faced and their own estimate of the error in metres, which the viewer shows as "Accuracy". How close the fix really is depends on the GPS signal at the moment the photo was taken.</p>
+        <p>The coordinates are shown as text only. The page never loads a map, because a map would mean sending the coordinates to a map server. If you want to see the spot, <span class="path">Open in OpenStreetMap</span> is an ordinary link: nothing happens unless you click it, and clicking sends the coordinates to openstreetmap.org. To stop new iPhone photos recording a place, go to <span class="path">Settings › Privacy &amp; Security › Location Services › Camera</span> and choose <span class="path">Never</span>.</p>
+
+        <h2 id="private">What happens to your photo?</h2>
+        <p>It stays on your device. The page reads the file with your browser's own file reader and parses the metadata in memory. To read it, the page uses <a href="https://github.com/MikeKovarik/exifr" rel="noopener">exifr</a>, an open-source library that we serve from this site, not from a third party. There's no upload and no server that could keep a copy. The page does load Google Analytics, which counts visits as our <a href="/privacy">privacy policy</a> describes; it never receives your photo, its name or its metadata. After the page loads you can go offline and keep checking photos.</p>
+
+        <h2 id="limits">What doesn't the viewer show?</h2>
+        <p>It shows the standard metadata blocks. A few things are out of its reach.</p>
+        <ul>
+          <li><strong>Maker notes.</strong> Camera makers store private data in their own formats. The viewer skips these blocks rather than show undecoded bytes.</li>
+          <li><strong>XMP inside WebP files.</strong> EXIF in a WebP is shown in full; an XMP block in a WebP is noted but not broken down.</li>
+          <li><strong>Video files.</strong> It reads photos only, not videos.</li>
+          <li><strong>Proof.</strong> Metadata is easy to edit. Common photo apps can change a photo's date and location, so a date or place in a file is a clue, not evidence.</li>
+          <li><strong>What's in the frame.</strong> A street sign or a view from a window can reveal a place with no metadata at all.</li>
+        </ul>
+        <p>If a photo turns out to hold more than you'd like, remember that the copy in your library keeps it, and moving it to Apple's Hidden album doesn't change that, as our guide on <a href="/guides/is-iphone-hidden-album-private">whether the Hidden album is private</a> explains.</p>
+
+        <div class="cta-card">
+          <p class="cta-card-title">Keep the metadata, but keep it private</p>
+          <p>Noxium hides photos, videos and notes in encrypted vaults on your iPhone. Names, dates and places are encrypted too, and exports keep full quality and original dates.</p>
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="Join the Early Tester List" data-label-live="Download on the App Store">Download on the App Store</a>
+          <!-- build:status -->
+          <span class="release-status">Available on the App Store for iPhone and iPad.</span>
+          <!-- /build:status -->
+        </div>
+        <p>Sometimes you want a photo's date and place, just not for anyone else to see. The <a href="/features/import-export">import and export</a> page explains how Noxium keeps original dates when photos go in and out.</p>
+
+        <h2 id="faq">Questions people ask</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>How can I tell where a photo was taken?</span></span></summary>
+            <div class="faq-body"><p>Choose the photo in the viewer above. If it has GPS data, the coordinates appear at the top, and you can open them on a map with one click. If there's no Location group, the photo doesn't record a place, and only what's visible in the picture can tell you.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Do iPhone photos have EXIF data?</span></span></summary>
+            <div class="faq-body"><p>Yes. iPhone photos, in HEIC or JPG, record the date and time, the iPhone model and lens, the exposure settings, and the location if Location Services is on for the Camera. This viewer reads HEIC files directly, so you don't need to convert them first.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Why does my photo have no EXIF data?</span></span></summary>
+            <div class="faq-body"><p>Something removed it, or it was never written. Images saved from many websites and photos sent through some apps arrive without it. Editing apps that save a new file may also leave it out. The original on the device that took the photo usually still has it.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Can EXIF data be faked or changed?</span></span></summary>
+            <div class="faq-body"><p>Yes. Dates, locations and camera details are plain fields that ordinary software can rewrite. Treat them as a hint about a photo's origin, not as proof.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>How do I remove the location from a photo?</span></span></summary>
+            <div class="faq-body"><p>For a JPEG, PNG or WebP, use our photo metadata remover, which saves a copy without location, date or camera data. On an iPhone you can also share without it: in the share sheet, tap <span class="path">Options</span> and turn off <span class="path">Location</span>. For a HEIC file, our <a href="/free-tools/heic-to-jpg">HEIC to JPG converter</a> makes a JPG with no metadata at all.</p></div>
+          </details>
+        </div>
+
+        <p><em>Something wrong or out of date? Email <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> and we'll fix it.</em></p>
+      </article>
+
+      <aside class="article-aside" aria-label="On this page">
+        <nav class="toc" aria-label="Table of contents">
+          <p class="toc-title">On this page</p>
+          <ol>
+            <li><a href="#how">How to see EXIF data</a></li>
+            <li><a href="#what">What metadata reveals</a></li>
+            <li><a href="#location">How accurate the location is</a></li>
+            <li><a href="#private">What happens to your photo</a></li>
+            <li><a href="#limits">What it doesn't show</a></li>
+            <li><a href="#faq">Questions people ask</a></li>
+          </ol>
+        </nav>
+        <!-- build:related -->
+        <div class="related">
+          <p class="toc-title">Related</p>
+          <ul role="list">
+            <li><a href="/features/import-export">Import and export</a></li>
+            <li><a href="/guides/is-iphone-hidden-album-private">Is the Hidden album private?</a></li>
+            <li><a href="/free-tools/photo-metadata-remover">Photo metadata remover</a></li>
+          </ul>
+        </div>
+        <!-- /build:related -->
+      </aside>
+    </div>
+  </main>
+
+  <!-- build:footer -->
+  <!-- Shared footer for subpages (the homepage has its own copy with build:status). Edit partials/footer.html, then run python3 tools/build.py. -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" class="wordmark" aria-label="Noxium home">Noxium<span aria-hidden="true">.</span></a>
+          <p>A private vault for photos, videos and notes.</p>
+        </div>
+
+        <nav class="footer-groups" aria-label="Footer">
+          <div>
+            <h2 class="footer-heading">Product</h2>
+            <ul role="list">
+              <li><a href="/#features">Features</a></li>
+              <li><a href="/#security">How the encryption works</a></li>
+              <li><a href="/#pricing">Free vs Pro</a></li>
+              <li><a href="/best-photo-vault-apps-iphone">Photo vault apps compared</a></li>
+              <li><a href="/#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Guides</h2>
+            <ul role="list">
+              <li><a href="/guides/how-to-hide-photos-on-iphone">How to hide photos on iPhone</a></li>
+  <li><a href="/guides/is-iphone-hidden-album-private">Is the Hidden album private?</a></li>
+  <li><a href="/guides/hidden-photos-iphone">Hidden photos on iPhone</a></li>
+  <li><a href="/guides/move-photo-vault-to-new-iphone">Move a photo vault to a new iPhone</a></li>
+  <li><a href="/guides/photo-vault-lost-photos">Photo vault lost your photos</a></li>
+  <li><a href="/guides/keepsafe-alternatives">Keepsafe alternatives</a></li>
+  <li><a href="/guides/vaultaire-vs-keepsafe">Vaultaire vs Keepsafe</a></li>
+              <li><a href="/guides/">All guides</a></li>
+              <li><a href="/features/">Features</a></li>
+  <li><a href="/compare/">Comparisons</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Company</h2>
+            <ul role="list">
+              <li><a href="/about">About</a></li>
+              <li><a href="/support">Support</a></li>
+              <li><a href="/privacy">Privacy policy</a></li>
+              <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Terms of use</a></li>
+              <li><a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Noxium. Made by Inertia Projects, an independent developer. App Store privacy label: Data Not Collected.</p>
+        <p>Apple, the Apple logo, iPhone, iPad and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- /build:footer -->
+
+  <script src="/app.js" defer></script>
+  <script src="/assets/tools/tool-kit.js" defer></script>
+  <script src="/assets/tools/exif-viewer.js" defer></script>
+</body>
+</html>

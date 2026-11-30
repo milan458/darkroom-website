@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
+  <!-- build:meta -->
+  <!-- /build:meta -->
+
+  <link rel="icon" type="image/svg+xml" href="/assets/noxium-logo.svg">
+  <link rel="apple-touch-icon" href="/assets/noxium-icon-180.png">
+
+  <link rel="preload" href="/assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/pages.css">
+  <link rel="stylesheet" href="/assets/tools/tools.css">
+
+  <!-- build:jsonld -->
+  <!-- /build:jsonld -->
+</head>
+<body>
+  <!-- build:header -->
+  <!-- /build:header -->
+
+  <main id="main-content" tabindex="-1">
+    <!--
+      TOOL TEMPLATE. Copy to free-tools/<slug>.html (slug describes the tool, no brand name).
+      Reference page: free-tools/photo-metadata-remover.html (+ assets/tools/photo-metadata-remover.js).
+      site.json: type "tool", path "/free-tools/<slug>", ct "t-<topic>", crumb, toolName, title ≤ 60, headline,
+      description ≤ 155, summary, keyword, cluster "tools", related, "releaseOn" (the build keeps it a draft until
+      then), published = updated = releaseOn, and "noindex": true while the 28 November 2026 rule holds.
+      Rules: the tool runs 100% in the browser (no fetch/XHR/upload, no third-party scripts; libraries are
+      self-hosted in assets/tools/vendor/ with a NOTICE entry). Say so on the page, and say what it doesn't do.
+      Only link (in text) to pages that are already published, or tools released before this one.
+      Then: python3 tools/build.py && python3 tools/check_content.py free-tools/<slug>.html
+    -->
+    <div class="page-hero">
+      <div class="container">
+        <!-- build:breadcrumbs -->
+        <!-- /build:breadcrumbs -->
+        <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Free tool</p>
+        <h1>HEADLINE (same as site.json "headline")</h1>
+        <!-- build:byline -->
+        <!-- /build:byline -->
+        <div class="answer">
+          <span class="answer-label">Short answer</span>
+          <p>WHAT THE TOOL DOES AND HOW TO USE IT, IN 2–3 SENTENCES. Say that nothing is uploaded.</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="container tool-section" aria-labelledby="tool-title">
+      <div class="tool-panel" data-tool="SLUG">
+        <h2 id="tool-title">TOOL NAME</h2>
+        <!-- The tool's controls. Components: .drop-zone, .tool-field, .tool-input, .tool-segmented, .tool-output,
+             .tool-kv, .tool-meter, .tool-list, .tool-actions (see assets/tools/tools.css). -->
+        <p class="tool-status" id="PREFIX-status" role="status" aria-live="polite"></p>
+        <p class="tool-privacy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <span>Runs in this browser tab. WHAT ISN'T SENT.</span>
+        </p>
+        <noscript><p class="tool-status is-error">This tool needs JavaScript, because it does all its work inside your browser.</p></noscript>
+      </div>
+    </section>
+
+    <div class="container article-layout">
+      <article class="prose">
+        <p>ONE-PARAGRAPH INTRO: the problem, for whom, and that we make Noxium.</p>
+        <h2 id="how">How do you USE IT?</h2>
+        <ol class="steps">
+          <li><strong>STEP.</strong> What to tap or type.</li>
+        </ol>
+        <h2 id="private">What happens to your DATA?</h2>
+        <p>Nothing leaves the device; say which browser API does the work.</p>
+        <h2 id="limits">What doesn't it do?</h2>
+        <p>THE HONEST LIMITS.</p>
+        <div class="cta-card">
+          <p class="cta-card-title">CTA HEADLINE THAT FITS THIS PAGE</p>
+          <p>ONE SENTENCE, ONLY FROM site.json "facts".</p>
+          <a href="/#waitlist" class="btn btn-primary" data-cta="body" data-label-waitlist="Join the Early Tester List" data-label-live="Download on the App Store">Join the Early Tester List</a>
+          <!-- build:status -->
+          <!-- /build:status -->
+        </div>
+        <h2 id="faq">Questions people ask</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>QUESTION FROM "PEOPLE ALSO ASK"?</span></span></summary>
+            <div class="faq-body"><p>DIRECT ANSWER.</p></div>
+          </details>
+        </div>
+        <p><em>Something wrong or out of date? Email <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> and we'll fix it.</em></p>
+      </article>
+
+      <aside class="article-aside" aria-label="On this page">
+        <nav class="toc" aria-label="Table of contents">
+          <p class="toc-title">On this page</p>
+          <ol>
+            <li><a href="#how">How to use it</a></li>
+            <li><a href="#private">What happens to your data</a></li>
+            <li><a href="#limits">What it doesn't do</a></li>
+            <li><a href="#faq">Questions people ask</a></li>
+          </ol>
+        </nav>
+        <!-- build:related -->
+        <!-- /build:related -->
+      </aside>
+    </div>
+  </main>
+
+  <!-- build:footer -->
+  <!-- /build:footer -->
+
+  <script src="/app.js" defer></script>
+  <script src="/assets/tools/tool-kit.js" defer></script>
+  <script src="/assets/tools/SLUG.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
+  <!-- build:meta -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWNMHW99TP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-WWNMHW99TP');
+  </script>
+  <title>Encrypt Text With a Password: Free AES-256 Tool</title>
+  <meta name="description" content="Lock a note or message with a password using AES-256-GCM, then decrypt it here later. Runs in your browser; the text and password stay with you.">
+  <link rel="canonical" href="https://getnoxium.app/free-tools/encrypt-text">
+  <meta name="robots" content="noindex, follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Noxium">
+  <meta property="og:title" content="Encrypt Text With a Password: Free AES-256 Tool">
+  <meta property="og:description" content="Lock a note or message with a password using AES-256-GCM, then decrypt it here later. Runs in your browser; the text and password stay with you.">
+  <meta property="og:url" content="https://getnoxium.app/free-tools/encrypt-text">
+  <meta property="og:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta property="og:locale" content="en_US">
+  <meta property="article:published_time" content="2026-12-19">
+  <meta property="article:modified_time" content="2026-12-19">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Encrypt Text With a Password: Free AES-256 Tool">
+  <meta name="twitter:description" content="Lock a note or message with a password using AES-256-GCM, then decrypt it here later. Runs in your browser; the text and password stay with you.">
+  <meta name="twitter:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta name="twitter:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta name="apple-itunes-app" content="app-id=6824616093">
+  <!-- /build:meta -->
+
+  <link rel="icon" type="image/svg+xml" href="/assets/noxium-logo.svg">
+  <link rel="apple-touch-icon" href="/assets/noxium-icon-180.png">
+
+  <link rel="preload" href="/assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/pages.css">
+  <link rel="stylesheet" href="/assets/tools/tools.css">
+  <link rel="stylesheet" href="/assets/tools/encrypt-text.css">
+
+  <!-- build:jsonld -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://getnoxium.app/#org",
+        "name": "Inertia Projects",
+        "url": "https://getnoxium.app/about",
+        "email": "business@inertiaprojects.info",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://getnoxium.app/assets/noxium-icon-512.png"
+        },
+        "brand": {
+          "@type": "Brand",
+          "name": "Noxium"
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/apple-store/id6824616093"
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://getnoxium.app/free-tools/encrypt-text#article",
+        "headline": "Encrypt a message with a password",
+        "description": "Lock a note or message with a password using AES-256-GCM, then decrypt it here later. Runs in your browser; the text and password stay with you.",
+        "url": "https://getnoxium.app/free-tools/encrypt-text",
+        "mainEntityOfPage": "https://getnoxium.app/free-tools/encrypt-text",
+        "image": "https://getnoxium.app/assets/og/noxium-og.png",
+        "datePublished": "2026-12-19",
+        "dateModified": "2026-12-19",
+        "author": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "publisher": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "inLanguage": "en-US",
+        "isPartOf": {
+          "@id": "https://getnoxium.app/#website"
+        }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://getnoxium.app/free-tools/encrypt-text#tool",
+        "name": "Text Encryptor",
+        "url": "https://getnoxium.app/free-tools/encrypt-text",
+        "description": "Lock a note or message with a password using AES-256-GCM, then decrypt it here later. Runs in your browser; the text and password stay with you.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (runs in a web browser)",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Noxium",
+            "item": "https://getnoxium.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Free tools",
+            "item": "https://getnoxium.app/free-tools/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Encrypt text",
+            "item": "https://getnoxium.app/free-tools/encrypt-text"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://getnoxium.app/free-tools/encrypt-text#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can encrypted text be decrypted without the password?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not in any practical way if the password is strong. There is no known practical attack on AES-256 itself, so the realistic route is guessing the password, and each guess here costs 600,000 rounds of PBKDF2. A short or common password can still be guessed, which is why length matters most."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I forget the password?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The message can't be recovered. There's no account, no reset link and no copy of the password anywhere. If you're encrypting something for yourself, store the password somewhere safe, separate from the text."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it safe to encrypt text on a website?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on whether the site sends your text anywhere. This page doesn't: the encryption runs in your browser with the Web Crypto API, and it keeps working with your connection switched off after the page loads. Be wary of tools that encrypt on a server, because the server sees the message and the password."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I send the encrypted text by email or WhatsApp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. It's plain letters, digits and a few symbols (+, / and =), so any email or chat app carries it. Copy all of it, from NOX1. to the last character. Line breaks added on the way don't matter."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is the encrypted text longer than my message?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It carries 49 extra bytes (version, rounds, salt, nonce and the 16-byte tag), and base64 turns every 3 bytes into 4 characters. A 100-character English message becomes about 205 characters."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is AES-256 the same encryption apps use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AES is the standard cipher behind most modern encryption, and GCM is a common way to use it that also detects tampering. Noxium, for example, seals files with AES-256-GCM. What differs between tools is how the key is made and where it's kept."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /build:jsonld -->
+</head>
+<body>
+  <!-- build:header -->
+  <!-- Shared header (homepage and subpages). Edit partials/header.html, then run python3 tools/build.py. -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <nav class="nav glass" aria-label="Primary">
+        <a href="/" class="wordmark" aria-label="Noxium home">Noxium<span aria-hidden="true">.</span></a>
+
+        <div class="nav-links">
+          <a href="/#features">Features</a>
+          <a href="/#security">Security</a>
+          <a href="/#pricing">Pricing</a>
+          <a href="/compare/">Compare</a>
+          <a href="/guides/">Guides</a>
+        </div>
+
+        <div class="nav-actions">
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-ink btn-nav nav-cta" data-cta="nav" data-label-waitlist="Join the beta" data-label-live="Get Noxium">Get Noxium</a>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menu">
+            <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h14"/></svg>
+            <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <div class="mobile-drawer glass" id="mobile-drawer" hidden>
+      <nav class="mobile-drawer-list" aria-label="Mobile">
+        <a href="/#features">Features</a>
+        <a href="/#security">Security</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="/best-photo-vault-apps-iphone">Compare vault apps</a>
+        <a href="/guides/">Guides</a>
+        <a href="/about">About</a>
+        <a href="/support">Support</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /build:header -->
+
+  <main id="main-content" tabindex="-1">
+    <div class="page-hero">
+      <div class="container">
+        <!-- build:breadcrumbs -->
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Noxium</a></li>
+            <li><a href="/free-tools/">Free tools</a></li>
+            <li aria-current="page">Encrypt text</li>
+          </ol>
+        </nav>
+        <!-- /build:breadcrumbs -->
+        <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Free tool</p>
+        <h1>Encrypt a message with a password</h1>
+        <!-- build:byline -->
+        <p class="byline"><span>By <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Last updated <time datetime="2026-12-19">19 December 2026</time></span></p>
+        <!-- /build:byline -->
+        <div class="answer">
+          <span class="answer-label">Short answer</span>
+          <p>Type your message and a password below, then tap Encrypt. You get a block of text starting with NOX1. that only that password can open, with AES-256-GCM. Send the text one way and the password another. To read it, paste it back here, choose Decrypt and type the password. Nothing leaves your browser.</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="container tool-section" aria-labelledby="tool-title">
+      <div class="tool-panel" data-tool="encrypt-text">
+        <h2 id="tool-title">Text encryptor</h2>
+
+        <div class="tool-segmented" role="group" aria-label="Mode">
+          <button type="button" id="et-mode-enc" aria-pressed="true">Encrypt</button>
+          <button type="button" id="et-mode-dec" aria-pressed="false">Decrypt</button>
+        </div>
+
+        <div class="tool-fields">
+          <div class="tool-field">
+            <label for="et-input" id="et-input-label">Message to encrypt</label>
+            <textarea id="et-input" class="tool-textarea" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Type or paste the message" aria-describedby="et-input-count"></textarea>
+            <small id="et-input-count">0 characters</small>
+          </div>
+          <div class="tool-field">
+            <label for="et-password">Password</label>
+            <input type="password" id="et-password" class="tool-input" autocomplete="off" autocapitalize="off" spellcheck="false">
+          </div>
+          <div class="tool-field" id="et-repeat-field">
+            <label for="et-repeat">Repeat the password</label>
+            <input type="password" id="et-repeat" class="tool-input" autocomplete="off" autocapitalize="off" spellcheck="false">
+          </div>
+          <label class="tool-check"><input type="checkbox" id="et-show"> Show password</label>
+        </div>
+
+        <div class="tool-actions">
+          <button type="button" class="btn btn-primary" id="et-run">Encrypt</button>
+        </div>
+
+        <p class="tool-status" id="et-status" role="status" aria-live="polite"></p>
+
+        <div class="tool-output" id="et-result" hidden>
+          <div class="tool-field">
+            <label for="et-output" id="et-output-label">Encrypted text</label>
+            <textarea id="et-output" class="tool-textarea is-mono" readonly aria-describedby="et-output-count"></textarea>
+            <small id="et-output-count"></small>
+          </div>
+          <div class="tool-actions">
+            <button type="button" class="btn btn-primary" id="et-copy">Copy</button>
+            <button type="button" class="btn btn-outline" id="et-clear">Clear everything</button>
+          </div>
+          <p class="tool-help" id="et-note"></p>
+        </div>
+
+        <p class="tool-privacy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <span>Runs in this browser tab. Your message and password aren't uploaded or saved, and this page sends nothing about them anywhere.</span>
+        </p>
+        <noscript><p class="tool-status is-error">This tool needs JavaScript, because it does all its work inside your browser.</p></noscript>
+      </div>
+    </section>
+
+    <div class="container article-layout">
+      <article class="prose">
+        <p>Some things shouldn't sit in plain text in an email, a chat or a shared document: a Wi-Fi password for a guest, a door code, account details for a family member, a private note you want to keep in cloud storage. This tool turns a message into scrambled text that only someone with the password can read. It's for anyone who needs to send or store a short piece of text and can't rely on the app in between to keep it private. We make Noxium, an encrypted photo vault, and built this tool to run entirely in your browser with the encryption your browser already has.</p>
+
+        <h2 id="how">How do you encrypt a message with a password?</h2>
+        <p>Type the message, choose a password, and copy the result. It takes under a minute.</p>
+        <ol class="steps">
+          <li><strong>Leave the tool on Encrypt.</strong> Type or paste your message into the first box. Any language and any emoji work.</li>
+          <li><strong>Choose a password and type it twice.</strong> Tick <span class="path">Show password</span> if you'd rather see it once than type it twice.</li>
+          <li><strong>Tap Encrypt.</strong> The tool takes a moment to turn your password into a key, then shows a block of text that starts with <code>NOX1.</code></li>
+          <li><strong>Copy the encrypted text</strong> and paste it wherever it needs to go: an email, a chat, a note or a file.</li>
+          <li><strong>Give the password to the other person by a different route.</strong> If the text goes by email, say the password on a call or in person.</li>
+        </ol>
+        <p>Each time you encrypt, the result is different, even for the same message and password. That's on purpose: a fresh random salt and nonce go into every message, so nobody can tell that two messages say the same thing.</p>
+
+        <h2 id="decrypt">How does the other person read it?</h2>
+        <p>They open this page, choose Decrypt, paste the whole text and type the password. The original message appears below. If the password is wrong, or a character went missing when the text was copied, the tool says it couldn't decrypt and shows nothing. It never shows a half-right message. Line breaks that an email app adds don't matter; the tool ignores spaces and new lines inside the encrypted text.</p>
+
+        <h2 id="crypto">How does the encryption work?</h2>
+        <p>It uses two standard building blocks from your browser's <a href="https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/deriveKey" rel="noopener">Web Crypto API</a>: PBKDF2 to turn the password into a key, and AES-256-GCM to encrypt the message with that key.</p>
+        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="et-caption">
+          <table class="data-table">
+            <caption id="et-caption">What goes into the encrypted text</caption>
+            <thead><tr><th scope="col">Part</th><th scope="col">Size</th><th scope="col">What it is</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Prefix</th><td>5 characters</td><td><code>NOX1.</code> in plain text, so you can tell what it is. Everything after it is standard base64.</td></tr>
+              <tr><th scope="row">Version</th><td>1 byte</td><td>Always 1 for this format.</td></tr>
+              <tr><th scope="row">Rounds</th><td>4 bytes</td><td>The PBKDF2 iteration count, big-endian. This page writes 600,000.</td></tr>
+              <tr><th scope="row">Salt</th><td>16 bytes</td><td>Random. Mixed into the password so the same password gives a different key every time.</td></tr>
+              <tr><th scope="row">Nonce (IV)</th><td>12 bytes</td><td>Random. AES-GCM needs a value that's never reused with the same key.</td></tr>
+              <tr><th scope="row">Ciphertext</th><td>Message length + 16 bytes</td><td>The message as UTF-8, encrypted with AES-256-GCM. The last 16 bytes are the authentication tag.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>The key.</strong> The password goes through PBKDF2 with HMAC-SHA-256 and 600,000 rounds, which is the figure the <a href="https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html" rel="noopener">OWASP Password Storage Cheat Sheet</a> recommends for that hash. The rounds make every guess slow on purpose. Someone who has your encrypted text and tries passwords has to pay that cost for each one.</p>
+        <p><strong>The cipher.</strong> AES-256-GCM encrypts the message and adds a 16-byte tag that works like a seal. If a single bit of the text, the salt or the nonce changes, the seal breaks and decryption fails. That's how the tool knows a password is wrong instead of printing nonsense.</p>
+        <p><strong>No lock-in.</strong> The format is plain enough to open without this page. This Python script, using the widely used <code>cryptography</code> package, decrypts a message saved in a file called <code>message.txt</code>:</p>
+        <pre class="et-code" tabindex="0"><code>import base64, getpass
+from cryptography.hazmat.primitives import hashes
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+
+text = "".join(open("message.txt").read().split())
+raw = base64.b64decode(text.removeprefix("NOX1."))
+rounds = int.from_bytes(raw[1:5], "big")
+salt, nonce, data = raw[5:21], raw[21:33], raw[33:]
+key = PBKDF2HMAC(hashes.SHA256(), 32, salt, rounds).derive(getpass.getpass().encode())
+print(AESGCM(key).decrypt(nonce, data, None).decode())</code></pre>
+        <p>Why PBKDF2 and not Argon2id, which Noxium itself uses for its keys? Browsers' built-in Web Crypto API offers PBKDF2 for passwords but not Argon2, and this tool sticks to what's built in rather than loading extra code.</p>
+
+        <h2 id="password">How do you choose and share the password?</h2>
+        <p>The password is the only key. Nobody can reset it or recover it: not us, not your browser, not anyone who later gets the text. So it has to be strong enough to resist guessing and safe to hand over.</p>
+        <ul>
+          <li><strong>Make it long.</strong> Four or more random words, or 12 or more random characters. The tool warns you when a password is under 12 characters. A name, a date or a word from the message is easy to guess.</li>
+          <li><strong>Use a new one.</strong> Don't reuse a password from an account. If that account leaks, your message opens too.</li>
+          <li><strong>Send it separately.</strong> The text and the password should never travel together. Text by email, password by phone call. Text in a chat, password in person.</li>
+          <li><strong>Write it down if it matters.</strong> If you're encrypting a note for yourself, keep the password somewhere safe. Without it the note is gone for good, which is the same trade-off as a vault's <a href="/features/recovery-phrase">recovery phrase</a>.</li>
+        </ul>
+
+        <h2 id="private">What happens to your text and password?</h2>
+        <p>They stay on your device. The page uses your browser's own Web Crypto functions to derive the key and encrypt or decrypt, all in memory. There's no server that receives the message, the password or the result, and nothing is saved in the browser: closing the tab clears it. The page does load Google Analytics, which counts visits as our <a href="/privacy">privacy policy</a> describes; it never receives your message, your password or the encrypted text. You can turn off your connection after the page loads and the tool still works.</p>
+
+        <h2 id="limits">What doesn't encrypting a message protect?</h2>
+        <p>Encryption hides what the message says. It doesn't hide everything around it.</p>
+        <ul>
+          <li><strong>A weak password.</strong> Anyone who has the encrypted text can try passwords on their own computer, as many as they like. Long, random passwords are what make that hopeless.</li>
+          <li><strong>The fact that you sent something.</strong> The email or chat still shows who sent what, when, and roughly how long it was.</li>
+          <li><strong>Your device.</strong> If someone can see your screen or has malware on your device, they can read the message before you encrypt it or after you decrypt it.</li>
+          <li><strong>The other person.</strong> Once they decrypt it, they can copy, screenshot or forward the plain message.</li>
+          <li><strong>Copies you left behind.</strong> Drafts, notes and clipboard history may still hold the plain version.</li>
+        </ul>
+        <p>For things you keep rather than send, a place that encrypts by itself is easier than encrypting by hand each time. Our guide on <a href="/guides/how-encrypted-photo-vaults-work">how encrypted photo vaults work</a> explains how that's done for photos and notes on an iPhone.</p>
+
+        <div class="cta-card">
+          <p class="cta-card-title">Private notes, without copying and pasting</p>
+          <p>Noxium hides photos, videos and notes in encrypted vaults on your iPhone. Keys come from your pattern through Argon2id, and files are sealed with AES-256-GCM. No ads, no accounts, no analytics.</p>
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="Join the Early Tester List" data-label-live="Download on the App Store">Download on the App Store</a>
+          <!-- build:status -->
+          <span class="release-status">Available on the App Store for iPhone and iPad.</span>
+          <!-- /build:status -->
+        </div>
+        <p>Notes in Noxium are encrypted on the device the moment you save them, as the <a href="/features/encrypted-notes">encrypted notes</a> page explains. That's for keeping things private on your phone; this tool is for the moments you need to send a secret somewhere else.</p>
+
+        <h2 id="faq">Questions people ask</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Can encrypted text be decrypted without the password?</span></span></summary>
+            <div class="faq-body"><p>Not in any practical way if the password is strong. There is no known practical attack on AES-256 itself, so the realistic route is guessing the password, and each guess here costs 600,000 rounds of PBKDF2. A short or common password can still be guessed, which is why length matters most.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>What if I forget the password?</span></span></summary>
+            <div class="faq-body"><p>The message can't be recovered. There's no account, no reset link and no copy of the password anywhere. If you're encrypting something for yourself, store the password somewhere safe, separate from the text.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Is it safe to encrypt text on a website?</span></span></summary>
+            <div class="faq-body"><p>It depends on whether the site sends your text anywhere. This page doesn't: the encryption runs in your browser with the Web Crypto API, and it keeps working with your connection switched off after the page loads. Be wary of tools that encrypt on a server, because the server sees the message and the password.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Can I send the encrypted text by email or WhatsApp?</span></span></summary>
+            <div class="faq-body"><p>Yes. It's plain letters, digits and a few symbols (+, / and =), so any email or chat app carries it. Copy all of it, from NOX1. to the last character. Line breaks added on the way don't matter.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Why is the encrypted text longer than my message?</span></span></summary>
+            <div class="faq-body"><p>It carries 49 extra bytes (version, rounds, salt, nonce and the 16-byte tag), and base64 turns every 3 bytes into 4 characters. A 100-character English message becomes about 205 characters.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Is AES-256 the same encryption apps use?</span></span></summary>
+            <div class="faq-body"><p>AES is the standard cipher behind most modern encryption, and GCM is a common way to use it that also detects tampering. Noxium, for example, seals files with AES-256-GCM. What differs between tools is how the key is made and where it's kept.</p></div>
+          </details>
+        </div>
+
+        <p><em>Something wrong or out of date? Email <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> and we'll fix it.</em></p>
+      </article>
+
+      <aside class="article-aside" aria-label="On this page">
+        <nav class="toc" aria-label="Table of contents">
+          <p class="toc-title">On this page</p>
+          <ol>
+            <li><a href="#how">How to encrypt a message</a></li>
+            <li><a href="#decrypt">How to read it</a></li>
+            <li><a href="#crypto">How the encryption works</a></li>
+            <li><a href="#password">Choosing the password</a></li>
+            <li><a href="#private">What happens to your text</a></li>
+            <li><a href="#limits">What it doesn't protect</a></li>
+            <li><a href="#faq">Questions people ask</a></li>
+          </ol>
+        </nav>
+        <!-- build:related -->
+        <div class="related">
+          <p class="toc-title">Related</p>
+          <ul role="list">
+            <li><a href="/features/encrypted-notes">Encrypted notes</a></li>
+            <li><a href="/guides/how-encrypted-photo-vaults-work">How encrypted vaults work</a></li>
+            <li><a href="/free-tools/photo-metadata-remover">Photo metadata remover</a></li>
+          </ul>
+        </div>
+        <!-- /build:related -->
+      </aside>
+    </div>
+  </main>
+
+  <!-- build:footer -->
+  <!-- Shared footer for subpages (the homepage has its own copy with build:status). Edit partials/footer.html, then run python3 tools/build.py. -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" class="wordmark" aria-label="Noxium home">Noxium<span aria-hidden="true">.</span></a>
+          <p>A private vault for photos, videos and notes.</p>
+        </div>
+
+        <nav class="footer-groups" aria-label="Footer">
+          <div>
+            <h2 class="footer-heading">Product</h2>
+            <ul role="list">
+              <li><a href="/#features">Features</a></li>
+              <li><a href="/#security">How the encryption works</a></li>
+              <li><a href="/#pricing">Free vs Pro</a></li>
+              <li><a href="/best-photo-vault-apps-iphone">Photo vault apps compared</a></li>
+              <li><a href="/#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Guides</h2>
+            <ul role="list">
+              <li><a href="/guides/how-to-hide-photos-on-iphone">How to hide photos on iPhone</a></li>
+  <li><a href="/guides/is-iphone-hidden-album-private">Is the Hidden album private?</a></li>
+  <li><a href="/guides/hidden-photos-iphone">Hidden photos on iPhone</a></li>
+  <li><a href="/guides/move-photo-vault-to-new-iphone">Move a photo vault to a new iPhone</a></li>
+  <li><a href="/guides/photo-vault-lost-photos">Photo vault lost your photos</a></li>
+  <li><a href="/guides/keepsafe-alternatives">Keepsafe alternatives</a></li>
+  <li><a href="/guides/vaultaire-vs-keepsafe">Vaultaire vs Keepsafe</a></li>
+              <li><a href="/guides/">All guides</a></li>
+              <li><a href="/features/">Features</a></li>
+  <li><a href="/compare/">Comparisons</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Company</h2>
+            <ul role="list">
+              <li><a href="/about">About</a></li>
+              <li><a href="/support">Support</a></li>
+              <li><a href="/privacy">Privacy policy</a></li>
+              <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Terms of use</a></li>
+              <li><a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Noxium. Made by Inertia Projects, an independent developer. App Store privacy label: Data Not Collected.</p>
+        <p>Apple, the Apple logo, iPhone, iPad and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- /build:footer -->
+
+  <script src="/app.js" defer></script>
+  <script src="/assets/tools/tool-kit.js" defer></script>
+  <script src="/assets/tools/encrypt-text.js" defer></script>
+</body>
+</html>

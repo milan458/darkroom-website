@@ -22,8 +22,10 @@ What it does, for every page listed in site.json:
 Then it writes sitemap.xml, llms.txt and llms-full.txt.
 """
 
+import datetime as dt
 import html
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -74,6 +76,17 @@ def app_store_url(ct=None):
 
 
 PAGES = SITE["pages"]
+
+# Scheduled pages: "releaseOn": "YYYY-MM-DD" keeps a page a draft until that date (India time, where
+# the daily run happens), then publishes it on the first build on or after that day. It sets "draft"
+# for you, and a scheduled page is left off hub lists, Related boxes, the footer and the sitemap until
+# then. The free tools use it to go live one every 3 days. NOXIUM_TODAY=YYYY-MM-DD tests a date.
+TODAY = os.environ.get("NOXIUM_TODAY") or (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)).date().isoformat()
+for _p in PAGES:
+    if _p.get("releaseOn"):
+        _p["_scheduled"] = _p["releaseOn"] > TODAY
+        _p["draft"] = _p["_scheduled"]
+
 BY_PATH = {p["path"]: p for p in PAGES}
 GUIDES = [p for p in PAGES if p["type"] == "guide"]
 
@@ -450,6 +463,13 @@ def render_jsonld(page, text):
             article["mentions"] = {"@type": "MobileApplication", "name": page["competitor"],
                                    "operatingSystem": "iOS", "applicationCategory": "MultimediaApplication"}
         graph.append(article)
+        if page["type"] == "tool":
+            # A free tool that runs in the visitor's browser.
+            graph.append({"@type": "WebApplication", "@id": url + "#tool", "name": page.get("toolName", page["crumb"]),
+                          "url": url, "description": page["description"], "applicationCategory": "UtilitiesApplication",
+                          "operatingSystem": "Any (runs in a web browser)", "browserRequirements": "Requires JavaScript",
+                          "isAccessibleForFree": True, "inLanguage": in_lang, "publisher": {"@id": ORG_ID},
+                          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}})
         graph.append(breadcrumb_node(page))
     else:
         kind = {"/about": "AboutPage", "/support": "ContactPage"}.get(page["path"], "WebPage")
@@ -511,6 +531,8 @@ def render_list(kind, lang=DEFAULT_LANG):
     """Cards for every page of one type (a hub's "listType"). Drafts show with a Draft pill."""
     out = ['<ul class="guide-list" role="list">']
     for g in pages_of(kind, lang):
+        if g.get("_scheduled"):
+            continue
         draft = f' <span class="tag-pill">{esc(t("Draft", lang))}</span>' if g.get("draft") else ""
         out += [
             '  <li class="guide-card">',
@@ -794,10 +816,16 @@ def main():
     public = [p for p in ALL_PAGES if not p.get("draft") and p["path"] in rendered]
     build_sitemap([p for p in public if indexable(p)])
     build_llms([p for p in public if lang_of(p) == DEFAULT_LANG], rendered)
-    drafts = [p["file"] for p in ALL_PAGES if p.get("draft")]
+    drafts = [p["file"] for p in ALL_PAGES if p.get("draft") and not p.get("_scheduled")]
+    scheduled = sorted((p["releaseOn"], p["file"]) for p in PAGES if p.get("_scheduled"))
     hidden = [p for p in public if not indexable(p)]
     print(f"release: {RELEASE}{' (no appStoreId yet, CTAs stay on the waitlist)' if RELEASE == 'live' and not live() else ''}")
     print(f"pages: {len(rendered)}, in sitemap: {len(public) - len(hidden)}, drafts (noindex): {', '.join(drafts) or 'none'}")
+    released = [p["file"] for p in PAGES if p.get("releaseOn") == TODAY]
+    if released:
+        print(f"released today ({TODAY}, scheduled with releaseOn): {', '.join(released)}")
+    if scheduled:
+        print(f"scheduled: {len(scheduled)}, next {scheduled[0][1]} on {scheduled[0][0]}")
     if hidden:
         print(f"published but noindex: {len(hidden)} ({sum(lang_of(p) != DEFAULT_LANG for p in hidden)} translations)")
     if I18N:

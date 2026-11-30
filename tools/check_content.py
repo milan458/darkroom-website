@@ -47,7 +47,7 @@ def translated_pages():
 
 ALL_PAGES = SITE["pages"] + translated_pages()
 
-MIN_WORDS = {"guide": 900, "feature": 700, "compare": 1200, "scenario": 700}
+MIN_WORDS = {"guide": 900, "feature": 700, "compare": 1200, "scenario": 700, "tool": 600}
 MIN_FAQ = 3
 MIN_INTERNAL_LINKS = 2
 

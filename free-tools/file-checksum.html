@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
+  <!-- build:meta -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWNMHW99TP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-WWNMHW99TP');
+  </script>
+  <title>SHA-256 Checksum: Check a File&#x27;s Hash in Your Browser</title>
+  <meta name="description" content="Get the SHA-256, SHA-1 or SHA-512 checksum of any file and compare it with the one a site publishes. Runs in your browser; no upload.">
+  <link rel="canonical" href="https://getnoxium.app/free-tools/file-checksum">
+  <meta name="robots" content="noindex, follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Noxium">
+  <meta property="og:title" content="SHA-256 Checksum: Check a File&#x27;s Hash in Your Browser">
+  <meta property="og:description" content="Get the SHA-256, SHA-1 or SHA-512 checksum of any file and compare it with the one a site publishes. Runs in your browser; no upload.">
+  <meta property="og:url" content="https://getnoxium.app/free-tools/file-checksum">
+  <meta property="og:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta property="og:locale" content="en_US">
+  <meta property="article:published_time" content="2027-01-03">
+  <meta property="article:modified_time" content="2027-01-03">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SHA-256 Checksum: Check a File&#x27;s Hash in Your Browser">
+  <meta name="twitter:description" content="Get the SHA-256, SHA-1 or SHA-512 checksum of any file and compare it with the one a site publishes. Runs in your browser; no upload.">
+  <meta name="twitter:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta name="twitter:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta name="apple-itunes-app" content="app-id=6824616093">
+  <!-- /build:meta -->
+
+  <link rel="icon" type="image/svg+xml" href="/assets/noxium-logo.svg">
+  <link rel="apple-touch-icon" href="/assets/noxium-icon-180.png">
+
+  <link rel="preload" href="/assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/pages.css">
+  <link rel="stylesheet" href="/assets/tools/tools.css">
+
+  <!-- build:jsonld -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://getnoxium.app/#org",
+        "name": "Inertia Projects",
+        "url": "https://getnoxium.app/about",
+        "email": "business@inertiaprojects.info",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://getnoxium.app/assets/noxium-icon-512.png"
+        },
+        "brand": {
+          "@type": "Brand",
+          "name": "Noxium"
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/apple-store/id6824616093"
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://getnoxium.app/free-tools/file-checksum#article",
+        "headline": "Check a file's SHA-256 checksum",
+        "description": "Get the SHA-256, SHA-1 or SHA-512 checksum of any file and compare it with the one a site publishes. Runs in your browser; no upload.",
+        "url": "https://getnoxium.app/free-tools/file-checksum",
+        "mainEntityOfPage": "https://getnoxium.app/free-tools/file-checksum",
+        "image": "https://getnoxium.app/assets/og/noxium-og.png",
+        "datePublished": "2027-01-03",
+        "dateModified": "2027-01-03",
+        "author": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "publisher": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "inLanguage": "en-US",
+        "isPartOf": {
+          "@id": "https://getnoxium.app/#website"
+        }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://getnoxium.app/free-tools/file-checksum#tool",
+        "name": "File Checksum Calculator",
+        "url": "https://getnoxium.app/free-tools/file-checksum",
+        "description": "Get the SHA-256, SHA-1 or SHA-512 checksum of any file and compare it with the one a site publishes. Runs in your browser; no upload.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (runs in a web browser)",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Noxium",
+            "item": "https://getnoxium.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Free tools",
+            "item": "https://getnoxium.app/free-tools/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "File checksum",
+            "item": "https://getnoxium.app/free-tools/file-checksum"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://getnoxium.app/free-tools/file-checksum#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a SHA-256 checksum?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It's a 64-character fingerprint of a file, made with the SHA-256 hash function. The same file always gives the same checksum, and changing even one byte gives a completely different one. Publishers list it so you can check your download."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why doesn't my checksum match?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usually the download was cut short or the checksum belongs to a different version or file (for example, the ARM build instead of the Intel one). Check the file name and version, download again, and compare. Also make sure you're comparing the same type: an MD5 or SHA-1 checksum will never match a SHA-256 one."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does uppercase or lowercase matter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A checksum is a hexadecimal number, so A and a mean the same thing. Some tools print capitals and others small letters. This tool ignores case and spaces when it compares."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is MD5 still safe to use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For catching a corrupted download, yes. For security, no: it's possible to make two different files with the same MD5, so it can't prove a file wasn't swapped on purpose. Use SHA-256 when the publisher offers it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I check a checksum on an iPhone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Open this page in Safari, tap the box, and pick the file from the Files app. The work happens in the browser, so a very large file may be too much for the phone's memory."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /build:jsonld -->
+</head>
+<body>
+  <!-- build:header -->
+  <!-- Shared header (homepage and subpages). Edit partials/header.html, then run python3 tools/build.py. -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <nav class="nav glass" aria-label="Primary">
+        <a href="/" class="wordmark" aria-label="Noxium home">Noxium<span aria-hidden="true">.</span></a>
+
+        <div class="nav-links">
+          <a href="/#features">Features</a>
+          <a href="/#security">Security</a>
+          <a href="/#pricing">Pricing</a>
+          <a href="/compare/">Compare</a>
+          <a href="/guides/">Guides</a>
+        </div>
+
+        <div class="nav-actions">
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-ink btn-nav nav-cta" data-cta="nav" data-label-waitlist="Join the beta" data-label-live="Get Noxium">Get Noxium</a>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menu">
+            <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h14"/></svg>
+            <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <div class="mobile-drawer glass" id="mobile-drawer" hidden>
+      <nav class="mobile-drawer-list" aria-label="Mobile">
+        <a href="/#features">Features</a>
+        <a href="/#security">Security</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="/best-photo-vault-apps-iphone">Compare vault apps</a>
+        <a href="/guides/">Guides</a>
+        <a href="/about">About</a>
+        <a href="/support">Support</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /build:header -->
+
+  <main id="main-content" tabindex="-1">
+    <div class="page-hero">
+      <div class="container">
+        <!-- build:breadcrumbs -->
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Noxium</a></li>
+            <li><a href="/free-tools/">Free tools</a></li>
+            <li aria-current="page">File checksum</li>
+          </ol>
+        </nav>
+        <!-- /build:breadcrumbs -->
+        <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Free tool</p>
+        <h1>Check a file's SHA-256 checksum</h1>
+        <!-- build:byline -->
+        <p class="byline"><span>By <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Last updated <time datetime="2027-01-03">3 January 2027</time></span></p>
+        <!-- /build:byline -->
+        <div class="answer">
+          <span class="answer-label">Short answer</span>
+          <p>Choose the file below and the tool works out its SHA-256 checksum (and SHA-1, SHA-384, SHA-512 or MD5 if you tick them). Paste the checksum the download page publishes into the compare box: if it says Match, your copy is exactly the published file. The file isn't uploaded.</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="container tool-section" aria-labelledby="tool-title">
+      <div class="tool-panel" data-tool="file-checksum">
+        <h2 id="tool-title">File checksum calculator</h2>
+
+        <label class="drop-zone" id="fc-drop">
+          <input type="file" id="fc-file">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+          <span class="drop-zone-title">Choose a file or drop it here</span>
+          <span class="drop-zone-hint">Any type of file, up to 1 GB.</span>
+        </label>
+
+        <div class="tool-field" role="group" aria-labelledby="fc-algos-label">
+          <p class="tool-label" id="fc-algos-label">Checksums to work out</p>
+          <div class="tool-row">
+            <label class="tool-check"><input type="checkbox" id="fc-use-sha256" checked> SHA-256</label>
+            <label class="tool-check"><input type="checkbox" id="fc-use-sha1"> SHA-1</label>
+            <label class="tool-check"><input type="checkbox" id="fc-use-sha384"> SHA-384</label>
+            <label class="tool-check"><input type="checkbox" id="fc-use-sha512"> SHA-512</label>
+            <label class="tool-check"><input type="checkbox" id="fc-use-md5"> MD5</label>
+          </div>
+          <small>MD5 and SHA-1 are fine for spotting a damaged download, but not for proving nobody tampered with a file.</small>
+        </div>
+
+        <div class="tool-field">
+          <label for="fc-compare">Compare with (paste the checksum from the download page)</label>
+          <input type="text" id="fc-compare" class="tool-input is-mono" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="e.g. 9f86d081884c7d65…">
+        </div>
+
+        <p class="tool-status" id="fc-status" role="status" aria-live="polite"></p>
+
+        <div class="tool-output" id="fc-result" hidden>
+          <div>
+            <p class="tool-label"><strong id="fc-file-name"></strong></p>
+            <p class="tool-help" id="fc-file-meta"></p>
+          </div>
+          <div class="tool-field" id="fc-row-sha256" hidden>
+            <label for="fc-out-sha256">SHA-256</label>
+            <div class="tool-row">
+              <div class="tool-field"><input type="text" id="fc-out-sha256" class="tool-input is-mono" readonly></div>
+              <button type="button" class="btn btn-outline" id="fc-copy-sha256" aria-label="Copy SHA-256">Copy</button>
+            </div>
+          </div>
+          <div class="tool-field" id="fc-row-sha1" hidden>
+            <label for="fc-out-sha1">SHA-1</label>
+            <div class="tool-row">
+              <div class="tool-field"><input type="text" id="fc-out-sha1" class="tool-input is-mono" readonly></div>
+              <button type="button" class="btn btn-outline" id="fc-copy-sha1" aria-label="Copy SHA-1">Copy</button>
+            </div>
+          </div>
+          <div class="tool-field" id="fc-row-sha384" hidden>
+            <label for="fc-out-sha384">SHA-384</label>
+            <div class="tool-row">
+              <div class="tool-field"><input type="text" id="fc-out-sha384" class="tool-input is-mono" readonly></div>
+              <button type="button" class="btn btn-outline" id="fc-copy-sha384" aria-label="Copy SHA-384">Copy</button>
+            </div>
+          </div>
+          <div class="tool-field" id="fc-row-sha512" hidden>
+            <label for="fc-out-sha512">SHA-512</label>
+            <div class="tool-row">
+              <div class="tool-field"><input type="text" id="fc-out-sha512" class="tool-input is-mono" readonly></div>
+              <button type="button" class="btn btn-outline" id="fc-copy-sha512" aria-label="Copy SHA-512">Copy</button>
+            </div>
+          </div>
+          <div class="tool-field" id="fc-row-md5" hidden>
+            <label for="fc-out-md5">MD5</label>
+            <div class="tool-row">
+              <div class="tool-field"><input type="text" id="fc-out-md5" class="tool-input is-mono" readonly></div>
+              <button type="button" class="btn btn-outline" id="fc-copy-md5" aria-label="Copy MD5">Copy</button>
+            </div>
+          </div>
+          <p class="tool-status" id="fc-match" aria-live="polite"></p>
+        </div>
+
+        <p class="tool-privacy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <span>Runs in this browser tab. The file isn't uploaded, and this page sends nothing about it, or its checksum, anywhere.</span>
+        </p>
+        <noscript><p class="tool-status is-error">This tool needs JavaScript, because it does all its work inside your browser.</p></noscript>
+      </div>
+    </section>
+
+    <div class="container article-layout">
+      <article class="prose">
+        <p>A checksum is a short fingerprint of a file: a string of letters and digits worked out from every byte in it. Change one byte and the fingerprint changes completely. Many download pages publish the SHA-256 checksum of each file, so you can check that the copy on your computer is exactly the one they released, not cut short, corrupted or swapped on the way. This tool is for anyone who's been told to "verify the checksum" and doesn't want to open a terminal to do it. We make Noxium, an encrypted photo vault, and built this tool to run entirely in your browser.</p>
+
+        <h2 id="how">How do you check a file's SHA-256 checksum?</h2>
+        <p>Choose the file, paste the published checksum, and read the verdict.</p>
+        <ol class="steps">
+          <li><strong>Choose the file.</strong> Tap the box above and pick the file, or drag it onto the box on a computer. SHA-256 is ticked already; tick others if the download page lists a different one.</li>
+          <li><strong>Wait a moment.</strong> The tool reads the file and shows its checksum, the file size and how long it took. Large files can take a few seconds.</li>
+          <li><strong>Find the published checksum.</strong> Look on the official download page, often next to the download link or in a file called <code>SHA256SUMS</code> or similar.</li>
+          <li><strong>Paste it into the compare box.</strong> Capital or small letters, spaces, or a file name after it don't matter. The tool says <strong>Match</strong> or <strong>No match</strong>.</li>
+        </ol>
+        <p>If it says no match, don't open or install the file. Download it again from the official site and check again. If it still doesn't match, the file and the published checksum are for different versions, or something is wrong with the download.</p>
+
+        <h2 id="verify">What does a matching checksum prove?</h2>
+        <p>That your file is byte for byte the same as the file the checksum was made from. With SHA-256, nobody has publicly found two different files that share a checksum, so a match rules out both accidental damage and someone slipping in a modified file, as long as the checksum itself is genuine.</p>
+        <p>That last part matters. A checksum only helps if you get it from a source you trust, such as the official site over HTTPS. If an attacker can change the download page, they can change the checksum on it too. That's why some projects also sign their checksum files with a digital signature, which needs the project's own key to create. For everyday downloads, comparing with the checksum on the official page catches most problems.</p>
+
+        <h2 id="commands">How do you get the same checksum on a Mac, Windows or Linux?</h2>
+        <p>Every major system has a built-in command. Each one prints the checksum, which you can compare by eye or paste into the box above.</p>
+        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="fc-caption">
+          <table class="data-table">
+            <caption id="fc-caption">Built-in SHA-256 commands (replace file.iso with your file)</caption>
+            <thead><tr><th scope="col">System</th><th scope="col">Where</th><th scope="col">Command</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Mac</th><td>Terminal</td><td><code>shasum -a 256 file.iso</code></td></tr>
+              <tr><th scope="row">Windows</th><td>Command Prompt</td><td><code>certutil -hashfile file.iso SHA256</code></td></tr>
+              <tr><th scope="row">Windows</th><td>PowerShell</td><td><code>Get-FileHash file.iso</code></td></tr>
+              <tr><th scope="row">Linux</th><td>Terminal</td><td><code>sha256sum file.iso</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><strong>Mac:</strong> <code>shasum</code> uses SHA-1 unless you add <code>-a 256</code>, so don't leave that out. <code>-a 512</code> gives SHA-512. The <a href="https://perldoc.perl.org/shasum" rel="noopener">shasum documentation</a> lists the options.</li>
+          <li><strong>Windows PowerShell:</strong> <code>Get-FileHash</code> uses SHA-256 when you don't name an algorithm. Add <code>-Algorithm SHA512</code> for another one, as <a href="https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/get-filehash" rel="noopener">Microsoft's Get-FileHash reference</a> shows.</li>
+          <li><strong>Linux:</strong> if the project gives you a checksum file, <code>sha256sum -c</code> followed by that file's name checks every file it lists and reports any that don't match.</li>
+        </ul>
+
+        <h2 id="algorithms">Which checksum should you use?</h2>
+        <p>Whichever the publisher lists, and SHA-256 when you have a choice. The lengths below also tell you which one a published checksum is.</p>
+        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="fc-caption2">
+          <table class="data-table">
+            <caption id="fc-caption2">Checksum types this tool works out</caption>
+            <thead><tr><th scope="col">Type</th><th scope="col">Length</th><th scope="col">Good for</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">SHA-256</th><td>64 characters</td><td>Spotting damage and tampering. The common choice today.</td></tr>
+              <tr><th scope="row">SHA-384</th><td>96 characters</td><td>The same, with a longer fingerprint.</td></tr>
+              <tr><th scope="row">SHA-512</th><td>128 characters</td><td>The same, with a longer fingerprint.</td></tr>
+              <tr><th scope="row">SHA-1</th><td>40 characters</td><td>Spotting damage only. In 2022 NIST <a href="https://www.nist.gov/news-events/news/2022/12/nist-retires-sha-1-cryptographic-algorithm" rel="noopener">announced it is retiring SHA-1</a>, by the end of 2030, because attackers can make two files with the same SHA-1.</td></tr>
+              <tr><th scope="row">MD5</th><td>32 characters</td><td>Spotting damage only. <a href="https://www.rfc-editor.org/rfc/rfc6151" rel="noopener">RFC 6151</a> says it shouldn't be used where collision resistance matters.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>MD5 and SHA-1 still tell you if a download got corrupted, because random damage won't produce a matching fingerprint by chance. What they can't do is stop someone who deliberately builds a second file with the same fingerprint. Browsers' Web Crypto API doesn't include MD5 at all, so this page uses a small MD5 routine of its own, tested against the examples in RFC 1321.</p>
+
+        <h2 id="private">What happens to your file?</h2>
+        <p>It stays on your device. The page reads the file with your browser's own file reader and works out the checksums in memory, with the Web Crypto API for the SHA family. There's no upload, and no server ever sees the file, its name or its checksum. That matters if you're checking something private, like a backup or a contract, rather than a public download. The page does load Google Analytics, which counts visits as our <a href="/privacy">privacy policy</a> describes; it never receives your file or anything about it. You can turn off your connection after the page loads and the tool still works.</p>
+
+        <h2 id="limits">What doesn't a checksum tell you?</h2>
+        <ul>
+          <li><strong>Whether the file is safe.</strong> A match means you have the file the publisher released, not that the publisher's file is free of malware.</li>
+          <li><strong>Who made it.</strong> Only a digital signature tells you that. A checksum on an untrusted page proves nothing.</li>
+          <li><strong>Anything about files over 1 GB here.</strong> The browser has to load the whole file into memory, so this tool stops at 1 GB. The commands above have no such limit.</li>
+          <li><strong>Privacy.</strong> A checksum hides nothing; it's a fingerprint, not encryption. To keep a file's contents private, use the <a href="/free-tools/encrypt-file">file encryptor</a> instead.</li>
+        </ul>
+
+        <div class="cta-card">
+          <p class="cta-card-title">Private photos, sealed on your iPhone</p>
+          <p>Noxium hides photos, videos and notes in encrypted vaults on your iPhone. Files are sealed with AES-256-GCM, and an encrypted backup goes to your own private iCloud. Only encrypted data leaves the device.</p>
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="Join the Early Tester List" data-label-live="Download on the App Store">Download on the App Store</a>
+          <!-- build:status -->
+          <span class="release-status">Available on the App Store for iPhone and iPad.</span>
+          <!-- /build:status -->
+        </div>
+        <p>AES-GCM, the cipher Noxium seals files with, has a check like this built in: each sealed file carries a tag, and a changed byte makes decryption fail instead of returning a damaged file. How that fits into a vault is explained in our guide to <a href="/guides/how-encrypted-photo-vaults-work">how encrypted photo vaults work</a> and on the <a href="/features/encrypted-icloud-backup">encrypted iCloud backup</a> page.</p>
+
+        <h2 id="faq">Questions people ask</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>What is a SHA-256 checksum?</span></span></summary>
+            <div class="faq-body"><p>It's a 64-character fingerprint of a file, made with the SHA-256 hash function. The same file always gives the same checksum, and changing even one byte gives a completely different one. Publishers list it so you can check your download.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Why doesn't my checksum match?</span></span></summary>
+            <div class="faq-body"><p>Usually the download was cut short or the checksum belongs to a different version or file (for example, the ARM build instead of the Intel one). Check the file name and version, download again, and compare. Also make sure you're comparing the same type: an MD5 or SHA-1 checksum will never match a SHA-256 one.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Does uppercase or lowercase matter?</span></span></summary>
+            <div class="faq-body"><p>No. A checksum is a hexadecimal number, so A and a mean the same thing. Some tools print capitals and others small letters. This tool ignores case and spaces when it compares.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Is MD5 still safe to use?</span></span></summary>
+            <div class="faq-body"><p>For catching a corrupted download, yes. For security, no: it's possible to make two different files with the same MD5, so it can't prove a file wasn't swapped on purpose. Use SHA-256 when the publisher offers it.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Can I check a checksum on an iPhone?</span></span></summary>
+            <div class="faq-body"><p>Yes. Open this page in Safari, tap the box, and pick the file from the Files app. The work happens in the browser, so a very large file may be too much for the phone's memory.</p></div>
+          </details>
+        </div>
+
+        <p><em>Something wrong or out of date? Email <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> and we'll fix it.</em></p>
+      </article>
+
+      <aside class="article-aside" aria-label="On this page">
+        <nav class="toc" aria-label="Table of contents">
+          <p class="toc-title">On this page</p>
+          <ol>
+            <li><a href="#how">How to check a checksum</a></li>
+            <li><a href="#verify">What a match proves</a></li>
+            <li><a href="#commands">Mac, Windows and Linux commands</a></li>
+            <li><a href="#algorithms">Which checksum to use</a></li>
+            <li><a href="#private">What happens to your file</a></li>
+            <li><a href="#limits">What it doesn't tell you</a></li>
+            <li><a href="#faq">Questions people ask</a></li>
+          </ol>
+        </nav>
+        <!-- build:related -->
+        <div class="related">
+          <p class="toc-title">Related</p>
+          <ul role="list">
+            <li><a href="/guides/how-encrypted-photo-vaults-work">How encrypted vaults work</a></li>
+            <li><a href="/features/encrypted-icloud-backup">Encrypted iCloud backup</a></li>
+            <li><a href="/free-tools/photo-metadata-remover">Photo metadata remover</a></li>
+          </ul>
+        </div>
+        <!-- /build:related -->
+      </aside>
+    </div>
+  </main>
+
+  <!-- build:footer -->
+  <!-- Shared footer for subpages (the homepage has its own copy with build:status). Edit partials/footer.html, then run python3 tools/build.py. -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" class="wordmark" aria-label="Noxium home">Noxium<span aria-hidden="true">.</span></a>
+          <p>A private vault for photos, videos and notes.</p>
+        </div>
+
+        <nav class="footer-groups" aria-label="Footer">
+          <div>
+            <h2 class="footer-heading">Product</h2>
+            <ul role="list">
+              <li><a href="/#features">Features</a></li>
+              <li><a href="/#security">How the encryption works</a></li>
+              <li><a href="/#pricing">Free vs Pro</a></li>
+              <li><a href="/best-photo-vault-apps-iphone">Photo vault apps compared</a></li>
+              <li><a href="/#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Guides</h2>
+            <ul role="list">
+              <li><a href="/guides/how-to-hide-photos-on-iphone">How to hide photos on iPhone</a></li>
+  <li><a href="/guides/is-iphone-hidden-album-private">Is the Hidden album private?</a></li>
+  <li><a href="/guides/hidden-photos-iphone">Hidden photos on iPhone</a></li>
+  <li><a href="/guides/move-photo-vault-to-new-iphone">Move a photo vault to a new iPhone</a></li>
+  <li><a href="/guides/photo-vault-lost-photos">Photo vault lost your photos</a></li>
+  <li><a href="/guides/keepsafe-alternatives">Keepsafe alternatives</a></li>
+  <li><a href="/guides/vaultaire-vs-keepsafe">Vaultaire vs Keepsafe</a></li>
+              <li><a href="/guides/">All guides</a></li>
+              <li><a href="/features/">Features</a></li>
+  <li><a href="/compare/">Comparisons</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Company</h2>
+            <ul role="list">
+              <li><a href="/about">About</a></li>
+              <li><a href="/support">Support</a></li>
+              <li><a href="/privacy">Privacy policy</a></li>
+              <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Terms of use</a></li>
+              <li><a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2027 Noxium. Made by Inertia Projects, an independent developer. App Store privacy label: Data Not Collected.</p>
+        <p>Apple, the Apple logo, iPhone, iPad and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- /build:footer -->
+
+  <script src="/app.js" defer></script>
+  <script src="/assets/tools/tool-kit.js" defer></script>
+  <script src="/assets/tools/file-checksum.js" defer></script>
+</body>
+</html>

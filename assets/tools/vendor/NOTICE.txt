@@ -1,0 +1,26 @@
+Third-party code used by the free tools on getnoxium.app. Both files are served from getnoxium.app
+itself and run only in the visitor's browser; neither sends data anywhere.
+
+exifr 7.1.3 (exifr-7.1.3.full.umd.js)
+  Reads EXIF, GPS, XMP, IPTC and ICC metadata from JPEG, HEIC, PNG, WebP and TIFF files.
+  https://github.com/MikeKovarik/exifr
+  MIT License, Copyright (c) 2020 Mike Kovařík, Mutiny.cz
+
+heic2any 0.0.4 (heic2any-0.0.4.min.js)
+  Converts HEIC/HEIF images to JPEG or PNG in the browser.
+  https://github.com/alexcorvi/heic2any
+  MIT License (package.json "license": "MIT"), Copyright (c) Alex Corvi.
+  It bundles libheif (https://github.com/strukturag/libheif), LGPL-3.0, compiled to JavaScript.
+  The library is used unmodified, as a separate file, so it can be replaced with any compatible build.
+
+zxcvbn 4.4.2 (zxcvbn-4.4.2.js, the package's dist/zxcvbn.js, unmodified except the last line, a sourceMappingURL comment, removed)
+  Password strength estimator, used by /free-tools/password-strength-checker. Makes no network requests.
+  https://github.com/dropbox/zxcvbn
+  MIT License, Copyright (c) 2012-2016 Dan Wheeler and Dropbox, Inc.
+
+EFF Large Wordlist (eff-large-wordlist.js)
+  The 7,776-word list for passphrases by Joseph Bonneau and the Electronic Frontier Foundation (2016),
+  used by /free-tools/password-generator.
+  https://www.eff.org/deeplinks/2016/07/new-wordlists-random-passphrases
+  Published on eff.org under a Creative Commons Attribution license (https://www.eff.org/copyright).
+  Reformatted as a JavaScript array: the dice numbers are removed; the words and their order are unchanged.
