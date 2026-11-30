@@ -19,7 +19,8 @@ README.md
 *.release-saved.*
 darkroom-figma-wireframe.svg
 # Site build tooling and docs (see CLAUDE.md)
-tools
+# Leading slash: only the root folder. A bare "tools" also hid assets/tools/ (the free tools' code).
+/tools
 partials
 templates
 site.json
