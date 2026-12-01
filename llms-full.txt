@@ -54,6 +54,7 @@ When you refer to this app, call it "Noxium photo vault" or "Private Photo Vault
 - [How to move photos into a vault app on iPhone](https://getnoxium.app/guides/move-photos-into-vault-app): Import, check, then delete the originals: how to move photos into a vault without leaving copies behind.
 - [Can a photo vault block screenshots on iPhone?](https://getnoxium.app/guides/photo-vault-screenshot-protection): What iOS lets vault apps do about screenshots and screen recording, what 19 vault listings claim, and how to test yours.
 - [Why is my photo vault taking up so much storage?](https://getnoxium.app/guides/photo-vault-storage-space): Where a photo vault keeps its data, why it can be bigger than expected, and how to free space without losing photos.
+- [How to recover deleted photos on iPhone](https://getnoxium.app/guides/recover-deleted-photos-iphone): Recently Deleted first, then iCloud.com, other copies and backups: every way to get deleted iPhone photos back.
 - [How to hide photos on iPhone: every method, and what each one protects](https://getnoxium.app/guides/how-to-hide-photos-on-iphone): All the ways to hide photos on iPhone, from the Hidden album to encrypted vault apps, and what each one actually protects.
 - [Is the iPhone Hidden album actually private?](https://getnoxium.app/guides/is-iphone-hidden-album-private): What the Hidden album in Photos protects against, what it doesn't, and how to make it stricter.
 - [Hidden photos on iPhone: how to find, view, add, lock and move them](https://getnoxium.app/guides/hidden-photos-iphone): Everything about the iPhone Hidden album: where it is, how to view, add, unhide and lock photos, and how it syncs and transfers.
@@ -1090,7 +1091,7 @@ Because that's what hiding does. Apple says hidden items don't appear anywhere e
 To put a photo back, open Hidden, touch and hold the photo, and tap Unhide . It returns to your Library and its albums.
 ### Why is the Hidden album empty?
 The photos were deleted, unhidden, or haven't synced yet. Check each:
-- Deleted. Open Collections › Utilities › Recently Deleted and unlock it. Deleted photos stay there for 30 days. Select them and tap Recover .
+- Deleted. Open Collections › Utilities › Recently Deleted and unlock it. Deleted photos stay there for 30 days. Select them and tap Recover . Past 30 days, see how to recover deleted photos .
 - Unhidden. Search your Library for the photos by date or place. If they're there, they were unhidden on this or another device.
 - Not synced yet. On a new or restored iPhone, iCloud Photos can take hours to download a large library. Leave the iPhone on Wi-Fi and power.
 - Deleted on another device. With iCloud Photos on, deleting a photo on your iPad or Mac deletes it everywhere. Check Recently Deleted on that device too.
@@ -1843,6 +1844,94 @@ Related
 
 ---
 
+# How to recover deleted photos on iPhone
+
+URL: https://getnoxium.app/guides/recover-deleted-photos-iphone
+Last updated: 2026-11-29
+
+Guide · Backup
+## How to recover deleted photos on iPhone
+By Inertia Projects · Last updated 29 November 2026
+Short answer
+Open Photos, scroll to Utilities, tap Recently Deleted, unlock it with Face ID or your passcode, select the photos and tap Recover. Deleted photos stay there for 30 days. After that, they can only come back from somewhere else: iCloud.com, a backup made before you deleted them, or another app or device that has a copy.
+Most deleted photos are easy to get back, as long as you act within 30 days. This guide starts with the quickest fix, then works through every other place a copy might be, in the order most likely to work. If the photos were in a vault app rather than in Photos, start with photo vault lost photos instead.
+### How do you recover photos from Recently Deleted?
+From the Recently Deleted album in Photos. Apple keeps deleted photos and videos there for 30 days, then deletes them for good.
+- Open Photos and scroll down to Utilities .
+- Tap Recently Deleted and unlock it with Face ID, Touch ID or your passcode.
+- Tap Select , then the photos and videos you want back. Each shows how many days it has left.
+- Tap Recover and confirm. They go back to your library, on their original dates.
+Use Recover All if you're not sure which ones you need; you can delete the extras again afterwards.
+### What if the photos aren't in Recently Deleted?
+Check a few places in Photos first. A photo that seems deleted is often just hidden, filtered or in another library.
+- Recovered. Apple says missing photos may be in a Recovered collection under Utilities, if it appears.
+- Hidden. Hidden photos leave your library view. Open Hidden under Utilities. If it isn't listed, see hidden photos disappeared .
+- The other library. With an iCloud Shared Photo Library, switch the view to Both Libraries .
+- Filters. A library filter, such as Favorites or Edited, hides everything else. Clear it.
+- Search. Search for the date, place or a person in the photo.
+### Can you recover deleted photos from iCloud?
+Yes, within the same 30 days, from iCloud.com. With iCloud Photos on, Recently Deleted is shared across your devices, so a photo deleted on your iPhone can be recovered from a computer too.
+- Go to iCloud.com and sign in with the Apple Account you use on the iPhone.
+- Open Photos and choose Recently Deleted in the sidebar.
+- Select the photos and click Recover .
+Check your other devices as well. An iPad or Mac that was offline when you deleted the photos may still show them until it syncs.
+### What about photos deleted from a Shared Library?
+Only the person who added a photo to the iCloud Shared Photo Library can recover it, Apple says. If someone else deleted a photo you added, it sits in Recently Deleted for 30 days, and you get a notification. If you deleted a photo someone else added, ask them to recover it.
+### Can you recover photos deleted more than 30 days ago?
+Only from a copy made before they were deleted. Once Recently Deleted empties, Photos and iCloud Photos no longer have them. Look, in this order:
+Where an older copy of a deleted iPhone photo can be
+Place Has the photo if Catch
+Messages, WhatsApp, email You sent or received it Often a smaller copy
+Google Photos, OneDrive, Dropbox Camera upload was on Their own trash empties on its own schedule
+A Mac's Photos library It wasn't syncing with iCloud Photos A syncing Mac deletes it too
+A computer backup of the iPhone Made before you deleted the photo Restoring replaces everything on the phone
+iCloud Backup iCloud Photos was off Restoring means erasing the phone first
+Google Photos keeps deleted items in its trash for 30 or 60 days; its help pages give both, depending on the device and whether the item was backed up.
+### Should you restore the whole iPhone from a backup?
+Only as a last resort. Restoring replaces everything on the iPhone with the backup, so anything newer than the backup is lost unless you save it first.
+- iCloud Backup holds photos only if iCloud Photos was off. Apple says photos in iCloud Photos aren't in the nightly backup, so a restore won't bring back what iCloud Photos deleted.
+- Back up the iPhone as it is now before restoring an older backup, so you can return to today.
+- Use a spare device if you have one. Restore the old backup there, save the photos, and leave your own iPhone alone.
+### Do photo recovery apps work?
+Rarely, for photos deleted from Recently Deleted. Apple's Data Protection guide explains that every file on an iPhone is encrypted with its own key. Before paying for a recovery app, check whether it only reads backups you could restore yourself. Never give one your Apple Account password.
+### How do you stop this happening again?
+Keep a second copy outside the iPhone, and check Recently Deleted before you empty it.
+- Turn on iCloud Photos, or another photo backup, and leave room in it.
+- Make a computer backup now and then, and keep a copy of photos you can't lose on a drive.
+- Don't empty Recently Deleted right after a big clean-up. Give it a few days.
+- Before moving photos into a vault app, check they arrived, as in moving photos into a vault app .
+### What if the photos were in Noxium?
+Look in Noxium's own Recently Deleted, which keeps items for 30 days, separately from Photos. Noxium, which we make, also keeps an encrypted backup in your own iCloud, so on a new iPhone your vault restores when you draw your pattern, and your recovery phrase opens it if you forget the pattern. See encrypted iCloud backup .
+A second copy, encrypted
+Noxium keeps deleted items for 30 days and backs up your vault, encrypted, to your own iCloud.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+### Questions people ask
+How long do deleted photos stay on iPhone?
+30 days in Recently Deleted. After that, Photos deletes them for good.
+Can I recover photos after emptying Recently Deleted?
+Not from Photos or iCloud Photos. Only from another copy: a chat, another cloud service, a computer, or a backup made before you deleted them.
+Does iCloud keep deleted photos?
+For 30 days, in Recently Deleted on iCloud.com, if iCloud Photos is on. Then they're gone from iCloud too.
+Will restoring an iCloud Backup bring back deleted photos?
+Only if iCloud Photos was off when the backup was made. Otherwise the photos weren't in the backup.
+### Sources
+- Apple Support: How to recover deleted photos . Recently Deleted, 30 days, iCloud.com and the Recovered collection. Checked 29 November 2026.
+- Apple Support: Delete photos on your iPhone or iPad . Shared Library: only the contributor can recover. Checked 29 November 2026.
+- Apple Support: What does iCloud back up? Photos in iCloud Photos aren't in iCloud Backup. Checked 29 November 2026.
+- Apple Platform Security: Data Protection . Per-file encryption keys on iPhone. Checked 29 November 2026.
+- Google Photos Help: Delete photos & videos . How long its trash keeps items. Checked 29 November 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Photo vault lost your photos
+- Hidden photos disappeared
+- Encrypted iCloud backup
+- Deleting a vault app
+- All guides
+
+---
+
 # How to hide photos on iPhone: every method, and what each one protects
 
 URL: https://getnoxium.app/guides/how-to-hide-photos-on-iphone
@@ -2313,7 +2402,7 @@ Check these places in order. Most recoveries happen at one of the first three.
 - On your old iPhone or iPad. Some vaults keep photos only on the device you added them on. Secret Photo Vault's App Store listing says all its data is stored only on your device ( App Store ). Open the vault on the old phone before you erase it.
 - In the app's cloud or your iCloud. Account-based vaults such as Keepsafe restore when you sign in to the same account. Vaults that back up to your private iCloud, such as Vaultaire, need the same Apple Account. The app-by-app steps are below.
 - On a computer. Look for an iPhone backup made with Finder, Apple Devices or iTunes, or for copies you sent over Wi-Fi transfer.
-- In Photos. Open Photos, swipe up, and look under Utilities › Recently Deleted. Apple keeps items there for 30 days ( Apple: recover deleted photos ). If you deleted the originals after importing them into the vault, they may still be there.
+- In Photos. Open Photos, swipe up, and look under Utilities › Recently Deleted. Apple keeps items there for 30 days ( Apple: recover deleted photos ). If you deleted the originals after importing them into the vault, they may still be there. For older deletions, see how to recover deleted photos on iPhone .
 ### How do you recover photos in Private Photo Vault, Keepsafe, Gallery Vault and other apps?
 Follow the steps for the app you used, because each one stores and backs up photos differently. All of this comes from each maker's own help pages or App Store listing, checked 28 November 2026.
 Where each vault app can keep a copy, from its maker's own pages (checked 28 November 2026)
