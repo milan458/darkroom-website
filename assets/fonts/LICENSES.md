@@ -1,5 +1,5 @@
 # Font licenses
-All fonts in this folder are licensed under the SIL Open Font License 1.1. DM Mono comes from the Fontsource npm package; Instrument Serif and Inter Tight come from github.com/google/fonts and were subset with fontTools.
+All fonts in this folder are licensed under the SIL Open Font License 1.1. DM Mono comes from the Fontsource npm package; Instrument Serif comes from github.com/google/fonts and was subset with fontTools; DM Sans is Google Fonts' variable Latin and Latin Extended subset.
 
 ## DM Mono
 
@@ -97,12 +97,12 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
-## Instrument Serif
+## DM Sans
 
-Files: `instrument-serif-*.woff2` (subset to Latin and Latin Extended). Source: https://github.com/google/fonts/tree/main/ofl/instrumentserif
+Files: `dm-sans-*.woff2` (variable, Latin and Latin Extended, from Google Fonts). Source: https://github.com/google/fonts/tree/main/ofl/dmsans
 
 ```
-Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)
+Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -197,12 +197,12 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 ```
 
-## Inter Tight
+## Instrument Serif
 
-Files: `inter-tight-*.woff2` (subset to Latin and Latin Extended). Source: https://github.com/google/fonts/tree/main/ofl/intertight
+Files: `instrument-serif-*.woff2` (subset to Latin and Latin Extended). Source: https://github.com/google/fonts/tree/main/ofl/instrumentserif
 
 ```
-Copyright 2022 The Inter Project Authors (https://github.com/rsms/inter-tight)
+Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

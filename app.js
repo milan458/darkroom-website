@@ -44,6 +44,11 @@
   }
 
   initMobileNav();
+
+  // A hairline under the header once the page has scrolled.
+  const onScroll = () => document.body.classList.toggle("scrolled", window.scrollY > 8);
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
   markCurrentPage();
 
   /* ---------- 3. Hero bolt pad: draw six or more bolts and the lock lifts ---------- */
