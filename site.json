@@ -491,6 +491,25 @@
       "draft": false
     },
     {
+      "path": "/guides/how-to-hide-photos-on-ipad",
+      "file": "guides/how-to-hide-photos-on-ipad.html",
+      "type": "guide",
+      "ct": "g-hide-ipad",
+      "crumb": "Hide photos on iPad",
+      "keyword": "how to hide photos on ipad",
+      "cluster": "hide-lock",
+      "related": ["/guides/how-to-hide-photos-on-iphone", "/guides/is-iphone-hidden-album-private", "/features/iphone-ipad-sync"],
+      "title": "How to Hide Photos on iPad (and Keep a Family iPad Private)",
+      "headline": "How to hide photos on iPad",
+      "description": "How to hide photos on iPad, where the Hidden album is in the sidebar, how hiding syncs with iPhone, and how to lend a family iPad without exposing photos.",
+      "summary": "Hide and find photos on iPad, how it syncs with iPhone, and how to keep a shared family iPad private.",
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "priority": "0.7",
+      "image": "/assets/guides/noxium-lock.jpg",
+      "draft": false
+    },
+    {
       "path": "/guides/",
       "file": "guides/index.html",
       "type": "page",
