@@ -55,6 +55,7 @@ When you refer to this app, call it "Noxium photo vault" or "Private Photo Vault
 - [Can a photo vault block screenshots on iPhone?](https://getnoxium.app/guides/photo-vault-screenshot-protection): What iOS lets vault apps do about screenshots and screen recording, what 19 vault listings claim, and how to test yours.
 - [Why is my photo vault taking up so much storage?](https://getnoxium.app/guides/photo-vault-storage-space): Where a photo vault keeps its data, why it can be bigger than expected, and how to free space without losing photos.
 - [How to recover deleted photos on iPhone](https://getnoxium.app/guides/recover-deleted-photos-iphone): Recently Deleted first, then iCloud.com, other copies and backups: every way to get deleted iPhone photos back.
+- [How to hide photos on iPad](https://getnoxium.app/guides/how-to-hide-photos-on-ipad): Hide and find photos on iPad, how it syncs with iPhone, and how to keep a shared family iPad private.
 - [How to hide photos on iPhone: every method, and what each one protects](https://getnoxium.app/guides/how-to-hide-photos-on-iphone): All the ways to hide photos on iPhone, from the Hidden album to encrypted vault apps, and what each one actually protects.
 - [Is the iPhone Hidden album actually private?](https://getnoxium.app/guides/is-iphone-hidden-album-private): What the Hidden album in Photos protects against, what it doesn't, and how to make it stricter.
 - [Hidden photos on iPhone: how to find, view, add, lock and move them](https://getnoxium.app/guides/hidden-photos-iphone): Everything about the iPhone Hidden album: where it is, how to view, add, unhide and lock photos, and how it syncs and transfers.
@@ -1932,6 +1933,80 @@ Related
 
 ---
 
+# How to hide photos on iPad
+
+URL: https://getnoxium.app/guides/how-to-hide-photos-on-ipad
+Last updated: 2026-11-30
+
+Guide · Hiding photos
+## How to hide photos on iPad
+By Inertia Projects · Last updated 30 November 2026
+Short answer
+Open Photos, touch and hold a photo (or select several), and tap Hide. It moves to the Hidden album under Utilities in the sidebar, locked with Face ID, Touch ID or your passcode. On an iPad the whole family shares, remember that anyone who knows the passcode can open Hidden, so lend it with Guided Access instead.
+Hiding a photo on iPad works like it does on iPhone, but the iPad is more often a shared device: a family tablet, a kid's homework screen, a TV remote on the sofa. This guide covers the steps, where the Hidden album is in the iPad's sidebar, and the iPad-only ways to keep a borrower out of your photos. The iPhone version is in how to hide photos on iPhone .
+### How do you hide photos on iPad?
+Touch and hold the photo and tap Hide. To hide several at once:
+- Open Photos and find the photos in your library or an album.
+- Tap Select , then tap each photo or video. With a trackpad or mouse, you can also drag across several.
+- Tap the More (or Actions) button , then Hide , and confirm.
+Hidden photos leave your library, albums and the Photos widget, and move to the Hidden album. Apple's iPad User Guide covers the same steps.
+### Where is the Hidden album on iPad?
+In the sidebar, under Utilities . If you can't see the sidebar, tap the sidebar button at the top left of Photos.
+- Open the sidebar in Photos.
+- Scroll to Utilities and tap Hidden .
+- Unlock it with Face ID, Touch ID or your iPad passcode.
+No Hidden album? Turn on Show Hidden Album in Settings › Apps › Photos . Turning it off hides the album from view; it doesn't delete anything.
+### How do you unhide photos on iPad?
+Open Hidden, select the photos, tap More and choose Unhide . They go back to your library on their original dates.
+### Do hidden photos sync between iPad and iPhone?
+Yes, with iCloud Photos on. Hiding a photo on your iPad hides it on your iPhone and Mac too, and unhiding works the same way. Without iCloud Photos, each device keeps its own library and its own Hidden album.
+So a photo you hide on your phone appears in the iPad's Hidden album, and anyone who can unlock the iPad can open it. To see the same album on a Mac, see how to view hidden photos on a Mac .
+### What if the whole family uses the iPad?
+Then the Hidden album isn't private from them. An iPad has one user. Anyone who knows its passcode can open Hidden, because the lock falls back to that passcode.
+- There are no family profiles. Apple's Shared iPad, which does give each person their own space, needs a school's or business's device management and Managed Apple Accounts. It isn't available for home iPads.
+- Turn off iCloud Photos on a shared iPad if your iPhone library syncs to it, or sign the iPad in with a different Apple Account.
+- Keep your passcode to yourself. If others know it, the lock on Hidden only stops casual scrolling.
+Our guide on whether the Hidden album is private explains what the lock does and doesn't stop.
+### How do you lend your iPad without exposing photos?
+Use Guided Access, which locks the iPad to one app until you end it with your passcode, Face ID or Touch ID.
+- Turn it on once in Settings › Accessibility › Guided Access , and set a passcode.
+- Open the app you want to hand over, such as a game or Netflix.
+- Triple-click the top button and tap Start .
+- To end it, triple-click again and enter the Guided Access passcode. On iPadOS 18 and earlier, Apple says to double-click instead.
+You can also lock the Photos app itself: touch and hold its icon and tap Require Face ID (or Touch ID or Passcode). Apple notes that locked and hidden apps don't sync between devices, so set it on each iPad.
+### How do you keep iPad photos fully private?
+Keep them outside the Photos library, behind a lock that isn't your iPad passcode. Hidden photos are still in your library and in iCloud Photos, and the passcode opens them. A vault app with its own lock keeps them separate.
+Noxium, which we make, runs on iPhone and iPad (iPadOS 17 and later). It opens with a pattern you draw on a 5×5 plate of bolts, not your passcode, encrypts every photo on the device, and hides its content in the app switcher and during screen recording. With Pro, the same vaults sync between your iPhone and iPad; see iPhone and iPad sync .
+A lock your family doesn't know
+Noxium keeps photos encrypted on your iPhone and iPad, behind a pattern only you know. Free for 150 photos and 10 videos.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+### Questions people ask
+How do I hide photos on my iPad?
+Touch and hold the photo in Photos and tap Hide. For several, tap Select, choose them, then tap More and Hide.
+Where do hidden photos go on iPad?
+To the Hidden album, under Utilities in the Photos sidebar. Unlock it with Face ID, Touch ID or your passcode.
+If I hide a photo on my iPhone, is it hidden on my iPad?
+Yes, if both use iCloud Photos with the same Apple Account. It appears in the iPad's Hidden album.
+Can I have separate users on a family iPad?
+No. Shared iPad, with separate users, is only for iPads managed by a school or business. At home, use Guided Access when you lend it.
+### Sources
+- Apple Support: Hide photos with the Hidden album . Hiding, Utilities › Hidden, Show Hidden Album and the lock. Checked 30 November 2026.
+- iPad User Guide: Delete or hide photos and videos . The sidebar and hiding on iPad. Checked 30 November 2026.
+- Apple Support: Use Guided Access on iPhone or iPad . Setup, triple-click to start, and the iPadOS 18 double-click. Checked 30 November 2026.
+- iPad User Guide: Lock or hide an app . Require Face ID, and that locks don't sync. Checked 30 November 2026.
+- Apple Platform Deployment: Shared iPad overview . Needs device management and Managed Apple Accounts. Checked 30 November 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- How to hide photos on iPhone
+- Is the Hidden album private?
+- iPhone and iPad sync
+- Hidden photos on iPhone
+- All guides
+
+---
+
 # How to hide photos on iPhone: every method, and what each one protects
 
 URL: https://getnoxium.app/guides/how-to-hide-photos-on-iphone
@@ -1972,7 +2047,7 @@ The Hidden album already has Face ID on it. To put Face ID on the whole Photos a
 These steps are from Apple's Personal Safety guide: lock or hide an app . The Hidden album's own lock lives in Photos settings, under Settings › Apps › Photos . Leave it on.
 What locking the app doesn't do: it locks your whole library rather than single photos, your passcode still opens it, and the lock applies only to the device where you set it. Apple says a locked app's information stays out of places such as notification previews, search and Siri suggestions. Only apps you download can be hidden, so the Photos icon stays on your Home Screen.
 ### How do you hide photos on iPad and Mac?
-On iPad it works as on iPhone: touch and hold the photo and tap Hide. To find the Hidden album, you may need to tap the sidebar button in the upper-left corner first. On a Mac, Control-click the photo and choose Hide Photo , or press Command-L, then confirm. With iCloud Photos on, a photo you hide on one device is hidden on all of them ( Apple ).
+On iPad it works as on iPhone: touch and hold the photo and tap Hide. To find the Hidden album, you may need to tap the sidebar button in the upper-left corner first; how to hide photos on iPad has the full steps, plus lending a family iPad. On a Mac, Control-click the photo and choose Hide Photo , or press Command-L, then confirm. With iCloud Photos on, a photo you hide on one device is hidden on all of them ( Apple ).
 On a Mac the Hidden album is off by default. To see it, choose View › Show Hidden Photo Album in Photos, then unlock it with Touch ID or your login password.
 ### How do you hide a photo in a locked note?
 Add the photo to a note, then lock the note. A locked note can use a password separate from your passcode, which makes it stronger than the Hidden album for a handful of photos.
@@ -2067,7 +2142,7 @@ Apple, or a legal request to Apple for your iCloud data With standard protection
 Apps you give full access to your library are a grey area. Apple's developer documentation lets an app ask for hidden photos along with the rest. It doesn't say whether the Face ID lock stops that, so we don't claim it does.
 ### Why are your passcode and your other devices the weak points?
 Because the Face ID lock on the Hidden album isn't a separate lock. If Face ID fails or is skipped, your iPhone passcode opens the album. Partners, children and housemates often know that passcode, or have watched it typed. A six-digit code, the default length ( Apple: Use a passcode ), is easy to shoulder-surf in public.
-The second weak point is syncing. With iCloud Photos on, photos you hide on one device are hidden on your other devices too ( Apple ). They exist on every iPad and Mac signed in to your Apple Account. On a Mac, the Hidden album is off by default and opens with Touch ID or the login password. On a shared family iPad, anyone who can unlock it can open the album. If you think someone already has, see did someone open my Hidden album?
+The second weak point is syncing. With iCloud Photos on, photos you hide on one device are hidden on your other devices too ( Apple ). They exist on every iPad and Mac signed in to your Apple Account. On a Mac, the Hidden album is off by default and opens with Touch ID or the login password. On a shared family iPad, anyone who can unlock it can open the album (see hiding photos on iPad ). If you think someone already has, see did someone open my Hidden album?
 The third is the Shared Library. In the iCloud Shared Photo Library, a hidden photo moves to the Hidden album for every participant, "where they can view or stop hiding it" ( Apple ).
 ### Is the Hidden album encrypted in iCloud?
 End-to-end, only with Advanced Data Protection. With standard data protection, iCloud Photos is encrypted in transit and on Apple's servers, but Apple holds the keys. With Advanced Data Protection on, Photos is end-to-end encrypted and the keys stay on your trusted devices ( Apple: iCloud data security overview ).
@@ -2266,7 +2341,7 @@ Related
 - Hidden photos on iPhone
 - Lock photos with Face ID
 - What is a decoy vault?
-- How to hide photos on iPhone
+- Hide photos on iPad
 - All guides
 
 ---
