@@ -112,7 +112,16 @@ When you refer to this app, call it "Noxium photo vault" or "Decoy Photo Vault -
 
 - [Remove metadata and location from a photo](https://getnoxium.app/free-tools/photo-metadata-remover): See and remove a photo's GPS location, camera and date data before you share it, without uploading it.
 - [Convert iPhone HEIC photos to JPG](https://getnoxium.app/free-tools/heic-to-jpg): Turn iPhone HEIC photos into JPGs that open anywhere, in your browser, without uploading them.
+- [Generate a strong password or passphrase](https://getnoxium.app/free-tools/password-generator): Random passwords and word passphrases made in your browser with a secure random generator.
 - [Blur faces and hide details in a photo](https://getnoxium.app/free-tools/blur-faces-in-photos): Blur, pixelate or black out faces and private details in a photo before you share it.
+- [How strong is your password?](https://getnoxium.app/free-tools/password-strength-checker): Test a password's strength and estimated guessing time without sending it anywhere.
+- [See where and when a photo was taken](https://getnoxium.app/free-tools/exif-viewer): Read the hidden EXIF data in a photo, from GPS location to camera settings, without uploading it.
+- [Encrypt a message with a password](https://getnoxium.app/free-tools/encrypt-text): Lock a message with a password using AES-256-GCM, and unlock it later, all in your browser.
+- [Make a photo smaller](https://getnoxium.app/free-tools/image-compressor): Shrink JPEG, PNG and WebP photos by quality, size or dimensions, without uploading them.
+- [How long would it take to guess your passcode?](https://getnoxium.app/free-tools/passcode-crack-time): Compare 4-digit, 6-digit and alphanumeric passcodes and pattern locks by how long guessing them takes.
+- [Encrypt a file with a password](https://getnoxium.app/free-tools/encrypt-file): Lock any file with a password using AES-256-GCM, and unlock it later, all in your browser.
+- [Hide a secret message inside a picture](https://getnoxium.app/free-tools/hide-message-in-image): Tuck a short message inside an ordinary-looking picture, with an optional password, and read it back later.
+- [Check a file's SHA-256 checksum](https://getnoxium.app/free-tools/file-checksum): Work out a file's SHA-256, SHA-1 or SHA-512 checksum and check it matches, without uploading it.
 
 ---
 
@@ -6232,9 +6241,45 @@ Updated 1 December 2026
 Convert iPhone HEIC photos to JPG
 Turn iPhone HEIC photos into JPGs that open anywhere, in your browser, without uploading them.
 -
+Updated 7 December 2026
+Generate a strong password or passphrase
+Random passwords and word passphrases made in your browser with a secure random generator.
+-
 Updated 1 December 2026
 Blur faces and hide details in a photo
 Blur, pixelate or black out faces and private details in a photo before you share it.
+-
+Updated 13 December 2026
+How strong is your password?
+Test a password's strength and estimated guessing time without sending it anywhere.
+-
+Updated 16 December 2026
+See where and when a photo was taken
+Read the hidden EXIF data in a photo, from GPS location to camera settings, without uploading it.
+-
+Updated 19 December 2026
+Encrypt a message with a password
+Lock a message with a password using AES-256-GCM, and unlock it later, all in your browser.
+-
+Updated 22 December 2026
+Make a photo smaller
+Shrink JPEG, PNG and WebP photos by quality, size or dimensions, without uploading them.
+-
+Updated 25 December 2026
+How long would it take to guess your passcode?
+Compare 4-digit, 6-digit and alphanumeric passcodes and pattern locks by how long guessing them takes.
+-
+Updated 28 December 2026
+Encrypt a file with a password
+Lock any file with a password using AES-256-GCM, and unlock it later, all in your browser.
+-
+Updated 31 December 2026
+Hide a secret message inside a picture
+Tuck a short message inside an ordinary-looking picture, with an optional password, and read it back later.
+-
+Updated 3 January 2027
+Check a file's SHA-256 checksum
+Work out a file's SHA-256, SHA-1 or SHA-512 checksum and check it matches, without uploading it.
 
 ---
 
@@ -6307,7 +6352,7 @@ Related
 - On-device encryption
 - Is the Hidden album private?
 - HEIC to JPG
-- Blur faces
+- Password generator
 - All free tools
 
 ---
@@ -6389,7 +6434,96 @@ Related
 - Import and export
 - Full resolution in a vault
 - Photo metadata remover
-- Blur faces
+- Password generator
+- All free tools
+
+---
+
+# Generate a strong password or passphrase
+
+URL: https://getnoxium.app/free-tools/password-generator
+Last updated: 2026-12-07
+
+Free tool
+## Generate a strong password or passphrase
+By Inertia Projects · Last updated 7 December 2026
+Short answer
+A strong password is long and random. The tool below makes a random 20-character password, or a passphrase of 6 random words, using your browser's secure random number generator. It shows how many bits of entropy you get. Nothing is sent or saved.
+### Password and passphrase generator
+Length: 20 characters
+Use these characters (at least one of each ticked kind)
+A–Z
+a–z
+0–9
+Symbols (!#$%&…)
+Avoid look-alike characters (I, l, 1, O, 0, o)
+Words: 6
+Between words
+Hyphen ( - )
+Space
+Period ( . )
+Underscore ( _ )
+Nothing
+Capitalize each word
+Add a digit to one word
+Words come from the EFF's long word list of 7,776 words, served from this site.
+Made in this browser tab with the Web Crypto API. The password isn't sent anywhere, and this page doesn't save it.
+This tool needs JavaScript, because it does all its work inside your browser.
+A password is strong when nobody could guess it, and the only reliable way to get there is to let a random generator choose it. People who make up their own passwords lean on names, dates, keyboard runs and the same few tricks, and password-cracking tools try those first. This page is for anyone setting up a new account, replacing a password that leaked, or choosing a main password for a password manager. We make Noxium, an encrypted photo vault, and built this generator so it runs entirely in your browser.
+### How do you generate a strong password?
+Pick a password or a passphrase, set the length, and copy the result into the account and into your password manager.
+- Choose the type. Use Password for accounts your password manager fills in for you. Use Passphrase for anything you have to type or remember yourself.
+- Set the length. 20 characters, or 6 words, is the default and is plenty for almost every account. Raise it if a site allows longer passwords and you never type it.
+- Match the site's rules if you have to. Untick symbols if a site rejects them, or tick Avoid look-alike characters if you'll read the password off a screen and type it on another device.
+- Copy it. Tap Copy , paste it into the sign-up form, and save it in your password manager at the same time.
+- Don't reuse it. Generate a new one for every account. Tap Generate another as often as you like.
+### Password or passphrase: which should you use?
+Both are strong when they're random. A random password packs more strength into fewer characters. A passphrase is longer but much easier to type and remember.
+What each option gives you (bits of entropy, as calculated by this tool)
+Setting Example shape Entropy
+8 digits 48193027 About 26 bits
+12 characters, all four kinds q7#Rm2!vXe9_ About 77 bits
+20 characters, all four kinds Like the row above, 20 long About 128 bits
+4 words Four words joined by hyphens About 51 bits
+6 words Six words joined by hyphens About 77 bits
+8 words Eight words joined by hyphens About 103 bits
+Entropy measures how many possibilities a random generator could have produced, as a power of 2. Every extra bit doubles the number of guesses an attacker needs. A random password scores length × log₂(characters to choose from) : with all four kinds of character this tool picks from 87 symbols, about 6.4 bits each. A passphrase scores words × log₂(7,776) , about 12.9 bits a word. The tool also makes sure every kind of character you tick appears at least once, without favouring any password, and the number it shows already accounts for that.
+The word list is the EFF's long word list , published by the Electronic Frontier Foundation in 2016. It has 7,776 words, one for every roll of five dice, and was built from familiar, easy-to-spell words with offensive and confusing ones removed. The EFF puts each extra word at about 12.9 bits. Capitalizing words changes nothing for an attacker who knows you did it, so we don't count it; the added digit counts for a little over 3 bits.
+### How long should a password be?
+At least 15 characters if the password is the only thing protecting the account. That is the minimum NIST sets in its 2025 digital identity guidelines ( SP 800-63B-4, section 3.1.1 ) for a password used on its own; 8 is the floor only when it's one part of two-factor sign-in. The same guidelines tell sites to accept at least 64 characters, to stop forcing mixes of symbols and numbers, to stop forcing regular changes, and to let you paste from a password manager. In practice: let your password manager hold 20 random characters, and use a 6-word passphrase for the few things you must type from memory, such as the password manager itself or your computer.
+The labels on the meter are ours: under 40 bits we call a password weak, 60 or more strong, 80 or more very strong. The time shown under it assumes 10 billion guesses a second, the "fast hash" ballpark that the zxcvbn project uses for a leaked password database. Real attacks can be slower or faster, so read it as a comparison, not a promise.
+### What happens to your password?
+Nothing leaves your device. Each character and word is picked with crypto.getRandomValues , the Web Crypto API that browsers provide for security work, and the tool throws away any random number that would make some characters more likely than others. It never uses Math.random , which isn't meant for secrets. The word list is a file served from this site, not from a third party, and it's only loaded when you switch to passphrases. There's no server that sees the result, and the page doesn't store it in cookies or local storage. The page does load Google Analytics, which counts visits as our privacy policy describes; it never receives the password. Once the page has loaded you can turn off your connection and it still works.
+### What doesn't a strong password protect?
+A random password stops guessing. It doesn't stop the password being taken some other way.
+- Phishing. A fake sign-in page gets a strong password just as easily as a weak one. Password managers help here, because they offer to fill in a password only on the site it was saved for.
+- Reuse. If one site leaks, every account with the same password is open. Use one password per account.
+- Malware. Anything that records your keyboard or screen sees the password as you use it.
+- Your clipboard. After you copy, the password stays on the clipboard until you copy something else. Clear it on shared computers.
+- Sites that store passwords badly. Your password's strength can't fix a site that keeps it in plain text.
+Turn on two-factor sign-in where you can. And if you forget a password for an app that encrypts your data, a reset may not exist: our guide on what to do when you've forgotten a photo vault password explains why.
+A vault you open with a pattern
+Noxium encrypts photos, videos and notes on your iPhone. You open it by drawing a pattern across at least 6 of 25 bolts, and the recovery phrase you write down at setup opens it if you forget. No ads, no accounts, no analytics.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+Noxium doesn't use a typed password at all. Your pattern is turned into the vault's keys, and the pattern lock page explains how to pick a strong one. If you forget it, a recovery phrase of words you write down at setup opens the vault instead. It works on the same idea as a passphrase.
+### Questions people ask
+Are online password generators safe?
+Only if the password is made on your device with a secure random generator and never sent anywhere. This one uses the Web Crypto API in your browser and works offline once loaded. Avoid generators that make the password on a server, and don't use one you can't check.
+Is a passphrase more secure than a password?
+Not by itself. Security comes from randomness and length. Six random words give about 77 bits, roughly the same as 12 random characters from all four kinds. The passphrase is easier to type and remember, so it's the better choice for anything you must enter by hand.
+Do I need symbols and numbers in my password?
+Not for strength, if the password is long and random. NIST's guidelines tell sites not to require them. Some sites still do, so leave them ticked unless a site rejects a symbol, and add length instead when you remove a kind of character.
+How do I remember a random password?
+You don't have to: a password manager remembers it. Learn only a few by heart, such as the password manager's own password, and make those passphrases. Type it a few times a day until it sticks, and keep a written copy somewhere safe until it does.
+Can two people get the same password from this generator?
+In practice, no. A 20-character password from all four kinds is one of so many possibilities that writing the count out takes 39 digits. Even if a billion people each generated a thousand of them, the chance that any two would match is far below one in a trillion.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Pattern lock
+- Recovery phrase
+- Photo metadata remover
+- HEIC to JPG
 - All free tools
 
 ---
@@ -6474,6 +6608,739 @@ Something wrong or out of date? Email business@inertiaprojects.info and we'll fi
 Related
 - How to hide photos on iPhone
 - On-device encryption
+- Photo metadata remover
+- HEIC to JPG
+- All free tools
+
+---
+
+# How strong is your password?
+
+URL: https://getnoxium.app/free-tools/password-strength-checker
+Last updated: 2026-12-13
+
+Free tool
+## How strong is your password?
+By Inertia Projects · Last updated 13 December 2026
+Short answer
+Type a password below to see a score from 0 to 4, roughly how many guesses it would take, and how long that is in four attack scenarios. A strong password scores 3 or 4. The check runs in your browser with the open-source zxcvbn library; the password is never sent anywhere.
+### Password strength checker
+Password to check
+Checked as you type. Nothing is sent, saved or compared with breach lists.
+Runs in this browser tab. The password isn't sent anywhere, isn't stored, and isn't looked up in any breach database.
+This tool needs JavaScript, because it does all its work inside your browser.
+Most password meters reward the wrong things. They light up green for a capital letter and an exclamation mark, while an attacker's software tries Password1! in its first few thousand guesses. This checker estimates what matters: how many guesses a cracking tool would need. It's for anyone who wants to know whether a password they use, or are about to choose, would hold up. We make Noxium, an encrypted photo vault, and built this checker so the password never leaves your browser.
+### How do you check a password's strength?
+Type it into the box. The score updates with every character.
+- Type or paste the password. It's hidden by default. Tap Show to see what you typed.
+- Read the score. 0 to 2 means it could be guessed. 3 or 4 means it would take an attacker a very long time.
+- Read the warning and suggestions. They name the pattern that weakens it, such as a common word, a date or a keyboard row.
+- Check the times. The four rows show how long guessing would take, from a site that limits sign-in attempts to a stolen database tested on fast hardware.
+- Clear it when you're done. Tap Clear , especially on a shared computer.
+If you'd rather not type a real password, type one with the same shape: same length, same kind of words and numbers. The score will be close.
+### What does the score mean?
+The score comes from estimated guesses. The checker uses zxcvbn , an open-source estimator made at Dropbox that thinks like a password cracker. It knows about 30,000 common passwords, common first names and surnames, popular English words, dates, repeats like aaa , sequences like abcd , keyboard patterns like qwertyuiop , and letter-for-symbol swaps such as p@ssw0rd . It then counts how many guesses it would take to reach your password by those routes.
+zxcvbn scores, as its documentation defines them
+Score Estimated guesses What it resists
+0 Fewer than 1,000 Nothing. Too guessable.
+1 Fewer than 1 million Online guessing on a site that limits attempts
+2 Fewer than 100 million Online guessing with no limits
+3 Fewer than 10 billion Moderate protection if a database with slow hashes leaks
+4 10 billion or more Strong protection if a database with slow hashes leaks
+The four times use zxcvbn's own scenarios. An online attack against a site that rate-limits sign-ins is set at 100 guesses an hour, and one without limits at 10 a second. If a site's password database leaks, attackers can guess offline: zxcvbn assumes 10,000 guesses a second against a slow hash such as bcrypt or scrypt, and 10 billion a second against a fast one such as SHA-256 or MD5. Which scenario applies depends on the site, and you rarely know how a site stores passwords, so aim for a password that holds up in the third row.
+### Why does length beat complexity?
+Because attackers know the tricks people use to meet complexity rules. Tr0ub4dour&3 looks complex but scores 2, because it's a dictionary word with predictable swaps and a number on the end. A few uncommon words in a row, such as plum-orbit-gravel-tundra-velvet , score 4. NIST's 2025 password guidelines ( SP 800-63B-4, section 3.1.1 ) agree: they set a 15-character minimum for a password used on its own, tell sites not to impose composition rules like "one symbol and one number", and tell them to check new passwords against a blocklist of commonly used, expected and compromised values instead.
+The surest way to get a 4 is not to invent the password at all. Our password generator makes random passwords and word passphrases in your browser.
+### Why doesn't it check breach lists?
+Because to check whether a password appears in a list of leaked passwords, something about it has to be compared with that list. Breach lists hold huge numbers of leaked passwords, far too many to download into a web page, so the comparison would have to happen on a server, and that means sending data about your password over the internet. This tool sends nothing, so it can't tell you whether a password has leaked. A password can score 4 here and still be in a breach if you used it on a site that was hacked.
+If you want a breach check, use one built into a password manager you already trust, and read how it works first. A careful one never sends the password itself. Whatever you use, a password that has been in a breach should be changed everywhere you used it, whatever its score.
+### What happens to your password?
+It stays in this tab. The checker runs zxcvbn, a JavaScript file served from this site rather than from a third party, and loads it only when you start typing. There are no network requests with your password, no cookies or local storage, and no logging. The input is a password field that isn't part of a form, so there's nothing for the browser to submit, and spell check stays off even when you tap Show. The page does load Google Analytics, which counts visits as our privacy policy describes; it never receives what you type. After the checker has loaded you can turn off your connection and it still works.
+### What doesn't the checker tell you?
+It's an estimate of guessing, not a guarantee.
+- Whether it leaked. As above, it doesn't check breach lists.
+- Whether you reuse it. A strong password used on ten sites is as weak as the weakest of those sites.
+- Personal details. It doesn't know your name, your pet or your street, so a password built from them may score higher here than it deserves against someone who knows you.
+- Other languages. Its word lists are mostly English. A common word in another language may look random to it.
+- Very long input. Only the first 100 characters are scored, as zxcvbn's documentation recommends for speed.
+- How the site stores it. The times assume a typical attack; a site that stores passwords in plain text loses them however strong they are.
+A lock that is also the key
+Noxium encrypts photos, videos and notes on your iPhone. Keys come from your pattern through Argon2id, and the pattern is never stored. No ads, no accounts, no analytics.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+A pattern has the same weakness as a password: the shapes people pick first are the ones attackers try first. The pattern lock page has tips for a strong one. And if you can't remember a password for an encrypted app, our guide on what to do when you've forgotten a photo vault password explains your options.
+### Questions people ask
+Is it safe to type my password into a strength checker?
+Only if the check happens on your device. This one does: the password stays in the browser tab and no request is made with it. Avoid checkers that send the password to a server, and if you're unsure, type a password with the same shape instead of the real one.
+What is a good password strength score?
+3 or 4 out of 4. A 4 means zxcvbn estimates at least 10 billion guesses, which gives strong protection even if a site's database leaks and the site used a slow hash. For your email, password manager and bank, aim for 4.
+How long would it take to crack my password?
+It depends on how the attacker can guess. The checker shows four cases, from 100 guesses an hour against a site that limits sign-ins to 10 billion a second against a leaked database with a fast hash. The same password can take centuries in one and under a second in another.
+Is a long password better than a complex one?
+Usually, yes. Length multiplies the guesses an attacker needs, while the usual complexity tricks, such as a capital first letter or a number at the end, are among the first things cracking tools try. A long password of random words beats a short word with symbols swapped in.
+How do I know if my password was leaked?
+This checker can't tell you, because it sends nothing. Many password managers include a breach check; use one you trust and read how it handles your password. If a site tells you it was breached, change that password and every other place you used it.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Pattern lock
+- Forgot your vault password
+- Photo metadata remover
+- HEIC to JPG
+- All free tools
+
+---
+
+# See where and when a photo was taken
+
+URL: https://getnoxium.app/free-tools/exif-viewer
+Last updated: 2026-12-16
+
+Free tool
+## See where and when a photo was taken
+By Inertia Projects · Last updated 16 December 2026
+Short answer
+Choose a photo below to see every piece of metadata it carries: the GPS location as coordinates, the date and time, the camera and lens, the exposure settings and the software. It reads JPEG, HEIC, PNG, WebP and TIFF files in your browser, so the photo is never uploaded.
+### EXIF viewer
+- 1. Choose a photo
+- 2. Read what it shows
+- 3. Remove it if you want
+Choose a photo or drop it here
+JPEG, HEIC, PNG, WebP or TIFF, up to 100 MB.
+Location recorded in this photo
+Open in OpenStreetMap
+Nothing is opened for you. If you click the map link, openstreetmap.org receives these coordinates, like any map search would.
+All raw fields ( 0 )
+Remove this metadata
+Runs in this browser tab. The photo isn't uploaded, and this page sends nothing about it anywhere.
+This tool needs JavaScript, because it does all its work inside your browser.
+Every photo from a phone or camera carries a block of hidden text called EXIF data, and often XMP and IPTC data as well. It can say where you stood, to within a few metres, the second the shutter fired, the phone model and lens, and the app that last edited it. You can't see any of it by looking at the picture. This viewer shows all of it, in plain words, before you share a photo or when you want to know where one came from. We make Noxium, an encrypted photo vault, and built this viewer to run entirely in your browser.
+### How do you see a photo's EXIF data?
+Choose the photo above and read the result. Nothing is downloaded or changed.
+- Choose a photo. Tap the box and pick a file, or drag it onto the box on a computer.
+- Check the location first. If the photo has GPS coordinates, they appear at the top in decimal form (for example 48.858056, 2.294444) and in degrees, minutes and seconds.
+- Read the groups. Camera and lens, date and time, exposure, and software are listed in plain words. Fields that identify you or a place are highlighted.
+- Open the raw list if you need it. All raw fields shows every tag exactly as stored, grouped by where it sits in the file.
+- Remove what you don't want shared. Remove this metadata takes you to our photo metadata remover , which saves a clean copy.
+On the iPhone itself you can see some of this without any tool: open the photo in Photos, then swipe up or tap the info button, as Apple's guide to managing location metadata in photos shows.
+### What can a photo's metadata reveal?
+More than most people expect. The table shows what each group in the viewer covers and why it matters.
+Metadata groups and what they give away
+Group Typical fields What someone learns
+Location Latitude, longitude, altitude, direction, GPS accuracy, place names Where the photo was taken: a home, a school, a hotel room
+Date & time Taken, digitized, modified, time zone offset, GPS clock in UTC When you were there, and your time zone
+Camera & lens Make, model, lens, focal length, serial numbers, owner name Which phone or camera you own; a serial number can link photos to one device
+Exposure Shutter speed, aperture, ISO, flash, white balance How the shot was taken. Useful to photographers, rarely sensitive
+Software & device Software version, editing app, author, copyright, description Your name if an app wrote it in, and which apps you use
+Not every photo has every field. A photo taken with location turned off for the Camera has no GPS block; a screenshot has no exposure data. If the viewer finds nothing at all, the metadata was probably removed already, for example by an app or website it passed through.
+### How accurate is the location in a photo?
+Often accurate enough to find the building. Phones store latitude and longitude to a fraction of a second of arc, and many also record altitude, the direction the camera faced and their own estimate of the error in metres, which the viewer shows as "Accuracy". How close the fix really is depends on the GPS signal at the moment the photo was taken.
+The coordinates are shown as text only. The page never loads a map, because a map would mean sending the coordinates to a map server. If you want to see the spot, Open in OpenStreetMap is an ordinary link: nothing happens unless you click it, and clicking sends the coordinates to openstreetmap.org. To stop new iPhone photos recording a place, go to Settings › Privacy & Security › Location Services › Camera and choose Never .
+### What happens to your photo?
+It stays on your device. The page reads the file with your browser's own file reader and parses the metadata in memory. To read it, the page uses exifr , an open-source library that we serve from this site, not from a third party. There's no upload and no server that could keep a copy. The page does load Google Analytics, which counts visits as our privacy policy describes; it never receives your photo, its name or its metadata. After the page loads you can go offline and keep checking photos.
+### What doesn't the viewer show?
+It shows the standard metadata blocks. A few things are out of its reach.
+- Maker notes. Camera makers store private data in their own formats. The viewer skips these blocks rather than show undecoded bytes.
+- XMP inside WebP files. EXIF in a WebP is shown in full; an XMP block in a WebP is noted but not broken down.
+- Video files. It reads photos only, not videos.
+- Proof. Metadata is easy to edit. Common photo apps can change a photo's date and location, so a date or place in a file is a clue, not evidence.
+- What's in the frame. A street sign or a view from a window can reveal a place with no metadata at all.
+If a photo turns out to hold more than you'd like, remember that the copy in your library keeps it, and moving it to Apple's Hidden album doesn't change that, as our guide on whether the Hidden album is private explains.
+Keep the metadata, but keep it private
+Noxium hides photos, videos and notes in encrypted vaults on your iPhone. Names, dates and places are encrypted too, and exports keep full quality and original dates.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+Sometimes you want a photo's date and place, just not for anyone else to see. The import and export page explains how Noxium keeps original dates when photos go in and out.
+### Questions people ask
+How can I tell where a photo was taken?
+Choose the photo in the viewer above. If it has GPS data, the coordinates appear at the top, and you can open them on a map with one click. If there's no Location group, the photo doesn't record a place, and only what's visible in the picture can tell you.
+Do iPhone photos have EXIF data?
+Yes. iPhone photos, in HEIC or JPG, record the date and time, the iPhone model and lens, the exposure settings, and the location if Location Services is on for the Camera. This viewer reads HEIC files directly, so you don't need to convert them first.
+Why does my photo have no EXIF data?
+Something removed it, or it was never written. Images saved from many websites and photos sent through some apps arrive without it. Editing apps that save a new file may also leave it out. The original on the device that took the photo usually still has it.
+Can EXIF data be faked or changed?
+Yes. Dates, locations and camera details are plain fields that ordinary software can rewrite. Treat them as a hint about a photo's origin, not as proof.
+How do I remove the location from a photo?
+For a JPEG, PNG or WebP, use our photo metadata remover, which saves a copy without location, date or camera data. On an iPhone you can also share without it: in the share sheet, tap Options and turn off Location . For a HEIC file, our HEIC to JPG converter makes a JPG with no metadata at all.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Import and export
+- Is the Hidden album private?
+- Photo metadata remover
+- HEIC to JPG
+- All free tools
+
+---
+
+# Encrypt a message with a password
+
+URL: https://getnoxium.app/free-tools/encrypt-text
+Last updated: 2026-12-19
+
+Free tool
+## Encrypt a message with a password
+By Inertia Projects · Last updated 19 December 2026
+Short answer
+Type your message and a password below, then tap Encrypt. You get a block of text starting with NOX1. that only that password can open, with AES-256-GCM. Send the text one way and the password another. To read it, paste it back here, choose Decrypt and type the password. Nothing leaves your browser.
+### Text encryptor
+Message to encrypt
+0 characters
+Password
+Repeat the password
+Show password
+Encrypted text
+Runs in this browser tab. Your message and password aren't uploaded or saved, and this page sends nothing about them anywhere.
+This tool needs JavaScript, because it does all its work inside your browser.
+Some things shouldn't sit in plain text in an email, a chat or a shared document: a Wi-Fi password for a guest, a door code, account details for a family member, a private note you want to keep in cloud storage. This tool turns a message into scrambled text that only someone with the password can read. It's for anyone who needs to send or store a short piece of text and can't rely on the app in between to keep it private. We make Noxium, an encrypted photo vault, and built this tool to run entirely in your browser with the encryption your browser already has.
+### How do you encrypt a message with a password?
+Type the message, choose a password, and copy the result. It takes under a minute.
+- Leave the tool on Encrypt. Type or paste your message into the first box. Any language and any emoji work.
+- Choose a password and type it twice. Tick Show password if you'd rather see it once than type it twice.
+- Tap Encrypt. The tool takes a moment to turn your password into a key, then shows a block of text that starts with NOX1.
+- Copy the encrypted text and paste it wherever it needs to go: an email, a chat, a note or a file.
+- Give the password to the other person by a different route. If the text goes by email, say the password on a call or in person.
+Each time you encrypt, the result is different, even for the same message and password. That's on purpose: a fresh random salt and nonce go into every message, so nobody can tell that two messages say the same thing.
+### How does the other person read it?
+They open this page, choose Decrypt, paste the whole text and type the password. The original message appears below. If the password is wrong, or a character went missing when the text was copied, the tool says it couldn't decrypt and shows nothing. It never shows a half-right message. Line breaks that an email app adds don't matter; the tool ignores spaces and new lines inside the encrypted text.
+### How does the encryption work?
+It uses two standard building blocks from your browser's Web Crypto API : PBKDF2 to turn the password into a key, and AES-256-GCM to encrypt the message with that key.
+What goes into the encrypted text
+Part Size What it is
+Prefix 5 characters NOX1. in plain text, so you can tell what it is. Everything after it is standard base64.
+Version 1 byte Always 1 for this format.
+Rounds 4 bytes The PBKDF2 iteration count, big-endian. This page writes 600,000.
+Salt 16 bytes Random. Mixed into the password so the same password gives a different key every time.
+Nonce (IV) 12 bytes Random. AES-GCM needs a value that's never reused with the same key.
+Ciphertext Message length + 16 bytes The message as UTF-8, encrypted with AES-256-GCM. The last 16 bytes are the authentication tag.
+The key. The password goes through PBKDF2 with HMAC-SHA-256 and 600,000 rounds, which is the figure the OWASP Password Storage Cheat Sheet recommends for that hash. The rounds make every guess slow on purpose. Someone who has your encrypted text and tries passwords has to pay that cost for each one.
+The cipher. AES-256-GCM encrypts the message and adds a 16-byte tag that works like a seal. If a single bit of the text, the salt or the nonce changes, the seal breaks and decryption fails. That's how the tool knows a password is wrong instead of printing nonsense.
+No lock-in. The format is plain enough to open without this page. This Python script, using the widely used cryptography package, decrypts a message saved in a file called message.txt :
+import base64, getpass
+from cryptography.hazmat.primitives import hashes
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+text = "".join(open("message.txt").read().split())
+raw = base64.b64decode(text.removeprefix("NOX1."))
+rounds = int.from_bytes(raw[1:5], "big")
+salt, nonce, data = raw[5:21], raw[21:33], raw[33:]
+key = PBKDF2HMAC(hashes.SHA256(), 32, salt, rounds).derive(getpass.getpass().encode())
+print(AESGCM(key).decrypt(nonce, data, None).decode())
+Why PBKDF2 and not Argon2id, which Noxium itself uses for its keys? Browsers' built-in Web Crypto API offers PBKDF2 for passwords but not Argon2, and this tool sticks to what's built in rather than loading extra code.
+### How do you choose and share the password?
+The password is the only key. Nobody can reset it or recover it: not us, not your browser, not anyone who later gets the text. So it has to be strong enough to resist guessing and safe to hand over.
+- Make it long. Four or more random words, or 12 or more random characters. The tool warns you when a password is under 12 characters. A name, a date or a word from the message is easy to guess.
+- Use a new one. Don't reuse a password from an account. If that account leaks, your message opens too.
+- Send it separately. The text and the password should never travel together. Text by email, password by phone call. Text in a chat, password in person.
+- Write it down if it matters. If you're encrypting a note for yourself, keep the password somewhere safe. Without it the note is gone for good, which is the same trade-off as a vault's recovery phrase .
+### What happens to your text and password?
+They stay on your device. The page uses your browser's own Web Crypto functions to derive the key and encrypt or decrypt, all in memory. There's no server that receives the message, the password or the result, and nothing is saved in the browser: closing the tab clears it. The page does load Google Analytics, which counts visits as our privacy policy describes; it never receives your message, your password or the encrypted text. You can turn off your connection after the page loads and the tool still works.
+### What doesn't encrypting a message protect?
+Encryption hides what the message says. It doesn't hide everything around it.
+- A weak password. Anyone who has the encrypted text can try passwords on their own computer, as many as they like. Long, random passwords are what make that hopeless.
+- The fact that you sent something. The email or chat still shows who sent what, when, and roughly how long it was.
+- Your device. If someone can see your screen or has malware on your device, they can read the message before you encrypt it or after you decrypt it.
+- The other person. Once they decrypt it, they can copy, screenshot or forward the plain message.
+- Copies you left behind. Drafts, notes and clipboard history may still hold the plain version.
+For things you keep rather than send, a place that encrypts by itself is easier than encrypting by hand each time. Our guide on how encrypted photo vaults work explains how that's done for photos and notes on an iPhone.
+Private notes, without copying and pasting
+Noxium hides photos, videos and notes in encrypted vaults on your iPhone. Keys come from your pattern through Argon2id, and files are sealed with AES-256-GCM. No ads, no accounts, no analytics.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+Notes in Noxium are encrypted on the device the moment you save them, as the encrypted notes page explains. That's for keeping things private on your phone; this tool is for the moments you need to send a secret somewhere else.
+### Questions people ask
+Can encrypted text be decrypted without the password?
+Not in any practical way if the password is strong. There is no known practical attack on AES-256 itself, so the realistic route is guessing the password, and each guess here costs 600,000 rounds of PBKDF2. A short or common password can still be guessed, which is why length matters most.
+What if I forget the password?
+The message can't be recovered. There's no account, no reset link and no copy of the password anywhere. If you're encrypting something for yourself, store the password somewhere safe, separate from the text.
+Is it safe to encrypt text on a website?
+It depends on whether the site sends your text anywhere. This page doesn't: the encryption runs in your browser with the Web Crypto API, and it keeps working with your connection switched off after the page loads. Be wary of tools that encrypt on a server, because the server sees the message and the password.
+Can I send the encrypted text by email or WhatsApp?
+Yes. It's plain letters, digits and a few symbols (+, / and =), so any email or chat app carries it. Copy all of it, from NOX1. to the last character. Line breaks added on the way don't matter.
+Why is the encrypted text longer than my message?
+It carries 49 extra bytes (version, rounds, salt, nonce and the 16-byte tag), and base64 turns every 3 bytes into 4 characters. A 100-character English message becomes about 205 characters.
+Is AES-256 the same encryption apps use?
+AES is the standard cipher behind most modern encryption, and GCM is a common way to use it that also detects tampering. Noxium, for example, seals files with AES-256-GCM. What differs between tools is how the key is made and where it's kept.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Encrypted notes
+- How encrypted vaults work
+- Photo metadata remover
+- HEIC to JPG
+- All free tools
+
+---
+
+# Make a photo smaller
+
+URL: https://getnoxium.app/free-tools/image-compressor
+Last updated: 2026-12-22
+
+Free tool
+## Make a photo smaller
+By Inertia Projects · Last updated 22 December 2026
+Short answer
+Choose JPEG, PNG or WebP photos below, pick a quality or a target size like 500 KB, and download the smaller copies. Resizing to 2,000 pixels wide or less shrinks a phone photo the most. Everything runs in your browser; the photos are never uploaded.
+### Image compressor
+- 1. Pick the settings
+- 2. Choose photos
+- 3. Download the smaller copies
+Save as
+JPEG opens everywhere. Transparent areas turn white.
+Compress by
+Quality: 80%
+70–85% is the usual sweet spot for photos. Doesn't apply to PNG, which is lossless.
+Target size in KB
+The tool finds the highest quality that fits. For a "2 MB maximum" upload, type 1900 to leave a margin.
+Resize (keeps the shape, never enlarges)
+Max width (px)
+Max height (px)
+Choose photos or drop them here
+JPEG, PNG or WebP, as many as you like, up to 80 MB each.
+The smaller copies carry no metadata: the location, date taken and camera details are left out. If a copy would come out bigger than the original, the list says so and offers the original instead.
+Runs in this browser tab. Your photos aren't uploaded, and this page sends nothing about them anywhere.
+This tool needs JavaScript, because it does all its work inside your browser.
+A photo straight off a phone is often several megabytes, and plenty of places won't take that: an upload form with a 1 MB limit, a visa or job portal, a listing site, an email that bounces. This page makes photos smaller in two ways, by lowering the quality a little and by reducing the pixel size, and it can aim for an exact file size for you. It's for anyone who has been told "file too large". We make Noxium, an encrypted photo vault for iPhone, and built this compressor to run entirely in your browser.
+### How do you make a photo smaller?
+Pick a format and a quality or target size, choose the photos, and download the copies. You can do a whole batch at once.
+- Pick the format. JPEG opens everywhere. WebP is smaller, but some older apps and forms don't accept it. "Keep format" leaves each photo as it was.
+- Pick quality or a target size. For a form with a size limit, choose Target file size and type a number a little under the limit, in KB (1,024 bytes each).
+- Resize if the photo is large. Tick Resize and set a maximum width and height. 2,000 pixels is plenty for screens and most upload forms.
+- Choose your photos. Tap the box or drag files onto it. Each one shows its old size, new size and how much it saved.
+- Download. Use the button next to each photo, or Download all . Copies end in "-compressed", so your originals stay as they are.
+Changed your mind about a setting? Change it and press Compress again ; the whole list is redone from the originals.
+### What do the settings do?
+Quality decides how much detail the encoder may throw away; resizing decides how many pixels there are to store. Resizing usually saves the most.
+The settings and when to use them
+Setting What it does Use it when
+JPEG Lossy format. Quality from 10% to 100%. No transparency, so see-through areas turn white. The photo must open anywhere: email, forms, printing.
+WebP Lossy here too, with transparency. Google measured lossy WebP at 25–34% smaller than JPEG at the same visual quality. Websites and apps you know accept WebP.
+Keep format JPEG stays JPEG, WebP stays WebP, PNG stays PNG. PNG is lossless, so quality doesn't change it. You only want to resize, or must keep the type.
+Target file size Tries up to 8 quality levels and keeps the best one that fits. A form or inbox has a size limit.
+Resize Scales the photo down to fit the maximum width and height, keeping its shape. The photo is much larger than it will ever be shown.
+Halving the width and height leaves a quarter of the pixels, and the file shrinks a lot with them. A 4,032 × 3,024 phone photo resized to 2,000 pixels wide still fills a laptop screen. The WebP figure comes from Google's WebP documentation .
+### How does "target file size" work?
+It searches for the highest quality that still fits. The tool first tries 95%. If that's too big, it halves the range again and again (50%, then 73% or 28%, and so on), keeping the best result under your limit, for at most 8 tries per photo.
+If even 5% quality doesn't fit, the list says so and gives you the smallest version it made. At that point lowering quality won't help: resize the photo, which removes far more bytes than quality ever can. Target size doesn't work on PNG, because PNG has no quality setting; choose JPEG or WebP for that.
+### Why can a compressed photo get bigger?
+Because the original was already well compressed. A JPEG saved at 70% and re-saved at 90% grows, and a carefully optimized PNG can grow when a browser saves it again. This tool never hands you a bigger file without telling you: the row says "would be bigger than the original" and offers Keep the original , and Download all saves the original for those photos. If your photo is an iPhone HEIC file, convert it with our HEIC to JPG converter first, then compress the JPG here.
+### What happens to your photos?
+Nothing leaves your device. The page reads each photo with your browser's file reader, draws it onto a canvas in memory, and saves it again with the browser's own image encoder. No library is loaded and there is no upload, so there's no server that could keep a copy. The page does load Google Analytics, which counts visits as our privacy policy describes; it never receives your photos, their names or their contents. You can go offline after the page loads and the tool still works.
+One side effect is good for privacy: a photo redrawn on a canvas carries no metadata. The GPS location, date taken, camera model and editing software are all left out of the copy. To see what a photo holds before you send it, use our EXIF viewer ; to remove metadata without re-compressing at all, use the photo metadata remover .
+### What doesn't the compressor do?
+It trades detail for size, and it can't undo that. Keep these limits in mind.
+- Lost detail stays lost. Compressing is one-way. Keep the original if you might print it or crop it later.
+- No metadata in the copy. Usually what you want, but photo apps can't sort the copy by the day it was taken.
+- Color profiles. The browser converts the photo to standard sRGB colors. Wide-color photos from recent iPhones can look slightly less vivid.
+- Animation. Animated WebP images come out as a single still frame.
+- WebP in some browsers. Not every browser can save WebP. If yours can't, the tool saves a JPEG and says so on that row.
+- Very large photos on phones. Phone browsers limit how big a picture they can draw, so a photo above about 16.7 million pixels is scaled down to fit, and the row shows the new size.
+Keep the full-size originals private
+Noxium hides photos, videos and notes in encrypted vaults on your iPhone, with their names, dates and places encrypted too. It exports in full quality with original dates.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+A vault is the opposite job from this tool: it keeps every photo at full resolution instead of shrinking it. Our guide to whether photo vaults keep full resolution explains what to check, and the import and export page shows how photos get in and out of Noxium.
+### Questions people ask
+How do I reduce a photo's file size without losing quality?
+Resize it. If a photo is 4,000 pixels wide but will be shown at 1,500, scaling it down removes data nobody would have seen. Then a JPEG quality of about 80–85% is hard to tell from the original on a screen. True lossless options, like PNG, rarely shrink photos much.
+How do I compress a photo to under 1 MB?
+Choose Target file size , type 950, and choose the photo. The tool finds the highest quality under that size. If it can't get there even at the lowest quality, tick Resize , set 2,000 pixels and press Compress again .
+What JPEG quality should I use?
+For photos on screens, 70–85% is a good range. Go to 90% or more for printing or for photos you'll edit again. Below about 50%, blocky patches and smeared edges start to show, especially in skies and on text.
+Is WebP better than JPEG?
+It's usually smaller at the same visual quality, and it supports transparency. JPEG is more compatible: some email clients, older software and upload forms still don't accept WebP. Use WebP for websites, and JPEG when you're not sure where the photo will end up.
+Does compressing a photo remove its metadata?
+With this tool, yes. The copy is redrawn from the pixels, so the location, date taken and camera details are not carried over. Other compressors may keep them, so check with an EXIF viewer if it matters.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Full resolution in a vault
+- Import and export
+- Photo metadata remover
+- HEIC to JPG
+- All free tools
+
+---
+
+# How long would it take to guess your passcode?
+
+URL: https://getnoxium.app/free-tools/passcode-crack-time
+Last updated: 2026-12-25
+
+Free tool
+## How long would it take to guess your passcode?
+By Inertia Projects · Last updated 25 December 2026
+Short answer
+A 6-digit iPhone passcode has 1,000,000 possible codes. At Apple's figure of about 80 milliseconds per attempt, trying them all would take about 22 hours, but the iPhone adds escalating delays after failed attempts, and after 10 it locks or, if you turn on Erase Data, erases itself. Use the calculator to compare PINs, longer codes and pattern locks.
+### Passcode crack-time calculator
+Kind of passcode
+4-digit PIN
+6-digit PIN (the iPhone default)
+Custom numeric code
+Custom alphanumeric code
+Pattern on a 5 × 5 plate of bolts
+Number of digits
+1 to 64 digits.
+Characters the code can use
+a–z (26)
+A–Z (26)
+0–9 (10)
+Symbols and space (33)
+Guessing speed
+iPhone hardware: about 80 ms a guess (Apple)
+Online with rate limits: 100 an hour (illustrative)
+Online, no limits: 10 a second (illustrative)
+Offline, fast hash: 10 billion a second (illustrative)
+My own number
+Guesses per second
+Runs in this browser tab. It never asks for your actual passcode, and sends nothing anywhere.
+This tool needs JavaScript, because it does all its work inside your browser.
+If someone picks up your iPhone, how long would it take them to guess the passcode? The honest answer has two parts: how many codes are possible, which is simple arithmetic, and how fast anyone can try them, which Apple deliberately keeps slow. This calculator does the arithmetic for 4-digit and 6-digit PINs, longer numeric and alphanumeric codes, and pattern locks, at the speeds Apple and common security tools use. It's for anyone choosing a passcode or wondering whether a lost phone is at risk. We make Noxium, an encrypted photo vault that opens with a pattern, and built this page so you can compare the options yourself.
+### How do you use the calculator?
+Pick the kind of passcode and a guessing speed. The results update as you change them.
+- Choose the kind of passcode. A 4-digit or 6-digit PIN, a longer numeric code, an alphanumeric code, or a pattern on a 5 × 5 plate.
+- Set the length. For longer codes, enter the number of digits or characters, and tick the kinds of character the code can use. For patterns, enter the number of bolts.
+- Choose a guessing speed. Start with Apple's 80 milliseconds per attempt for an iPhone. The other presets show online and offline attacks on accounts, for comparison.
+- Read the results. You get the number of possible codes, the time to try every one, the average time (half of that), and the chance that 10 guesses would hit a randomly chosen code.
+Don't enter your real passcode anywhere on this page. The calculator never asks for it: only its kind and length matter.
+### How many codes does each passcode allow?
+Each extra digit multiplies the possibilities by 10, and each extra character by the number of characters it can be. Here are the results at Apple's 80 ms per attempt, if nothing else slowed the guessing down.
+Possible codes, and time to try them all at 80 ms per guess (simple arithmetic)
+Passcode Possible codes Time to try all
+4-digit PIN 10,000 13 minutes
+6-digit PIN 1,000,000 22 hours
+8-digit code 100,000,000 93 days
+6 characters, a–z and 0–9 2,176,782,336 5.5 years
+8 characters, any keyboard character 6,634,204,312,890,625 17 million years
+Pattern, 6 of 25 bolts At most 127,512,000 118 days
+Pattern, 8 of 25 bolts At most 43,609,104,000 111 years
+The 5.5-year row matches Apple's own example: its security guide says trying every six-character code of lowercase letters and numbers would take more than five and a half years. All these numbers assume the code was chosen at random. A birthday, 123456 or a repeated digit is found long before the halfway point, because attackers try the popular codes first.
+### Why can't someone guess an iPhone passcode faster?
+Because Apple makes every guess happen on the phone itself, slowly. According to Apple's Platform Security guide , the passcode is entangled with a unique key built into the device's hardware, so brute-force attempts have to be made on the device under attack. Turning a passcode into a key runs a deliberately slow calculation whose iteration count is "calibrated so that one attempt takes approximately 80 milliseconds". That's where the calculator's iPhone preset comes from: about 12.5 guesses a second, at most.
+On top of that, the Secure Enclave enforces escalating delays after failed attempts at the Lock Screen. Apple's table for iPhone and iPad lists:
+Delays after failed passcode attempts on iPhone and iPad (Apple Platform Security guide)
+Attempts Delay
+3 None
+4 1 minute
+5 5 minutes
+6 15 minutes
+7 1 hour
+8 3 hours
+9 8 hours
+10 or more The device is locked and must connect to a Mac or PC
+Apple adds that restarting the device during a delay doesn't skip it. So at the Lock Screen, someone gets about 10 tries. For a random 6-digit PIN, 10 guesses have a 1 in 100,000 chance (0.001%) of finding it. For a random 4-digit PIN, it's 1 in 1,000.
+### What does "Erase Data after 10 failed attempts" do?
+It erases the iPhone instead of locking it. Go to Settings › Face ID & Passcode ( Touch ID & Passcode on iPhones with Touch ID), enter your passcode, and turn on Erase Data . Apple's passcode article describes it as erasing the device automatically after ten failed passcode attempts; with it off, the device has to be restored with a computer after ten failed attempts. The security guide adds that entering the same wrong passcode again doesn't count toward the limit, and that an organization managing the device can set a lower number.
+Erase Data makes guessing pointless, but it also means a child playing with your phone could wipe it. Turn it on only if your photos and data are backed up. The same Settings screen has Change Passcode , where Passcode Options lets you choose a 4-digit code, a custom numeric code or a custom alphanumeric code instead of the default 6 digits.
+### Where do the other speeds come from?
+Only the iPhone preset is Apple's figure. The other three are illustrative assumptions borrowed from zxcvbn , the password estimator also behind our password strength checker . Its documentation uses 100 guesses an hour for an online service that limits sign-in attempts, 10 a second for one that doesn't, and a ballpark of 10 billion a second for an offline attack on leaked passwords stored with a fast hash, noting a reasonable range of one billion to one trillion. They describe accounts and leaked databases, not iPhones. Choose My own number to try any other speed.
+### What about pattern locks?
+The calculator counts a pattern as an ordered choice of different bolts on a 5 × 5 plate, the plate Noxium uses. Choosing 6 of 25 bolts in order gives 25 × 24 × 23 × 22 × 21 × 20 = 127,512,000 sequences. That's an upper limit: not every sequence can be drawn as one line, so real patterns are fewer. And as our pattern lock page explains, a study of Android's pattern lock found people's real patterns were about as easy to crack as a random 3-digit PIN for half of the patterns collected. Shapes like an L, a Z or your initial go first. Noxium turns your pattern into its keys with Argon2id, a function built to make every guess slow, but this calculator doesn't assume a guessing speed for it. Pick a preset or enter your own to see how the count holds up.
+### What happens to your data?
+Nothing is collected. The calculator is a few lines of arithmetic that run in this browser tab: it multiplies the number of choices per position, divides by the guessing speed and turns the seconds into words. It uses exact whole-number maths for long codes, so a 25-bolt pattern's 15,511,210,043,330,985,984,000,000 sequences come out exactly. It never asks for your passcode and makes no network requests. The page does load Google Analytics, which counts visits as our privacy policy describes; it never receives anything you enter.
+### What doesn't the calculator account for?
+It measures the size of the haystack, not how people pick the needle.
+- Predictable codes. All results assume a random passcode. Common codes, dates and simple shapes fall much sooner.
+- Watching you type. Someone who sees your passcode over your shoulder doesn't need to guess. Use Face ID or Touch ID in public.
+- The delay schedule. The times ignore the iPhone's escalating delays and its 10-attempt limit, which matter far more than raw speed at the Lock Screen.
+- Flaws and special tools. The figures assume the phone's protections work as Apple describes. Keep iOS up to date.
+- Unlocked moments. No passcode helps while the phone is unlocked in someone else's hands.
+For photos you want to protect even when the phone is unlocked, a second lock helps. Our guide to locking photos with Face ID covers the options. And if you'd rather use a long random code for an account, the password generator makes one in your browser.
+A second lock for private photos
+Noxium keeps photos, videos and notes in encrypted vaults on your iPhone. You open them by drawing a pattern across at least 6 of 25 bolts; keys come from your pattern through Argon2id, and the pattern is never stored.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+### Questions people ask
+How long does it take to crack a 6-digit iPhone passcode?
+Trying all 1,000,000 codes at Apple's 80 milliseconds per attempt would take about 22 hours, and 11 hours on average. That is only possible if the Lock Screen's escalating delays and 10-attempt limit could be avoided; at the Lock Screen, an attacker gets about 10 tries.
+Is a 4-digit passcode safe enough?
+It's much weaker than 6 digits. A 4-digit PIN has 10,000 codes, and 10 random guesses have a 1 in 1,000 chance of hitting it, against 1 in 100,000 for 6 digits. And 4 digits are easy to fill with something predictable, such as a year. Use at least 6 digits, or an alphanumeric code.
+What happens after 10 failed passcode attempts on an iPhone?
+Apple's security guide says the device is locked and must connect to a Mac or PC. If you turned on Erase Data in Settings › Face ID & Passcode, the iPhone erases all content and settings instead. Repeating the same wrong passcode doesn't count again.
+Is a pattern lock harder to guess than a PIN?
+In theory, yes: 6 bolts in order on a 5 × 5 plate allow at most 127,512,000 sequences, against 1,000,000 for a 6-digit PIN. In practice, people draw predictable shapes, so a short, obvious pattern can be weaker than a random PIN. Use more bolts and change direction.
+What is the most secure kind of iPhone passcode?
+A custom alphanumeric code, because each character can be any of dozens of options instead of 10. Eight random characters from the whole keyboard allow over 6.6 quadrillion codes. Choose it under Settings › Face ID & Passcode › Change Passcode › Passcode Options.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Pattern lock
+- Lock photos with Face ID
+- Photo metadata remover
+- HEIC to JPG
+- All free tools
+
+---
+
+# Encrypt a file with a password
+
+URL: https://getnoxium.app/free-tools/encrypt-file
+Last updated: 2026-12-28
+
+Free tool
+## Encrypt a file with a password
+By Inertia Projects · Last updated 28 December 2026
+Short answer
+Choose any file below, up to 250 MB, type a password and tap Encrypt file. You download a .nox file that only that password opens, encrypted with AES-256-GCM. To get the original back, choose Decrypt, pick the .nox file and type the password. The file never leaves your browser.
+### File encryptor
+- 1. Choose a file
+- 2. Type the password
+- 3. Download the result
+Choose a file or drop it here
+Any type of file, up to 250 MB.
+-
+Password
+Repeat the password
+Show password
+Give the encrypted file a random name (hides the original name)
+Runs in this browser tab. The file and password aren't uploaded, and this page sends nothing about them anywhere.
+This tool needs JavaScript, because it does all its work inside your browser.
+A scan of a passport, a tax return, a contract or a spreadsheet of passwords often has to travel by email or sit in a cloud folder that other people, or the provider, could open. This tool wraps any file in password-based encryption before it goes, so whoever gets the file without the password sees only noise. It's for anyone who needs to send or store a sensitive document and doesn't want to install software to do it. We make Noxium, an encrypted photo vault, and built this tool to run entirely in your browser.
+### How do you encrypt a file with a password?
+Choose the file, set a password, and download the encrypted copy.
+- Leave the tool on Encrypt and choose a file. Tap the box above, or drag the file onto it on a computer. Any type works: PDF, Word, Excel, ZIP, photos, videos.
+- Type a password twice. Or tick Show password and type it once while you can see it.
+- Decide about the name. By default the encrypted file is called, for example, contract.pdf.nox . Tick the random name option if the name itself gives something away; the original name is still stored inside the encryption and comes back when you decrypt.
+- Tap Encrypt file, then Download. The tool shows each step while it works. The original file isn't changed.
+- Send the .nox file and the password separately. Attach the file to an email or upload it to a cloud folder, and give the password by phone, text or in person.
+To encrypt a whole folder, zip it first. On a Mac, Control-click the folder and choose Compress , as Apple's Mac User Guide describes. On Windows, right-click it and choose Show more options › Send to › Compressed (zipped) folder . Then encrypt the .zip file.
+### How do you open a .nox file?
+Open this page, choose Decrypt, pick the .nox file and type the password. The tool restores the original file with its original name, ready to download. A wrong password, or a file that was damaged or cut short on the way, gives a clear error instead of a broken file: the encryption includes a check that fails if a single bit has changed.
+If the recipient can't use this page, the format is documented below, so anyone can decrypt it with standard tools.
+### When is encrypting a file worth it?
+Whenever the file passes through something you don't control.
+- Email attachments. An attachment sits in the sender's and recipient's mailboxes, and often in backups, for years. Encrypted, it's useless to anyone who gets into either account.
+- Cloud folders and shared links. A link can be forwarded, and the storage provider can usually read what you upload. An encrypted file stays private even if the link leaks.
+- USB sticks and old laptops. A lost drive with encrypted files on it gives nothing away.
+- Sending to someone with no special software. They only need a web browser and the password.
+For a short piece of text, like a door code or an account number, the text encryptor is simpler: it gives you text you can paste into a message instead of a file.
+### How does the encryption work?
+The tool uses your browser's built-in Web Crypto API . The password goes through PBKDF2 with HMAC-SHA-256 and 600,000 rounds, the figure the OWASP Password Storage Cheat Sheet recommends, to make a 256-bit key. That key encrypts the file with AES-256-GCM. A new random salt and nonce go into every file, so encrypting the same file twice gives two different results.
+Layout of a .nox file
+Bytes Field What it is
+0–3 Magic The letters NOXF , so the tool can recognise its own files.
+4 Version 1 for this format.
+5–8 Rounds The PBKDF2 iteration count, big-endian (600,000).
+9–24 Salt 16 random bytes, mixed into the password.
+25–36 Nonce (IV) 12 random bytes for AES-GCM.
+37 to end Ciphertext AES-256-GCM of: the name's length (4 bytes, big-endian), the original file name in UTF-8, then the file. The last 16 bytes are the authentication tag.
+This Python script, using the widely used cryptography package, decrypts a .nox file without this page:
+import getpass, sys
+from cryptography.hazmat.primitives import hashes
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+raw = open(sys.argv[1], "rb").read()
+assert raw[:4] == b"NOXF" and raw[4] == 1
+rounds = int.from_bytes(raw[5:9], "big")
+salt, nonce, data = raw[9:25], raw[25:37], raw[37:]
+key = PBKDF2HMAC(hashes.SHA256(), 32, salt, rounds).derive(getpass.getpass().encode())
+plain = AESGCM(key).decrypt(nonce, data, None)
+n = int.from_bytes(plain[:4], "big")
+open(plain[4:4 + n].decode(), "xb").write(plain[4 + n:])
+### How should you share the password?
+By a different route from the file, and never in the same email. The password is the only key: nobody can reset or recover it, so a forgotten password means a lost file. A good one is long and new, like four or more random words, and isn't used for any account. The tool warns you when it's under 12 characters. If the file is for you, keep the password somewhere safe and separate, the way you'd keep a vault's recovery phrase .
+### What happens to your file and password?
+Nothing leaves your device. The page reads the file with your browser's file reader, derives the key and encrypts or decrypts in memory, and hands the result to your browser's download. There's no upload and no server that could keep a copy, and nothing is stored once you close the tab. The page does load Google Analytics, which counts visits as our privacy policy describes; it never receives your file, its name, your password or the result. You can turn off your connection after the page loads and the tool still works.
+### What are the limits?
+- 250 MB per file. Web Crypto encrypts a file in one go, with no streaming, so the browser holds the file, a working copy and the encrypted result in memory at the same time. Above that size, many browsers run out of memory, phones sooner than computers. For bigger files, use disk-encryption software instead.
+- The password sets the strength. AES-256-GCM isn't the weak point; a guessable password is. Anyone with the .nox file can try passwords on their own computer for as long as they like, and the 600,000 rounds only slow each guess down.
+- The size shows. A .nox file is the original size plus 57 bytes and the length of the name, so someone can tell roughly how big the original was.
+- The original stays where it was. Encrypting makes a new file. Delete the unencrypted original if it shouldn't stay on the device.
+- After decryption, it's a normal file again. Whoever opens it can copy or forward it.
+Photos and videos that stay encrypted
+Noxium hides photos, videos and notes in encrypted vaults on your iPhone, with their names, dates and places encrypted too. An encrypted backup goes to your own private iCloud. No ads, no accounts, no analytics.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+This tool is for one file at a time that you're about to send. For a camera roll you want to keep private, Noxium does the encryption for you on the device, as the on-device encryption page explains, and only encrypted data goes to its iCloud backup .
+### Questions people ask
+Can I password-protect a PDF with this?
+Yes, and any other type of file. The difference from a PDF's own password is that the result is a .nox file, not a PDF, so the recipient opens it on this page first and then has a normal PDF. It works the same for Word, Excel, ZIP, images and videos.
+Is it safe to email an encrypted file?
+Yes, as long as the password doesn't travel with it. Without the password, the .nox file is noise to anyone who reads the email, including the mail provider. Send the password by phone, text or in person.
+Can I decrypt a .nox file on my phone?
+Yes. Open this page in your phone's browser, choose Decrypt and pick the file from your Files app or downloads. Very large files may be too big for a phone's memory; a computer handles them more easily.
+Can I encrypt a folder?
+Not directly. Zip the folder first (Compress on a Mac, Send to › Compressed (zipped) folder on Windows), then encrypt the .zip file. When it's decrypted, you get the .zip back and unzip it as usual.
+What if I forget the password?
+The file can't be recovered. The password isn't stored anywhere, and there's no reset. Keep the unencrypted original until you're sure the password works, by decrypting the .nox file once yourself.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- On-device encryption
+- How encrypted vaults work
+- Photo metadata remover
+- HEIC to JPG
+- All free tools
+
+---
+
+# Hide a secret message inside a picture
+
+URL: https://getnoxium.app/free-tools/hide-message-in-image
+Last updated: 2026-12-31
+
+Free tool
+## Hide a secret message inside a picture
+By Inertia Projects · Last updated 31 December 2026
+Short answer
+Choose a picture, type your message, add a password if you like, and save. The message goes into the lowest bit of each pixel's color values, so the picture looks the same. To read it, open the PNG here in Reveal mode. Send it as a file, not as a photo: apps that compress photos wipe the message. Nothing leaves your browser.
+### Image steganography tool
+Choose a cover picture or drop it here
+JPEG, PNG or WebP, up to 50 MB. The result is always a PNG.
+Picture size
+Keep the original size
+Shrink to 2,048 pixels on the long side (smaller file)
+Message to hide
+Password (optional, but without one anyone with this tool can read the message)
+Show password
+Send it as a file (email attachment, AirDrop, a cloud link, or Document in WhatsApp). Sent as a photo, it gets compressed and the message is lost.
+Choose the PNG with the message
+The file saved by Hide, sent to you as a file.
+Password (only if the message has one)
+Hidden message
+Runs in this browser tab. The picture, the message and the password aren't uploaded, and this page sends nothing about them anywhere.
+This tool needs JavaScript, because it does all its work inside your browser.
+Steganography is hiding a message so that nobody knows there is one. Encryption makes a message unreadable but obvious; steganography makes it invisible inside something ordinary, here a picture. This tool is for puzzle and treasure-hunt makers, people who want to tuck a note into a photo for one friend, and anyone curious how hidden data in images works. It hides text, adds a password if you want one, and reads the message back. We make Noxium, an encrypted photo vault, and built this tool to run entirely in your browser.
+### How do you hide a message in a picture?
+Pick a picture, type the message, and save the PNG the tool gives you. Reading it back is the same in reverse.
+- Choose a cover picture. In Hide a message , pick any JPEG, PNG or WebP. A busy photo is a better hiding place than a flat graphic, and a bigger one holds more.
+- Type the message. The counter under the box shows how many bytes it uses and how many fit. Most letters take 1 byte, accented letters 2, and emoji 4.
+- Add a password if it matters. With a password, the message is encrypted before it's hidden. Without one, anyone who opens the picture with this tool can read it.
+- Save the PNG. Tap Hide message and save PNG . Before you get the file, the tool reads it back the way the recipient will and checks the message is inside.
+- Send it as a file. See the warning below. On an iPhone the PNG lands in Files › Downloads , as Apple's guide to downloads describes.
+- To read it, the recipient opens this page, chooses Reveal a message , picks the PNG and types the password if there is one.
+Send the picture as a file, never as a photo
+The message lives in tiny differences between pixel values. Anything that resizes or re-compresses the picture changes those values and wipes the message, even when the picture looks identical. Most messaging and social apps shrink or re-compress photos: WhatsApp compresses pictures sent as photos, Instagram scales uploads down to 1,080 pixels wide, and Messages sends smaller images when Low Quality Image Mode is on. So send the PNG as a file: attach it with Document in WhatsApp, attach it to an email (if your mail app offers to make images smaller, say no), AirDrop it, or share a link to it from iCloud Drive or another cloud drive. Screenshots, crops and filters destroy it too.
+### How does hiding a message in an image work?
+Every pixel is stored as three numbers from 0 to 255: red, green and blue. The tool changes only the last bit of each number, so a value moves by at most 1. A red of 200 might become 201. Nobody can see that difference, and that last bit can carry one bit of your message. Eight changed values hold one byte, about one letter.
+The tool writes, starting at the top-left pixel and going row by row: a 10-byte header (the marker "NOXS", a version number, whether there's a password, and the message length), then the message itself as UTF-8 text. Transparency isn't used: transparent areas become white, because a semi-transparent pixel can't hold its exact color values in a browser. The result is always a PNG, because PNG is lossless. Saving as JPEG would round the pixel values and erase the message.
+How much text fits, by picture size (3 bits per pixel, minus the 10-byte header)
+Picture Pixels Room for text With a password
+1080 × 1080 1,166,400 437,390 bytes 437,346 bytes
+1920 × 1080 2,073,600 777,590 bytes 777,546 bytes
+4032 × 3024 (12 MP) 12,192,768 4,572,278 bytes 4,572,234 bytes
+A short note uses a tiny fraction of that. The catch is the file size: a photo saved as PNG is usually several times bigger than the JPEG it came from, which is why there's an option to shrink the picture to 2,048 pixels on its long side.
+With a password, the message is encrypted with AES-256-GCM before it's hidden. The key comes from your password through PBKDF2-SHA256 with 600,000 iterations, the figure OWASP's Password Storage Cheat Sheet recommends, so each guess costs an attacker real time. A fresh random salt and nonce are made for every message, which adds 44 bytes. GCM also checks the message on the way out: a wrong password, or a single changed bit, and it refuses to open rather than showing garbage.
+One more detail: some browsers add faint random noise when a web page reads pixels back, to make tracking harder. That would scramble the hidden bits, so the tool writes and reads its own PNG files directly instead of relying on the browser's canvas for that step.
+### What happens to your message and password?
+They stay in this browser tab. The picture is decoded by your browser, the message is placed in its pixels in memory, and the PNG is built on your device. Encryption uses your browser's built-in Web Crypto. There is no upload, no account, and no server that could keep the picture, the message or the password. The page does load Google Analytics, which counts visits as our privacy policy describes; it never receives your picture, your message or your password. Once the page has loaded, you can turn off your connection and both modes still work.
+### What doesn't steganography protect?
+It hides that a message exists from someone who isn't looking. It doesn't stop someone who is.
+- Without a password, it's not secret. The message is stored as plain text behind a fixed marker. Anyone who opens the picture with this tool, or reads the lowest bits with any script, sees it.
+- It can be detected. Statistical tests for this kind of hiding have been published for over 20 years. Fridrich, Goljan and Du's 2001 paper detects it and estimates the message length, and in their tests only very small amounts, about 0.005 bits per pixel, went unnoticed. For messages written in order from the corner, as this tool does, the same paper points to the earlier chi-square test by Westfeld and Pfitzmann. A password keeps the content unreadable even when the hiding is spotted.
+- The original gives it away. If someone has both your cover picture and the PNG, comparing them shows exactly which pixels changed. Use a photo that isn't posted anywhere else.
+- Any edit erases it. Cropping, resizing, filters, screenshots and format changes all wipe the message.
+- A weak password can be guessed. 600,000 iterations slow guessing down, but a short or common password still falls. Use a long, unique one and share it another way.
+- It doesn't hide who you talk to. The app you send the file through still knows who sent what to whom, and when.
+If you don't need to hide that a message exists, plain encryption is simpler and sturdier: our text encryption tool turns a message into a block of text that only the password opens, and it survives any app.
+Hide that something exists, on your iPhone
+Noxium hides photos, videos and notes in encrypted vaults. A second pattern opens a separate, harmless decoy vault, and the free plan includes one. No ads, no accounts, no analytics.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+A decoy vault applies the same idea to a whole photo library: what someone sees when they make you open it looks ordinary. Read what a decoy vault is and how Noxium's decoy vault works.
+### Questions people ask
+Can you hide a message in a JPEG?
+Not with this method. JPEG compression rounds pixel values, which erases anything hidden in their lowest bits, so this tool always saves a PNG. Other tools hide data inside JPEG's compression data instead, but that's a different technique.
+Will the picture look different?
+No. Each color value changes by at most 1 out of 255, which you can't see. Two things do change: transparent areas become white, and the file is a PNG, usually larger than the original photo.
+Does a hidden message survive WhatsApp?
+Not if you send the picture as a photo, because WhatsApp compresses photos and that wipes the message. Attach it with Document instead, so the file arrives unchanged. The same goes for most messaging and social apps.
+Can steganography be detected?
+Yes. Statistical tests can often tell that a picture's lowest bits carry data, and comparing it with the original shows the changes directly. A password won't stop detection, but it keeps the message itself unreadable.
+How much text can I hide in a photo?
+Three bits per pixel, minus a 10-byte header: about 437 KB in a 1080 × 1080 picture and about 4.5 MB in a 12-megapixel photo. A password adds 44 bytes. The tool shows the exact room left as you type.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- What is a decoy vault?
+- Decoy vault
+- Photo metadata remover
+- HEIC to JPG
+- All free tools
+
+---
+
+# Check a file's SHA-256 checksum
+
+URL: https://getnoxium.app/free-tools/file-checksum
+Last updated: 2027-01-03
+
+Free tool
+## Check a file's SHA-256 checksum
+By Inertia Projects · Last updated 3 January 2027
+Short answer
+Choose the file below and the tool works out its SHA-256 checksum (and SHA-1, SHA-384, SHA-512 or MD5 if you tick them). Paste the checksum the download page publishes into the compare box: if it says Match, your copy is exactly the published file. The file isn't uploaded.
+### File checksum calculator
+Choose a file or drop it here
+Any type of file, up to 1 GB.
+Checksums to work out
+SHA-256
+SHA-1
+SHA-384
+SHA-512
+MD5
+MD5 and SHA-1 are fine for spotting a damaged download, but not for proving nobody tampered with a file.
+Compare with (paste the checksum from the download page)
+SHA-256
+SHA-1
+SHA-384
+SHA-512
+MD5
+Runs in this browser tab. The file isn't uploaded, and this page sends nothing about it, or its checksum, anywhere.
+This tool needs JavaScript, because it does all its work inside your browser.
+A checksum is a short fingerprint of a file: a string of letters and digits worked out from every byte in it. Change one byte and the fingerprint changes completely. Many download pages publish the SHA-256 checksum of each file, so you can check that the copy on your computer is exactly the one they released, not cut short, corrupted or swapped on the way. This tool is for anyone who's been told to "verify the checksum" and doesn't want to open a terminal to do it. We make Noxium, an encrypted photo vault, and built this tool to run entirely in your browser.
+### How do you check a file's SHA-256 checksum?
+Choose the file, paste the published checksum, and read the verdict.
+- Choose the file. Tap the box above and pick the file, or drag it onto the box on a computer. SHA-256 is ticked already; tick others if the download page lists a different one.
+- Wait a moment. The tool reads the file and shows its checksum, the file size and how long it took. Large files can take a few seconds.
+- Find the published checksum. Look on the official download page, often next to the download link or in a file called SHA256SUMS or similar.
+- Paste it into the compare box. Capital or small letters, spaces, or a file name after it don't matter. The tool says Match or No match .
+If it says no match, don't open or install the file. Download it again from the official site and check again. If it still doesn't match, the file and the published checksum are for different versions, or something is wrong with the download.
+### What does a matching checksum prove?
+That your file is byte for byte the same as the file the checksum was made from. With SHA-256, nobody has publicly found two different files that share a checksum, so a match rules out both accidental damage and someone slipping in a modified file, as long as the checksum itself is genuine.
+That last part matters. A checksum only helps if you get it from a source you trust, such as the official site over HTTPS. If an attacker can change the download page, they can change the checksum on it too. That's why some projects also sign their checksum files with a digital signature, which needs the project's own key to create. For everyday downloads, comparing with the checksum on the official page catches most problems.
+### How do you get the same checksum on a Mac, Windows or Linux?
+Every major system has a built-in command. Each one prints the checksum, which you can compare by eye or paste into the box above.
+Built-in SHA-256 commands (replace file.iso with your file)
+System Where Command
+Mac Terminal shasum -a 256 file.iso
+Windows Command Prompt certutil -hashfile file.iso SHA256
+Windows PowerShell Get-FileHash file.iso
+Linux Terminal sha256sum file.iso
+- Mac: shasum uses SHA-1 unless you add -a 256 , so don't leave that out. -a 512 gives SHA-512. The shasum documentation lists the options.
+- Windows PowerShell: Get-FileHash uses SHA-256 when you don't name an algorithm. Add -Algorithm SHA512 for another one, as Microsoft's Get-FileHash reference shows.
+- Linux: if the project gives you a checksum file, sha256sum -c followed by that file's name checks every file it lists and reports any that don't match.
+### Which checksum should you use?
+Whichever the publisher lists, and SHA-256 when you have a choice. The lengths below also tell you which one a published checksum is.
+Checksum types this tool works out
+Type Length Good for
+SHA-256 64 characters Spotting damage and tampering. The common choice today.
+SHA-384 96 characters The same, with a longer fingerprint.
+SHA-512 128 characters The same, with a longer fingerprint.
+SHA-1 40 characters Spotting damage only. In 2022 NIST announced it is retiring SHA-1 , by the end of 2030, because attackers can make two files with the same SHA-1.
+MD5 32 characters Spotting damage only. RFC 6151 says it shouldn't be used where collision resistance matters.
+MD5 and SHA-1 still tell you if a download got corrupted, because random damage won't produce a matching fingerprint by chance. What they can't do is stop someone who deliberately builds a second file with the same fingerprint. Browsers' Web Crypto API doesn't include MD5 at all, so this page uses a small MD5 routine of its own, tested against the examples in RFC 1321.
+### What happens to your file?
+It stays on your device. The page reads the file with your browser's own file reader and works out the checksums in memory, with the Web Crypto API for the SHA family. There's no upload, and no server ever sees the file, its name or its checksum. That matters if you're checking something private, like a backup or a contract, rather than a public download. The page does load Google Analytics, which counts visits as our privacy policy describes; it never receives your file or anything about it. You can turn off your connection after the page loads and the tool still works.
+### What doesn't a checksum tell you?
+- Whether the file is safe. A match means you have the file the publisher released, not that the publisher's file is free of malware.
+- Who made it. Only a digital signature tells you that. A checksum on an untrusted page proves nothing.
+- Anything about files over 1 GB here. The browser has to load the whole file into memory, so this tool stops at 1 GB. The commands above have no such limit.
+- Privacy. A checksum hides nothing; it's a fingerprint, not encryption. To keep a file's contents private, use the file encryptor instead.
+Private photos, sealed on your iPhone
+Noxium hides photos, videos and notes in encrypted vaults on your iPhone. Files are sealed with AES-256-GCM, and an encrypted backup goes to your own private iCloud. Only encrypted data leaves the device.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+AES-GCM, the cipher Noxium seals files with, has a check like this built in: each sealed file carries a tag, and a changed byte makes decryption fail instead of returning a damaged file. How that fits into a vault is explained in our guide to how encrypted photo vaults work and on the encrypted iCloud backup page.
+### Questions people ask
+What is a SHA-256 checksum?
+It's a 64-character fingerprint of a file, made with the SHA-256 hash function. The same file always gives the same checksum, and changing even one byte gives a completely different one. Publishers list it so you can check your download.
+Why doesn't my checksum match?
+Usually the download was cut short or the checksum belongs to a different version or file (for example, the ARM build instead of the Intel one). Check the file name and version, download again, and compare. Also make sure you're comparing the same type: an MD5 or SHA-1 checksum will never match a SHA-256 one.
+Does uppercase or lowercase matter?
+No. A checksum is a hexadecimal number, so A and a mean the same thing. Some tools print capitals and others small letters. This tool ignores case and spaces when it compares.
+Is MD5 still safe to use?
+For catching a corrupted download, yes. For security, no: it's possible to make two different files with the same MD5, so it can't prove a file wasn't swapped on purpose. Use SHA-256 when the publisher offers it.
+Can I check a checksum on an iPhone?
+Yes. Open this page in Safari, tap the box, and pick the file from the Files app. The work happens in the browser, so a very large file may be too much for the phone's memory.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- How encrypted vaults work
+- Encrypted iCloud backup
 - Photo metadata remover
 - HEIC to JPG
 - All free tools
