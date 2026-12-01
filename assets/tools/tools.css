@@ -1,25 +1,25 @@
 /* ==========================================================================
    Free browser tools (/free-tools/). Loads after styles.css and pages.css and uses only their
-   tokens (design-system/nocturne/MASTER.md). Every tool runs in the visitor's browser.
+   tokens (design-system/vault/MASTER.md). Every tool runs in the visitor's browser.
    ========================================================================== */
 
 .tool-section { padding-block: 48px 0; }
 
+/* The tool's workspace: the one quiet fill on the page, square like everything else. */
 .tool-panel {
   display: grid;
   gap: 20px;
   max-width: 860px;
-  padding: clamp(20px, 4vw, 32px);
-  border-radius: var(--r-card);
+  padding: clamp(20px, 4vw, 36px);
   background: var(--panel);
-  box-shadow: inset 0 0 0 .5px var(--line);
 }
 
 .tool-panel h2 {
-  font-family: var(--font-serif);
-  font-weight: 400;
-  font-size: clamp(26px, 4vw, 32px);
-  line-height: 1.1;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(22px, 3vw, 28px);
+  letter-spacing: -.025em;
+  line-height: 1.15;
 }
 
 .tool-steps {
@@ -37,7 +37,7 @@
   padding: 4px 10px;
   border-radius: var(--r-capsule);
   background: var(--fill);
-  box-shadow: inset 0 0 0 .5px var(--line);
+  box-shadow: inset 0 0 0 1px var(--line);
 }
 
 .tool-steps li[aria-current="step"] { color: var(--text); box-shadow: inset 0 0 0 1px var(--text); }
@@ -93,7 +93,7 @@
   color: var(--text);
   font: inherit;
   font-size: 16px; /* 16px stops iOS from zooming on focus */
-  box-shadow: inset 0 0 0 .5px var(--line);
+  box-shadow: inset 0 0 0 1px var(--line);
 }
 
 .tool-textarea { min-height: 140px; resize: vertical; line-height: 1.5; }
@@ -115,7 +115,7 @@
   padding: 4px;
   border-radius: var(--r-capsule);
   background: var(--tile);
-  box-shadow: inset 0 0 0 .5px var(--line);
+  box-shadow: inset 0 0 0 1px var(--line);
 }
 
 .tool-segmented button {
@@ -141,7 +141,7 @@
   padding: 18px;
   border-radius: var(--r-group);
   background: var(--tile);
-  box-shadow: inset 0 0 0 .5px var(--line);
+  box-shadow: inset 0 0 0 1px var(--line);
 }
 
 .tool-output[hidden] { display: none; }
@@ -174,7 +174,7 @@
   max-height: 60vh;
   border-radius: var(--r-chip);
   background: var(--stage-1);
-  box-shadow: inset 0 0 0 .5px var(--line);
+  box-shadow: inset 0 0 0 1px var(--line);
 }
 
 .tool-canvas-wrap { position: relative; overflow: auto; border-radius: var(--r-chip); }
@@ -199,7 +199,7 @@
   height: 8px;
   border-radius: var(--r-capsule);
   background: var(--fill);
-  box-shadow: inset 0 0 0 .5px var(--line);
+  box-shadow: inset 0 0 0 1px var(--line);
   overflow: hidden;
 }
 .tool-meter > span {
