@@ -504,7 +504,13 @@ main:focus { outline: none; }
   body.sticky-on .nav-cta { display: none; }
 }
 
-@media (min-width: 761px) {
+/* Six menu links (longer in translations) need more room than 760px, so the menu button takes over up to 1000px. */
+@media (max-width: 1000px) {
+  .nav-links { display: none; }
+  .mobile-menu-btn { display: inline-flex; }
+}
+
+@media (min-width: 1001px) {
   .mobile-drawer { display: none !important; }
 }
 
