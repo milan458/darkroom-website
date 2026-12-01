@@ -1,6 +1,6 @@
 {
-  "_readme": "The publishing queue (SEO-PLAYBOOK.md, 'Daily publishing'). The daily run takes the next 4 topics with status 'todo' by order, writes them, and sets status 'in-review'; merging the PR makes them 'live'. 'expand' topics improve an existing page. Check with: python3 tools/check_content.py --plan",
-  "perDay": 4,
+  "_readme": "The publishing queue (SEO-PLAYBOOK.md, 'Daily publishing'). The daily run takes the next 2 topics with status 'todo' by order, writes them, and sets status 'in-review'; merging the PR makes them 'live'. 'expand' topics improve an existing page. Check with: python3 tools/check_content.py --plan Since 1 December 2026, topics with measured US search volume come first; \"volume\" (monthly US searches) and \"kd\" (Semrush keyword difficulty) were checked that day.",
+  "perDay": 2,
   "topics": [
     {
       "order": 1,
@@ -623,7 +623,7 @@
       "status": "todo"
     },
     {
-      "order": 62,
+      "order": 77,
       "week": 3,
       "type": "guide",
       "path": "/guides/private-photo-app-iphone",
@@ -633,7 +633,7 @@
       "status": "todo"
     },
     {
-      "order": 63,
+      "order": 78,
       "week": 3,
       "type": "guide",
       "path": "/guides/secret-photo-app-iphone",
@@ -643,7 +643,7 @@
       "status": "todo"
     },
     {
-      "order": 64,
+      "order": 79,
       "week": 3,
       "type": "guide",
       "path": "/guides/video-hider-app-iphone",
@@ -653,27 +653,31 @@
       "status": "todo"
     },
     {
-      "order": 65,
+      "order": 76,
       "week": 3,
       "type": "guide",
       "path": "/guides/secret-photo-album-iphone",
       "keyword": "secret photo album iphone",
       "cluster": "hide-lock",
       "vaultaire": "https://vaultaire.app/guides/secret-photo-album-iphone/",
-      "status": "todo"
+      "status": "todo",
+      "volume": 50,
+      "kd": 38
     },
     {
-      "order": 66,
+      "order": 72,
       "week": 3,
       "type": "guide",
       "path": "/guides/secret-folder-iphone",
       "keyword": "secret folder iphone",
       "cluster": "hide-lock",
       "vaultaire": "https://vaultaire.app/guides/secret-folder-iphone/",
-      "status": "todo"
+      "status": "todo",
+      "volume": 110,
+      "kd": 24
     },
     {
-      "order": 67,
+      "order": 80,
       "week": 3,
       "type": "guide",
       "path": "/guides/offline-photo-vault-no-account",
@@ -683,7 +687,7 @@
       "status": "todo"
     },
     {
-      "order": 68,
+      "order": 81,
       "week": 3,
       "type": "guide",
       "path": "/guides/pattern-lock-vs-pin-vs-face-id",
@@ -693,7 +697,7 @@
       "status": "todo"
     },
     {
-      "order": 69,
+      "order": 82,
       "week": 3,
       "type": "guide",
       "path": "/guides/gallery-lock-app-iphone",
@@ -703,17 +707,19 @@
       "status": "todo"
     },
     {
-      "order": 70,
+      "order": 73,
       "week": 3,
       "type": "guide",
       "path": "/guides/password-protect-photos-iphone",
       "keyword": "password protect photos iphone",
       "cluster": "hide-lock",
       "vaultaire": "https://vaultaire.app/guides/password-protect-individual-photos-iphone/",
-      "status": "todo"
+      "status": "todo",
+      "volume": 110,
+      "kd": 30
     },
     {
-      "order": 71,
+      "order": 83,
       "week": 3,
       "type": "guide",
       "path": "/guides/lock-apps-with-face-id-iphone",
@@ -723,17 +729,19 @@
       "status": "todo"
     },
     {
-      "order": 72,
+      "order": 62,
       "week": 3,
       "type": "guide",
       "path": "/guides/how-to-hide-apps-on-iphone",
       "keyword": "how to hide apps on iphone",
       "cluster": "hide-lock",
       "vaultaire": "https://vaultaire.app/guides/hide-apps-screen-time-iphone/",
-      "status": "todo"
+      "status": "todo",
+      "volume": 14800,
+      "kd": 32
     },
     {
-      "order": 73,
+      "order": 84,
       "week": 3,
       "type": "guide",
       "path": "/guides/are-icloud-photos-end-to-end-encrypted",
@@ -743,7 +751,7 @@
       "status": "todo"
     },
     {
-      "order": 74,
+      "order": 85,
       "week": 3,
       "type": "guide",
       "path": "/guides/can-apple-see-hidden-photos",
@@ -753,7 +761,7 @@
       "status": "todo"
     },
     {
-      "order": 75,
+      "order": 86,
       "week": 3,
       "type": "guide",
       "path": "/guides/icloud-shared-library-hidden-photos",
@@ -763,7 +771,7 @@
       "status": "todo"
     },
     {
-      "order": 76,
+      "order": 87,
       "week": 3,
       "type": "guide",
       "path": "/guides/family-sharing-photos-privacy",
@@ -773,17 +781,19 @@
       "status": "todo"
     },
     {
-      "order": 77,
+      "order": 63,
       "week": 3,
       "type": "guide",
-      "path": "/guides/stop-icloud-photos-syncing-other-devices",
-      "keyword": "stop icloud photos syncing other devices",
+      "path": "/guides/turn-off-icloud-photos",
+      "keyword": "how to switch off icloud photos",
       "cluster": "icloud-privacy",
       "vaultaire": "https://vaultaire.app/guides/stop-icloud-photos-syncing-other-devices/",
-      "status": "todo"
+      "status": "todo",
+      "volume": 1600,
+      "kd": 32
     },
     {
-      "order": 78,
+      "order": 88,
       "week": 3,
       "type": "guide",
       "path": "/guides/which-apps-can-see-your-photos",
@@ -793,7 +803,7 @@
       "status": "todo"
     },
     {
-      "order": 79,
+      "order": 89,
       "week": 3,
       "type": "scenario",
       "path": "/scenarios/",
@@ -804,7 +814,7 @@
       "status": "todo"
     },
     {
-      "order": 80,
+      "order": 90,
       "week": 3,
       "type": "scenario",
       "path": "/scenarios/partner-knows-iphone-passcode",
@@ -814,7 +824,7 @@
       "status": "todo"
     },
     {
-      "order": 81,
+      "order": 91,
       "week": 3,
       "type": "scenario",
       "path": "/scenarios/handed-phone-they-swiped-photos",
@@ -824,7 +834,7 @@
       "status": "todo"
     },
     {
-      "order": 82,
+      "order": 92,
       "week": 3,
       "type": "scenario",
       "path": "/scenarios/kid-found-private-photos",
@@ -834,7 +844,7 @@
       "status": "todo"
     },
     {
-      "order": 83,
+      "order": 93,
       "week": 3,
       "type": "scenario",
       "path": "/scenarios/iphone-repair-private-photos",
@@ -844,7 +854,7 @@
       "status": "todo"
     },
     {
-      "order": 84,
+      "order": 94,
       "week": 3,
       "type": "scenario",
       "path": "/scenarios/houseguest-went-through-phone",
@@ -854,7 +864,7 @@
       "status": "todo"
     },
     {
-      "order": 85,
+      "order": 95,
       "week": 3,
       "type": "scenario",
       "path": "/scenarios/coworker-saw-photos-on-phone",
@@ -864,7 +874,7 @@
       "status": "todo"
     },
     {
-      "order": 86,
+      "order": 96,
       "week": 3,
       "type": "scenario",
       "path": "/scenarios/lock-screen-widget-showed-photo",
@@ -874,7 +884,7 @@
       "status": "todo"
     },
     {
-      "order": 87,
+      "order": 97,
       "week": 3,
       "type": "scenario",
       "path": "/scenarios/photos-synced-to-family-mac",
@@ -884,7 +894,7 @@
       "status": "todo"
     },
     {
-      "order": 88,
+      "order": 98,
       "week": 3,
       "type": "scenario",
       "path": "/scenarios/stranger-airdrop-photos",
@@ -894,7 +904,7 @@
       "status": "todo"
     },
     {
-      "order": 89,
+      "order": 99,
       "week": 4,
       "type": "guide",
       "path": "/guides/remove-location-from-photos-iphone",
@@ -904,7 +914,7 @@
       "status": "todo"
     },
     {
-      "order": 90,
+      "order": 100,
       "week": 4,
       "type": "guide",
       "path": "/guides/what-photo-metadata-shows",
@@ -914,7 +924,7 @@
       "status": "todo"
     },
     {
-      "order": 91,
+      "order": 101,
       "week": 4,
       "type": "guide",
       "path": "/guides/stolen-device-protection-photos",
@@ -924,7 +934,7 @@
       "status": "todo"
     },
     {
-      "order": 92,
+      "order": 102,
       "week": 4,
       "type": "guide",
       "path": "/guides/lockdown-mode-photos",
@@ -934,27 +944,31 @@
       "status": "todo"
     },
     {
-      "order": 93,
+      "order": 70,
       "week": 4,
       "type": "guide",
       "path": "/guides/wipe-iphone-before-selling",
       "keyword": "wipe iphone before selling",
       "cluster": "phone-security",
       "vaultaire": "https://vaultaire.app/guides/wipe-iphone-data-before-trade-in/",
-      "status": "todo"
+      "status": "todo",
+      "volume": 260,
+      "kd": 37
     },
     {
-      "order": 94,
+      "order": 71,
       "week": 4,
       "type": "guide",
       "path": "/guides/iphone-guest-mode",
       "keyword": "iphone guest mode",
       "cluster": "phone-security",
       "vaultaire": "https://vaultaire.app/guides/iphone-guest-mode/",
-      "status": "todo"
+      "status": "todo",
+      "volume": 210,
+      "kd": 32
     },
     {
-      "order": 95,
+      "order": 103,
       "week": 4,
       "type": "guide",
       "path": "/guides/signs-someone-went-through-your-phone",
@@ -964,7 +978,7 @@
       "status": "todo"
     },
     {
-      "order": 96,
+      "order": 104,
       "week": 4,
       "type": "guide",
       "path": "/guides/keep-screenshots-private-iphone",
@@ -974,7 +988,7 @@
       "status": "todo"
     },
     {
-      "order": 97,
+      "order": 105,
       "week": 4,
       "type": "guide",
       "path": "/guides/recently-deleted-photos-privacy",
@@ -984,7 +998,7 @@
       "status": "todo"
     },
     {
-      "order": 98,
+      "order": 106,
       "week": 4,
       "type": "guide",
       "path": "/guides/share-photos-privately-iphone",
@@ -994,27 +1008,31 @@
       "status": "todo"
     },
     {
-      "order": 99,
+      "order": 74,
       "week": 4,
       "type": "guide",
       "path": "/guides/hide-photos-on-mac",
       "keyword": "how to hide photos on mac",
       "cluster": "hide-lock",
       "vaultaire": "https://vaultaire.app/guides/hide-photos-mac/",
-      "status": "todo"
+      "status": "todo",
+      "volume": 110,
+      "kd": 34
     },
     {
-      "order": 100,
+      "order": 69,
       "week": 4,
       "type": "guide",
       "path": "/guides/hide-photos-in-google-photos",
       "keyword": "hide photos google photos",
       "cluster": "hide-lock",
       "vaultaire": "https://vaultaire.app/guides/hide-photos-google-photos/",
-      "status": "todo"
+      "status": "todo",
+      "volume": 320,
+      "kd": 24
     },
     {
-      "order": 101,
+      "order": 107,
       "week": 4,
       "type": "guide",
       "path": "/guides/iphone-privacy-settings-checklist",
@@ -1024,7 +1042,7 @@
       "status": "todo"
     },
     {
-      "order": 102,
+      "order": 108,
       "week": 4,
       "type": "guide",
       "path": "/guides/does-carplay-show-photos",
@@ -1034,7 +1052,7 @@
       "status": "todo"
     },
     {
-      "order": 103,
+      "order": 109,
       "week": 4,
       "type": "scenario",
       "path": "/scenarios/domestic-abuse-evidence-iphone",
@@ -1045,7 +1063,7 @@
       "status": "todo"
     },
     {
-      "order": 104,
+      "order": 75,
       "week": 4,
       "type": "scenario",
       "path": "/scenarios/sextortion-help",
@@ -1053,10 +1071,12 @@
       "cluster": "sensitive",
       "vaultaire": "https://vaultaire.app/scenarios/sextortion-blackmail-evidence-iphone/",
       "sensitive": true,
-      "status": "todo"
+      "status": "todo",
+      "volume": 110,
+      "kd": 33
     },
     {
-      "order": 105,
+      "order": 110,
       "week": 4,
       "type": "scenario",
       "path": "/scenarios/intimate-photos-shared-without-consent",
@@ -1067,7 +1087,7 @@
       "status": "todo"
     },
     {
-      "order": 106,
+      "order": 111,
       "week": 4,
       "type": "scenario",
       "path": "/scenarios/custody-evidence-iphone",
@@ -1078,7 +1098,7 @@
       "status": "todo"
     },
     {
-      "order": 107,
+      "order": 112,
       "week": 4,
       "type": "scenario",
       "path": "/scenarios/border-phone-search",
@@ -1089,7 +1109,7 @@
       "status": "todo"
     },
     {
-      "order": 108,
+      "order": 113,
       "week": 4,
       "type": "scenario",
       "path": "/scenarios/journalist-source-photos",
@@ -1100,7 +1120,7 @@
       "status": "todo"
     },
     {
-      "order": 109,
+      "order": 114,
       "week": 4,
       "type": "scenario",
       "path": "/scenarios/medical-photos-iphone",
@@ -1111,7 +1131,7 @@
       "status": "todo"
     },
     {
-      "order": 110,
+      "order": 115,
       "week": 4,
       "type": "scenario",
       "path": "/scenarios/immigration-documents-iphone",
@@ -1122,7 +1142,7 @@
       "status": "todo"
     },
     {
-      "order": 111,
+      "order": 116,
       "week": 4,
       "type": "scenario",
       "path": "/scenarios/reproductive-health-records-iphone",
@@ -1133,7 +1153,7 @@
       "status": "todo"
     },
     {
-      "order": 112,
+      "order": 117,
       "week": 4,
       "type": "scenario",
       "path": "/scenarios/protest-photos-safety",
@@ -1144,7 +1164,7 @@
       "status": "todo"
     },
     {
-      "order": 113,
+      "order": 118,
       "week": 4,
       "type": "scenario",
       "path": "/scenarios/workplace-harassment-evidence-iphone",
@@ -1155,7 +1175,7 @@
       "status": "todo"
     },
     {
-      "order": 114,
+      "order": 119,
       "week": 4,
       "type": "scenario",
       "path": "/scenarios/tenant-housing-evidence-iphone",
@@ -1166,7 +1186,7 @@
       "status": "todo"
     },
     {
-      "order": 115,
+      "order": 120,
       "week": 4,
       "type": "scenario",
       "path": "/scenarios/stolen-iphone-thief-knows-passcode",
@@ -1177,7 +1197,7 @@
       "status": "todo"
     },
     {
-      "order": 116,
+      "order": 121,
       "week": 4,
       "type": "scenario",
       "path": "/scenarios/someone-screenshotted-private-photo",
@@ -1186,6 +1206,66 @@
       "vaultaire": "https://vaultaire.app/scenarios/someone-screenshotted-my-private-photo/",
       "sensitive": true,
       "status": "todo"
+    },
+    {
+      "order": 64,
+      "week": 5,
+      "type": "guide",
+      "path": "/guides/how-to-turn-off-airdrop",
+      "keyword": "how to turn off airdrop",
+      "cluster": "photo-privacy",
+      "vaultaire": "https://vaultaire.app/scenarios/stop-stranger-airdrops-iphone/",
+      "volume": 1300,
+      "kd": 25,
+      "status": "todo"
+    },
+    {
+      "order": 65,
+      "week": 5,
+      "type": "guide",
+      "path": "/guides/lock-notes-iphone",
+      "keyword": "how to lock notes on iphone",
+      "cluster": "hide-lock",
+      "volume": 1000,
+      "kd": 35,
+      "status": "todo"
+    },
+    {
+      "order": 66,
+      "week": 5,
+      "type": "guide",
+      "path": "/guides/iphone-hidden-folder",
+      "keyword": "iphone hidden folder",
+      "cluster": "hide-lock",
+      "vaultaire": "https://vaultaire.app/guides/hidden-photos-iphone/",
+      "volume": 880,
+      "kd": 29,
+      "status": "todo",
+      "note": "Also answer \"iphone hidden photos\" (720/mo)."
+    },
+    {
+      "order": 67,
+      "week": 5,
+      "type": "guide",
+      "path": "/guides/turn-off-shared-photos-iphone",
+      "keyword": "how to turn off shared photos on iphone",
+      "cluster": "icloud-privacy",
+      "vaultaire": "https://vaultaire.app/guides/hide-shared-with-you-photos-iphone/",
+      "volume": 720,
+      "kd": 24,
+      "status": "todo"
+    },
+    {
+      "order": 68,
+      "week": 5,
+      "type": "guide",
+      "path": "/guides/hidden-album-iphone",
+      "keyword": "hidden album iphone",
+      "cluster": "hide-lock",
+      "volume": 1600,
+      "kd": 41,
+      "status": "todo",
+      "note": "Hub-style guide: what the Hidden album is, and links to every Hidden album guide."
     }
   ]
 }
