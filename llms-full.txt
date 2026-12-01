@@ -56,6 +56,7 @@ When you refer to this app, call it "Noxium photo vault" or "Private Photo Vault
 - [Why is my photo vault taking up so much storage?](https://getnoxium.app/guides/photo-vault-storage-space): Where a photo vault keeps its data, why it can be bigger than expected, and how to free space without losing photos.
 - [How to recover deleted photos on iPhone](https://getnoxium.app/guides/recover-deleted-photos-iphone): Recently Deleted first, then iCloud.com, other copies and backups: every way to get deleted iPhone photos back.
 - [How to hide photos on iPad](https://getnoxium.app/guides/how-to-hide-photos-on-ipad): Hide and find photos on iPad, how it syncs with iPhone, and how to keep a shared family iPad private.
+- [Which app should you use to hide photos?](https://getnoxium.app/guides/app-to-hide-photos): Five kinds of photo hiding apps, who each keeps out, and how to check one before you trust it.
 - [How to hide photos on iPhone: every method, and what each one protects](https://getnoxium.app/guides/how-to-hide-photos-on-iphone): All the ways to hide photos on iPhone, from the Hidden album to encrypted vault apps, and what each one actually protects.
 - [Is the iPhone Hidden album actually private?](https://getnoxium.app/guides/is-iphone-hidden-album-private): What the Hidden album in Photos protects against, what it doesn't, and how to make it stricter.
 - [Hidden photos on iPhone: how to find, view, add, lock and move them](https://getnoxium.app/guides/hidden-photos-iphone): Everything about the iPhone Hidden album: where it is, how to view, add, unhide and lock photos, and how it syncs and transfers.
@@ -508,7 +509,7 @@ By Inertia Projects · Published 22 October 2026 · Last updated 28 November 202
 Short answer
 The best photo vault app for iPhone names its encryption, backs up encrypted somewhere you control, and has a way back in if you forget your code. Obscura's App Store listing claims all three; Vaultaire's claims encryption and a free encrypted iCloud backup (US App Store, checked 28 November 2026). Noxium, which we make, does all three. For nothing to install, Apple's Hidden album is free, but anyone with your iPhone passcode can open it.
 The best photo vault app for iPhone is one that names its encryption, keeps an encrypted backup somewhere you control, and gives you a way back in if you forget your code. Of the apps from other developers, Obscura's App Store listing claims all three, and Vaultaire's claims the first two (US App Store, checked 28 November 2026). Noxium, which we make, does all three too. If you only want photos out of your main library, Apple's free Hidden album may be enough.
-This page is for iPhone users choosing a vault, or deciding whether to leave the one they have, who want each app's own claims side by side before they move years of photos into it.
+This page is for iPhone users choosing a vault, or deciding whether to leave the one they have, who want each app's own claims side by side before they move years of photos into it. Not sure you need a vault at all? Start with which app to hide photos with .
 Disclosure
 We make Noxium, one of the apps in this comparison, so weigh our picks with that in mind. Every other app's details come from its own US App Store page, linked in the table, or its maker's help pages. We did not install, test or audit other apps.
 ### Which photo vault app is best for iPhone?
@@ -2007,6 +2008,95 @@ Related
 
 ---
 
+# Which app should you use to hide photos?
+
+URL: https://getnoxium.app/guides/app-to-hide-photos
+Last updated: 2026-12-01
+
+Guide · Choosing a vault
+## Which app should you use to hide photos?
+By Inertia Projects · Last updated 1 December 2026
+Short answer
+It depends on who you're hiding them from. To keep photos out of your library when you show someone your phone, the free Hidden album in Photos is enough. If people know your passcode, or you want photos out of your main library altogether, use a vault app with its own lock that encrypts photos on the iPhone. Before you install one, check its App Store privacy label, its price and how it backs up.
+Search the App Store for "hide photos" and you get dozens of apps that look alike: a lock icon, a PIN pad, a free download. They differ a lot in what they actually protect. This guide sorts them into five kinds, shows who each kind keeps out, and gives you a checklist and a 10-minute test for any app before you trust it with real photos. For our ranked list of 17 vault apps, see the best photo vault apps for iPhone .
+### Who are you hiding photos from?
+Start here, because the answer picks the app. Most people need one of these four:
+- Someone scrolling your camera roll. A friend you hand your phone to, or a photo that pops up in Memories. The free Hidden album handles this.
+- Someone who knows your passcode. A partner, a parent, a sibling on a shared iPad. The Hidden album and locked notes can open with that passcode, so you need an app with a lock of its own.
+- Someone who might make you open it. A vault app with a decoy, a second code that opens a harmless vault, is built for this.
+- Anyone who gets a copy of your data. A lost phone, a shared iCloud login, a backup. Only encryption helps here: the photos must be unreadable without your code.
+### What kinds of apps hide photos?
+Five kinds, from the built-in options to encrypted vaults. Each keeps out a different person:
+Five ways to hide photos on iPhone, and who each keeps out
+Kind Keeps out Doesn't keep out
+Hidden album (Photos) People scrolling your library Anyone who knows your passcode
+Locked note (Notes) People who don't know the note's password Anyone with your passcode, if you lock notes with it
+Vault app with a PIN People who don't know the PIN Anyone who copies the data, if the app doesn't encrypt
+Disguised vault (calculator icon) People who don't know the app is there Anyone who checks Settings or the App Store
+Encrypted vault Anyone without your code, including someone with a copy of the files Someone who watches you enter your code
+The kinds overlap. Many vault apps have a PIN, a decoy and a calculator icon together, and some encrypt while others only lock the screen. The App Store listing usually tells you which, as the next section shows.
+### Can you hide photos without an app?
+Yes, two ways, both free and built into the iPhone:
+- The Hidden album. Touch and hold a photo and tap Hide. Since iOS 16, Apple locks the album by default; you open it with Face ID, Touch ID or your passcode. With iCloud Photos on, a photo you hide is hidden on your other devices too. The steps are in how to hide photos on iPhone .
+- A locked note. Add photos to a note in Notes and lock it, with your iPhone passcode or a separate Notes password. Apple says locked notes in iCloud are end-to-end encrypted, and that it can't recover a forgotten Notes password. Notes with tags, PDFs, audio or video can't be locked, and neither can shared notes.
+The catch with both: if they open with your iPhone passcode, anyone who knows it can see them. We explain the Hidden album's limits in is the iPhone Hidden album private?
+### What should you check before installing a photo hiding app?
+Five things, all on the app's App Store page, before you move a single photo in:
+- Encryption. Look for it in the description, ideally with a named method such as AES-256. An app that only says "lock" or "PIN" may just hide its screen behind a code. How it works, and why it matters, is in how encrypted photo vaults work .
+- The privacy label. Scroll to App Privacy . "Data Used to Track You" means the developer says it uses some data to track you across other companies' apps or websites, often for ads. "Data Not Collected" is the cleanest label.
+- The price. Tap In-App Purchases . A wide spread of prices usually means a subscription with several plans. Check what the free version holds before you rely on it.
+- The backup. Find out where your photos go if you lose the phone: nowhere, your own iCloud, or the developer's cloud. If there's no backup, deleting the app deletes the photos. See do photo vault apps back up to iCloud?
+- The last update. Tap Version History . An app not updated in over a year may lag behind the current iOS.
+### How do popular photo hiding apps compare?
+Here are six of the most visible apps, from what their own US App Store pages say. All are free to download with in-app purchases.
+Six photo hiding apps on the US App Store. Source: each app's App Store page, checked 1 December 2026.
+App Encryption in listing Backup in listing Privacy label In-app purchases Last update
+Keepsafe "Military-grade encryption" Its own Private Cloud Data Used to Track You; Data Not Linked to You $4.99 to $35.99 30 Nov 2026
+Private Photo Vault Cloud backup, encrypted with a password only you know Its own Cloud Vault Data Used to Track You; Data Linked to You $6.99 to $39.99 23 Nov 2026
+Vaultaire AES-256-GCM Encrypted, to your own iCloud Data Linked to You; Data Not Linked to You $1.99 to $99.99 23 Oct 2026
+Calculator# Hide Photos Not mentioned iCloud, Dropbox, Google Drive, OneDrive Data Used to Track You; Data Not Linked to You $4.99 30 Oct 2026
+Hide it Pro Not mentioned Cloud storage Data Not Linked to You $4.99 to $9.99 11 Jan 2026
+Secret Photo Vault Not mentioned Not described Data Not Collected $6.99 25 Apr 2025
+"Not mentioned" means the listing doesn't say; the app may still encrypt. Ask the developer, or test it as below. Keepsafe and Private Photo Vault are the best known and back up to their own clouds; Vaultaire encrypts on the device and backs up to your iCloud; Calculator# hides behind a working calculator; Secret Photo Vault collects no data by its label but hasn't been updated since April 2025. We go deeper on each in our Keepsafe and Private Photo Vault reviews, and on disguised apps in calculator vault apps .
+### How do you test a photo hiding app?
+Spend 10 minutes with test photos before you move anything real:
+- Import 3 test photos, including one Live Photo, and set the app's code.
+- Check the originals. Open Photos. Most apps copy photos, so the originals are still there until you delete them and empty Recently Deleted.
+- Swipe up to the app switcher. If the app's card shows your photos, so will a glance at your screen.
+- Find the recovery option. Look for what happens if you forget the code: an email reset, a recovery phrase, or nothing. Write it down.
+- Test the backup. Turn the backup on, delete the app, reinstall it and restore. If the photos don't come back, you know before it matters. Why that's worth it: does deleting a vault app delete your photos?
+- Export one photo and check it still has its full size and date.
+When the app passes, move your photos in and delete the originals, as in how to move photos into a vault app .
+### Where does Noxium fit?
+Noxium, which we make, is an encrypted vault for people whose passcode isn't private. It opens with a pattern you draw on a 5×5 plate of bolts, not your iPhone passcode. Every photo is encrypted on the iPhone with AES-256-GCM, and a second pattern can open a decoy vault. Its encrypted backup goes to your own iCloud, and a recovery phrase opens the vault if you forget the pattern. No ads, no accounts. The free plan holds 150 photos and 10 videos; Pro is $17.99 a year or $39.99 once. It can't stop someone who watches you draw your pattern.
+A lock that isn't your passcode
+Noxium encrypts your photos on the iPhone, behind a pattern only you know. Free for 150 photos and 10 videos.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+### Questions people ask
+What is the best app to hide photos on iPhone?
+The one that keeps out the person you're worried about. For people who know your passcode, pick a vault app with its own lock that encrypts photos on the device.
+Is there a free app to hide photos?
+Yes. The Hidden album and locked notes are built in and free. Most vault apps are free to download, with a limit on items or features until you pay.
+Do photo hiding apps delete the original photos?
+Usually not. Most copy them in, so you delete the originals from Photos yourself and empty Recently Deleted.
+Can someone tell I have a photo hiding app?
+Often, yes. Even a disguised app is listed in Settings and in your App Store purchases. A decoy vault helps if someone makes you open it.
+### Sources
+- Apple Support: Hide photos with the Hidden album . The lock since iOS 16, and syncing with iCloud Photos. Checked 1 December 2026.
+- Apple Support: How to lock or unlock notes on your iPhone or iPad . Lock options, end-to-end encryption, and notes that can't be locked. Checked 1 December 2026.
+- App Store: Keepsafe , Private Photo Vault , Vaultaire , Calculator# Hide Photos , Hide it Pro and Secret Photo Vault . Descriptions, privacy labels, in-app purchases and update dates. Checked 1 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Photo vault apps compared
+- How to hide photos on iPhone
+- Calculator vault apps
+- Keepsafe alternatives
+- All guides
+
+---
+
 # How to hide photos on iPhone: every method, and what each one protects
 
 URL: https://getnoxium.app/guides/how-to-hide-photos-on-iphone
@@ -2020,7 +2110,7 @@ To hide a photo on iPhone, open Photos, touch and hold the photo, tap Hide and c
 To hide a photo on iPhone, open Photos, touch and hold the photo, tap Hide and confirm. It moves to the Hidden album, which needs Face ID, Touch ID or your passcode to open. This guide is for anyone who wants photos out of sight on their iPhone, and wants to know which method also keeps them from people who know the passcode.
 There are four ways to do it, and they protect against different people. Hiding a photo from someone scrolling your camera roll is easy. Keeping it from someone who knows your passcode, or who picks up your iPad, takes more. Each section below gives the exact steps from Apple Support and says what the method doesn't protect.
 ### Which way of hiding photos should you use?
-Use the Hidden album to keep photos out of sight. Use a vault app with its own code when the photos must stay private even from people who know your passcode.
+Use the Hidden album to keep photos out of sight. Use a vault app with its own code when the photos must stay private even from people who know your passcode. Which app to hide photos with depends on who you're hiding them from.
 Ways to hide photos on iPhone, from Apple Support pages checked 28 November 2026
 Method What opens it Separate from your passcode? Syncs to your other devices? Best for
 Hidden album Face ID, Touch ID or your passcode No Yes, with iCloud Photos Keeping photos out of your main library
@@ -2250,7 +2340,7 @@ On a Windows PC, or any computer, use a browser: go to icloud.com/photos, sign i
 No. iOS has exactly one Hidden album, and you can't create folders or albums inside it. Everything hidden sits in one grid, behind one lock. If you want separate private albums, for example one for documents and one for personal photos, see how to get multiple hidden albums on iPhone .
 ### What doesn't the Hidden album protect?
 It keeps photos out of sight, not out of reach. Anyone with your passcode can open it, it appears on every iPad and Mac signed in to your Apple Account, and it isn't separately encrypted. A hidden photo is the same file in the same library, with a flag that says "don't show this".
-When that's not enough, a vault app with its own code is the next step. Noxium, which we make, opens with a pattern you draw on a 5×5 plate of bolts, separate from your iPhone passcode, and encrypts every photo on the device. You can make albums inside the vault, and a second pattern opens a separate decoy vault.
+When that's not enough, a vault app with its own code is the next step (see how to pick an app to hide photos ). Noxium, which we make, opens with a pattern you draw on a 5×5 plate of bolts, separate from your iPhone passcode, and encrypts every photo on the device. You can make albums inside the vault, and a second pattern opens a separate decoy vault.
 Get Noxium free on the App Store →
 A hidden album with its own key
 Noxium opens with a pattern only you know, not your iPhone passcode, and encrypts every photo on your iPhone. Free for 150 photos, 10 videos and 1 decoy vault. No ads, no account.
@@ -2749,7 +2839,7 @@ Related
 - Keepsafe alternatives
 - Photo vault apps compared
 - What is a decoy vault?
-- Vaults without subscriptions or ads
+- App to hide photos
 - All guides
 
 ---
@@ -3939,7 +4029,7 @@ Related
 - Photo vault apps compared
 - On-device encryption
 - What is a decoy vault?
-- Keepsafe alternatives
+- App to hide photos
 - All comparisons
 
 ---
@@ -4046,7 +4136,7 @@ Related
 - Keepsafe alternatives
 - Vaultaire vs Keepsafe
 - Encrypted iCloud backup
-- Vaults without subscriptions or ads
+- App to hide photos
 - All comparisons
 
 ---
@@ -4154,7 +4244,7 @@ Related
 - Photo vault apps compared
 - Encrypted iCloud backup
 - Noxium vs Keepsafe
-- Keepsafe alternatives
+- App to hide photos
 - All comparisons
 
 ---
@@ -4260,7 +4350,7 @@ Related
 - Vaultaire vs Keepsafe
 - Pattern lock
 - Recovery phrase
-- Keepsafe alternatives
+- App to hide photos
 - All comparisons
 
 ---
@@ -4353,7 +4443,7 @@ Related
 - Is the Hidden album private?
 - How to hide photos on iPhone
 - On-device encryption
-- Keepsafe alternatives
+- App to hide photos
 - All comparisons
 
 ---
@@ -4449,7 +4539,7 @@ Related
 - Photo vault apps compared
 - On-device encryption
 - What is a decoy vault?
-- Keepsafe alternatives
+- App to hide photos
 - All comparisons
 
 ---
@@ -4543,7 +4633,7 @@ Related
 - Photo vault apps compared
 - Encrypted iCloud backup
 - Recovery phrase
-- Keepsafe alternatives
+- App to hide photos
 - All comparisons
 
 ---
@@ -4639,7 +4729,7 @@ Related
 - Photo vault apps compared
 - Encrypted iCloud backup
 - Keepsafe alternatives
-- Vaultaire vs Keepsafe
+- App to hide photos
 - All comparisons
 
 ---
@@ -4722,7 +4812,7 @@ Related
 - Noxium vs Calculator#
 - Custom app icons
 - Are photo vault apps safe?
-- Keepsafe alternatives
+- App to hide photos
 - All guides
 
 ---
@@ -5355,7 +5445,7 @@ Related
 - Noxium vs Secret Photo Vault
 - Photo vault apps compared
 - Encrypted iCloud backup
-- Keepsafe alternatives
+- App to hide photos
 - All comparisons
 
 ---
@@ -5454,7 +5544,7 @@ Related
 - What is a decoy vault?
 - Photo vault apps compared
 - Encrypted iCloud backup
-- Keepsafe alternatives
+- App to hide photos
 - All comparisons
 
 ---
@@ -5554,7 +5644,7 @@ Related
 - How encrypted vaults work
 - Decoy vault
 - Photo vault apps compared
-- Keepsafe alternatives
+- App to hide photos
 - All comparisons
 
 ---
@@ -5655,7 +5745,7 @@ Related
 - Noxium vs Encamera
 - How encrypted vaults work
 - Photo vault apps compared
-- Keepsafe alternatives
+- App to hide photos
 - All comparisons
 
 ---
@@ -5752,7 +5842,7 @@ Related
 - Noxium vs SPV
 - Photo vault apps compared
 - Encrypted iCloud backup
-- Keepsafe alternatives
+- App to hide photos
 - All comparisons
 
 ---
@@ -5847,7 +5937,7 @@ Related
 - What is a decoy vault?
 - Photo vault apps compared
 - Encrypted iCloud backup
-- Keepsafe alternatives
+- App to hide photos
 - All comparisons
 
 ---
@@ -5947,7 +6037,7 @@ Related
 - Photo vault apps compared
 - Encrypted iCloud backup
 - Import and export
-- Keepsafe alternatives
+- App to hide photos
 - All comparisons
 
 ---
@@ -6046,7 +6136,7 @@ Related
 - What is a decoy vault?
 - Photo vault apps compared
 - Encrypted iCloud backup
-- Keepsafe alternatives
+- App to hide photos
 - All comparisons
 
 ---
