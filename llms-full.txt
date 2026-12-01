@@ -6241,7 +6241,7 @@ Updated 1 December 2026
 Convert iPhone HEIC photos to JPG
 Turn iPhone HEIC photos into JPGs that open anywhere, in your browser, without uploading them.
 -
-Updated 7 December 2026
+Updated 1 December 2026
 Generate a strong password or passphrase
 Random passwords and word passphrases made in your browser with a secure random generator.
 -
@@ -6249,35 +6249,35 @@ Updated 1 December 2026
 Blur faces and hide details in a photo
 Blur, pixelate or black out faces and private details in a photo before you share it.
 -
-Updated 13 December 2026
+Updated 1 December 2026
 How strong is your password?
 Test a password's strength and estimated guessing time without sending it anywhere.
 -
-Updated 16 December 2026
+Updated 1 December 2026
 See where and when a photo was taken
 Read the hidden EXIF data in a photo, from GPS location to camera settings, without uploading it.
 -
-Updated 19 December 2026
+Updated 1 December 2026
 Encrypt a message with a password
 Lock a message with a password using AES-256-GCM, and unlock it later, all in your browser.
 -
-Updated 22 December 2026
+Updated 1 December 2026
 Make a photo smaller
 Shrink JPEG, PNG and WebP photos by quality, size or dimensions, without uploading them.
 -
-Updated 25 December 2026
+Updated 1 December 2026
 How long would it take to guess your passcode?
 Compare 4-digit, 6-digit and alphanumeric passcodes and pattern locks by how long guessing them takes.
 -
-Updated 28 December 2026
+Updated 1 December 2026
 Encrypt a file with a password
 Lock any file with a password using AES-256-GCM, and unlock it later, all in your browser.
 -
-Updated 31 December 2026
+Updated 1 December 2026
 Hide a secret message inside a picture
 Tuck a short message inside an ordinary-looking picture, with an optional password, and read it back later.
 -
-Updated 3 January 2027
+Updated 1 December 2026
 Check a file's SHA-256 checksum
 Work out a file's SHA-256, SHA-1 or SHA-512 checksum and check it matches, without uploading it.
 
@@ -6442,11 +6442,11 @@ Related
 # Generate a strong password or passphrase
 
 URL: https://getnoxium.app/free-tools/password-generator
-Last updated: 2026-12-07
+Last updated: 2026-12-01
 
 Free tool
 ## Generate a strong password or passphrase
-By Inertia Projects · Last updated 7 December 2026
+By Inertia Projects · Last updated 1 December 2026
 Short answer
 A strong password is long and random. The tool below makes a random 20-character password, or a passphrase of 6 random words, using your browser's secure random number generator. It shows how many bits of entropy you get. Nothing is sent or saved.
 ### Password and passphrase generator
@@ -6617,11 +6617,11 @@ Related
 # How strong is your password?
 
 URL: https://getnoxium.app/free-tools/password-strength-checker
-Last updated: 2026-12-13
+Last updated: 2026-12-01
 
 Free tool
 ## How strong is your password?
-By Inertia Projects · Last updated 13 December 2026
+By Inertia Projects · Last updated 1 December 2026
 Short answer
 Type a password below to see a score from 0 to 4, roughly how many guesses it would take, and how long that is in four attack scenarios. A strong password scores 3 or 4. The check runs in your browser with the open-source zxcvbn library; the password is never sent anywhere.
 ### Password strength checker
@@ -6693,11 +6693,11 @@ Related
 # See where and when a photo was taken
 
 URL: https://getnoxium.app/free-tools/exif-viewer
-Last updated: 2026-12-16
+Last updated: 2026-12-01
 
 Free tool
 ## See where and when a photo was taken
-By Inertia Projects · Last updated 16 December 2026
+By Inertia Projects · Last updated 1 December 2026
 Short answer
 Choose a photo below to see every piece of metadata it carries: the GPS location as coordinates, the date and time, the camera and lens, the exposure settings and the software. It reads JPEG, HEIC, PNG, WebP and TIFF files in your browser, so the photo is never uploaded.
 ### EXIF viewer
@@ -6774,11 +6774,11 @@ Related
 # Encrypt a message with a password
 
 URL: https://getnoxium.app/free-tools/encrypt-text
-Last updated: 2026-12-19
+Last updated: 2026-12-01
 
 Free tool
 ## Encrypt a message with a password
-By Inertia Projects · Last updated 19 December 2026
+By Inertia Projects · Last updated 1 December 2026
 Short answer
 Type your message and a password below, then tap Encrypt. You get a block of text starting with NOX1. that only that password can open, with AES-256-GCM. Send the text one way and the password another. To read it, paste it back here, choose Decrypt and type the password. Nothing leaves your browser.
 ### Text encryptor
@@ -6872,11 +6872,11 @@ Related
 # Make a photo smaller
 
 URL: https://getnoxium.app/free-tools/image-compressor
-Last updated: 2026-12-22
+Last updated: 2026-12-01
 
 Free tool
 ## Make a photo smaller
-By Inertia Projects · Last updated 22 December 2026
+By Inertia Projects · Last updated 1 December 2026
 Short answer
 Choose JPEG, PNG or WebP photos below, pick a quality or a target size like 500 KB, and download the smaller copies. Resizing to 2,000 pixels wide or less shrinks a phone photo the most. Everything runs in your browser; the photos are never uploaded.
 ### Image compressor
@@ -6962,11 +6962,11 @@ Related
 # How long would it take to guess your passcode?
 
 URL: https://getnoxium.app/free-tools/passcode-crack-time
-Last updated: 2026-12-25
+Last updated: 2026-12-01
 
 Free tool
 ## How long would it take to guess your passcode?
-By Inertia Projects · Last updated 25 December 2026
+By Inertia Projects · Last updated 1 December 2026
 Short answer
 A 6-digit iPhone passcode has 1,000,000 possible codes. At Apple's figure of about 80 milliseconds per attempt, trying them all would take about 22 hours, but the iPhone adds escalating delays after failed attempts, and after 10 it locks or, if you turn on Erase Data, erases itself. Use the calculator to compare PINs, longer codes and pattern locks.
 ### Passcode crack-time calculator
@@ -7071,11 +7071,11 @@ Related
 # Encrypt a file with a password
 
 URL: https://getnoxium.app/free-tools/encrypt-file
-Last updated: 2026-12-28
+Last updated: 2026-12-01
 
 Free tool
 ## Encrypt a file with a password
-By Inertia Projects · Last updated 28 December 2026
+By Inertia Projects · Last updated 1 December 2026
 Short answer
 Choose any file below, up to 250 MB, type a password and tap Encrypt file. You download a .nox file that only that password opens, encrypted with AES-256-GCM. To get the original back, choose Decrypt, pick the .nox file and type the password. The file never leaves your browser.
 ### File encryptor
@@ -7172,11 +7172,11 @@ Related
 # Hide a secret message inside a picture
 
 URL: https://getnoxium.app/free-tools/hide-message-in-image
-Last updated: 2026-12-31
+Last updated: 2026-12-01
 
 Free tool
 ## Hide a secret message inside a picture
-By Inertia Projects · Last updated 31 December 2026
+By Inertia Projects · Last updated 1 December 2026
 Short answer
 Choose a picture, type your message, add a password if you like, and save. The message goes into the lowest bit of each pixel's color values, so the picture looks the same. To read it, open the PNG here in Reveal mode. Send it as a file, not as a photo: apps that compress photos wipe the message. Nothing leaves your browser.
 ### Image steganography tool
@@ -7257,11 +7257,11 @@ Related
 # Check a file's SHA-256 checksum
 
 URL: https://getnoxium.app/free-tools/file-checksum
-Last updated: 2027-01-03
+Last updated: 2026-12-01
 
 Free tool
 ## Check a file's SHA-256 checksum
-By Inertia Projects · Last updated 3 January 2027
+By Inertia Projects · Last updated 1 December 2026
 Short answer
 Choose the file below and the tool works out its SHA-256 checksum (and SHA-1, SHA-384, SHA-512 or MD5 if you tick them). Paste the checksum the download page publishes into the compare box: if it says Match, your copy is exactly the published file. The file isn't uploaded.
 ### File checksum calculator
