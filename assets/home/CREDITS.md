@@ -14,7 +14,7 @@ Every photo in this folder is in the public domain (CC0 1.0 or Public Domain Mar
 - `forest-240, forest-480` (.jpg, .avif): "Sunlight filters through autumn forest at mara provincial park" by Extemporalist, CC0 1.0. https://commons.wikimedia.org/w/index.php?curid=44507045
 - `lake-240, lake-480` (.jpg, .avif): "Mountains reflected in a lake (Unsplash)" by Sergei Akulich sakulich, CC0 1.0. https://commons.wikimedia.org/w/index.php?curid=61697657
 - `leaves-240, leaves-480` (.jpg, .avif): "Acer diabolicum (autumn leaves)" by Alpsdake, CC0 1.0. https://commons.wikimedia.org/w/index.php?curid=181855777
-- `puppy-240, puppy-480` (.jpg, .avif): "Labrador Retriever Chocolate puppy 04" by Jacek Proszyk, CC0 1.0. https://commons.wikimedia.org/w/index.php?curid=81984205
+- `puppy-240, puppy-480` (.jpg, .avif): "10 Week Old German Shorthaired Pointer Puppy" by TruckMatt, CC0 1.0. https://commons.wikimedia.org/w/index.php?curid=179699220
 - `sea-240, sea-480` (.jpg, .avif): "Sunset sea fishing in Asilah (Unsplash)" by Aziz Acharki acharki95, CC0 1.0. https://commons.wikimedia.org/w/index.php?curid=62076006
 - `snow-240, snow-480` (.jpg, .avif): "Snow mountain background photo (Unsplash)" by Patrick Hendry worldsbetweenlines, CC0 1.0. https://commons.wikimedia.org/w/index.php?curid=62219049
 - `tram-240, tram-480` (.jpg, .avif): "Tram on Largo de Santo António da Sé, Lisbon, 2010" by DimiTalen, CC0 1.0. https://commons.wikimedia.org/w/index.php?curid=146493460
