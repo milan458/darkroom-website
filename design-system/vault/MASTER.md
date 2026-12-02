@@ -43,16 +43,19 @@ One typeface: **DM Sans** (variable, weights 400–600, optical size on), self-h
 
 | Role | Size | Weight | Tracking | Line height |
 |---|---|---|---|---|
-| Hero halves (`.hero-l`, `.hero-r`) | `clamp(48px, 5.6vw, 84px)`; stacked: 72 → 54 px | 400 | -0.035em | 1 |
-| Display (`.privacy-title`, `.final-title`) | up to 92 / 120 px | 400 | -0.04 / -0.045em | 0.96–0.98 |
-| Section title `.h2` | `clamp(40px, 3.6vw + 14px, 64px)` | 400 | -0.04em | 1 |
-| Page h1 (subpages) | `clamp(40px, 3.4vw + 18px, 68px)` | 400 | -0.04em | 1.02 |
-| Prose h2 | 34 px | 400 | -0.03em | 1.12 |
+| Hero halves (`.hero-l`, `.hero-r`) | `clamp(48px, 5.6vw, 84px)`; stacked: 72 → 54 px | 400 | -0.025em | 1 |
+| Display: decoy h2, `.final-title` | up to 68 / 120 px | 400 | -0.025 / -0.03em | 0.96–1 |
+| Section title `.h2`, `.privacy-title` | `clamp(34px, 2.2vw + 18px, 48px)` | 400 | -0.02em | 1.06 |
+| Page h1 (subpages) | `clamp(40px, 3.4vw + 18px, 68px)` | 400 | -0.025em | 1.02 |
+| Prose h2 | 34 px | 400 | -0.025em | 1.12 |
 | Card / item title (`.h3`, plan names, guide cards) | 22 px | 500 | -0.015em | 1.25 |
 | Lede | 19–20 px | 400 | 0 | 1.5 |
 | Body / prose | 17 / 18 px | 400 | 0 | 1.6–1.65 |
 | Meta, captions, labels | 13–15 px | 400–500 | 0 | 1.4 |
 
+- Three display moments only: the hero, the decoy headline and the final call to action. Every other section title is a quiet 48 px `.h2` with its lede stacked underneath, never floated beside it.
+- Tighten line height, not tracking: DM Sans 400 collides below -0.03em at display sizes.
+- Text floor: 14 px for anything a visitor reads (captions, table sub-labels, legends, sources).
 - Never italic, never uppercase-tracked labels. `<em>` in a heading renders upright (the markup can stay).
 - Japanese, Korean and Chinese headings keep `letter-spacing: 0`.
 - `.eyebrow` (the "Guide · Hidden album" line on subpages) is a quiet sentence-case meta line in `--muted`, without its dot. Don't add new ones; the homepage has none.

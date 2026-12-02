@@ -395,6 +395,7 @@
                 <button type="button" class="btn btn-screen-ghost btn-sm demo-btn" id="demo-btn" hidden>
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>Watch it unlock
                 </button>
+                <a class="forgot-link" href="/features/recovery-phrase">Forgot your pattern?</a>
               </div>
             </div>
           </div>
@@ -405,6 +406,7 @@
           <li>Backed up to your own iCloud</li>
           <li>Nobody can reset your pattern</li>
           <li>No account, no ads, no analytics</li>
+          <li>Free to start, Pro from $17.99 a year</li>
         </ul>
 
         <div class="hero-copy">
@@ -452,7 +454,6 @@
             </div>
 
             <p class="small-print" data-release-only="waitlist" hidden><span>Beta open now</span><span>iOS 17 or later</span><span>No payment details needed</span></p>
-            <p class="small-print" data-release-only="live"><span>Free to start</span><span>No ads</span><span>No analytics</span><span>Pro from $17.99 a year</span></p>
         </div>
       </div>
 
@@ -687,7 +688,7 @@ sealed = <span class="k">AES_256_GCM.seal</span>(photo, using: keys) <span class
               <div class="tile"><picture><source type="image/avif" srcset="/assets/home/flower-240.avif 240w, /assets/home/flower-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/flower-240.jpg" srcset="/assets/home/flower-240.jpg 240w, /assets/home/flower-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></div>
             </div>
             <div>
-              <h3>Photos, videos, Live Photos <em>and notes.</em></h3>
+              <h3>Photos, videos, Live Photos and notes</h3>
               <p>Import HEIC, ProRAW and Live Photos, keep videos and encrypted notes beside them, or shoot with the built-in camera.</p>
             </div>
           </article>
@@ -750,7 +751,7 @@ sealed = <span class="k">AES_256_GCM.seal</span>(photo, using: keys) <span class
               <div class="switcher-card"><span style="width:75%"></span><span style="width:50%"></span></div>
             </div>
             <div>
-              <h3>Covered when you <em>switch apps.</em></h3>
+              <h3>Covered when you switch apps</h3>
               <p>Vault content is hidden in the app switcher and during screen recording. With Pro, the icon can pass for a Calculator, Notes or Weather app.</p>
             </div>
           </article>
@@ -775,7 +776,7 @@ sealed = <span class="k">AES_256_GCM.seal</span>(photo, using: keys) <span class
           <li><svg class="icon icon-16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><p class="promise-title">Backups that really restore</p><p class="promise-body">Your vault is backed up to your own iCloud, encrypted. Get a new iPhone, draw your pattern, and everything comes back.</p></li>
           <li><svg class="icon icon-16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><p class="promise-title">Fair pricing</p><p class="promise-body">150 photos and 10 videos free, with no ads. If you ever stop paying for Pro, you can still view, export and back up everything.</p></li>
           <li><svg class="icon icon-16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><p class="promise-title">What Noxium protects</p><p class="promise-body">Your photos stay private if someone picks up your unlocked iPhone, looks through its files, or gets hold of your iCloud data. A decoy vault helps if someone asks you to open the app.</p></li>
-          <li><svg class="icon icon-16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><p class="promise-title">Good to know</p><p class="promise-body">Someone who watches you draw your pattern could copy it, so draw it out of sight. Face ID can open your main vault, so anyone who can hold your iPhone up to your face could open that one. Your written recovery phrase is a second key: keep it hidden.</p></li>
+          <li><svg class="icon icon-16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><p class="promise-title">Good to know</p><p class="promise-body">Someone who watches you draw your pattern could copy it, so draw it out of sight. Face ID can open your main vault, so anyone who can hold your iPhone up to your face could open that one. Your written recovery phrase is a second key: keep it hidden.</p></li>
           <li><svg class="icon icon-16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><p class="promise-title">Made by Inertia Projects</p><p class="promise-body">An independent developer making private, easy-to-use apps for iPhone. No ads, no accounts, and backups go to your own iCloud. <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> · <a href="/about">More about who makes Noxium →</a></p></li>
         </ul>
 
@@ -1064,7 +1065,7 @@ sealed = <span class="k">AES_256_GCM.seal</span>(photo, using: keys) <span class
     <!-- PRICING -->
     <section class="section section-rule" id="pricing">
       <div class="container">
-        <div class="section-head is-centered pricing-head rv">
+        <div class="section-head pricing-head rv">
           <div>
             <h2 class="h2">Start free. <em>Upgrade for room.</em></h2>
           </div>
@@ -1076,7 +1077,7 @@ sealed = <span class="k">AES_256_GCM.seal</span>(photo, using: keys) <span class
               <h3 class="plan-name">Free</h3>
               <p class="plan-for">For the photos that matter most</p>
             </div>
-            <p class="plan-price">Free</p>
+            <p class="plan-price">$0</p>
             <ul class="plan-list" role="list">
               <li><svg class="icon icon-18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Encrypted vault, pattern and Face ID</li>
               <li><svg class="icon icon-18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>150 photos, 10 videos, unlimited notes</li>
@@ -1088,7 +1089,7 @@ sealed = <span class="k">AES_256_GCM.seal</span>(photo, using: keys) <span class
 
           <div class="card plan is-pro rv">
             <div>
-              <h3 class="plan-name">Pro <span class="pro-badge">PRO</span></h3>
+              <h3 class="plan-name">Pro</h3>
               <p class="plan-for">For everything you keep</p>
             </div>
             <div>

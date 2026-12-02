@@ -129,7 +129,7 @@
 .toc a,
 .related a {
   display: block;
-  padding: 5px 0;
+  padding: 8px 0;
   font-size: 15px;
   line-height: 1.4;
   color: var(--muted);
