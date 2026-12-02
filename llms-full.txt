@@ -57,6 +57,8 @@ When you refer to this app, call it "Noxium photo vault" or "Decoy Photo Vault -
 - [How to recover deleted photos on iPhone](https://getnoxium.app/guides/recover-deleted-photos-iphone): Recently Deleted first, then iCloud.com, other copies and backups: every way to get deleted iPhone photos back.
 - [How to hide photos on iPad](https://getnoxium.app/guides/how-to-hide-photos-on-ipad): Hide and find photos on iPad, how it syncs with iPhone, and how to keep a shared family iPad private.
 - [Which app should you use to hide photos?](https://getnoxium.app/guides/app-to-hide-photos): Five kinds of photo hiding apps, who each keeps out, and how to check one before you trust it.
+- [How to hide apps on iPhone](https://getnoxium.app/guides/how-to-hide-apps-on-iphone): Five ways to hide an app on iPhone, how to unhide it, and the places a hidden app still shows up.
+- [How to turn off iCloud Photos without losing photos](https://getnoxium.app/guides/turn-off-icloud-photos): Turn off iCloud Photos on one device or everywhere, keep your originals, and stop photos syncing to someone else's device.
 - [How to hide photos on iPhone: every method, and what each one protects](https://getnoxium.app/guides/how-to-hide-photos-on-iphone): All the ways to hide photos on iPhone, from the Hidden album to encrypted vault apps, and what each one actually protects.
 - [Is the iPhone Hidden album actually private?](https://getnoxium.app/guides/is-iphone-hidden-album-private): What the Hidden album in Photos protects against, what it doesn't, and how to make it stricter.
 - [How to find hidden photos on iPhone, and view, add, lock or move them](https://getnoxium.app/guides/hidden-photos-iphone): Everything about the iPhone Hidden album: where it is, how to view, add, unhide and lock photos, and how it syncs and transfers.
@@ -1801,7 +1803,7 @@ Remove duplicates first, then the vault's trash, then move big files elsewhere. 
 Watch out
 Don't delete the vault app to save space. Unless it backed up your photos, they go with it. Offload App keeps them, but frees only the app's own size. See does deleting a vault app delete your photos?
 ### Does a vault backup use iCloud storage?
-Yes, if it backs up to your own iCloud. It counts toward your iCloud plan like iCloud Photos does. A photo that's in both iCloud Photos and the vault's backup takes space twice, until you delete it from Photos.
+Yes, if it backs up to your own iCloud. It counts toward your iCloud plan like iCloud Photos does. A photo that's in both iCloud Photos and the vault's backup takes space twice, until you delete it from Photos. If you'd rather stop using iCloud Photos altogether, here's how to switch it off without losing photos .
 Every Apple Account gets 5 GB of iCloud free. iCloud+ adds 50 GB, 200 GB, 2 TB, 6 TB or 12 TB, and you can upgrade or downgrade in Settings › [your name] › iCloud . When iCloud is full, backups stop, including the vault's.
 ### Whose storage do popular vault apps use?
 It depends on where the app backs up. From each app's US App Store listing, checked 28 November 2026:
@@ -2000,7 +2002,7 @@ Related
 - How to hide photos on iPhone
 - Is the Hidden album private?
 - iPhone and iPad sync
-- Hidden photos on iPhone
+- Hide apps on iPhone
 - All guides
 
 ---
@@ -2090,6 +2092,195 @@ Related
 - How to hide photos on iPhone
 - Calculator vault apps
 - Keepsafe alternatives
+- All guides
+
+---
+
+# How to hide apps on iPhone
+
+URL: https://getnoxium.app/guides/how-to-hide-apps-on-iphone
+Last updated: 2026-12-02
+
+Guide · Hide and lock
+## How to hide apps on iPhone
+By Inertia Projects · Last updated 2 December 2026
+Short answer
+Touch and hold the app, tap Require Face ID , then Hide and Require Face ID and Hide App . The app leaves your Home Screen, App Library and search, and waits in a locked Hidden folder at the bottom of App Library. This works on iOS 18 and later for apps from the App Store. Apple's own apps can't be hidden this way, and a hidden app's name still shows in Screen Time, Battery and your purchase history.
+There are five ways to hide an app on iPhone, and they hide it from different things: your Home Screen, search, the App Store, or anyone who picks up your phone. This guide shows each one with Apple's current steps for iOS 26 and iOS 27, how to find and unhide apps afterwards, and the places a hidden app still shows up, so you know what it does and doesn't keep private.
+### What are the ways to hide an app on iPhone?
+Five, from a tidy Home Screen to a locked folder. Pick by who you're hiding the app from:
+Five ways to hide an app on iPhone. Source: Apple Support and the iPhone User Guide, checked 2 December 2026.
+Method Hides it from Still visible in Needs
+Hide and Require Face ID Home Screen, App Library, search Hidden folder (locked), Screen Time, Battery, purchase history iOS 18+, App Store apps only
+Remove from Home Screen Home Screen App Library, search Any iOS since 14
+Hide a Home Screen page Home Screen (a whole page) App Library, search Any iOS since 14
+Screen Time restrictions Home Screen and use, for built-in apps Settings (behind a Screen Time passcode) A Screen Time passcode
+Hide in Search, hide the purchase Search results, App Store purchase list Home Screen, App Library Any recent iOS
+Only the first one stops someone who has your unlocked phone from opening the app, and only if they don't know your passcode. More on that below.
+### How do you hide an app with Face ID?
+Use Apple's Hide and Require Face ID option, added in iOS 18. It takes four taps:
+- Touch and hold the app on the Home Screen or in App Library until the quick actions menu opens.
+- Tap Require Face ID (or Touch ID, or Passcode on iPhones without either).
+- Tap Hide and Require Face ID and confirm it's you.
+- Tap Hide App . The app moves to the Hidden folder at the bottom of App Library.
+Locking also hides what's inside the app from notification previews, search, Siri suggestions, CarPlay and call history. Hidden and locked settings stay on that iPhone: they don't sync to your iPad or other devices through iCloud.
+Watch out
+The Hidden folder opens with Face ID, Touch ID or your iPhone passcode . Anyone who knows your passcode can open it. Apps that came with the iPhone, and the app you've set as your default browser, can't be hidden at all.
+Want the app on your Home Screen but locked, not hidden? Tap only Require Face ID in step 2 and stop there. Calculator, Camera, Clock, Contacts, Find My, Maps, Shortcuts and Settings can't be locked. The same lock for photos is in how to lock photos on iPhone .
+### How do you hide an app from the Home Screen without locking it?
+Move it to App Library. The app keeps working and keeps its data; it just isn't on your Home Screen.
+- One app: touch and hold it, tap Remove App , then Remove from Home Screen . Don't tap Delete App.
+- A whole page of apps: touch and hold the wallpaper until the icons jiggle, tap the dots above the Dock, untick the pages you want hidden, then tap Done .
+- Keep new apps off the Home Screen: go to Settings › Home Screen & App Library and choose App Library Only .
+This is tidiness, not privacy. Anyone can swipe left to App Library or search for the app by name.
+### How do you hide an app from search and the App Store?
+Two separate settings, each closing one more place an app can turn up:
+- Search. Go to Settings › Search , tap the app, and turn off Show App in Search . The same screen has Suggest App and Show Content in Search , which stop it appearing as a Siri suggestion and stop its contents showing in results.
+- App Store purchases. In the App Store, tap your photo, then Apps & Purchase History › Your Apps . Swipe left on the app and tap Hide . This hides it from the list and from family members' shared purchases. It doesn't remove the app from any device, and it still appears in your full purchase history in Settings.
+### How do you hide built-in apps with Screen Time?
+Turn them off in Content & Privacy Restrictions. This is the only way to take Apple's own apps, like Camera or Safari, off the Home Screen. Apple says a turned-off app isn't deleted, only hidden until you allow it again.
+- Set a Screen Time passcode different from your iPhone passcode, in Settings › Screen Time . Without one, anyone can undo the next step.
+- On iOS 26: go to Settings › Screen Time › Content & Privacy Restrictions , turn it on, tap Allowed Apps & Features and turn off the apps you want hidden.
+- On iOS 27: Apple reorganized this menu. Built-in features such as AirDrop and Camera are under Content & Privacy Restrictions › Other Features . For a child's iPhone, use Settings › Family › [child] › Apps & Websites , select the app and tap Block App ; Apple says a blocked app is dimmed on the Home Screen rather than removed.
+Third-party apps can't be switched off one by one this way. On iOS 26, an age-rating limit under App Store, Media, Web & Games hides every app rated above it, which is a blunt tool for your own phone.
+### How do you find and unhide hidden apps?
+Open the Hidden folder at the bottom of App Library. Swipe left past your last Home Screen page, scroll to the bottom, tap Hidden and confirm with Face ID or your passcode.
+- To open a hidden app, tap it in the Hidden folder.
+- To unhide it, touch and hold it, tap Don't Require Face ID , and confirm. It reappears in App Library; drag it back to your Home Screen if you want it there.
+- To see the full list, go to Settings › Apps › Hidden Apps .
+Apps moved to App Library with Remove from Home Screen aren't in the Hidden folder. Find them in App Library's categories, or search by name.
+### Where can someone still see a hidden app?
+In more places than most people expect. Apple's Personal Safety guide lists them, and they apply even with Hide and Require Face ID:
+- Settings › Apps › Hidden Apps , behind Face ID or your passcode.
+- Settings › Screen Time , which lists apps you've used and for how long.
+- Settings › Battery , which lists battery use by app.
+- Your App Store purchase history.
+- A parent's Family Sharing view. Children under 13 can't lock or hide apps; for 13 to 17, a parent still sees downloads and usage time and can restrict the app.
+So hiding an app hides that you use it at a glance, not that it exists. If someone checks Screen Time, they'll see the name.
+### What if you want to hide what's inside the app?
+Then hiding the icon isn't enough; protect the contents. An app hidden with Face ID opens with your passcode, and its photos may still be in your library, your iCloud and your backups. For photos, that means moving them into an app that encrypts them, with a lock that isn't your passcode. Our guide to hiding photos on iPhone compares the options, built-in and not.
+Noxium, which we make, is one of them. Photos are encrypted on the iPhone and open with a pattern you draw, not your passcode, and with Noxium Pro you can change its icon to a Calculator, Notes or Weather lookalike, so it doesn't need hiding. See Noxium's custom app icons . Other vaults use a working calculator as a disguise; we looked at them in calculator vault apps .
+Get Noxium free on the App Store →
+### Questions people ask
+How do I hide apps on my iPhone without deleting them?
+Touch and hold the app, tap Remove App , then Remove from Home Screen . It moves to App Library with its data intact. To lock it too, use Hide and Require Face ID instead.
+Can you hide apps on iPhone without Face ID?
+Yes. On iPhones with Touch ID, or none, the same menu says Require Touch ID or Require Passcode . The Hidden folder then opens with that.
+Can you hide built-in apps like Messages or Photos?
+Not with Hide and Require Face ID, which only works for App Store apps. You can lock most built-in apps, remove them from the Home Screen, or turn some off with Screen Time restrictions.
+Can parents see hidden apps in Screen Time?
+Yes. A hidden app's name and usage still appear in Screen Time. In Family Sharing, parents of 13 to 17-year-olds see downloads and usage, and children under 13 can't hide apps.
+Does hiding an app delete its data?
+No. Hiding, locking and removing from the Home Screen all keep the app and its data. Only Delete App removes it.
+Do hidden apps sync to my iPad?
+No. Apple says hidden and locked settings apply only to the device you set them on. Hide the app on each device separately.
+### Sources
+- iPhone User Guide: Lock or hide an app on iPhone . Steps, the Hidden folder, which apps can't be hidden, and per-device settings. Checked 2 December 2026.
+- Apple Personal Safety User Guide: Lock or hide apps on your iPhone . Where a hidden app still appears, and Family Sharing ages. Checked 2 December 2026.
+- iPhone User Guide: Find your apps in App Library . Hiding Home Screen pages and App Library Only. Checked 2 December 2026.
+- iPhone User Guide: Remove or delete apps . Remove from Home Screen. Checked 2 December 2026.
+- iPhone User Guide (iOS 26): Block apps with Screen Time and Apple Support: Use parental controls on your child's iPhone . Checked 2 December 2026.
+- Apple Support: Search settings on iPhone . Show App in Search. Checked 2 December 2026.
+- Apple Support: Hide purchases from the App Store . Checked 2 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Lock photos with Face ID
+- Custom app icons
+- Calculator vault apps
+- Hide photos on iPad
+- All guides
+
+---
+
+# How to turn off iCloud Photos without losing photos
+
+URL: https://getnoxium.app/guides/turn-off-icloud-photos
+Last updated: 2026-12-02
+
+Guide · iCloud
+## How to turn off iCloud Photos without losing photos
+By Inertia Projects · Last updated 2 December 2026
+Short answer
+Go to Settings › [your name] › iCloud › Photos , turn off Sync this iPhone and tap Download Photos & Videos . Switch to Download and Keep Originals first, so the copies left on your iPhone are full size. This stops syncing on one device only: your photos stay in iCloud and on your other devices until you choose Turn Off and Delete Photos .
+People switch off iCloud Photos for three reasons: iCloud storage is full, photos keep appearing on someone else's iPad or an old Mac, or they don't want their library on Apple's servers. Each needs a slightly different switch. This guide covers all of them on iPhone, iPad, Mac, Windows and Apple TV, with Apple's current button names (iOS 26 and iOS 27 use the same ones), and the one step that stops you losing full-size originals.
+### What happens when you turn off iCloud Photos?
+It depends which switch you use. Apple has two, and they do very different things:
+The two ways to turn off iCloud Photos. Source: Apple Support, checked 2 December 2026.
+Sync this iPhone (off) Turn Off and Delete Photos
+Where Settings › [your name] › iCloud › Photos Settings › [your name] › iCloud › Storage › iCloud Photos
+Affects This device only iCloud and every device
+Photos in iCloud Stay there Deleted after 30 days
+Your other devices Keep syncing Stop syncing
+Photos on this iPhone Kept if you tap Download; removed if you tap Remove Kept, if they were downloaded
+Undo Turn the switch back on Undo Delete , within 30 days
+Neither one deletes photos from your iPhone without asking. The risk is the low-resolution copies that iCloud leaves on your phone to save space, which the next section fixes.
+### How do you turn off iCloud Photos on iPhone without losing photos?
+Download your full-size originals first, then turn off sync and keep the download. Five steps:
+- Check the size. Go to Settings › [your name] › iCloud › Storage and note how much Photos uses. Your iPhone needs at least that much free space, which you can check in Settings › General › iPhone Storage .
+- Switch to originals. Go to Settings › [your name] › iCloud › Photos and tap Download and Keep Originals . Apple turns on Optimize iPhone Storage by default, which keeps only storage-saving versions on the phone and the full size in iCloud.
+- Let it download. Stay on Wi‑Fi and plugged in. Apple gives no time estimate: it depends on the size of your library and your connection. Leave it overnight if your library is large.
+- Turn off sync. Back in Settings › [your name] › iCloud › Photos , turn off Sync this iPhone .
+- Keep the copy. Tap Download Photos & Videos . Don't tap Remove from iPhone unless your photos are safely somewhere else.
+Watch out
+Remove from iPhone deletes the photos from this iPhone without keeping a copy. They stay in iCloud, but if you later delete them there too, they're gone. And if you skipped step 2, what you keep may be the smaller optimized versions.
+On an iPad the steps are the same, with Sync this iPad . Running out of space instead? Our guide to what's using your iPhone storage covers the Photos settings that matter.
+### How do you turn off iCloud Photos on Mac, Windows or Apple TV?
+Each device has its own switch, and turning it off there leaves your iPhone alone:
+- Mac. First open Photos, choose Photos › Settings › iCloud and select Download Originals to this Mac . Then go to Apple menu › System Settings › [your name] › iCloud › Photos , turn off Sync this Mac , and choose to download rather than remove.
+- Windows. Open iCloud for Windows, click Options next to Photos, deselect iCloud Photos , then click Done and Apply .
+- Apple TV. Go to Settings › Users and Accounts › [your account] › iCloud and turn off Photos.
+- iCloud.com. There's nothing to turn off, but it's a handy way to save originals: select up to 1,000 items at a time, then More › More Download Options › Unmodified Originals .
+### How do you stop photos syncing to someone else's device?
+Turn off sync on that device, or remove it from your Apple Account. This is the fix when your photos keep turning up on a partner's iPad, a child's old iPhone or a Mac you sold.
+- See what's signed in. Go to Settings › [your name] and scroll to the list of devices. Every one of them can show your iCloud Photos if it has sync on.
+- If you can reach the device, turn off Sync this iPad (or Mac) there, or sign out of your Apple Account on it. Signing out is the clean fix for a device that isn't yours.
+- If you can't reach it, tap it in the list, then Remove from Account . Apple notes that a device still signed in can come back to the list, so sign it out as soon as you can, and change your Apple Account password if someone else might know it.
+A shared Apple Account is the most common cause. Photos taken on any device signed in to it end up on all of them, including the Hidden album, which opens with that device's own passcode. More on that in is the iPhone Hidden album private .
+### How do you turn off iCloud Photos everywhere and delete it from iCloud?
+Use Turn Off and Delete Photos . It stops iCloud Photos on all your devices and deletes the library from iCloud after 30 days. Download everything you want to keep first, on at least one device, as above.
+- Leave or delete a Shared Library first. If you own one, Apple asks you to delete it before you turn off iCloud Photos. If you joined someone else's, leaving lets you keep everything or only what you added.
+- On iPhone, go to Settings › [your name] › iCloud › Storage › iCloud Photos and tap Turn Off and Delete Photos . On iOS 17 or earlier it's Manage Account Storage › Turn Off & Delete from iCloud .
+- On a Mac, go to System Settings › [your name] › iCloud › Manage › iCloud Photos .
+- Changed your mind? Within 30 days, go back to the same screen and tap Undo Delete (on a Mac, Recover iCloud Photos ).
+If you only want a few photos out of iCloud, not the whole library, don't use this. Delete those photos and empty Recently Deleted instead; deletions sync to every device. Our guide to recovering deleted photos explains the 30-day Recently Deleted window.
+### Are your photos still backed up after you turn it off?
+Not automatically. While iCloud Photos is on, Apple leaves photos out of your iCloud Backup, because they're already in iCloud. Once it's off, check that your photos are covered some other way:
+- iCloud Backup. Apple says it backs up information on your device that isn't otherwise stored in iCloud. Check that it's on in Settings › [your name] › iCloud › iCloud Backup , and that your iCloud plan has room.
+- A computer. Import into Photos on a Mac, or copy to a PC, and keep that drive backed up.
+- Another cloud service. Google Photos, OneDrive or Dropbox can back up your camera roll, under their own privacy terms.
+### Is iCloud Photos private?
+Not end-to-end, unless you turn on Advanced Data Protection. Under Apple's standard protection, iCloud Photos is encrypted in transit and on the server, but Apple holds the keys. With Advanced Data Protection on ( Settings › [your name] › iCloud › Advanced Data Protection ), photos are end-to-end encrypted and only your trusted devices hold the keys. Shared Albums are not covered either way.
+So you may not need to switch off iCloud Photos at all. If the worry is Apple or a data breach, Advanced Data Protection fixes it. If the worry is a person who uses your devices or knows your passcode, it doesn't: they open Photos like you do. That's when a separate vault helps.
+Noxium, which we make, is one option. It encrypts photos on the iPhone, behind a pattern that isn't your passcode, and its backup goes to your own iCloud already encrypted, so Apple can't read it even without Advanced Data Protection. How that works: Noxium's encrypted iCloud backup . Other vaults back up differently; we checked 15 in do photo vault apps back up to iCloud .
+Get Noxium free on the App Store →
+### Questions people ask
+Does turning off iCloud Photos delete photos from my iPhone?
+Only if you tap Remove from iPhone . Tap Download Photos & Videos to keep them. Set Download and Keep Originals first, so you keep full-size copies.
+Will my photos stay in iCloud if I turn it off?
+Yes. Turning off Sync this iPhone leaves your library in iCloud and on your other devices. Only Turn Off and Delete Photos removes it, 30 days later.
+How do I stop photos syncing between my iPhone and iPad?
+Turn off Sync this iPad on the iPad, in Settings › [your name] › iCloud › Photos . The iPhone keeps syncing to iCloud. If the iPad belongs to someone else, sign it out of your Apple Account.
+How do I delete photos from iCloud but not from my iPhone?
+Turn off Sync this iPhone and keep the download first. After that, deleting a photo in iCloud no longer touches the copy on your phone. While sync is on, a deletion on one device deletes it everywhere.
+Can I undo Turn Off and Delete Photos?
+Yes, for 30 days. Go back to Settings › [your name] › iCloud › Storage › iCloud Photos and tap Undo Delete . After 30 days the library is gone from iCloud.
+Does turning off iCloud Photos free up iCloud storage?
+Not on one device. The library stays in iCloud, so it still counts. Storage is freed only when you delete photos or use Turn Off and Delete Photos and the 30 days pass.
+### Sources
+- Apple Support: How to turn off iCloud Photos . Both switches on iPhone, iPad, Mac, PC and Apple TV, the Shared Library step, and the 30-day undo. Checked 2 December 2026.
+- iPhone User Guide: Sync photos and videos with iCloud . Optimize iPhone Storage and Download and Keep Originals. Checked 2 December 2026.
+- Apple Support: Download copies of your photos and videos from iCloud Photos . Downloading originals on Mac and iCloud.com. Checked 2 December 2026.
+- Apple Support: Check your Apple Account device list . Removing a device from your account. Checked 2 December 2026.
+- Apple Support: What does iCloud back up? Photos and iCloud Backup. Checked 2 December 2026.
+- Apple Support: iCloud data security overview . Which data is end-to-end encrypted, with and without Advanced Data Protection. Checked 2 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Do vault apps back up to iCloud?
+- Encrypted iCloud backup
+- Is the Hidden album private?
+- Deleting a vault app
 - All guides
 
 ---
@@ -2229,7 +2420,7 @@ Apple, or a legal request to Apple for your iCloud data With standard protection
 Apps you give full access to your library are a grey area. Apple's developer documentation lets an app ask for hidden photos along with the rest. It doesn't say whether the Face ID lock stops that, so we don't claim it does.
 ### Why are your passcode and your other devices the weak points?
 Because the Face ID lock on the Hidden album isn't a separate lock. If Face ID fails or is skipped, your iPhone passcode opens the album. Partners, children and housemates often know that passcode, or have watched it typed. A six-digit code, the default length ( Apple: Use a passcode ), is easy to shoulder-surf in public.
-The second weak point is syncing. With iCloud Photos on, photos you hide on one device are hidden on your other devices too ( Apple ). They exist on every iPad and Mac signed in to your Apple Account. On a Mac, the Hidden album is off by default and opens with Touch ID or the login password. On a shared family iPad, anyone who can unlock it can open the album (see hiding photos on iPad ). If you think someone already has, see did someone open my Hidden album?
+The second weak point is syncing. With iCloud Photos on, photos you hide on one device are hidden on your other devices too ( Apple ). They exist on every iPad and Mac signed in to your Apple Account. On a Mac, the Hidden album is off by default and opens with Touch ID or the login password. On a shared family iPad, anyone who can unlock it can open the album (see hiding photos on iPad ). If you think someone already has, see did someone open my Hidden album? To stop your photos reaching a device, see how to turn off iCloud Photos .
 The third is the Shared Library. In the iCloud Shared Photo Library, a hidden photo moves to the Hidden album for every participant, "where they can view or stop hiding it" ( Apple ).
 ### Is the Hidden album encrypted in iCloud?
 End-to-end, only with Advanced Data Protection. With standard data protection, iCloud Photos is encrypted in transit and on Apple's servers, but Apple holds the keys. With Advanced Data Protection on, Photos is end-to-end encrypted and the keys stay on your trusted devices ( Apple: iCloud data security overview ).
@@ -2866,6 +3057,7 @@ Touch and hold the Photos icon and tap Require Face ID. Then Photos asks for Fac
 - Touch and hold the Photos icon on the Home Screen until the quick actions menu opens.
 - Tap Require Face ID (or Touch ID or Passcode).
 - Tap Require Face ID again and authenticate.
+The same menu can hide an app completely, in a locked Hidden folder. See how to hide apps on iPhone .
 This stops someone you've handed your unlocked phone from browsing your whole library. Apple says information from a locked app may also stay out of notification previews, search and Siri suggestions. What it doesn't protect: the passcode still opens the app, the lock applies only to that one device and doesn't sync through iCloud, and it's all or nothing, so you'll unlock your whole library many times a day.
 #### Showing someone one photo: Guided Access
 To hand over your phone with one photo on screen, use Guided Access. It keeps the phone in the app you're in ( Apple Support ).
@@ -4986,7 +5178,7 @@ Use Apple's Shortcuts app. A shortcut on the Home Screen can have any name and a
 - Tap Add . Then move the real Noxium icon off the Home Screen, so only your shortcut shows.
 This works on any plan, because it is an iOS feature, not a Noxium one. Tapping the shortcut opens Noxium's lock, like the real icon does.
 ### Can you hide Noxium from the Home Screen completely?
-Yes, with iOS itself. On current versions of iOS, iPhone can lock or hide apps you downloaded (not the apps that come with iOS): touch and hold the icon, tap Require Face ID , then Hide , and confirm with Hide App . A hidden app moves to the Hidden folder at the bottom of the App Library, which opens only with Face ID, Touch ID or your passcode ( Apple Personal Safety User Guide: Lock or hide apps ).
+Yes, with iOS itself. On current versions of iOS, iPhone can lock or hide apps you downloaded (not the apps that come with iOS): touch and hold the icon, tap Require Face ID , then Hide , and confirm with Hide App . A hidden app moves to the Hidden folder at the bottom of the App Library, which opens only with Face ID, Touch ID or your passcode ( Apple Personal Safety User Guide: Lock or hide apps ). All five ways to hide an app, and the places a hidden app still shows, are in how to hide apps on iPhone .
 Apple is clear about the limits. A hidden app's name can still appear in Settings › Apps › Hidden Apps , in Screen Time, in Battery Health & Charging, and in your App Store purchase history. Hiding also applies only to that device; it doesn't sync through iCloud. Hiding and a custom icon are two different tools: one removes the icon, the other changes it.
 ### What else does Noxium keep off the screen?
 Noxium hides vault content in the app switcher and during screen recording. Swipe up to switch apps and your photos aren't shown in Noxium's preview. Start a screen recording and the vault's content isn't captured. These cover glances and casual recordings, not spyware on a compromised phone. No app can block a screenshot; see photo vault screenshot protection .
