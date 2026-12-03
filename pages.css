@@ -430,6 +430,16 @@
   list-style: none;
 }
 
+.guide-group + .guide-group { margin-top: 56px; }
+
+.guide-group-title {
+  margin: 0 0 8px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+}
+
 .guide-card a {
   display: flex;
   flex-direction: column;

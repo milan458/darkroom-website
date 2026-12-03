@@ -140,7 +140,15 @@
     "zh-hant": { "hreflang": "zh-Hant", "inLanguage": "zh-Hant", "og": "zh_TW", "label": "繁體中文", "prefix": "/zh-hant", "store": "tw" }
   },
   "sections": {
-    "guide": { "hub": "/guides/", "label": "Guides" },
+    "guide": { "hub": "/guides/", "label": "Guides",
+      "_groups": "The English hub lists its guides under these headings, by \"cluster\", in this order. Guides in no listed cluster go last, under \"More guides\".",
+      "groups": [
+        ["hide-lock", "Hiding and locking photos"],
+        ["hidden-album", "Apple’s Hidden album"],
+        ["backup-recovery", "Backups, moving and recovery"],
+        ["choose-vault", "Choosing a vault app"],
+        ["security", "How vaults keep photos safe"]
+      ] },
     "feature": { "hub": "/features/", "label": "Features" },
     "compare": { "hub": "/compare/", "label": "Comparisons" },
     "scenario": { "hub": "/scenarios/", "label": "Scenarios" },
