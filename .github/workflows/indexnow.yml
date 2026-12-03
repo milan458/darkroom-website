@@ -21,12 +21,25 @@ jobs:
         id: pages
         run: |
           paths=$(python3 - <<'PY'
-          import json, subprocess
+          import json, os, subprocess
           site = json.load(open("site.json"))
           changed = set(subprocess.run(["git", "diff", "--name-only", "HEAD~1", "HEAD"],
                                        capture_output=True, text=True).stdout.split())
-          by_file = {p["file"]: p for p in site["pages"]}
-          print(" ".join(p["path"] for f, p in by_file.items() if f in changed and not p.get("draft")))
+          # English pages from site.json, and translations from i18n/<lang>.json "pages"
+          # (file <lang>/<English file>). A translation takes draft/noindex from its own entry,
+          # else from its English page, as tools/build.py does. Skip drafts and noindex pages.
+          pages = [(p["file"], p["path"], p) for p in site["pages"]]
+          by_path = {p["path"]: p for p in site["pages"]}
+          for lang, loc in site.get("locales", {}).items():
+              f = f"i18n/{lang}.json"
+              if not loc.get("prefix") or not os.path.exists(f):
+                  continue
+              for src, tr in json.load(open(f)).get("pages", {}).items():
+                  base = by_path.get(src)
+                  if base:
+                      pages.append((f"{lang}/{base['file']}", loc["prefix"] + src, {**base, **tr}))
+          print(" ".join(path for f, path, p in pages
+                         if f in changed and not p.get("draft") and not p.get("noindex")))
           PY
           )
           echo "paths=$paths" >> "$GITHUB_OUTPUT"
