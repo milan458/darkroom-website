@@ -1299,27 +1299,6 @@ body.scrolled .nav-wrap { box-shadow: 0 1px 0 var(--line); }
   .waitlist-submit { flex: 1 1 100%; }
 }
 
-/* ---------- 12. Trust row ---------- */
-.trust-row { border-bottom: 1px solid var(--line); }
-
-.trust-list {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 14px 44px;
-  padding-block: 26px;
-}
-
-.trust-list li {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 14px;
-  font-weight: 400;
-  letter-spacing: 0;
-  color: var(--muted);
-}
-
 /* ---------- 13. The difference ---------- */
 .diff-grid {
   display: grid;
@@ -1930,10 +1909,14 @@ body.scrolled .nav-wrap { box-shadow: 0 1px 0 var(--line); }
 @media (max-width: 640px) { .promises { grid-template-columns: minmax(0, 1fr); } }
 .promise-body a { color: var(--text-2); }
 
-.facts-block { margin: 120px 0 0; }
-.facts-block .h3 { font-size: 28px; line-height: 1.15; letter-spacing: -.02em; margin-bottom: 12px; }
-.facts-block .h3 em { font-style: normal; }
-.facts-intro { margin-bottom: 32px; font-size: 16px; color: var(--muted); max-width: 60ch; }
+.facts-link {
+  margin: 64px 0 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  max-width: 62ch;
+  font-size: 16px;
+  color: var(--muted);
+}
 
 .facts-list { border-top: 1px solid var(--line); }
 

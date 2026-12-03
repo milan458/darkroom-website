@@ -170,11 +170,6 @@ Scan with your iPhone camera
 Opens Noxium on the App Store
 Beta open now iOS 17 or later No payment details needed
 Noxium is a private photo vault app for iPhone and iPad, made by Inertia Projects. Photos, videos and notes are encrypted on your device, and you open the vault by drawing a pattern. It is free to start on the App Store.
-- No account
-- No ads
-- No analytics
-- Encrypted on device
-- Opens with Face ID
 ### Hidden is not the same as private.
 Your iPhone can tuck photos into a Hidden album. Noxium seals them: every photo, video and note is encrypted on your device and opens with your pattern. Is the Hidden album private? →
 #### A Hidden album
@@ -210,7 +205,7 @@ Sunday 25 October 9 items
 Library
 Select
 Albums Settings Lock
-### Locked by a shape only you know.
+### How the pattern lock works
 No accounts to break into, no jargon to trust. Three things happen, all of them on your iPhone.
 -
 1
@@ -260,7 +255,7 @@ sealed = AES_256_GCM.seal (photo, using: keys) // Apple CryptoKit
 // 3. Only sealed data goes to your own iCloud
 CloudKit.save (sealed)
 // Wrong pattern? The vault stays sealed.
-### The rest, done properly.
+### What else is in the app
 0:42
 LIVE
 Lisbon, things to keep
@@ -289,61 +284,18 @@ Noxium
 #### Covered when you switch apps
 Vault content is hidden in the app switcher and during screen recording. With Pro, the icon can pass for a Calculator, Notes or Weather app.
 Plus Recently Deleted, which keeps items for 30 days, so mistakes are easy to undo.
-### Your photos stay yours.
-No ads, no accounts, no analytics. The App Store privacy label reads Data Not Collected. Your photos, videos and notes are encrypted on your iPhone, and only encrypted data leaves it.
-- Only you can see your photos
-Your pattern is never stored, and nobody can reset it. Not us, and not Apple.
-- Unreadable in iCloud
-Your backup is encrypted before it leaves your phone, so neither we nor Apple can look at it.
+### What leaves your iPhone
+Only encrypted data. Your photos, videos and notes are encrypted on your iPhone before anything is backed up, and the App Store privacy label reads Data Not Collected.
+- Backups that really restore
+Your vault is backed up to your own iCloud, encrypted before it leaves your phone, so neither we nor Apple can read it. Get a new iPhone, draw your pattern, and everything comes back.
 - Easy to get photos out
 Exports keep full quality and the original dates.
-- Backups that really restore
-Your vault is backed up to your own iCloud, encrypted. Get a new iPhone, draw your pattern, and everything comes back.
-- Fair pricing
-150 photos and 10 videos free, with no ads. If you ever stop paying for Pro, you can still view, export and back up everything.
 - What Noxium protects
 Your photos stay private if someone picks up your unlocked iPhone, looks through its files, or gets hold of your iCloud data. A decoy vault helps if someone asks you to open the app.
 - Good to know
 Someone who watches you draw your pattern could copy it, so draw it out of sight. Face ID can open your main vault, so anyone who can hold your iPhone up to your face could open that one. Your written recovery phrase is a second key: keep it hidden.
-- Made by Inertia Projects
-An independent developer making private, easy-to-use apps for iPhone. No ads, no accounts, and backups go to your own iCloud. business@inertiaprojects.info · More about who makes Noxium →
-#### The facts, plainly.
-Here is exactly what Noxium does, with nothing rounded up. The same list is on our About page .
-What it is
-An iPhone and iPad app that hides photos, videos and notes in encrypted vaults.
-How you open it
-Draw a pattern across at least 6 bolts on a 5×5 plate of 25 bolts. Face ID can open the main vault.
-Encryption
-Everything is encrypted on the device. Keys come from your pattern through Argon2id (libsodium); files are sealed with AES-256-GCM (Apple CryptoKit). Names, dates and places are encrypted too. The pattern is never stored.
-Backup
-An encrypted backup goes to your own private iCloud (CloudKit). On a new iPhone, draw your pattern and the vault restores. Only encrypted data leaves the device.
-Forgot your pattern
-You write down a recovery phrase at setup, and it opens your vault. Nobody can reset a pattern: not the developer, not Apple.
-Decoy vault
-A second pattern opens a separate, harmless vault. The free plan includes 1.
-Emergency erase (Pro)
-A third pattern opens a harmless vault and erases the others.
-Hiding the app
-Change the app icon to a Calculator, Notes or Weather lookalike (Pro). Vault content is hidden in the app switcher and during screen recording.
-Organizing
-Albums, albums inside albums, and albums with their own pattern (Pro). Encrypted notes. Recently Deleted keeps items for 30 days.
-Import and export
-Imports HEIC, ProRAW and Live Photos. Built-in camera. "Send to Noxium" from the share sheet. Exports in full quality with original dates.
-Privacy
-No ads, no accounts, no analytics. App Store privacy label: Data Not Collected.
-Free plan
-150 photos, 10 videos, unlimited notes, 1 decoy vault, full iCloud backup and restore.
-Noxium Pro
-$2.99 a week, $17.99 a year ($1.49 a month) or $39.99 once. Adds unlimited items, emergency erase, iPhone and iPad sync, custom icons, album patterns and shared vaults.
-If Pro ends
-You keep full access to view, export and back up everything already in your vault.
-Requirements
-iOS 17 or iPadOS 17 and later.
-Made by
-Inertia Projects, an independent developer. Contact: business@inertiaprojects.info.
-Status
-Available on the App Store for iPhone and iPad.
-### Noxium next to the others.
+Every fact about Noxium, from the encryption to the limits of the free plan, is listed with nothing rounded up on the About page .
+### How Noxium compares with other vault apps
 How Noxium lines up against five popular alternatives, using each app’s own website, help pages and App Store listing, checked on 29 November 2026. Every ✗ links to its source.
 Noxium compared with popular photo vault apps, checked 29 November 2026
 Feature
@@ -448,7 +400,7 @@ Encrypts photos and videos on your device, locks with Face ID or a PIN, and keep
 All sources checked on 29 November 2026.
 Apps change. If anything here is out of date, email business@inertiaprojects.info and we’ll fix it. App names are trademarks of their owners and are used only to identify their apps.
 See all 17 apps → Vaultaire vs Keepsafe → Keepsafe alternatives with no account →
-### Start free. Upgrade for room.
+### What’s free, and what Pro adds
 #### Free
 For the photos that matter most
 $0
@@ -467,7 +419,7 @@ or $2.99 a week, or $39.99 once
 - Album patterns and custom app icons
 Get Noxium Pro
 Your photos are never held hostage. If Pro ends, you keep full access to view, export and back up everything already in your vault.
-### Answered plainly.
+### Common questions
 Anything else? Write to business@inertiaprojects.info . A person replies.
 01 What is Noxium?
 Noxium is a private photo vault app for iPhone and iPad. It hides photos, videos and notes in encrypted vaults that you open by drawing a pattern across at least 6 of 25 bolts. Everything is encrypted on the device, and an encrypted backup goes to your own iCloud. Noxium is made by Inertia Projects, an independent developer. Comparing apps? See 17 photo vault apps for iPhone, compared .
