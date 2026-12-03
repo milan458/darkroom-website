@@ -90,88 +90,80 @@
   },
   "pages": {
     "/guides/keepsafe-alternatives": {
-      "noindex": true,
-      "source": "2026-11-13",
-      "title": "4 alternativas a Keepsafe sin cuenta ni correo (2026)",
-      "description": "¿Buscas una alternativa a Keepsafe sin cuenta ni correo? Vaultaire, Obscura, Encamera y Noxium comparadas: cifrado, copia en iCloud y señuelos.",
+      "source": "2026-11-28",
+      "title": "Alternativas a Keepsafe sin cuenta: 4 apps y sus precios",
+      "description": "Vaultaire, Obscura, Encamera y Noxium no piden cuenta. Tres venden Pro de por vida a 44,99 €; Keepsafe Premium cuesta 26,49 € al año. Datos de nov. 2026.",
       "headline": "Alternativas a Keepsafe que no necesitan cuenta",
-      "summary": "Bóvedas de fotos que funcionan sin cuenta, comparadas con Keepsafe según sus fichas del App Store.",
+      "summary": "Cuatro cajas fuertes sin cuenta, comparadas con Keepsafe en copia de seguridad, señuelos y precios en España.",
       "crumb": "Alternativas a Keepsafe",
       "keyword": "alternativa a keepsafe",
       "published": "2026-11-12",
-      "updated": "2026-11-14"
+      "updated": "2026-12-03"
     },
     "/guides/how-to-hide-photos-on-iphone": {
-      "noindex": true,
-      "source": "2026-11-15",
-      "title": "Cómo ocultar fotos en el iPhone: todos los métodos (iOS 26)",
-      "description": "Todas las formas de ocultar fotos en el iPhone con iOS 26: álbum Oculto, notas y apps bloqueadas y bóvedas. Qué protege cada una y qué no.",
+      "source": "2026-11-28",
+      "title": "Ocultar fotos en el iPhone: todos los métodos, paso a paso",
+      "description": "Oculta fotos en el iPhone con el álbum Oculto, Face ID en Fotos, una nota bloqueada o una app de caja fuerte. Pasos exactos y qué no protege cada método.",
       "headline": "Cómo ocultar fotos en el iPhone: todos los métodos y qué protege cada uno",
-      "summary": "Todas las formas de ocultar fotos en el iPhone, del álbum Oculto a las bóvedas cifradas, y qué protege de verdad cada una.",
+      "summary": "Todas las formas de ocultar fotos en el iPhone, del álbum Oculto a las cajas fuertes cifradas, y qué protege de verdad cada una.",
       "crumb": "Ocultar fotos en el iPhone",
       "keyword": "ocultar fotos iphone",
       "published": "2026-11-12",
-      "updated": "2026-11-16"
+      "updated": "2026-12-03"
     },
     "/guides/is-iphone-hidden-album-private": {
-      "noindex": true,
-      "source": "2026-10-26",
+      "source": "2026-11-28",
       "title": "¿Es seguro el álbum Oculto del iPhone? Lo que protege",
-      "description": "El álbum Oculto se bloquea con Face ID, pero tu código lo abre y se sincroniza con tus dispositivos. Qué protege y qué no.",
+      "description": "Seguro frente a miradas curiosas, no frente a quien sepa tu código. Qué protege el álbum Oculto del iPhone, qué no y cómo hacerlo más estricto.",
       "headline": "¿Es realmente privado el álbum Oculto del iPhone?",
       "summary": "Qué protege el álbum Oculto de Fotos, qué no protege y cómo hacerlo más estricto.",
       "crumb": "¿Es privado el álbum Oculto?",
       "keyword": "álbum oculto iphone es seguro",
       "published": "2026-11-13",
-      "updated": "2026-11-13"
+      "updated": "2026-12-03"
     },
     "/guides/": {
-      "noindex": true,
-      "source": "2026-10-26",
+      "source": "2026-11-29",
       "title": "Guías para proteger tus fotos privadas en el iPhone",
       "description": "Guías claras para ocultar, bloquear, guardar y pasar fotos privadas en iPhone y iPad, del equipo de la caja fuerte de fotos Noxium.",
       "crumb": "Guías",
       "published": "2026-11-13",
-      "updated": "2026-11-13"
+      "updated": "2026-12-03"
     },
     "/guides/photo-vault-lost-photos": {
-      "noindex": true,
-      "source": "2026-11-11",
+      "source": "2026-11-28",
       "title": "Caja fuerte de fotos: recuperar fotos perdidas o borradas",
-      "description": "¿Faltan fotos en Private Photo Vault, Keepsafe u otra app de caja fuerte? Dónde pueden seguir, cómo recuperarlas y qué no hacer.",
-      "headline": "Tu app de caja fuerte de fotos ha perdido tus fotos: qué hacer ahora",
-      "summary": "Qué hacer, y qué no, cuando desaparecen fotos de una app de caja fuerte, y dónde pueden seguir.",
+      "description": "Recupera fotos de Private Photo Vault, Keepsafe, Gallery Vault y otras cajas fuertes: dónde pueden estar las fotos perdidas o borradas y cómo recuperarlas.",
+      "headline": "Recuperar fotos de una caja fuerte: cómo recuperar fotos perdidas o borradas",
+      "summary": "Dónde pueden seguir las fotos perdidas o borradas de una caja fuerte, qué hacer antes de borrar la app y los pasos de recuperación app por app.",
       "crumb": "Fotos perdidas en la caja fuerte",
       "keyword": "recuperar fotos caja fuerte de fotos",
       "published": "2026-11-14",
-      "updated": "2026-11-14"
+      "updated": "2026-12-03"
     },
     "/guides/forgot-photo-vault-password": {
-      "noindex": true,
-      "source": "2026-11-19",
+      "source": "2026-11-28",
       "title": "¿Olvidaste la contraseña de tu caja fuerte de fotos?",
-      "description": "¿No puedes entrar en tu caja fuerte de fotos? Cómo desbloquearla con la recuperación que ofrece, qué probar primero y qué no hacer para no perder fotos.",
-      "headline": "¿Has olvidado la contraseña o el PIN de tu caja fuerte de fotos? Lo que aún puedes hacer",
-      "summary": "Qué hacer si olvidas el PIN, la contraseña o el patrón de una app de caja fuerte, y cómo funciona cada tipo de recuperación.",
+      "description": "¿Has olvidado la contraseña de tu caja fuerte? Cómo restablecerla en Private Photo Vault, Keepsafe, Gallery Vault y otras, qué probar primero y qué evitar.",
+      "headline": "¿Olvidaste la contraseña de tu caja fuerte de fotos? Cómo restablecerla, app por app",
+      "summary": "Cómo restablecer un PIN, una contraseña o un patrón olvidados en cada app de caja fuerte, también en Android, y qué recuperación es la más segura.",
       "crumb": "Contraseña olvidada",
       "keyword": "olvidé contraseña caja fuerte fotos",
       "published": "2026-11-15",
-      "updated": "2026-11-19"
+      "updated": "2026-12-03"
     },
     "/guides/move-photo-vault-to-new-iphone": {
-      "noindex": true,
-      "source": "2026-11-19",
-      "title": "Caja fuerte de fotos a un iPhone nuevo, sin perder fotos",
-      "description": "Por qué las apps de caja fuerte pierden fotos al cambiar de móvil, y una lista paso a paso para pasar la tuya sin riesgos: antes, durante y después.",
-      "headline": "Cómo pasar una caja fuerte de fotos a un iPhone nuevo sin perder fotos",
-      "summary": "Por qué las apps de caja fuerte pierden fotos al cambiar de móvil, y una lista paso a paso para hacer el cambio con seguridad.",
+      "source": "2026-11-28",
+      "title": "Pasar una caja fuerte de fotos a un iPhone nuevo en 4 pasos",
+      "description": "Inicio rápido trae tu app de caja fuerte, pero no siempre sus fotos. Mira dónde hace la copia y pásala a un iPhone nuevo en 4 pasos sin perder fotos.",
+      "headline": "Cómo pasar una caja fuerte de fotos a un iPhone nuevo en 4 pasos sin perder fotos",
+      "summary": "Cuatro pasos para pasar cualquier app de caja fuerte de fotos a un iPhone nuevo, qué dicen sobre la copia las fichas de las más populares y por qué desaparecen fotos.",
       "crumb": "Caja fuerte a un iPhone nuevo",
       "keyword": "pasar caja fuerte fotos iphone nuevo",
       "published": "2026-11-15",
-      "updated": "2026-11-19"
+      "updated": "2026-12-03"
     },
     "/guides/hidden-photos-iphone": {
-      "noindex": true,
       "source": "2026-11-15",
       "title": "Cómo ver las fotos ocultas en el iPhone (iOS 26)",
       "description": "Encuentra y ve las fotos ocultas en el iPhone, añade fotos al álbum Oculto, bloquéalo y descubre qué pasa en iCloud, en un Mac o en un iPhone nuevo.",
@@ -183,92 +175,84 @@
       "updated": "2026-11-15"
     },
     "/guides/what-is-a-decoy-vault": {
-      "noindex": true,
-      "source": "2026-11-19",
-      "title": "¿Qué es una caja señuelo y de verdad te protege?",
-      "description": "Una caja señuelo es una segunda caja fuerte inofensiva en una app de fotos. Cómo funciona, qué apps la tienen y cuáles son sus límites reales.",
-      "headline": "¿Qué es una caja señuelo y de verdad te protege?",
-      "summary": "Cómo funcionan las cajas señuelo en las apps de caja fuerte de fotos, sus dos tipos, sus límites y cómo configurar una bien.",
+      "source": "2026-11-28",
+      "title": "¿Qué es una caja señuelo? Señuelos, coacción y borrado",
+      "description": "Una caja señuelo abre fotos inofensivas con otro código. Diferencias con el código de coacción y el borrado de emergencia, qué apps los tienen, límites.",
+      "headline": "¿Qué es una caja señuelo y en qué se diferencia de un código de coacción?",
+      "summary": "Cajas señuelo, códigos de coacción y borrado de emergencia: cómo funciona cada uno, en qué se diferencian, qué apps los tienen y lo que ninguno protege.",
       "crumb": "¿Qué es una caja señuelo?",
       "keyword": "caja fuerte señuelo app",
       "published": "2026-11-17",
-      "updated": "2026-11-20"
+      "updated": "2026-12-03"
     },
     "/guides/are-photo-vault-apps-safe": {
-      "noindex": true,
-      "source": "2026-10-26",
-      "title": "¿Son seguras las apps de caja fuerte de fotos?",
-      "description": "¿Son seguras las apps de caja fuerte de fotos? Los riesgos reales, lo que muestran 17 fichas del App Store y una lista para revisar antes de fiarte.",
-      "headline": "¿Son seguras las apps de caja fuerte de fotos? Qué comprobar antes de fiarte de una",
-      "summary": "Los riesgos reales de las apps de caja fuerte de fotos, lo que muestran 17 fichas del App Store y una lista de comprobación.",
+      "source": "2026-11-28",
+      "title": "¿Son seguras las cajas fuertes de fotos? 7 claves",
+      "description": "Algunas apps de caja fuerte de fotos cifran tus fotos; otras solo las esconden tras un PIN. 7 puntos que revisar, etiquetas de 19 apps y Keepsafe.",
+      "headline": "¿Son seguras las apps de caja fuerte de fotos? 7 puntos que revisar antes de fiarte de una",
+      "summary": "Si las apps de caja fuerte de fotos son seguras, una lista de 7 puntos sobre cifrado, las etiquetas de privacidad de 19 apps y las contrapartidas de Keepsafe.",
       "crumb": "¿Son seguras las cajas fuertes?",
       "keyword": "son seguras las apps de caja fuerte de fotos",
       "published": "2026-11-17",
-      "updated": "2026-11-17"
+      "updated": "2026-12-03"
     },
     "/guides/lock-photos-iphone-face-id": {
-      "noindex": true,
-      "source": "2026-11-18",
-      "title": "Cómo bloquear fotos en el iPhone con Face ID o un patrón",
-      "description": "Bloquea fotos en el iPhone: el álbum Oculto, la app Fotos con Face ID, notas bloqueadas, Acceso guiado y apps de caja fuerte con su propio patrón.",
-      "headline": "Cómo bloquear fotos en el iPhone con Face ID, un código o un patrón",
-      "summary": "Todas las formas de poner fotos tras Face ID o un código aparte en el iPhone, y cuándo basta cada una.",
+      "source": "2026-11-28",
+      "title": "Cómo bloquear fotos en el iPhone: Face ID, código o patrón",
+      "description": "Pon Face ID a tus fotos del iPhone: ocúltalas y el álbum Oculto se bloquea. Además, cómo bloquear la app Fotos, una nota o un álbum con su propio código.",
+      "headline": "Cómo bloquear fotos en el iPhone con Face ID, paso a paso",
+      "summary": "Cómo poner Face ID a tus fotos del iPhone en Ajustes › Apps › Fotos, más el bloqueo de la app Fotos, las notas bloqueadas y las apps de caja fuerte, y lo que no impide cada uno.",
       "crumb": "Bloquear fotos",
       "keyword": "bloquear fotos iphone",
       "published": "2026-11-16",
-      "updated": "2026-11-18"
+      "updated": "2026-12-03"
     },
     "/best-photo-vault-apps-iphone": {
-      "noindex": true,
-      "source": "2026-11-22",
-      "title": "Las mejores apps de caja fuerte de fotos para iPhone (2026)",
-      "description": "17 apps de caja fuerte de fotos para iPhone comparadas: cifrado, copia, caja señuelo, rastreo y precios en el App Store de España. Con fuentes y fechas.",
-      "headline": "Las mejores apps de caja fuerte de fotos para iPhone en 2026, comparadas",
-      "summary": "17 apps de caja fuerte de fotos para iPhone y el álbum Oculto de Apple, comparados lado a lado, con método y fuentes.",
-      "crumb": "Mejores cajas fuertes de fotos",
+      "source": "2026-11-28",
+      "title": "Mejor caja fuerte de fotos para iPhone (2026): 17 apps",
+      "description": "¿Qué app de caja fuerte de fotos es mejor para iPhone? 17 comparadas en cifrado, copia, señuelo, anuncios y precio en el App Store de España, con fuentes.",
+      "headline": "¿Cuál es la mejor caja fuerte de fotos para iPhone? 17 apps comparadas",
+      "summary": "Cuál es la mejor app de caja fuerte de fotos para iPhone según lo que necesites, más 17 apps y el álbum Oculto de Apple lado a lado, con fuentes.",
+      "crumb": "Cajas fuertes de fotos comparadas",
       "keyword": "mejor app caja fuerte fotos iphone",
       "published": "2026-11-18",
-      "updated": "2026-11-24"
+      "updated": "2026-12-03"
     },
     "/guides/how-to-hide-videos-on-iphone": {
-      "noindex": true,
-      "source": "2026-11-18",
-      "title": "Cómo ocultar vídeos en el iPhone (iOS 26)",
-      "description": "Oculta vídeos en el iPhone con el álbum Oculto, una nota bloqueada o una app caja fuerte. Qué cambia con vídeos 4K, Live Photos y el espacio de iCloud.",
+      "source": "2026-11-28",
+      "title": "Cómo ocultar vídeos en el iPhone (y seguir viéndolos)",
+      "description": "Oculta vídeos en el iPhone con el álbum Oculto o una caja fuerte. Por qué una nota bloqueada no admite vídeos y qué revisar en vídeos grandes e iCloud.",
       "headline": "Cómo ocultar vídeos en el iPhone sin que dejen de reproducirse",
-      "summary": "Las formas de ocultar vídeos en el iPhone y qué comprobar para que los vídeos grandes se sigan importando y reproduciendo.",
+      "summary": "Las formas de ocultar vídeos en el iPhone, por qué una nota bloqueada no los admite y qué comprobar para que los vídeos grandes se sigan importando y reproduciendo.",
       "crumb": "Ocultar vídeos",
       "keyword": "ocultar vídeos iphone",
       "published": "2026-11-18",
-      "updated": "2026-11-18"
+      "updated": "2026-12-03"
     },
     "/guides/how-encrypted-photo-vaults-work": {
-      "noindex": true,
-      "source": "2026-10-26",
-      "title": "Cómo funciona una caja fuerte de fotos cifrada",
-      "description": "Qué es el cifrado en una caja fuerte de fotos: claves, Argon2id, AES-256-GCM y copias, sin tecnicismos, y cómo detectar una que solo oculta.",
+      "source": "2026-11-28",
+      "title": "Cómo funciona una caja fuerte de fotos cifrada, sin líos",
+      "description": "Cómo cifra tus fotos una app de caja fuerte: claves, Argon2id, AES-256-GCM y copias cifradas, sin tecnicismos, y qué dicen usar 9 apps rivales.",
       "headline": "Cómo funcionan las cajas fuertes de fotos cifradas, explicado fácil",
-      "summary": "Claves, derivación de claves, AES-256-GCM y copias cifradas, explicado sin tecnicismos.",
+      "summary": "Claves, estiramiento de claves, AES-256-GCM y copias cifradas, explicado sin tecnicismos.",
       "crumb": "Cómo funciona el cifrado",
       "keyword": "caja fuerte de fotos cifrada",
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-03"
     },
     "/guides/vaultaire-vs-keepsafe": {
-      "noindex": true,
-      "source": "2026-11-12",
-      "title": "Vaultaire o Keepsafe: comparativa de cajas fuertes",
-      "description": "Vaultaire no pide cuenta y hace la copia en tu iCloud. Keepsafe usa una cuenta de correo y su propia nube. Precio, cifrado y caja señuelo, comparados.",
+      "source": "2026-11-28",
+      "title": "Vaultaire o Keepsafe (2026): cuenta, copia y precio",
+      "description": "Vaultaire no pide cuenta y copia en tu iCloud. Keepsafe usa correo y su propia nube. Pro: 22,99 € al año frente a 26,49 €. Ambas tienen caja señuelo.",
       "headline": "Vaultaire o Keepsafe: ¿qué caja fuerte de fotos te encaja?",
-      "summary": "Vaultaire y Keepsafe comparadas según sus fichas del App Store: cuenta, copia de seguridad, precio, cifrado y caja señuelo.",
+      "summary": "Vaultaire y Keepsafe comparadas según sus fichas del App Store y sus propias páginas: cuenta, copia de seguridad, precios en España, cifrado y cajas señuelo.",
       "crumb": "Vaultaire o Keepsafe",
       "keyword": "vaultaire o keepsafe",
       "published": "2026-11-22",
-      "updated": "2026-11-22"
+      "updated": "2026-12-03"
     },
     "/features/pattern-lock": {
-      "noindex": true,
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "Caja fuerte de fotos con patrón: así funciona Noxium",
       "description": "Noxium se abre con un patrón que pasa por 6 o más de 25 pernos. Cómo se convierte en tu clave, cuántos patrones hay y cómo elegir uno fuerte.",
       "headline": "Bloqueo con patrón: Noxium se abre con una forma, no con un PIN",
@@ -276,11 +260,10 @@
       "crumb": "Bloqueo con patrón",
       "keyword": "caja fuerte de fotos con patrón",
       "published": "2026-11-22",
-      "updated": "2026-11-22"
+      "updated": "2026-12-03"
     },
     "/features/on-device-encryption": {
-      "noindex": true,
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "App de caja fuerte de fotos cifrada: qué cifra Noxium",
       "description": "Noxium cifra cada foto, vídeo y nota en el iPhone con AES-256-GCM, con una clave que sale de tu patrón mediante Argon2id. Qué cubre y qué no.",
       "headline": "Cifrado en el dispositivo: qué cifra Noxium, y cómo",
@@ -288,52 +271,112 @@
       "crumb": "Cifrado en el dispositivo",
       "keyword": "app caja fuerte fotos cifrada iphone",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/encrypted-icloud-backup": {
-      "noindex": true,
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "Caja fuerte de fotos con copia cifrada en iCloud: Noxium",
-      "description": "Noxium hace una copia cifrada de tu caja fuerte en tu propio iCloud. Qué se sube, cómo restaurarla en un iPhone nuevo y lo que no puede hacer.",
+      "description": "Noxium guarda una copia cifrada de tu caja fuerte en tu propio iCloud. Qué se sube, cómo restaurarla en un iPhone nuevo y lo que la copia no puede hacer.",
       "headline": "Copia cifrada en iCloud: tu caja fuerte, en tu iCloud, ilegible para cualquier otra persona",
       "summary": "Cómo funciona la copia cifrada de Noxium en tu propio iCloud, cómo restaurarla y sus límites.",
       "crumb": "Copia cifrada en iCloud",
       "keyword": "caja fuerte fotos copia icloud",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/": {
-      "noindex": true,
-      "source": "2026-11-12",
+      "source": "2026-11-29",
       "title": "Funciones de Noxium: patrón, cifrado y cajas señuelo",
       "description": "Lo que hace la caja fuerte de fotos Noxium, función a función: bloqueo con patrón, cifrado en el dispositivo, copia cifrada en iCloud, cajas señuelo y más.",
       "crumb": "Funciones",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/recovery-phrase": {
-      "noindex": true,
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "Frase de recuperación de la caja fuerte de fotos",
       "description": "¿Olvidaste tu patrón? La frase de recuperación de Noxium abre tu caja fuerte y nadie puede restablecerla por ti. Cómo funciona, dónde guardarla y límites.",
       "headline": "Frase de recuperación: la llave de repuesto que solo tienes tú",
-      "summary": "Cómo la frase de recuperación de 8 palabras de Noxium abre tu caja fuerte si olvidas el patrón, y cómo guardarla bien.",
+      "summary": "Cómo la frase de recuperación de Noxium abre tu caja fuerte si olvidas el patrón, y cómo guardarla bien.",
       "crumb": "Frase de recuperación",
       "keyword": "caja fuerte de fotos frase de recuperación",
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-03"
     },
     "/compare/keepsafe": {
-      "noindex": true,
-      "source": "2026-11-14",
-      "title": "Keepsafe: opiniones (2026) y comparativa con Noxium",
-      "description": "Keepsafe sincroniza con una cuenta de correo y su propia nube, con anuncios en el plan gratuito. Qué hace bien, en qué falla y cómo se compara.",
+      "source": "2026-11-28",
+      "title": "Keepsafe opiniones (2026): análisis y comparativa con Noxium",
+      "description": "Opiniones sobre Keepsafe: inicio de sesión por correo, su propia nube (200 elementos gratis), caja señuelo en Premium y anuncios en el plan gratuito.",
       "headline": "Keepsafe: opiniones y comparativa con Noxium en 2026",
       "summary": "Una opinión justa sobre Keepsafe a partir de su ficha del App Store y su centro de ayuda, comparado con Noxium.",
       "crumb": "Noxium o Keepsafe",
       "keyword": "keepsafe opiniones",
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-03"
+    },
+    "/compare/privault": {
+      "source": "2026-11-14",
+      "title": "Privault: opiniones (2026) y comparativa con Noxium",
+      "description": "Privault tiene bloqueo numérico, código señuelo y código de borrado, pero su ficha no muestra copia de seguridad ni actualizaciones desde feb. de 2025.",
+      "headline": "Privault: opiniones y comparativa con Noxium en 2026",
+      "summary": "Una opinión justa sobre Privault a partir de su ficha del App Store, comparado punto por punto con Noxium.",
+      "crumb": "Noxium o Privault",
+      "keyword": "privault opiniones",
+      "published": "2026-11-26",
+      "updated": "2026-11-26",
+      "noindex": true
+    },
+    "/compare/apple-hidden-album": {
+      "source": "2026-11-15",
+      "title": "Álbum Oculto o app de caja fuerte de fotos",
+      "description": "El álbum Oculto es gratis y se bloquea con Face ID, pero tu código lo abre y se sincroniza en todas partes. Así se compara con una caja fuerte como Noxium.",
+      "headline": "Álbum Oculto o app de caja fuerte de fotos: ¿qué necesitas?",
+      "summary": "El álbum Oculto de Apple comparado punto por punto con una app de caja fuerte de fotos, y cuándo basta cada uno.",
+      "crumb": "Noxium o el álbum Oculto",
+      "keyword": "álbum oculto o caja fuerte de fotos",
+      "published": "2026-11-27",
+      "updated": "2026-11-27"
+    },
+    "/compare/": {
+      "title": "Noxium frente a otras apps de caja fuerte de fotos",
+      "description": "Noxium frente a Keepsafe, Private Photo Vault, Vaultaire y otras cajas fuertes de fotos para iPhone, punto por punto, con precios del App Store de España.",
+      "crumb": "Comparativas",
+      "source": "2026-11-29",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
+    },
+    "/compare/vaultaire": {
+      "title": "Vaultaire: opiniones (2026) y comparativa con Noxium",
+      "description": "Opiniones sobre Vaultaire: AES-256-GCM, patrón 5×5, sin cuenta y copia gratis en iCloud, con 72 valoraciones. Qué hace bien y en qué difiere de Noxium.",
+      "headline": "Vaultaire: opiniones y comparativa con Noxium en 2026",
+      "summary": "Una opinión justa sobre Vaultaire a partir de su ficha del App Store y su web, comparado punto por punto con Noxium.",
+      "crumb": "Noxium o Vaultaire",
+      "keyword": "vaultaire opiniones",
+      "source": "2026-11-28",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
+    },
+    "/compare/private-photo-vault": {
+      "title": "Private Photo Vault: opiniones (2026) frente a Noxium",
+      "description": "Opiniones de Private Photo Vault (Pic Safe): informe de intrusos, contraseña señuelo, recuperación por correo y copia Cloud Vault solo con Premium.",
+      "headline": "Private Photo Vault: opiniones y comparativa con Noxium",
+      "summary": "Una opinión justa sobre Private Photo Vault (Pic Safe) a partir de su ficha del App Store y su web, comparada con Noxium.",
+      "crumb": "Noxium o Private Photo Vault",
+      "keyword": "private photo vault opiniones",
+      "source": "2026-11-28",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
+    },
+    "/guides/photo-vault-no-subscription-no-ads": {
+      "title": "Caja fuerte de fotos sin suscripción ni anuncios",
+      "description": "Qué cajas fuertes de fotos para iPhone tienen pago único, cuáles muestran anuncios y qué es gratis. Precios del App Store de España, noviembre de 2026.",
+      "headline": "Apps de caja fuerte de fotos sin suscripción ni anuncios",
+      "summary": "Qué apps de caja fuerte venden un pago único, cuáles tienen anuncios y qué pasa con tus fotos si dejas de pagar.",
+      "crumb": "Cajas fuertes sin suscripción",
+      "keyword": "caja fuerte de fotos sin suscripción",
+      "source": "2026-11-28",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
     }
   },
   "facts": [

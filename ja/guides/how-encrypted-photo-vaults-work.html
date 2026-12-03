@@ -16,18 +16,24 @@
 
     gtag('config', 'G-WWNMHW99TP');
   </script>
-  <title>写真保管庫アプリの暗号化のしくみをやさしく解説</title>
-  <meta name="description" content="写真保管庫の暗号化とは？ 鍵、Argon2id、AES-256-GCM、暗号化バックアップを専門用語なしで解説。隠すだけのアプリの見分け方も。">
+  <title>写真保管庫アプリの仕組み：暗号化をやさしく解説</title>
+  <meta name="description" content="写真保管庫アプリが写真を暗号化するしくみ。鍵、Argon2id、AES-256-GCM、暗号化バックアップを専門用語なしで解説し、他社 9 アプリの説明も比較。">
   <link rel="canonical" href="https://getnoxium.app/ja/guides/how-encrypted-photo-vaults-work">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="alternate" hreflang="en" href="https://getnoxium.app/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/guides/how-encrypted-photo-vaults-work">
   <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/guides/how-encrypted-photo-vaults-work">
   <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/guides/how-encrypted-photo-vaults-work">
   <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/guides/how-encrypted-photo-vaults-work">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Noxium">
-  <meta property="og:title" content="写真保管庫アプリの暗号化のしくみをやさしく解説">
-  <meta property="og:description" content="写真保管庫の暗号化とは？ 鍵、Argon2id、AES-256-GCM、暗号化バックアップを専門用語なしで解説。隠すだけのアプリの見分け方も。">
+  <meta property="og:title" content="写真保管庫アプリの仕組み：暗号化をやさしく解説">
+  <meta property="og:description" content="写真保管庫アプリが写真を暗号化するしくみ。鍵、Argon2id、AES-256-GCM、暗号化バックアップを専門用語なしで解説し、他社 9 アプリの説明も比較。">
   <meta property="og:url" content="https://getnoxium.app/ja/guides/how-encrypted-photo-vaults-work">
   <meta property="og:image" content="https://getnoxium.app/assets/og/noxium-og.png">
   <meta property="og:image:width" content="1200">
@@ -35,10 +41,10 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="ja_JP">
   <meta property="article:published_time" content="2026-11-20">
-  <meta property="article:modified_time" content="2026-11-20">
+  <meta property="article:modified_time" content="2026-12-03">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="写真保管庫アプリの暗号化のしくみをやさしく解説">
-  <meta name="twitter:description" content="写真保管庫の暗号化とは？ 鍵、Argon2id、AES-256-GCM、暗号化バックアップを専門用語なしで解説。隠すだけのアプリの見分け方も。">
+  <meta name="twitter:title" content="写真保管庫アプリの仕組み：暗号化をやさしく解説">
+  <meta name="twitter:description" content="写真保管庫アプリが写真を暗号化するしくみ。鍵、Argon2id、AES-256-GCM、暗号化バックアップを専門用語なしで解説し、他社 9 アプリの説明も比較。">
   <meta name="twitter:image" content="https://getnoxium.app/assets/og/noxium-og.png">
   <meta name="twitter:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta name="apple-itunes-app" content="app-id=6824616093">
@@ -79,12 +85,12 @@
         "@type": "Article",
         "@id": "https://getnoxium.app/ja/guides/how-encrypted-photo-vaults-work#article",
         "headline": "暗号化された写真保管庫のしくみを、わかりやすく解説",
-        "description": "写真保管庫の暗号化とは？ 鍵、Argon2id、AES-256-GCM、暗号化バックアップを専門用語なしで解説。隠すだけのアプリの見分け方も。",
+        "description": "写真保管庫アプリが写真を暗号化するしくみ。鍵、Argon2id、AES-256-GCM、暗号化バックアップを専門用語なしで解説し、他社 9 アプリの説明も比較。",
         "url": "https://getnoxium.app/ja/guides/how-encrypted-photo-vaults-work",
         "mainEntityOfPage": "https://getnoxium.app/ja/guides/how-encrypted-photo-vaults-work",
         "image": "https://getnoxium.app/assets/guides/noxium-lock.jpg",
         "datePublished": "2026-11-20",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-03",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -125,18 +131,26 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "写真保管庫アプリは暗号化されている？",
+            "name": "保管庫アプリはどういう仕組み？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "されているものもあれば、されていないものもあります。多くは普通のファイルの前に PIN の画面を出すだけです。AES-256 のような暗号方式の名前と、バックアップ前にデバイス上で暗号化されることを確認しましょう。"
+              "text": "写真をアプリの中に、アプリ独自のコードの奥にしまいます。よいアプリはさらに、コードでしか開けない鍵で写真を 1 枚ずつ暗号化するので、保存されたファイルはコードがなければ読めません。"
             }
           },
           {
             "@type": "Question",
-            "name": "軍事レベルの暗号化とはどういう意味？",
+            "name": "iPhone のおすすめ暗号化アプリは？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "たいていは標準の暗号方式である AES のことです。鍵がどう作られ、どこに保管されるかはわからず、そちらのほうが重要です。"
+              "text": "誰にとっても一番というアプリはありません。暗号方式（AES-256-GCM など）を明示し、バックアップの前にデバイス上で暗号化し、メールでコードをリセットできない保管庫を選びましょう。アプリの比較は 保管庫アプリの比較ページ にまとめています。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "写真保管庫アプリは暗号化されている？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "暗号化しているものもあれば、何も書いていないものもあります。表に載せたほかの 9 アプリの説明とヘルプページのうち、AES-256-GCM を明記しているのが 2 つ、AES を明記しているのがさらに 2 つ、暗号化に触れていないのが 2 つでした。"
             }
           },
           {
@@ -144,7 +158,7 @@
             "name": "Argon2id とは？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "パスワードやパターンを、ゆっくりと大量のメモリを使って暗号化の鍵に変える鍵導出関数です。コードの推測に手間がかかるようになります。"
+              "text": "パスワードやパターンを鍵に変える鍵導出関数です。推測のたびに決まった量のメモリと時間を使うので、コードを当てるのにコストがかかります。RFC 9106 で標準化されています。"
             }
           },
           {
@@ -152,7 +166,7 @@
             "name": "暗号化された保管庫はハッキングされる？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "弱点は暗号化そのものではありません。短いコード、ほかの人に見られたコード、ほかの場所に残った暗号化されていないコピーが弱点です。長いコードを使い、読み込んだあとは元の写真を削除しましょう。"
+              "text": "弱点は暗号方式そのものではありません。短いコード、ほかの人に見られたコード、ほかの場所に残った暗号化されていないコピーが弱点です。長いコードを使い、読み込んだあとは元の写真を削除しましょう。"
             }
           }
         ]
@@ -176,7 +190,7 @@
           <a href="/#features">機能</a>
           <a href="/#security">セキュリティ</a>
           <a href="/#pricing">料金</a>
-          <a href="/compare/">比較</a>
+          <a href="/ja/compare/">比較</a>
           <a href="/ja/guides/">ガイド</a>
         </div>
 
@@ -219,80 +233,105 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>ガイド · 暗号化のしくみ</p>
         <h1>暗号化された写真保管庫のしくみを、わかりやすく解説</h1>
         <!-- build:byline -->
-        <p class="byline"><span>著者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>最終更新日：<time datetime="2026-11-20">2026年11月20日</time></span></p>
+        <p class="byline"><span>著者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>公開日：<time datetime="2026-11-20">2026年11月20日</time></span><span aria-hidden="true">·</span><span>最終更新日：<time datetime="2026-12-03">2026年12月3日</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">結論</span>
-          <p>暗号化された写真保管庫は、1 枚ごとの写真を秘密の鍵でかき混ぜるので、鍵がなければファイルは読めません。PIN やパスワード、パターンは、iPhone の中でその鍵（または鍵を開ける鍵）に変換されます。推測に手間がかかるよう、わざとゆっくり行われます。普通のファイルの前に PIN の画面を置くだけの保管庫は、写真を隠しているだけで暗号化はしていません。</p>
+          <p>暗号化する写真保管庫アプリは、写真を 1 枚ずつ秘密の鍵でかき混ぜるので、保存されたファイルは鍵がなければ読めません。PIN、パスワード、パターンは、iPhone の上でその鍵（またはその鍵を開ける鍵）に変換されます。この変換はわざと遅くしてあり、推測するたびにコストがかかります。普通のファイルの前に PIN 画面を置くだけの保管庫は、写真を隠しているだけで、暗号化はしていません。</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>保管庫アプリは「暗号化」という言葉が大好きで、「軍事レベル」と付け加えるものもあります。どちらも中身についてはほとんど何も語っていません。このガイドでは、写真保管庫の本当の暗号化とは何なのかを数式なしで説明します。アプリのうたい文句を読んで、その意味がわかるようになるはずです。</p>
+        <p>写真保管庫アプリは、写真を 1 枚ずつ秘密の鍵で暗号化することで成り立っています。そのため、iPhone やクラウドに保存されたファイルは、その鍵がなければ読めません。鍵を開けるのはあなたのコード（PIN、パスワード、パターン）なので、攻撃者が推測しなければならないのはコードです。このガイドは、「保管庫アプリの仕組み」や「iPhone のおすすめ暗号化アプリ」を検索した人に向けて、保管庫のセキュリティの説明を読んで意味がわかるように、数学抜きで解説します。</p>
+        <p>保管庫アプリは「暗号化」という言葉が大好きです。でも、それだけではほとんど何もわかりません。以下では、本当の暗号化に何が必要か、人気アプリのいくつかが自分の暗号化について何と書いているか、そしてどんな暗号化でも守れないものは何かを説明します。</p>
 
         <h2 id="lock-vs-encrypt">写真を「隠す」と「暗号化する」の違いは？</h2>
         <p>隠すのは、普通の写真の前にドアを置くことです。暗号化は、写真そのものを読めないデータに変えることです。</p>
-        <p>隠すだけの保管庫は、写真を普通の画像ファイルとしてアプリ内に保存し、表示の前に PIN の画面を出します。ほかの経路（パソコンへのバックアップ、フォレンジックツール、不具合）でそのファイルにたどり着いた人には、写真が見えてしまいます。暗号化する保管庫が保存するのは、かき混ぜられたデータだけです。鍵がなければ、ファイルを完璧にコピーしても役に立ちません。</p>
+        <p>隠すだけの保管庫は、写真を普通の画像ファイルとしてアプリ内に保存し、表示する前に PIN 画面を出します。別の経路（パソコンへのバックアップ、フォレンジックツール、不具合）でそのファイルにたどり着いた人には、写真が見えてしまいます。暗号化する保管庫が保存するのは、かき混ぜられたデータだけです。鍵がなければ、ファイルを完全にコピーしても役に立ちません。iPhone 自体の「非表示」アルバムは前者です。理由は<a href="/ja/guides/is-iphone-hidden-album-private">iPhone の「非表示」アルバムはプライベート？</a>で説明しています。</p>
 
-        <h2 id="keys">暗号化の「鍵」とは？</h2>
-        <p>鍵とは、暗号化がデータをかき混ぜたり元に戻したりするのに使う、長いランダムな数です。256 ビットの鍵には約 10<sup>77</sup> 通りの値があり、どんなコンピュータでも試しきれません。鍵そのものを当てられる人はいないのです。</p>
-        <p>だから攻撃者は鍵そのものではなく、鍵を開けるもの、つまりあなたのコードを狙います。</p>
-
-        <h2 id="stretching">PIN やパターンはどうやって鍵になる？</h2>
-        <p>「鍵導出関数」が、コードを鍵に変換します。優れた鍵導出関数はわざと遅く、メモリを多く使うので、推測するたびに実際の時間がかかります。</p>
-        <p>コードは短いので、これが重要です。4 桁の PIN は 10,000 通りしかありません。1 回の推測が 1 マイクロ秒なら、コンピュータは 100 分の 1 秒ですべて試せます。1 回に 0.5 秒と大量のメモリが必要なら、4 桁の PIN でも同じ総当たりに 1 時間以上かかり、文字や点が 1 つ増えるごとに桁違いに長くなります。長くランダムなパスワードなら、事実上推測できません。</p>
+        <h2 id="stretching">PIN やパターンはどうやって暗号鍵になる？</h2>
+        <p>「鍵導出関数」という、コードを鍵に変えるレシピを使います。よい鍵導出関数はわざと遅く、最良のものはメモリも大量に使うので、推測 1 回ごとに本物の時間とハードウェアが必要になります。</p>
+        <p>鍵は長いランダムな数です。米国の NIST が FIPS 197 で標準化した暗号方式 AES は、128、192、256 ビットの鍵を使います（<a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST: AES</a>、英語）。256 ビットの鍵には 2<sup>256</sup> 通り、約 10<sup>77</sup> 通りの値があるので、鍵そのものを当てる人はいません。攻撃者が狙うのは、鍵を開けるコードのほうです。</p>
+        <p>だからこそ「引き伸ばし」が重要です。4 桁の PIN は 10,000 通りしかありません。1 回の推測が 1 マイクロ秒なら、コンピュータは 100 分の 1 秒ですべて試せます。1 回の推測に 0.5 秒かかれば、同じ総当たりに約 83 分かかります。文字やボルトが 1 つ増えるごとに、その時間は何倍にもなります。</p>
         <ul>
-          <li><strong>Argon2id</strong> は、現在推奨されている方式です。「メモリハード」なので、グラフィックカードや専用チップで高速化するのにコストがかかります。</li>
-          <li><strong>PBKDF2</strong> は古くからある方式で、今も広く使われています。遅いものの、専用ハードウェアでの攻撃は Argon2id より安くつきます。</li>
+          <li><strong>Argon2id</strong> は「メモリハード」な関数です。推測のたびに時間だけでなく決まった量のメモリが必要なので、解読専用ハードウェアのコストが上がります。その標準である RFC 9106 は、Argon2id をすべての実装が対応すべき方式と定め、メモリの少ないデバイス向けの 2 つ目の推奨設定として 64 MiB のメモリと 3 回のパスを挙げています（<a href="https://www.rfc-editor.org/rfc/rfc9106" rel="noopener">RFC 9106</a>、英語）。</li>
+          <li><strong>PBKDF2 のような関数</strong>は、ハッシュを何度も繰り返します。遅いものの、メモリはあまり使いません。パスワードからの鍵導出についての NIST のガイドラインは SP 800-132 で、NIST は 2023 年に改訂する予定だと発表しています（<a href="https://csrc.nist.gov/pubs/sp/800/132/final" rel="noopener">NIST SP 800-132</a>、英語）。</li>
           <li><strong>単純なハッシュ、あるいは何もなし</strong>の場合、推測はほぼタダです。</li>
         </ul>
-        <p>私たちが開発している Noxium は、64 MiB のメモリと 3 回のパスで Argon2id を使い、さらにランダムな 128 ビットのソルトを加えて、同じパターンから同じ鍵が二度と生まれないようにしています。5×5 のグリッドで何通りのパターンが作れるかは、<a href="/ja/features/pattern-lock">Noxium のパターンロック</a>のページで紹介しています。</p>
+        <p>さらにランダムな「ソルト」を混ぜるので、同じコードでも 2 つの保管庫で同じ鍵になることはありません。RFC 9106 によれば、128 ビットのソルトならどんな用途にも十分です。私たちが開発している Noxium は、Argon2id を使ってパターンから鍵を導出し、パターン自体は保存しません。5×5 のボルトプレートで何通りのパターンが作れるかは、<a href="/ja/features/pattern-lock">パターンロックのページ</a>で紹介しています。</p>
 
-        <h2 id="aes">AES-256-GCM とはどういう意味？</h2>
-        <p>写真をかき混ぜる暗号方式で、改ざんも検出できるモードで使われます。</p>
+        <h2 id="aes">AES-256-GCM と「鍵の中の鍵」とは？</h2>
+        <p>AES-256-GCM は写真をかき混ぜる暗号方式で、改ざんも検出できるモードで使われます。</p>
         <ul>
-          <li><strong>AES</strong> は、政府や銀行、そして iPhone 自体も使っている標準の暗号方式です。</li>
+          <li><strong>AES</strong> は標準の暗号方式です（<a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST FIPS 197</a>、英語）。</li>
           <li><strong>256</strong> は鍵の長さ（ビット数）です。</li>
-          <li><strong>GCM</strong> は認証タグを付け加えます。暗号化されたファイルが 1 ビットでも変更・破損すれば、壊れた写真を出す代わりに復号が失敗します。</li>
+          <li><strong>GCM</strong> は、NIST が「認証付き暗号」と呼ぶモードです（<a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D</a>、英語）。暗号化されたファイルが書き換えられたり壊れたりすると、壊れた写真を出す代わりに復号が失敗します。</li>
         </ul>
-        <p>「軍事レベルの暗号化」は、たいてい AES のことを言っているだけです。大事なのは、鍵が何から作られ、どこに保管され、バックアップも暗号化されているかどうかです。</p>
-
-        <h2 id="wrapping">よい保管庫が「鍵の中に鍵」を使うのはなぜ？</h2>
-        <p>写真をすべて暗号化し直さずにコードを変えられるようにするため、そして 1 つのファイルの鍵が漏れてもほかが無事でいられるようにするためです。</p>
+        <p>「軍事レベル」や「銀行レベル」の暗号化といった宣伝文句は、たいてい AES のことを言っているだけです。大事なのは、鍵が何から作られ、どこに保管され、バックアップも暗号化されているかどうかです。</p>
+        <p>よい保管庫は「鍵の中の鍵」も使います。Apple が iPhone のストレージに使っているのと同じ考え方です。iOS の「Data Protection（データ保護）」では、ファイルごとに専用の鍵があり、その鍵はクラス鍵で包まれ、クラス鍵はデバイスのハードウェア鍵と、一部のクラスではパスコードによって守られています（<a href="https://support.apple.com/guide/security/sece8608431d/web" rel="noopener">Apple Platform Security: Data Protection</a>、英語）。保管庫も、あなたのコードで同じことをします。</p>
         <ol class="steps">
-          <li>あなたのコードが引き伸ばされて<strong>ラッピング鍵</strong>になります。</li>
+          <li>コードが引き伸ばされて<strong>ラッピング鍵</strong>になります。</li>
           <li>ラッピング鍵が、暗号化された形でしか保存されていないランダムな<strong>保管庫の鍵</strong>を開けます。</li>
-          <li>保管庫の鍵が、写真・ビデオ・メモ 1 つずつに別々に用意されたランダムな<strong>ファイルの鍵</strong>を開けます。</li>
+          <li>保管庫の鍵が、写真・ビデオ・メモを 1 つずつ暗号化している<strong>ファイルの鍵</strong>を開けます。</li>
         </ol>
-        <p>コードを変えても、保管庫の鍵を包み直すだけで済みます。復元フレーズも同じしくみで、同じ保管庫の鍵をもう 1 つ別に包んだものです。だからコードでもフレーズでも保管庫が開きます。大きなビデオは多くの場合ブロックごとに暗号化され、ファイル全体を先に復号しなくても再生できます。Noxium は 1 MiB のブロックを使い、ブロックごとに認証タグを付けています。鍵の階層の全体像はトップページの<a href="/#security">セキュリティのセクション</a>に、各層の説明は<a href="/ja/features/on-device-encryption">デバイス上の暗号化</a>のページにあります。</p>
+        <p>こうしておけば、コードを変えても写真をすべて暗号化し直す必要はなく、保管庫の鍵を包み直すだけで済みます。復元フレーズは、同じ保管庫の鍵をもう 1 つ別に包んだものにできるので、コードでもフレーズでも保管庫が開きます。Noxium の各層については、<a href="/ja/features/on-device-encryption">デバイス上での暗号化</a>のページで説明しています。</p>
 
         <h2 id="backup">暗号化されたバックアップは、どうやってプライバシーを守る？</h2>
-        <p>何かをアップロードする前に iPhone 上で暗号化するので、クラウドにはかき混ぜられたデータしか保存されません。これをエンドツーエンド暗号化と呼びます。</p>
-        <p>見分け方は簡単です。その会社は、メールでコードをリセットして写真を返してくれますか？ もしそうなら、会社は鍵にたどり着けます。会社のシステムやあなたのメールに侵入した人も同じです。そうでないなら、バックアップを復号できるのはあなただけです。コードと復元フレーズの両方をなくすとアクセスできなくなるのも、そのためです。</p>
-        <p>Noxium は、写真、サムネール、そしてその名前・日付・場所を iPhone 上で暗号化し、その暗号化されたデータだけをあなた自身のプライベートな iCloud（CloudKit）にバックアップします。Apple は保存しますが、読むことはできません。</p>
+        <p>何かをアップロードする前に iPhone 上で暗号化するので、クラウドには最初から最後まで、かき混ぜられたデータしか保存されません。これがエンドツーエンド暗号化です。</p>
+        <p>見分け方は簡単です。その会社は、メールでコードをリセットして写真を返してくれますか？ もしそうなら、会社は鍵にたどり着けます。会社のシステムやあなたのメールに侵入した人も同じです。もしできないなら、バックアップを復号できるのはあなただけです。だからこそ、コードと復元フレーズの両方を失うと、アクセスも失います。そうなってしまった場合は、<a href="/ja/guides/forgot-photo-vault-password">写真保管庫のパスワードを忘れたら</a>をご覧ください。</p>
+        <p>Noxium は、名前・日付・場所を含むすべてをデバイス上で暗号化し、暗号化されたデータだけをあなた自身のプライベートな iCloud（CloudKit）に送ります。パターンは誰にもリセットできません。私たちにも、Apple にもです。</p>
+
+        <h2 id="ios">iPhone はもともと写真を暗号化しているのでは？</h2>
+        <p>はい。デバイスとパスコードに結びついた鍵で暗号化しています。ただ、iPhone のロックが解除されていれば、手にした人は誰でも「写真」を開けます。保管庫は、専用の鍵を持つ 2 つ目の錠を加えるものです。</p>
+        <ul>
+          <li><strong>iPhone 上では。</strong>iOS は「Data Protection（データ保護）」によってファイルごとに専用の鍵で暗号化し、鍵の管理は Secure Enclave を基点にしています（<a href="https://support.apple.com/guide/security/sece3bee0835" rel="noopener">Apple Platform Security: Encryption overview</a>、英語）。これはロックされた状態でなくした iPhone を守ります。ただし、パスコードを知っている人から、あるアプリの写真だけを切り離して守るものではありません。</li>
+          <li><strong>「非表示」アルバム。</strong>開くには Face ID かパスコードが必要ですが、それは同じパスコードで、アルバムはほかのデバイスとも同期されます。<a href="/ja/guides/lock-photos-iphone-face-id">iPhone で写真にロックをかける方法</a>をご覧ください。</li>
+          <li><strong>iCloud 写真。</strong>標準のデータ保護では、鍵は Apple が持っています。高度なデータ保護をオンにすると、iCloud 写真はエンドツーエンドで暗号化されます（<a href="https://support.apple.com/ja-jp/102651" rel="noopener">Apple：iCloud データセキュリティの概要</a>）。</li>
+        </ul>
+        <p>保管庫が自分のコードから作った鍵で暗号化していれば、iPhone のパスコードだけでは開きません。</p>
+
+        <h2 id="spot">保管庫アプリが本当に暗号化しているか見分けるには？</h2>
+        <p>何を名指ししているかを読みましょう。誰にとっても一番という iPhone の暗号化アプリはありませんが、信頼できるアプリは次のことを教えてくれます。</p>
+        <ul>
+          <li>「安全」だけでなく、暗号方式と鍵導出の名前（たとえば AES-256-GCM と Argon2id）。</li>
+          <li>暗号化がバックアップの前に、デバイス上で行われること。</li>
+          <li>メールでコードをリセットできるかどうか。できるなら、そのアプリは鍵にたどり着けます。</li>
+          <li>単なる「安全なクラウド」ではなく、バックアップがあなたの鍵で暗号化されること。</li>
+          <li>できれば、公開された暗号化コードか、第三者によるレビュー。</li>
+        </ul>
+        <p>人気の保管庫アプリのいくつかが何と書いているかを、以下にまとめました。載せているのは各社の説明で、私たちのテスト結果ではありません。</p>
+        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="apps-caption">
+          <table class="data-table">
+            <caption id="apps-caption">各アプリの米国 App Store の説明（Keepsafe はヘルプセンター）が暗号化について書いていること（2026 年 11 月 28 日確認）</caption>
+            <thead><tr><th scope="col">アプリ</th><th scope="col">暗号化についての説明</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/photo-vault-vaultaire/id6758529311" rel="noopener">Vaultaire</a></th><td>iPhone 上で AES-256-GCM。ランダムなファイル鍵をパターンで開ける。バックアップは iCloud に送る前に暗号化</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/obscura-encrypted-photo-vault/id6759755376" rel="noopener">Obscura</a></th><td>AES-256-GCM。鍵導出は 600,000 回。24 語の復元キー。暗号化のコードはオープンソース</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/encamera-encrypted-photo-vault/id1639202616" rel="noopener">Encamera</a></th><td>すべてのメディアを暗号化。コードは公開されていてレビュー可能。説明に暗号方式の名前はなし</td></tr>
+              <tr><th scope="row"><a href="https://support.getkeepsafe.com/hc/en-us/articles/360035454311-How-does-Keepsafe-protect-my-data" rel="noopener">Keepsafe</a></th><td>256 ビット AES、保存時のファイル暗号化、暗号化されたバックアップ（ヘルプセンター）</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/secret-photos-kyms/id471303390" rel="noopener">KYMS</a></th><td>AES。鍵の長さとモードは記載なし</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/privault-private-photo-vault/id1186436980" rel="noopener">Privault</a></th><td>パスコードで開く「暗号化ストレージ」。暗号方式の名前はなし</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/private-photo-vault-pic-safe/id417571834" rel="noopener">Private Photo Vault</a></th><td>「暗号化クラウドバックアップ」。暗号方式の名前はなし</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/spv-secret-photo-vault/id1449239240" rel="noopener">SPV - Secret Photo Vault</a></th><td>記載なし。PIN で保護し、デバイス上にのみ保存</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/hide-photos-video-hide-it-pro/id523488488" rel="noopener">Hide it Pro</a></th><td>記載なし</td></tr>
+              <tr class="is-noxium"><th scope="row">Noxium<small>私たちのアプリ</small></th><td>デバイス上で AES-256-GCM。鍵はパターンから Argon2id で導出。デバイスの外に出るのは暗号化されたデータだけ</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>「記載なし」は、そのアプリが暗号化していない証拠ではありません。開発元が公開している情報からは判断できない、という意味です。コードの公開は役に立ちますが、監査ではありません。暗号化の部分しか含まれていないこともありますし、App Store で配布されているビルドがそのコードと一致するかを確かめるのは簡単ではありません。Noxium はオープンソースではありません。その代わり、何を使っているかを<a href="/ja/features/on-device-encryption">デバイス上での暗号化</a>のページで公開しています。アプリごとの詳しいレビューは、<a href="/ja/best-photo-vault-apps-iphone">iPhone のおすすめ写真保管庫アプリ</a>をご覧ください。</p>
 
         <h2 id="limits">暗号化で防げないことは？</h2>
         <ul>
-          <li><strong>コードを入力するところを見られること、</strong>あるいは入力を強要されること。</li>
-          <li><strong>開いたままの保管庫。</strong>画面上でロックが解除されている間は、写真が見えます。よいアプリはすぐにロックし、App スイッチャーでも中身を隠します。</li>
+          <li><strong>コードを入力するところを見られること、</strong>あるいは入力を強要されること。<a href="/ja/guides/what-is-a-decoy-vault">おとり保管庫</a>が役立つのは後者で、前者には効きません。</li>
+          <li><strong>開いたままの保管庫。</strong>画面上でロックが解除されている間は、写真が見えます。よいアプリは App スイッチャーで中身を隠します。Noxium は画面収録中も隠します。スクリーンショットを防げるアプリはありません。詳しくは<a href="/guides/photo-vault-screenshot-protection">写真保管庫のスクリーンショット対策</a>をご覧ください。</li>
           <li><strong>短いコード。</strong>遅い鍵導出は役に立ちますが、4 桁の PIN なら総当たりで試しきれてしまいます。</li>
           <li><strong>保管庫の外にあるコピー。</strong>「写真」や「メッセージ」、「最近削除した項目」に残った元の写真などです。</li>
         </ul>
-
-        <h2 id="spot">保管庫が本当に暗号化しているか見分けるには？</h2>
-        <ul>
-          <li>「安全」と言うだけでなく、暗号方式と鍵導出の名前（たとえば AES-256-GCM と Argon2id や PBKDF2）を挙げている。</li>
-          <li>暗号化がバックアップの前に、デバイス上で行われると書いている。</li>
-          <li>メールでコードをリセットできない。または、できることを正直に書いている。</li>
-          <li>バックアップについて、単なる「安全なクラウド」ではなく、あなたの鍵で暗号化されると説明している。</li>
-          <li>理想を言えば、暗号化のコードがオープンソースか、第三者に検証されている。</li>
-        </ul>
-        <p>2026 年 10 月の時点で、私たちが比較した 17 の保管庫アプリのうち、App Store の説明で AES-256-GCM を挙げていたのは 2 つだけでした。すべてのアプリは<a href="/ja/best-photo-vault-apps-iphone">比較ページ</a>でご覧いただけます。</p>
         <figure class="shot">
           <img src="/assets/guides/noxium-lock.jpg" alt="Noxium のロック画面：パターンは Argon2id で引き伸ばされ、保管庫を開ける鍵になる" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>Noxium では、パターンそのものは保存されません。Argon2id で引き伸ばされ、保管庫を開ける鍵になります。</figcaption>
+          <figcaption>Noxium では、パターンは保存されません。鍵は Argon2id でパターンから作られます。</figcaption>
         </figure>
 
         <div class="cta-card">
@@ -307,23 +346,37 @@
         <h2 id="faq">よくある質問</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>写真保管庫アプリは暗号化されている？</span></span></summary>
-            <div class="faq-body"><p>されているものもあれば、されていないものもあります。多くは普通のファイルの前に PIN の画面を出すだけです。AES-256 のような暗号方式の名前と、バックアップ前にデバイス上で暗号化されることを確認しましょう。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>保管庫アプリはどういう仕組み？</span></span></summary>
+            <div class="faq-body"><p>写真をアプリの中に、アプリ独自のコードの奥にしまいます。よいアプリはさらに、コードでしか開けない鍵で写真を 1 枚ずつ暗号化するので、保存されたファイルはコードがなければ読めません。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>軍事レベルの暗号化とはどういう意味？</span></span></summary>
-            <div class="faq-body"><p>たいていは標準の暗号方式である AES のことです。鍵がどう作られ、どこに保管されるかはわからず、そちらのほうが重要です。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>iPhone のおすすめ暗号化アプリは？</span></span></summary>
+            <div class="faq-body"><p>誰にとっても一番というアプリはありません。暗号方式（AES-256-GCM など）を明示し、バックアップの前にデバイス上で暗号化し、メールでコードをリセットできない保管庫を選びましょう。アプリの比較は<a href="/ja/best-photo-vault-apps-iphone">保管庫アプリの比較ページ</a>にまとめています。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>写真保管庫アプリは暗号化されている？</span></span></summary>
+            <div class="faq-body"><p>暗号化しているものもあれば、何も書いていないものもあります。表に載せたほかの 9 アプリの説明とヘルプページのうち、AES-256-GCM を明記しているのが 2 つ、AES を明記しているのがさらに 2 つ、暗号化に触れていないのが 2 つでした。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Argon2id とは？</span></span></summary>
-            <div class="faq-body"><p>パスワードやパターンを、ゆっくりと大量のメモリを使って暗号化の鍵に変える鍵導出関数です。コードの推測に手間がかかるようになります。</p></div>
+            <div class="faq-body"><p>パスワードやパターンを鍵に変える鍵導出関数です。推測のたびに決まった量のメモリと時間を使うので、コードを当てるのにコストがかかります。RFC 9106 で標準化されています。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>暗号化された保管庫はハッキングされる？</span></span></summary>
-            <div class="faq-body"><p>弱点は暗号化そのものではありません。短いコード、ほかの人に見られたコード、ほかの場所に残った暗号化されていないコピーが弱点です。長いコードを使い、読み込んだあとは元の写真を削除しましょう。</p></div>
+            <div class="faq-body"><p>弱点は暗号方式そのものではありません。短いコード、ほかの人に見られたコード、ほかの場所に残った暗号化されていないコピーが弱点です。長いコードを使い、読み込んだあとは元の写真を削除しましょう。</p></div>
           </details>
         </div>
 
+        <h2 id="sources">出典</h2>
+        <ul>
+          <li><a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST: AES (FIPS 197)</a>。標準の暗号方式としての AES と、その鍵の長さ。2026 年 11 月 28 日確認。</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D: GCM and GMAC</a>。認証付き暗号としての GCM。2026 年 11 月 28 日確認。</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106" rel="noopener">RFC 9106: Argon2</a>。主要な方式としての Argon2id、推奨設定、ソルトの長さ。2026 年 11 月 28 日確認。</li>
+          <li><a href="https://support.apple.com/guide/security/sece8608431d/web" rel="noopener">Apple Platform Security: Data Protection</a>。iPhone でファイルごとの鍵をクラス鍵で包むしくみ。2026 年 11 月 28 日確認。</li>
+          <li><a href="https://support.apple.com/ja-jp/102651" rel="noopener">Apple サポート：iCloud データセキュリティの概要</a>。iCloud 写真がエンドツーエンドで暗号化される条件。2026 年 11 月 28 日確認。</li>
+        </ul>
+
+        <p class="how-made"><em>このガイドの作り方：AI の助けを借りて下書きし、Noxium を開発する Inertia Projects が上記の出典と照らし合わせて確認しました。</em></p>
         <p><em>誤りや古い情報を見つけたら、<a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> までお知らせください。修正します。</em></p>
       </article>
 
@@ -331,15 +384,15 @@
         <nav class="toc" aria-label="目次">
           <p class="toc-title">このページの内容</p>
           <ol>
-            <li><a href="#lock-vs-encrypt">隠すと暗号化の違い</a></li>
-            <li><a href="#keys">鍵とは</a></li>
-            <li><a href="#stretching">コードから鍵へ</a></li>
-            <li><a href="#aes">AES-256-GCM</a></li>
-            <li><a href="#wrapping">鍵の中に鍵</a></li>
+            <li><a href="#lock-vs-encrypt">隠すか、暗号化するか</a></li>
+            <li><a href="#stretching">コードが鍵になるまで</a></li>
+            <li><a href="#aes">AES-256-GCM と鍵の中の鍵</a></li>
             <li><a href="#backup">暗号化されたバックアップ</a></li>
-            <li><a href="#limits">暗号化の限界</a></li>
-            <li><a href="#spot">見分け方</a></li>
+            <li><a href="#ios">iPhone 自体の暗号化</a></li>
+            <li><a href="#spot">本当に暗号化しているかの見分け方</a></li>
+            <li><a href="#limits">暗号化にできないこと</a></li>
             <li><a href="#faq">よくある質問</a></li>
+            <li><a href="#sources">出典</a></li>
           </ol>
         </nav>
         <!-- build:related -->
@@ -392,7 +445,7 @@
   <li><a href="/ja/guides/vaultaire-vs-keepsafe">Vaultaire と Keepsafe</a></li>
               <li><a href="/ja/guides/">すべてのガイド</a></li>
               <li><a href="/ja/features/">機能</a></li>
-  <li><a href="/compare/">Comparisons</a></li>
+  <li><a href="/ja/compare/">比較</a></li>
   <li><a href="/free-tools/">Free tools</a></li>
             </ul>
           </div>

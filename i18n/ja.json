@@ -90,78 +90,78 @@
   },
   "pages": {
     "/guides/keepsafe-alternatives": {
-      "source": "2026-11-13",
-      "title": "Keepsafeの代わり4選：アカウント・メール不要（2026）",
-      "description": "アカウントもメールも不要なKeepsafeの代わりを比較。Vaultaire、Obscura、Encamera、Noxiumの暗号化とiCloudバックアップ。",
+      "source": "2026-11-28",
+      "title": "Keepsafeの代わり4選：アカウント不要と価格",
+      "description": "Vaultaire、Obscura、Encamera、Noxiumはアカウント不要。買い切り¥4,000〜¥6,000、Keepsafeは年¥2,700。",
       "headline": "アカウント不要で使える、Keepsafe の代わりになる写真保管庫",
-      "summary": "アカウントなしで使える写真保管庫アプリを、App Store の掲載情報をもとに Keepsafe と比較します。",
+      "summary": "アカウント不要の保管庫 4 つを、バックアップ、おとり、日本の App Store の価格で Keepsafe と比較します。",
       "crumb": "Keepsafe の代わり",
       "keyword": "keepsafe 代わり",
       "published": "2026-11-12",
-      "updated": "2026-11-14"
+      "updated": "2026-12-03"
     },
     "/guides/how-to-hide-photos-on-iphone": {
-      "source": "2026-11-15",
-      "title": "iPhoneで写真を隠す方法：全手段と守れる範囲（iOS 26）",
-      "description": "iOS 26のiPhoneで写真を隠す方法を全部解説。「非表示」アルバム、メモのロック、アプリのロック、保管庫アプリで何が守れて何が守れないか。",
+      "source": "2026-11-28",
+      "title": "iPhoneで写真を隠す方法：全手段の手順と守れる範囲",
+      "description": "iPhoneで写真を隠す方法。「非表示」アルバム、写真アプリのFace ID、メモのロック、保管庫アプリの手順と、それぞれ守れないもの。",
       "headline": "iPhone で写真を隠す方法：すべての方法と、それぞれが守れる範囲",
       "summary": "「非表示」アルバムから暗号化保管庫アプリまで、iPhone で写真を隠すすべての方法と、それぞれが本当に守れる範囲。",
       "crumb": "iPhone で写真を隠す方法",
       "keyword": "iphone 写真 隠す",
       "published": "2026-11-12",
-      "updated": "2026-11-16"
+      "updated": "2026-12-03"
     },
     "/guides/is-iphone-hidden-album-private": {
-      "source": "2026-10-26",
+      "source": "2026-11-28",
       "title": "iPhoneの「非表示」アルバムは安全？守れる範囲を解説",
-      "description": "「非表示」アルバムはFace IDでロックされますが、パスコードで開けて、ほかのデバイスにも同期されます。守れることと守れないこと。",
+      "description": "のぞき見には強く、パスコードを知る人には弱い。iPhone の「非表示」アルバムが守れること、守れないこと、もっと厳しくする方法。",
       "headline": "iPhone の「非表示」アルバムは本当にプライベート？",
       "summary": "写真アプリの「非表示」アルバムが守れること、守れないこと、そしてもっと厳しく設定する方法。",
       "crumb": "「非表示」アルバムは安全？",
       "keyword": "iphone 非表示アルバム 安全",
       "published": "2026-11-13",
-      "updated": "2026-11-13"
+      "updated": "2026-12-03"
     },
     "/guides/": {
-      "source": "2026-10-26",
+      "source": "2026-11-29",
       "title": "iPhoneの写真プライバシーガイド一覧",
       "description": "iPhoneとiPadでプライベートな写真を隠す・ロックする・バックアップする・移行する方法。Noxium写真保管庫の開発チームが解説します。",
       "crumb": "ガイド",
       "published": "2026-11-13",
-      "updated": "2026-11-13"
+      "updated": "2026-12-03"
     },
     "/guides/photo-vault-lost-photos": {
-      "source": "2026-11-11",
-      "title": "写真保管庫アプリの写真が消えた時の復元方法",
-      "description": "Private Photo VaultやKeepsafeなどの保管庫アプリから写真が消えたら。まだ残っている可能性がある場所、復元の手順、やってはいけないこと。",
-      "headline": "写真保管庫アプリから写真が消えたときに、今すぐやること",
-      "summary": "保管庫アプリから写真が消えたときにやるべきこと・やってはいけないこと、そして写真が残っていそうな場所。",
+      "source": "2026-11-28",
+      "title": "写真保管庫の復元：消えた・削除した写真を取り戻す",
+      "description": "Private Photo Vault、Keepsafe、Gallery Vault などの保管庫で消えた・削除した写真が残っている場所と、取り戻す方法。",
+      "headline": "写真保管庫の復元：消えた写真・削除した写真を取り戻す方法",
+      "summary": "保管庫から消えた・削除した写真が残っていそうな場所、アプリを削除する前にやること、アプリ別の復元手順。",
       "crumb": "保管庫の写真が消えた",
       "keyword": "写真保管庫 復元",
       "published": "2026-11-14",
-      "updated": "2026-11-14"
+      "updated": "2026-12-03"
     },
     "/guides/forgot-photo-vault-password": {
-      "source": "2026-11-19",
+      "source": "2026-11-28",
       "title": "写真保管庫のパスワードを忘れた時の対処法",
-      "description": "写真保管庫アプリに入れなくなったら。アプリごとの復旧方法、最初に試すこと、写真を失わないためにやってはいけないこと。",
-      "headline": "写真保管庫のパスワードや PIN を忘れたら？ まだできること",
-      "summary": "保管庫アプリの PIN、パスワード、パターンを忘れたときにできることと、復旧方式ごとの仕組み。",
+      "description": "保管庫のパスワードを忘れたら。Private Photo Vault や Keepsafe などのアプリ別リセット手順と、やってはいけないこと。",
+      "headline": "写真保管庫のパスワードを忘れたら？ アプリ別のリセット方法",
+      "summary": "保管庫アプリの PIN、パスワード、パターンを忘れたときのアプリ別リセット方法（Android を含む）と、いちばん安全な復旧方法。",
       "crumb": "パスワードを忘れた",
       "keyword": "写真保管庫 パスワード 忘れた",
       "published": "2026-11-15",
-      "updated": "2026-11-19"
+      "updated": "2026-12-03"
     },
     "/guides/move-photo-vault-to-new-iphone": {
-      "source": "2026-11-19",
-      "title": "写真保管庫を新しい iPhone に移す方法",
-      "description": "機種変更で保管庫アプリの写真が消える理由と、移行の前・最中・後に確認する手順。写真を失わずに新しい iPhone へ移すためのチェックリストです。",
-      "headline": "写真保管庫を新しい iPhone に移す方法：写真を失わないために",
-      "summary": "機種変更で保管庫アプリの写真が消える理由と、安全に移行するためのステップごとのチェックリスト。",
+      "source": "2026-11-28",
+      "title": "写真保管庫を新しい iPhone に移す 4 つの手順",
+      "description": "クイックスタートでアプリは戻っても、写真が戻るとは限りません。バックアップ先を確かめ、4 つの手順で写真を失わずに新しい iPhone へ移しましょう。",
+      "headline": "写真保管庫を新しい iPhone に移す方法：写真を失わない 4 つの手順",
+      "summary": "どの写真保管庫アプリでも新しい iPhone へ移せる 4 つの手順、人気の保管庫が掲載ページでバックアップについて書いていること、写真が消える理由。",
       "crumb": "保管庫を新しい iPhone へ",
       "keyword": "写真保管庫 機種変更 引き継ぎ",
       "published": "2026-11-15",
-      "updated": "2026-11-19"
+      "updated": "2026-12-03"
     },
     "/guides/hidden-photos-iphone": {
       "source": "2026-11-15",
@@ -175,84 +175,84 @@
       "updated": "2026-11-15"
     },
     "/guides/what-is-a-decoy-vault": {
-      "source": "2026-11-19",
-      "title": "おとり保管庫とは？ 本当に守ってくれるのか",
-      "description": "おとり保管庫は、写真保管庫アプリの中にある当たり障りのない 2 つ目の保管庫。仕組み、対応アプリ、そして本当の限界を解説します。",
-      "headline": "おとり保管庫とは？ 本当にあなたを守ってくれるのか",
-      "summary": "写真保管庫アプリのおとり保管庫の仕組み、2 つの種類、限界、上手な設定方法。",
+      "source": "2026-11-28",
+      "title": "おとり保管庫とは？ デュレスコードや緊急消去との違い",
+      "description": "おとり保管庫は 2 つ目のコードで無害な写真を開く機能。デュレスコードや緊急消去との違い、対応アプリ、そしてそれぞれの限界を解説。",
+      "headline": "おとり保管庫とは？ デュレスコードとの違いは",
+      "summary": "おとり保管庫、デュレスコード、緊急消去の仕組みと違い、対応アプリ、そしてどれにも守れないもの。",
       "crumb": "おとり保管庫とは",
       "keyword": "おとり保管庫 アプリ",
       "published": "2026-11-17",
-      "updated": "2026-11-20"
+      "updated": "2026-12-03"
     },
     "/guides/are-photo-vault-apps-safe": {
-      "source": "2026-10-26",
-      "title": "写真保管庫アプリは安全？ 確認すべきこと",
-      "description": "写真保管庫アプリは本当に安全？ 本当のリスク、17 本の App Store ページから分かること、写真を預ける前のチェックリスト。",
-      "headline": "写真保管庫アプリは安全？ 信用する前に確認すべきこと",
-      "summary": "写真保管庫アプリの本当のリスク、17 本の App Store ページから分かること、確認用のチェックリスト。",
+      "source": "2026-11-28",
+      "title": "写真保管庫アプリは安全？ 7 つのチェック",
+      "description": "写真を暗号化する保管庫アプリもあれば、PIN で隠すだけのものも。信用する前の 7 項目、19 本のプライバシーラベル、Keepsafe。",
+      "headline": "写真保管庫アプリは安全？ 信用する前の 7 項目チェックリスト",
+      "summary": "写真保管庫アプリは安全か、暗号化を確かめる 7 項目、19 本のプライバシーラベル、Keepsafe のトレードオフ。",
       "crumb": "保管庫アプリは安全？",
       "keyword": "写真保管庫 アプリ 安全",
       "published": "2026-11-17",
-      "updated": "2026-11-17"
+      "updated": "2026-12-03"
     },
     "/guides/lock-photos-iphone-face-id": {
-      "source": "2026-11-18",
+      "source": "2026-11-28",
       "title": "iPhone の写真をロックする方法（Face ID・パターン）",
-      "description": "iPhone の写真をロックする方法：「非表示」アルバム、Face ID で開く写真アプリ、ロックしたメモ、アクセスガイド、独自パターンの保管庫アプリ。",
-      "headline": "iPhone の写真を Face ID、パスコード、パターンでロックする方法",
-      "summary": "iPhone の写真を Face ID や別のコードで守る方法と、それぞれで十分な場面。",
+      "description": "iPhone の写真に Face ID をかける方法：非表示にすると「非表示」アルバムがロックされます。「写真」アプリ全体、メモ、独自コードのアルバムも解説。",
+      "headline": "iPhone の写真を Face ID でロックする方法（手順つき）",
+      "summary": "「設定」›「アプリ」›「写真」で写真に Face ID をかける方法と、「写真」アプリのロック、ロックしたメモ、保管庫アプリ、それぞれで防げないこと。",
       "crumb": "写真をロック",
       "keyword": "iphone 写真 ロック",
       "published": "2026-11-16",
-      "updated": "2026-11-18"
+      "updated": "2026-12-03"
     },
     "/best-photo-vault-apps-iphone": {
-      "source": "2026-11-22",
-      "title": "iPhone 写真保管庫アプリおすすめ比較（2026）",
-      "description": "iPhone 向け写真保管庫アプリ 17 本を比較：暗号化、バックアップ、おとり保管庫、トラッキング、日本の App Store での価格。出典と日付付き。",
-      "headline": "iPhone 向け写真保管庫アプリおすすめ比較（2026 年）",
-      "summary": "iPhone 向け写真保管庫アプリ 17 本と Apple の「非表示」アルバムを、方法と出典付きで横並び比較。",
+      "source": "2026-11-28",
+      "title": "iPhone 写真保管庫アプリおすすめ 17 本比較（2026）",
+      "description": "iPhone で一番おすすめの写真保管庫アプリは？ 17 本を暗号化、バックアップ、おとり、広告、日本の App Store 価格で比較。出典付き。",
+      "headline": "iPhone で一番おすすめの写真保管庫アプリは？ 17 本を比較",
+      "summary": "目的別に一番おすすめの iPhone 写真保管庫アプリと、17 本のアプリと Apple の「非表示」アルバムの横並び比較。出典付き。",
       "crumb": "写真保管庫アプリ比較",
       "keyword": "写真保管庫 アプリ おすすめ",
       "published": "2026-11-18",
-      "updated": "2026-11-24"
+      "updated": "2026-12-03"
     },
     "/guides/how-to-hide-videos-on-iphone": {
-      "source": "2026-11-18",
-      "title": "iPhoneで動画を隠す方法（iOS 26）",
-      "description": "iPhoneの動画を「非表示」アルバム、ロックしたメモ、保管庫アプリで隠す方法。4K動画、Live Photos、iCloudの容量で気をつけること。",
-      "headline": "iPhone でビデオを隠す方法：再生できる状態のまま",
-      "summary": "iPhone でビデオを隠す方法と、大きなビデオも読み込み・再生できるように確認すること。",
+      "source": "2026-11-28",
+      "title": "iPhone で動画を隠す方法：再生できるまま",
+      "description": "iPhone の動画を「非表示」アルバムや保管庫アプリで隠す方法。ロックしたメモに動画を入れられない理由と、大きな動画や iCloud で確認すること。",
+      "headline": "iPhone で動画を隠す方法：再生できる状態のまま",
+      "summary": "iPhone でビデオを隠す方法、ロックしたメモにビデオを入れられない理由、大きなビデオも読み込み・再生できるように確認すること。",
       "crumb": "ビデオを隠す",
       "keyword": "iphone 動画 隠す",
       "published": "2026-11-18",
-      "updated": "2026-11-18"
+      "updated": "2026-12-03"
     },
     "/guides/how-encrypted-photo-vaults-work": {
-      "source": "2026-10-26",
-      "title": "写真保管庫アプリの暗号化のしくみをやさしく解説",
-      "description": "写真保管庫の暗号化とは？ 鍵、Argon2id、AES-256-GCM、暗号化バックアップを専門用語なしで解説。隠すだけのアプリの見分け方も。",
+      "source": "2026-11-28",
+      "title": "写真保管庫アプリの仕組み：暗号化をやさしく解説",
+      "description": "写真保管庫アプリが写真を暗号化するしくみ。鍵、Argon2id、AES-256-GCM、暗号化バックアップを専門用語なしで解説し、他社 9 アプリの説明も比較。",
       "headline": "暗号化された写真保管庫のしくみを、わかりやすく解説",
-      "summary": "鍵、鍵導出、AES-256-GCM、暗号化されたバックアップを専門用語なしで解説します。",
+      "summary": "鍵、鍵の引き伸ばし、AES-256-GCM、暗号化されたバックアップを専門用語なしで解説します。",
       "crumb": "暗号化のしくみ",
       "keyword": "写真保管庫 暗号化 仕組み",
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-03"
     },
     "/guides/vaultaire-vs-keepsafe": {
-      "source": "2026-11-12",
-      "title": "Vaultaire と Keepsafe を比較",
+      "source": "2026-11-28",
+      "title": "Vaultaire と Keepsafe を比較（2026）",
       "description": "Vaultaire はアカウント不要で自分の iCloud にバックアップ。Keepsafe はメールアカウントと自社クラウド。料金・暗号化・おとり機能を比較。",
       "headline": "Vaultaire と Keepsafe、あなたに合う写真保管庫はどっち？",
-      "summary": "App Store の掲載情報をもとに、アカウント、バックアップ、料金、暗号化、おとり保管庫を比較します。",
+      "summary": "App Store のページと各社のサイトをもとに、アカウント、バックアップ、日本での料金、暗号化、おとり保管庫を比較します。",
       "crumb": "Vaultaire と Keepsafe",
       "keyword": "vaultaire keepsafe 比較",
       "published": "2026-11-22",
-      "updated": "2026-11-22"
+      "updated": "2026-12-03"
     },
     "/features/pattern-lock": {
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "パターンロックの写真保管庫 Noxium",
       "description": "Noxium は 25 本中 6 本以上のボルトを通るパターンで開きます。パターンが鍵になるしくみ、パターンの数、強いパターンの選び方。",
       "headline": "パターンロック：Noxium は PIN ではなく形で開く",
@@ -260,59 +260,123 @@
       "crumb": "パターンロック",
       "keyword": "写真保管庫 パターンロック",
       "published": "2026-11-22",
-      "updated": "2026-11-22"
+      "updated": "2026-12-03"
     },
     "/features/on-device-encryption": {
-      "source": "2026-11-13",
-      "title": "暗号化の写真保管庫アプリ Noxium の中身",
+      "source": "2026-11-29",
+      "title": "暗号化の写真保管庫アプリ：Noxium が暗号化するもの",
       "description": "Noxium は写真・ビデオ・メモを iPhone 上で AES-256-GCM で暗号化。鍵はパターンから Argon2id で生成。守れるものと守れないもの",
       "headline": "デバイス上の暗号化：Noxium が何を、どう暗号化するか",
       "summary": "Noxium が iPhone 上で暗号化するもの、パターンからファイルまでの鍵のつながり、暗号化の限界。",
       "crumb": "デバイス上の暗号化",
       "keyword": "暗号化 写真保管庫 アプリ iphone",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/encrypted-icloud-backup": {
-      "source": "2026-11-13",
-      "title": "写真保管庫の暗号化 iCloud バックアップ",
+      "source": "2026-11-29",
+      "title": "写真保管庫の暗号化 iCloud バックアップ：Noxium",
       "description": "Noxium は保管庫の暗号化コピーを自分の iCloud にバックアップ。何が送られるか、新しい iPhone での復元方法、できないこと。",
       "headline": "暗号化 iCloud バックアップ：保管庫はあなたの iCloud に、ほかの誰にも読めない形で",
       "summary": "Noxium の暗号化バックアップのしくみ、復元方法、限界を説明します。",
       "crumb": "暗号化 iCloud バックアップ",
       "keyword": "写真保管庫 icloud バックアップ",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/": {
-      "source": "2026-11-12",
+      "source": "2026-11-29",
       "title": "Noxium の機能：パターンロック・暗号化",
       "description": "写真保管庫 Noxium の機能を 1 つずつ。パターンロック、デバイス上の暗号化、暗号化 iCloud バックアップ、おとり保管庫など。",
       "crumb": "機能",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/recovery-phrase": {
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "写真保管庫の復元フレーズ：Noxium の予備の鍵",
       "description": "パターンを忘れても、Noxium の復元フレーズで保管庫を開けます。誰にもリセットできません。しくみ、保管のしかた、限界を説明します。",
       "headline": "復元フレーズ：あなただけが持つ予備の鍵",
-      "summary": "パターンを忘れたとき、Noxium の 8 単語の復元フレーズで保管庫を開ける方法と、安全な保管のしかた。",
+      "summary": "パターンを忘れたとき、Noxium の復元フレーズで保管庫を開ける方法と、安全な保管のしかた。",
       "crumb": "復元フレーズ",
       "keyword": "写真保管庫 復元フレーズ",
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-03"
     },
     "/compare/keepsafe": {
-      "source": "2026-11-14",
+      "source": "2026-11-28",
       "title": "Keepsafe の評判（2026）：Noxium と比較",
-      "description": "Keepsafe はメールアカウントと独自クラウドで同期し、無料プランには広告があります。良い点、足りない点、Noxium との違いを説明します。",
+      "description": "Keepsafe はメールでサインインし、独自クラウドに無料 200 項目まで保存。おとり保管庫は Premium、無料版は広告付き。Noxium との違いも。",
       "headline": "Keepsafe の評判は？ 2026 年版 Noxium との比較",
       "summary": "App Store のページとヘルプセンターをもとに、Keepsafe を公平にレビューし、Noxium と比べます。",
       "crumb": "Noxium と Keepsafe",
       "keyword": "keepsafe 評判",
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-03"
+    },
+    "/compare/privault": {
+      "source": "2026-11-14",
+      "title": "Privault の評判（2026）：Noxium と比較",
+      "description": "Privault は数字ロック、おとり用と全消去用のパスコードを備えますが、バックアップの記載はなく、2025 年 2 月から更新がありません。",
+      "headline": "Privault の評判は？ 2026 年版 Noxium との比較",
+      "summary": "App Store のページをもとに Privault を公平にレビューし、Noxium と項目ごとに比べます。",
+      "crumb": "Noxium と Privault",
+      "keyword": "privault 評判",
+      "published": "2026-11-26",
+      "updated": "2026-11-26",
+      "noindex": true
+    },
+    "/compare/apple-hidden-album": {
+      "source": "2026-11-15",
+      "title": "「非表示」アルバムと写真保管庫アプリの比較",
+      "description": "「非表示」アルバムは無料で Face ID でロックされますが、パスコードで開き、全デバイスに同期します。Noxium のような保管庫との違い。",
+      "headline": "「非表示」アルバムと写真保管庫アプリ、どちらが必要？",
+      "summary": "Apple の「非表示」アルバムと写真保管庫アプリを項目ごとに比べ、それぞれで足りる場面を説明します。",
+      "crumb": "Noxium と「非表示」アルバム",
+      "keyword": "非表示アルバム 写真保管庫 比較",
+      "published": "2026-11-27",
+      "updated": "2026-11-27"
+    },
+    "/compare/": {
+      "title": "Noxium とほかの写真保管庫アプリの比較",
+      "description": "Keepsafe、Private Photo Vault、Vaultaire などと Noxium を、App Store と日本の価格で項目ごとに比較。",
+      "crumb": "比較",
+      "source": "2026-11-29",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
+    },
+    "/compare/vaultaire": {
+      "title": "Vaultaire の評判（2026）：Noxium と比較",
+      "description": "Vaultaire の評判：AES-256-GCM、5×5 パターン、アカウント不要、無料の iCloud バックアップ。良い点と Noxium との違い。",
+      "headline": "Vaultaire の評判は？ 2026 年版 Noxium との比較",
+      "summary": "App Store のページと公式サイトをもとに Vaultaire を公平にレビューし、Noxium と項目ごとに比べます。",
+      "crumb": "Noxium と Vaultaire",
+      "keyword": "vaultaire 評判",
+      "source": "2026-11-28",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
+    },
+    "/compare/private-photo-vault": {
+      "title": "Private Photo Vault の評判（2026）",
+      "description": "Private Photo Vault の評判。侵入レポートやメール復旧あり、Cloud Vault は Premium のみ。Noxium と比較。",
+      "headline": "Private Photo Vault の評判は？ Noxium との比較",
+      "summary": "App Store のページと公式サイトをもとに Private Photo Vault（Pic Safe）を公平にレビューし、Noxium と比べます。",
+      "crumb": "Noxium と Private Photo Vault",
+      "keyword": "private photo vault 評判",
+      "source": "2026-11-28",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
+    },
+    "/guides/photo-vault-no-subscription-no-ads": {
+      "title": "買い切り・広告なしの写真保管庫アプリ（2026）",
+      "description": "買い切りがある iPhone 写真保管庫アプリ、広告が出るアプリ、無料プランの内容を比較。2026 年 11 月の日本の App Store の価格です。",
+      "headline": "サブスクも広告もない写真保管庫アプリ",
+      "summary": "買い切りのある保管庫アプリ、広告が出るアプリ、支払いをやめたら写真がどうなるかをまとめます。",
+      "crumb": "サブスク・広告なしの保管庫",
+      "keyword": "写真保管庫 アプリ 買い切り",
+      "source": "2026-11-28",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
     }
   },
   "facts": [

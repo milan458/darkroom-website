@@ -90,88 +90,80 @@
   },
   "pages": {
     "/guides/keepsafe-alternatives": {
-      "noindex": true,
-      "source": "2026-11-13",
-      "title": "4 Keepsafe-Alternativen ohne Konto und E-Mail (2026)",
-      "description": "Keepsafe-Alternative ohne Konto und E-Mail gesucht? Vaultaire, Obscura, Encamera und Noxium im Vergleich: Verschlüsselung, iCloud-Backup, Tarntresor.",
+      "source": "2026-11-28",
+      "title": "Keepsafe-Alternativen ohne Konto: 4 Apps und Preise",
+      "description": "Vaultaire, Obscura, Encamera und Noxium brauchen kein Konto. Drei kosten einmalig 44,99 €, Keepsafe Premium 26,49 € im Jahr. Stand Nov. 2026.",
       "headline": "Keepsafe-Alternativen, die kein Konto brauchen",
-      "summary": "Foto-Tresor-Apps, die ohne Konto funktionieren, mit Keepsafe verglichen anhand ihrer App-Store-Einträge.",
+      "summary": "Vier Tresore ohne Konto, mit Keepsafe verglichen: Backup, Tarntresore und Preise im deutschen App Store.",
       "crumb": "Keepsafe-Alternativen",
       "keyword": "keepsafe alternative",
       "published": "2026-11-12",
-      "updated": "2026-11-14"
+      "updated": "2026-12-03"
     },
     "/guides/how-to-hide-photos-on-iphone": {
-      "noindex": true,
-      "source": "2026-11-15",
-      "title": "iPhone Fotos verstecken: alle Wege im Überblick (iOS 26)",
-      "description": "Fotos auf dem iPhone verstecken mit iOS 26: Album „Ausgeblendet“, gesperrte Notizen, gesperrte Apps und Tresor-Apps. Was jeder Weg schützt und was nicht.",
+      "source": "2026-11-28",
+      "title": "iPhone Fotos verstecken: alle Wege Schritt für Schritt",
+      "description": "Fotos auf dem iPhone verstecken: Album „Ausgeblendet“, Face ID für Fotos, gesperrte Notiz oder Tresor-App. Die Schritte, und wovor jeder Weg nicht schützt.",
       "headline": "Fotos auf dem iPhone verstecken: alle Wege, und was jeder davon schützt",
       "summary": "Alle Wege, Fotos auf dem iPhone zu verstecken, vom Album „Ausgeblendet“ bis zu verschlüsselten Tresor-Apps, und was jeder wirklich schützt.",
       "crumb": "Fotos auf dem iPhone verstecken",
       "keyword": "iphone fotos verstecken",
       "published": "2026-11-12",
-      "updated": "2026-11-16"
+      "updated": "2026-12-03"
     },
     "/guides/is-iphone-hidden-album-private": {
-      "noindex": true,
-      "source": "2026-10-26",
-      "title": "Ist das Album „Ausgeblendet“ auf dem iPhone sicher?",
-      "description": "Das Album „Ausgeblendet“ sperrt mit Face ID, doch dein iPhone-Code öffnet es, und es synchronisiert auf alle Geräte. Was es schützt und was nicht.",
+      "source": "2026-11-28",
+      "title": "Ist das Album „Ausgeblendet“ sicher? Was es schützt",
+      "description": "Sicher vor neugierigen Blicken, nicht vor jemandem mit deinem Code. Was das iPhone-Album „Ausgeblendet“ schützt, was nicht und wie es strenger geht.",
       "headline": "Ist das Album „Ausgeblendet“ auf dem iPhone wirklich privat?",
-      "summary": "Was das Album „Ausgeblendet“ in Fotos schützt, was nicht, und wie du es strenger einstellst.",
+      "summary": "Was das Album „Ausgeblendet“ in Fotos schützt, was nicht und wie du es strenger einstellst.",
       "crumb": "Ist „Ausgeblendet“ privat?",
       "keyword": "album ausgeblendet iphone sicher",
       "published": "2026-11-13",
-      "updated": "2026-11-13"
+      "updated": "2026-12-03"
     },
     "/guides/": {
-      "noindex": true,
-      "source": "2026-10-26",
+      "source": "2026-11-29",
       "title": "Anleitungen: private Fotos auf dem iPhone schützen",
       "description": "Klare Anleitungen zum Verstecken, Sperren, Sichern und Umziehen privater Fotos auf iPhone und iPad. Vom Team hinter dem Noxium Foto-Tresor.",
       "crumb": "Anleitungen",
       "published": "2026-11-13",
-      "updated": "2026-11-13"
+      "updated": "2026-12-03"
     },
     "/guides/photo-vault-lost-photos": {
-      "noindex": true,
-      "source": "2026-11-11",
-      "title": "Foto-Tresor: verlorene Fotos wiederherstellen",
-      "description": "Fotos aus Private Photo Vault, Keepsafe oder einer anderen Tresor-App weg? Wo sie noch sein können, wie du sie zurückholst und was du vermeiden solltest.",
-      "headline": "Deine Foto-Tresor-App hat deine Fotos verloren: Was du jetzt tun solltest",
-      "summary": "Was du tun solltest, und was nicht, wenn Fotos aus einer Tresor-App verschwinden, und wo sie noch sein könnten.",
+      "source": "2026-11-28",
+      "title": "Foto-Tresor: verlorene oder gelöschte Fotos wiederherstellen",
+      "description": "Fotos aus Private Photo Vault, Keepsafe, Gallery Vault & Co. verloren oder gelöscht? Wo sie noch sein können und wie du sie wiederherstellst.",
+      "headline": "Foto-Tresor wiederherstellen: verlorene oder gelöschte Fotos zurückholen",
+      "summary": "Wo verlorene oder gelöschte Tresor-Fotos noch sein können, was du vor dem Löschen der App tun solltest, und Schritte für jede App.",
       "crumb": "Fotos im Tresor verloren",
       "keyword": "foto tresor fotos wiederherstellen",
       "published": "2026-11-14",
-      "updated": "2026-11-14"
+      "updated": "2026-12-03"
     },
     "/guides/forgot-photo-vault-password": {
-      "noindex": true,
-      "source": "2026-11-19",
+      "source": "2026-11-28",
       "title": "Foto-Tresor-Passwort vergessen? So kommst du wieder rein",
-      "description": "Aus einer Foto-Tresor-App ausgesperrt? So kommst du mit der Wiederherstellung der App wieder rein, was du zuerst versuchst und was du lassen solltest.",
-      "headline": "Passwort oder PIN vom Foto-Tresor vergessen? Was du jetzt noch tun kannst",
-      "summary": "Was du tun kannst, wenn du PIN, Passwort oder Muster einer Tresor-App vergessen hast, und wie jede Art der Wiederherstellung funktioniert.",
+      "description": "Tresor-Passwort vergessen? Reset-Schritte für Private Photo Vault, Keepsafe, Gallery Vault und mehr, was du zuerst versuchst und was du lassen solltest.",
+      "headline": "Foto-Tresor-Passwort vergessen? So setzt du es zurück, App für App",
+      "summary": "So setzt du eine vergessene PIN, ein Passwort oder Muster in jeder Tresor-App zurück, auch auf Android, und welche Wiederherstellung am sichersten ist.",
       "crumb": "Tresor-Passwort vergessen",
       "keyword": "foto tresor passwort vergessen",
       "published": "2026-11-15",
-      "updated": "2026-11-19"
+      "updated": "2026-12-03"
     },
     "/guides/move-photo-vault-to-new-iphone": {
-      "noindex": true,
-      "source": "2026-11-19",
-      "title": "Foto-Tresor aufs neue iPhone, ohne Fotos zu verlieren",
-      "description": "Warum Tresor-Apps beim Handywechsel Fotos verlieren, und eine Checkliste, mit der dein Tresor sicher umzieht: vorher, dabei und danach.",
-      "headline": "Einen privaten Foto-Tresor aufs neue iPhone umziehen, ohne Fotos zu verlieren",
-      "summary": "Warum Tresor-Apps beim Handywechsel Fotos verlieren, und eine Schritt-für-Schritt-Checkliste für einen sicheren Umzug.",
+      "source": "2026-11-28",
+      "title": "Foto-Tresor aufs neue iPhone: 4 Schritte, kein Foto weg",
+      "description": "„Schnellstart“ bringt deine Tresor-App zurück, aber nicht immer ihre Fotos. Prüfe, wo dein Tresor sichert, und zieh ihn in 4 Schritten ohne Verlust um.",
+      "headline": "So ziehst du einen Foto-Tresor in 4 Schritten aufs neue iPhone um, ohne Fotos zu verlieren",
+      "summary": "Vier Schritte, um jede Foto-Tresor-App aufs neue iPhone umzuziehen, was die Einträge beliebter Tresore zum Backup sagen und warum Tresor-Fotos verschwinden.",
       "crumb": "Tresor aufs neue iPhone",
       "keyword": "foto tresor neues iphone übertragen",
       "published": "2026-11-15",
-      "updated": "2026-11-19"
+      "updated": "2026-12-03"
     },
     "/guides/hidden-photos-iphone": {
-      "noindex": true,
       "source": "2026-11-15",
       "title": "Ausgeblendete Fotos auf dem iPhone anzeigen (iOS 26)",
       "description": "So findest und siehst du ausgeblendete Fotos auf dem iPhone, fügst Fotos zu „Ausgeblendet“ hinzu, sperrst das Album und nimmst es mit aufs neue iPhone.",
@@ -183,92 +175,84 @@
       "updated": "2026-11-15"
     },
     "/guides/what-is-a-decoy-vault": {
-      "noindex": true,
-      "source": "2026-11-19",
-      "title": "Was ist ein Tarntresor? Und schützt er dich wirklich?",
-      "description": "Ein Tarntresor ist ein zweiter, harmloser Tresor in einer Foto-Tresor-App. Wie er funktioniert, welche Apps einen haben und wo seine Grenzen liegen.",
-      "headline": "Was ist ein Tarntresor, und schützt er dich wirklich?",
-      "summary": "Wie Tarntresore in Foto-Tresor-Apps funktionieren, die zwei Arten, ihre Grenzen und wie du einen gut einrichtest.",
+      "source": "2026-11-28",
+      "title": "Was ist ein Tarntresor? Tarnung, Zwangscode, Notlöschung",
+      "description": "Ein Tarntresor öffnet mit einem zweiten Code harmlose Fotos. Der Unterschied zu Zwangscode und Notlöschung, welche Apps was haben, wo die Grenzen liegen.",
+      "headline": "Was ist ein Tarntresor, und was unterscheidet ihn von einem Zwangscode?",
+      "summary": "Tarntresore, Zwangscodes und Notlöschung: wie sie funktionieren, worin sie sich unterscheiden, welche Apps sie haben und wovor keiner davon schützt.",
       "crumb": "Was ist ein Tarntresor?",
       "keyword": "tarntresor app",
       "published": "2026-11-17",
-      "updated": "2026-11-20"
+      "updated": "2026-12-03"
     },
     "/guides/are-photo-vault-apps-safe": {
-      "noindex": true,
-      "source": "2026-10-26",
-      "title": "Sind Foto-Tresor-Apps sicher? Das solltest du prüfen",
-      "description": "Wie sicher sind Foto-Tresor-Apps? Die echten Risiken, was 17 App-Store-Seiten zeigen, und eine Checkliste, bevor du einem Tresor deine Fotos gibst.",
-      "headline": "Sind Foto-Tresor-Apps sicher? Was du prüfen solltest, bevor du einer vertraust",
-      "summary": "Die echten Risiken von Foto-Tresor-Apps, was 17 App-Store-Seiten zeigen, und eine Checkliste zum Prüfen.",
+      "source": "2026-11-28",
+      "title": "Sind Foto-Tresor-Apps sicher? 7-Punkte-Checkliste",
+      "description": "Manche Foto-Tresor-Apps verschlüsseln Fotos, andere verstecken sie nur hinter einer PIN. 7 Punkte zum Prüfen, Datenschutzangaben von 19 Apps und Keepsafe.",
+      "headline": "Sind Foto-Tresor-Apps sicher? 7 Punkte, die du prüfen solltest, bevor du einer vertraust",
+      "summary": "Ob Foto-Tresor-Apps sicher sind, eine Checkliste mit 7 Punkten zur Verschlüsselung, Datenschutzangaben von 19 Apps und Keepsafes Kompromisse.",
       "crumb": "Sind Foto-Tresore sicher?",
       "keyword": "foto tresor app sicher",
       "published": "2026-11-17",
-      "updated": "2026-11-17"
+      "updated": "2026-12-03"
     },
     "/guides/lock-photos-iphone-face-id": {
-      "noindex": true,
-      "source": "2026-11-18",
+      "source": "2026-11-28",
       "title": "Fotos auf dem iPhone sperren: Face ID, Code oder Muster",
-      "description": "Fotos auf dem iPhone sperren: Album „Ausgeblendet“, Fotos-App mit Face ID, gesperrte Notizen, geführter Zugriff und Tresor-Apps mit eigenem Muster.",
-      "headline": "Fotos auf dem iPhone sperren: mit Face ID, Code oder Muster",
-      "summary": "Alle Wege, Fotos auf dem iPhone hinter Face ID oder einen eigenen Code zu legen, und wann welcher reicht.",
+      "description": "Fotos auf dem iPhone mit Face ID sperren: ausblenden, dann ist „Ausgeblendet“ gesperrt. Dazu: die Fotos-App, eine Notiz oder ein Album mit eigenem Code.",
+      "headline": "Fotos auf dem iPhone mit Face ID sperren, Schritt für Schritt",
+      "summary": "Wie du Fotos auf dem iPhone unter Einstellungen › Apps › Fotos mit Face ID sperrst, dazu die Sperre der Fotos-App, gesperrte Notizen und Tresor-Apps, und was jede nicht verhindert.",
       "crumb": "Fotos sperren",
       "keyword": "fotos sperren iphone",
       "published": "2026-11-16",
-      "updated": "2026-11-18"
+      "updated": "2026-12-03"
     },
     "/best-photo-vault-apps-iphone": {
-      "noindex": true,
-      "source": "2026-11-22",
-      "title": "Die besten Foto-Tresor-Apps fürs iPhone 2026 im Vergleich",
-      "description": "17 Foto-Tresor-Apps fürs iPhone im Vergleich: Verschlüsselung, Backup, Tarntresor, Tracking und Preise im deutschen App Store. Mit Quellen und Datum.",
-      "headline": "Die besten Foto-Tresor-Apps fürs iPhone 2026 im Vergleich",
-      "summary": "17 Foto-Tresor-Apps fürs iPhone und Apples Album „Ausgeblendet“ im direkten Vergleich, mit Methode und Quellen.",
-      "crumb": "Beste Foto-Tresor-Apps",
+      "source": "2026-11-28",
+      "title": "Beste Foto-Tresor-App fürs iPhone (2026): 17 im Vergleich",
+      "description": "Welche Foto-Tresor-App ist die beste fürs iPhone? 17 Tresore im Vergleich: Verschlüsselung, Backup, Tarntresor, Werbung und Preise im deutschen App Store.",
+      "headline": "Welche Foto-Tresor-App ist die beste fürs iPhone? 17 im Vergleich",
+      "summary": "Welche Foto-Tresor-App fürs iPhone die beste ist, nach Bedarf, dazu 17 Tresor-Apps und Apples Album „Ausgeblendet“ im direkten Vergleich, mit Quellen.",
+      "crumb": "Foto-Tresor-Apps im Vergleich",
       "keyword": "beste foto tresor app iphone",
       "published": "2026-11-18",
-      "updated": "2026-11-24"
+      "updated": "2026-12-03"
     },
     "/guides/how-to-hide-videos-on-iphone": {
-      "noindex": true,
-      "source": "2026-11-18",
-      "title": "Videos auf dem iPhone verstecken (iOS 26)",
-      "description": "Videos auf dem iPhone verstecken: Album „Ausgeblendet“, gesperrte Notiz oder Tresor-App. Was bei großen 4K-Videos, Live Photos und iCloud-Speicher zählt.",
-      "headline": "Videos auf dem iPhone verstecken, ohne dass sie unabspielbar werden",
-      "summary": "Wege, Videos auf dem iPhone zu verstecken, und worauf du achten musst, damit große Videos sich weiter importieren und abspielen lassen.",
+      "source": "2026-11-28",
+      "title": "Videos auf dem iPhone verstecken (und abspielbar halten)",
+      "description": "Videos auf dem iPhone verstecken: Album „Ausgeblendet“ oder Tresor-App. Warum gesperrte Notizen keine Videos fassen und was bei großen Videos zählt.",
+      "headline": "Videos auf dem iPhone verstecken und trotzdem abspielen",
+      "summary": "Wege, Videos auf dem iPhone zu verstecken, warum eine gesperrte Notiz keine Videos aufnimmt und worauf du achten musst, damit große Videos sich weiter importieren und abspielen lassen.",
       "crumb": "Videos verstecken",
       "keyword": "videos verstecken iphone",
       "published": "2026-11-18",
-      "updated": "2026-11-18"
+      "updated": "2026-12-03"
     },
     "/guides/how-encrypted-photo-vaults-work": {
-      "noindex": true,
-      "source": "2026-10-26",
-      "title": "Wie funktioniert ein verschlüsselter Foto-Tresor?",
-      "description": "Was Verschlüsselung im Foto-Tresor heißt: Schlüssel, Argon2id, AES-256-GCM und Backups, einfach erklärt. Und wie du Tresore erkennst, die nur verstecken.",
+      "source": "2026-11-28",
+      "title": "Wie funktionieren Foto-Tresor-Apps? Verschlüsselung erklärt",
+      "description": "Wie eine Foto-Tresor-App Fotos verschlüsselt: Schlüssel, Argon2id, AES-256-GCM und verschlüsselte Backups, einfach erklärt. Und was 9 andere Apps angeben.",
       "headline": "So funktionieren verschlüsselte Foto-Tresore, einfach erklärt",
       "summary": "Schlüssel, Schlüsselableitung, AES-256-GCM und verschlüsselte Backups, ohne Fachchinesisch erklärt.",
       "crumb": "So funktioniert Verschlüsselung",
       "keyword": "foto tresor verschlüsselung",
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-03"
     },
     "/guides/vaultaire-vs-keepsafe": {
-      "noindex": true,
-      "source": "2026-11-12",
-      "title": "Vaultaire oder Keepsafe? Foto-Tresore im Vergleich",
-      "description": "Vaultaire braucht kein Konto und sichert in deiner iCloud. Keepsafe nutzt ein E-Mail-Konto und eigene Server. Preise, Verschlüsselung und Tarntresor.",
+      "source": "2026-11-28",
+      "title": "Vaultaire oder Keepsafe (2026): Konto, Backup und Preis",
+      "description": "Vaultaire braucht kein Konto, sichert in deiner iCloud. Keepsafe nutzt E-Mail und eigene Cloud. Pro: 22,99 € statt 26,49 € im Jahr. Beide mit Tarntresor.",
       "headline": "Vaultaire oder Keepsafe: Welcher Foto-Tresor passt zu dir?",
-      "summary": "Vaultaire und Keepsafe im Vergleich ihrer App-Store-Einträge: Konto, Backup, Preis, Verschlüsselung und Tarntresor.",
+      "summary": "Vaultaire und Keepsafe im Vergleich nach ihren App-Store-Einträgen und eigenen Seiten: Konto, Backup, deutsche Preise, Verschlüsselung und Tarntresore.",
       "crumb": "Vaultaire oder Keepsafe",
       "keyword": "vaultaire oder keepsafe",
       "published": "2026-11-22",
-      "updated": "2026-11-22"
+      "updated": "2026-12-03"
     },
     "/features/pattern-lock": {
-      "noindex": true,
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "Foto-Tresor mit Mustersperre: So funktioniert Noxium",
       "description": "Noxium öffnet sich mit einem Muster über 6+ von 25 Bolzen. Wie das Muster zum Schlüssel wird, wie viele Muster es gibt und wie du ein starkes wählst.",
       "headline": "Mustersperre: So öffnet sich Noxium mit einer Form statt einer PIN",
@@ -276,11 +260,10 @@
       "crumb": "Mustersperre",
       "keyword": "foto tresor mustersperre",
       "published": "2026-11-22",
-      "updated": "2026-11-22"
+      "updated": "2026-12-03"
     },
     "/features/on-device-encryption": {
-      "noindex": true,
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "Verschlüsselte Foto-Tresor-App: Was Noxium verschlüsselt",
       "description": "Noxium verschlüsselt Fotos, Videos und Notizen auf dem iPhone mit AES-256-GCM, Schlüssel per Argon2id aus deinem Muster. Was geschützt ist, was nicht.",
       "headline": "Verschlüsselung auf dem Gerät: Was Noxium verschlüsselt, und wie",
@@ -288,52 +271,112 @@
       "crumb": "Verschlüsselung auf dem Gerät",
       "keyword": "verschlüsselte foto tresor app",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/encrypted-icloud-backup": {
-      "noindex": true,
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "Foto-Tresor mit iCloud-Backup, verschlüsselt: so bei Noxium",
-      "description": "Noxium sichert eine verschlüsselte Kopie deines Tresors in deiner eigenen iCloud. Was hochgeladen wird, wie das Wiederherstellen geht und die Grenzen.",
+      "description": "Noxium sichert eine verschlüsselte Kopie deines Tresors in deiner eigenen iCloud. Was hochgeladen wird, wie du wiederherstellst, was das Backup nicht kann.",
       "headline": "Verschlüsseltes iCloud-Backup: dein Tresor, in deiner iCloud, für alle anderen unlesbar",
       "summary": "Wie das verschlüsselte Backup von Noxium in deiner eigenen iCloud funktioniert, wie du es wiederherstellst und wo seine Grenzen liegen.",
       "crumb": "Verschlüsseltes iCloud-Backup",
       "keyword": "foto tresor icloud backup",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/": {
-      "noindex": true,
-      "source": "2026-11-12",
+      "source": "2026-11-29",
       "title": "Noxium Funktionen: Mustersperre, Verschlüsselung, Tarntresor",
       "description": "Was der Noxium Foto-Tresor kann, Funktion für Funktion: Mustersperre, Verschlüsselung auf dem Gerät, verschlüsseltes iCloud-Backup, Tarntresore und mehr.",
       "crumb": "Funktionen",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/recovery-phrase": {
-      "noindex": true,
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "Wiederherstellungsphrase im Foto-Tresor: Noxium",
-      "description": "Muster vergessen? Die Wiederherstellungsphrase von Noxium öffnet deinen Tresor, niemand kann ihn für dich zurücksetzen. So funktioniert und hält sie.",
+      "description": "Muster vergessen? Die Wiederherstellungsphrase von Noxium öffnet deinen Tresor, niemand kann ihn zurücksetzen. So funktioniert sie, das sind ihre Grenzen.",
       "headline": "Wiederherstellungsphrase: der Ersatzschlüssel, den nur du hast",
-      "summary": "Wie die 8-Wort-Wiederherstellungsphrase von Noxium deinen Tresor öffnet, wenn du dein Muster vergisst, und wie du sie sicher aufbewahrst.",
+      "summary": "Wie die Wiederherstellungsphrase von Noxium deinen Tresor öffnet, wenn du dein Muster vergisst, und wie du sie sicher aufbewahrst.",
       "crumb": "Wiederherstellungsphrase",
       "keyword": "foto tresor wiederherstellungsphrase",
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-03"
     },
     "/compare/keepsafe": {
-      "noindex": true,
-      "source": "2026-11-14",
-      "title": "Keepsafe im Test (2026): Keepsafe oder Noxium?",
-      "description": "Keepsafe synchronisiert über ein E-Mail-Konto und seine eigene Cloud, mit Werbung im Gratis-Plan. Was es gut kann, wo es schwächelt und der Vergleich.",
+      "source": "2026-11-28",
+      "title": "Keepsafe Erfahrungen und Test (2026): Keepsafe vs. Noxium",
+      "description": "Keepsafe im Test: Anmeldung per E-Mail, eigene Cloud (200 Objekte gratis), Tarntresor nur mit Premium, Werbung im Gratis-Plan. Stärken und Vergleich.",
       "headline": "Keepsafe im Test: So schlägt es sich gegen Noxium 2026",
       "summary": "Ein fairer Test von Keepsafe anhand seines App-Store-Eintrags und Hilfe-Centers, im Vergleich mit Noxium.",
       "crumb": "Noxium oder Keepsafe",
       "keyword": "keepsafe erfahrungen",
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-03"
+    },
+    "/compare/privault": {
+      "source": "2026-11-14",
+      "title": "Privault im Test (2026): Privault oder Noxium?",
+      "description": "Privault hat Zahlensperre, Tarncode und Löschcode, aber laut Eintrag kein Backup und kein Update seit Feb. 2025. So schlägt es sich gegen Noxium.",
+      "headline": "Privault im Test: So schlägt es sich gegen Noxium 2026",
+      "summary": "Ein fairer Test von Privault anhand seines App-Store-Eintrags, Punkt für Punkt mit Noxium verglichen.",
+      "crumb": "Noxium oder Privault",
+      "keyword": "privault erfahrungen",
+      "published": "2026-11-26",
+      "updated": "2026-11-26",
+      "noindex": true
+    },
+    "/compare/apple-hidden-album": {
+      "source": "2026-11-15",
+      "title": "Album „Ausgeblendet“ oder Foto-Tresor-App?",
+      "description": "Das Album „Ausgeblendet“ ist kostenlos und mit Face ID gesperrt, öffnet sich aber mit deinem Code und synchronisiert überall. Der Vergleich mit Noxium.",
+      "headline": "Album „Ausgeblendet“ oder Foto-Tresor-App: Was brauchst du?",
+      "summary": "Apples Album „Ausgeblendet“ Punkt für Punkt mit einer Foto-Tresor-App verglichen, und wann was reicht.",
+      "crumb": "Noxium oder Album „Ausgeblendet“",
+      "keyword": "album ausgeblendet oder foto tresor",
+      "published": "2026-11-27",
+      "updated": "2026-11-27"
+    },
+    "/compare/": {
+      "title": "Noxium im Vergleich mit anderen Foto-Tresor-Apps",
+      "description": "Noxium im Vergleich mit Keepsafe, Private Photo Vault, Vaultaire und weiteren Foto-Tresoren, Punkt für Punkt, mit Preisen aus dem deutschen App Store.",
+      "crumb": "Vergleiche",
+      "source": "2026-11-29",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
+    },
+    "/compare/vaultaire": {
+      "title": "Vaultaire Erfahrungen (2026): Vaultaire oder Noxium?",
+      "description": "Vaultaire im Test: AES-256-GCM, 5×5-Muster, kein Konto und kostenloses iCloud-Backup, bisher 72 Bewertungen. Was es gut kann und was Noxium anders macht.",
+      "headline": "Vaultaire im Test: So schlägt es sich gegen Noxium 2026",
+      "summary": "Ein fairer Test von Vaultaire anhand seines App-Store-Eintrags und seiner Website, Punkt für Punkt mit Noxium verglichen.",
+      "crumb": "Noxium oder Vaultaire",
+      "keyword": "vaultaire erfahrungen",
+      "source": "2026-11-28",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
+    },
+    "/compare/private-photo-vault": {
+      "title": "Private Photo Vault im Test (2026) gegen Noxium",
+      "description": "Private Photo Vault (Pic Safe) im Test: Einbruchsbericht, Tarnpasswort, Zugang per E-Mail, Cloud-Vault-Backup nur mit Premium. Vergleich mit Noxium.",
+      "headline": "Private Photo Vault im Test: So schlägt es sich gegen Noxium",
+      "summary": "Ein fairer Test von Private Photo Vault (Pic Safe) anhand seines App-Store-Eintrags, im Vergleich mit Noxium.",
+      "crumb": "Noxium oder Private Photo Vault",
+      "keyword": "private photo vault erfahrungen",
+      "source": "2026-11-28",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
+    },
+    "/guides/photo-vault-no-subscription-no-ads": {
+      "title": "Foto-Tresor-App ohne Abo und ohne Werbung (2026)",
+      "description": "Welche Foto-Tresore fürs iPhone einen Einmalkauf haben, welche Werbung zeigen und was gratis ist. Preise im deutschen App Store, Stand 18. November 2026.",
+      "headline": "Foto-Tresor-Apps ohne Abo und ohne Werbung",
+      "summary": "Welche Tresor-Apps einen Einmalkauf verkaufen, welche Werbung zeigen und was mit deinen Fotos passiert, wenn du nicht mehr zahlst.",
+      "crumb": "Tresore ohne Abo und Werbung",
+      "keyword": "foto tresor app ohne abo",
+      "source": "2026-11-28",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
     }
   },
   "facts": [

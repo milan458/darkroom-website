@@ -90,88 +90,80 @@
   },
   "pages": {
     "/guides/keepsafe-alternatives": {
-      "noindex": true,
-      "source": "2026-11-13",
-      "title": "계정·이메일 없는 Keepsafe 대체 앱 4선",
-      "description": "계정·이메일 없는 Keepsafe 대체 앱 비교: Vaultaire, Obscura, Encamera, Noxium의 암호화와 백업.",
+      "source": "2026-11-28",
+      "title": "계정 없는 Keepsafe 대체 앱 4선과 가격",
+      "description": "계정 없는 Keepsafe 대체 앱 4개 비교. 평생 이용권 ₩39,000~₩66,000, Keepsafe는 연 ₩29,000.",
       "headline": "계정 없이 쓰는 Keepsafe 대체 앱",
-      "summary": "계정 없이 쓰는 사진 보관함 앱을 App Store 정보를 바탕으로 Keepsafe와 비교합니다.",
+      "summary": "계정 없는 금고 4개를 백업, 위장 금고, 한국 App Store 가격으로 Keepsafe와 비교합니다.",
       "crumb": "Keepsafe 대체 앱",
       "keyword": "keepsafe 대체 앱",
       "published": "2026-11-12",
-      "updated": "2026-11-14"
+      "updated": "2026-12-03"
     },
     "/guides/how-to-hide-photos-on-iphone": {
-      "noindex": true,
-      "source": "2026-11-15",
-      "title": "아이폰 사진 숨기기: 모든 방법 총정리 (iOS 26)",
-      "description": "아이폰 사진 숨기는 모든 방법(iOS 26): 가려진 항목 앨범, 메모 잠금, 앱 잠금, 보관함 앱. 각각 지켜 주는 것과 못 지키는 것.",
+      "source": "2026-11-28",
+      "title": "아이폰 사진 숨기기: 모든 방법 단계별 정리",
+      "description": "아이폰 사진 숨기는 방법: 가려진 항목 앨범, 사진 앱 Face ID, 메모 잠금, 금고 앱. 정확한 단계와 각 방법이 지켜 주지 못하는 것.",
       "headline": "iPhone 사진 숨기기: 모든 방법과 각각이 지켜 주는 것",
-      "summary": "'가려진 항목' 앨범부터 암호화 보관함 앱까지, iPhone에서 사진을 숨기는 모든 방법과 각각이 실제로 지켜 주는 것.",
+      "summary": "'가려진 항목' 앨범부터 암호화 금고 앱까지, iPhone에서 사진을 숨기는 모든 방법과 각각이 실제로 지켜 주는 것.",
       "crumb": "iPhone 사진 숨기기",
       "keyword": "아이폰 사진 숨기기",
       "published": "2026-11-12",
-      "updated": "2026-11-16"
+      "updated": "2026-12-03"
     },
     "/guides/is-iphone-hidden-album-private": {
-      "noindex": true,
-      "source": "2026-10-26",
+      "source": "2026-11-28",
       "title": "아이폰 가려진 항목 앨범, 정말 안전할까?",
-      "description": "가려진 항목 앨범은 Face ID로 잠기지만 암호로 열리고 다른 기기에도 동기화됩니다. 지켜 주는 것과 못 지키는 것.",
+      "description": "슬쩍 보는 사람은 막지만 암호를 아는 사람은 못 막습니다. 아이폰 가려진 항목 앨범이 지켜 주는 것과 못 지키는 것, 더 엄격하게 쓰는 법.",
       "headline": "iPhone '가려진 항목' 앨범은 정말 안전할까?",
       "summary": "사진 앱의 '가려진 항목' 앨범이 지켜 주는 것과 못 지키는 것, 더 엄격하게 설정하는 방법.",
       "crumb": "'가려진 항목'은 안전할까?",
       "keyword": "아이폰 가려진 항목 안전",
       "published": "2026-11-13",
-      "updated": "2026-11-13"
+      "updated": "2026-12-03"
     },
     "/guides/": {
-      "noindex": true,
-      "source": "2026-10-26",
+      "source": "2026-11-29",
       "title": "아이폰 사진 보호 가이드 모음",
       "description": "iPhone과 iPad에서 개인 사진을 숨기고, 잠그고, 백업하고, 옮기는 방법. Noxium 사진 금고를 만드는 팀이 정리했습니다.",
       "crumb": "가이드",
       "published": "2026-11-13",
-      "updated": "2026-11-13"
+      "updated": "2026-12-03"
     },
     "/guides/photo-vault-lost-photos": {
-      "noindex": true,
-      "source": "2026-11-11",
-      "title": "사진 금고 앱에서 사라진 사진 복구 방법",
-      "description": "Private Photo Vault, Keepsafe 등 금고 앱에서 사진이 사라졌다면. 남아 있을 만한 곳, 복구 순서, 하면 안 되는 일.",
-      "headline": "사진 금고 앱에서 사진이 사라졌다면: 지금 해야 할 일",
-      "summary": "금고 앱에서 사진이 사라졌을 때 해야 할 일과 하지 말아야 할 일, 사진이 남아 있을 만한 곳.",
+      "source": "2026-11-28",
+      "title": "사진 금고 복구: 사라지거나 삭제된 사진 되찾기",
+      "description": "Private Photo Vault, Keepsafe, Gallery Vault 등 금고에서 사라지거나 삭제된 사진이 남은 곳과 되찾는 법.",
+      "headline": "사진 금고 복구: 사라지거나 삭제된 금고 사진을 되찾는 방법",
+      "summary": "사라지거나 삭제된 금고 사진이 남아 있을 만한 곳, 앱을 삭제하기 전에 할 일, 앱별 복구 방법.",
       "crumb": "금고 사진이 사라졌을 때",
       "keyword": "사진 금고 앱 사진 복구",
       "published": "2026-11-14",
-      "updated": "2026-11-14"
+      "updated": "2026-12-03"
     },
     "/guides/forgot-photo-vault-password": {
-      "noindex": true,
-      "source": "2026-11-19",
+      "source": "2026-11-28",
       "title": "사진 금고 비밀번호를 잊었을 때 해결 방법",
-      "description": "사진 금고 앱에 못 들어갈 때. 앱별 복구 방법, 먼저 시도할 것, 사진을 잃지 않으려면 하지 말아야 할 일.",
-      "headline": "사진 금고 비밀번호나 PIN을 잊었다면? 아직 할 수 있는 일",
-      "summary": "금고 앱의 PIN, 비밀번호, 패턴을 잊었을 때 할 수 있는 일과 복구 방식별 원리.",
+      "description": "금고 비밀번호를 잊었다면. Private Photo Vault, Keepsafe 등 앱별 재설정 방법과 하지 말아야 할 일.",
+      "headline": "사진 금고 비밀번호를 잊었다면? 앱별 재설정 방법",
+      "summary": "금고 앱의 PIN, 비밀번호, 패턴을 잊었을 때 앱별로 재설정하는 방법(Android 포함)과 가장 안전한 복구 방식.",
       "crumb": "비밀번호를 잊었을 때",
       "keyword": "사진 금고 비밀번호 잊어버림",
       "published": "2026-11-15",
-      "updated": "2026-11-19"
+      "updated": "2026-12-03"
     },
     "/guides/move-photo-vault-to-new-iphone": {
-      "noindex": true,
-      "source": "2026-11-19",
-      "title": "사진 금고를 새 iPhone으로 옮기는 방법",
-      "description": "폰을 바꿀 때 금고 앱 사진이 사라지는 이유와, 옮기기 전·중·후에 확인할 단계별 체크리스트. 사진을 잃지 않고 새 iPhone으로 옮기세요.",
-      "headline": "사진 금고를 새 iPhone으로 옮기는 방법: 사진을 잃지 않으려면",
-      "summary": "폰을 바꿀 때 금고 앱 사진이 사라지는 이유와, 안전하게 옮기기 위한 단계별 체크리스트.",
+      "source": "2026-11-28",
+      "title": "사진 금고를 새 iPhone으로 옮기는 4단계",
+      "description": "빠른 시작은 금고 앱을 옮겨도 사진까지 옮긴다는 보장은 없습니다. 백업 위치를 확인하고 4단계로 사진을 잃지 않고 새 iPhone으로 옮기세요.",
+      "headline": "사진 금고를 새 iPhone으로 옮기는 방법: 사진을 잃지 않는 4단계",
+      "summary": "어떤 사진 금고 앱이든 새 iPhone으로 옮기는 4단계, 인기 금고 앱 페이지가 백업에 대해 말하는 내용, 그리고 사진이 사라지는 이유.",
       "crumb": "금고를 새 iPhone으로",
       "keyword": "사진 금고 새 아이폰 옮기기",
       "published": "2026-11-15",
-      "updated": "2026-11-19"
+      "updated": "2026-12-03"
     },
     "/guides/hidden-photos-iphone": {
-      "noindex": true,
       "source": "2026-11-15",
       "title": "iPhone 가려진 사진 보는 방법(iOS 26)",
       "description": "iPhone 가려진 사진을 찾고 보는 법, '가려진 항목'에 추가하고 잠그는 법, iCloud·Mac·새 iPhone에서 일어나는 일.",
@@ -183,92 +175,84 @@
       "updated": "2026-11-15"
     },
     "/guides/what-is-a-decoy-vault": {
-      "noindex": true,
-      "source": "2026-11-19",
-      "title": "위장 금고란? 정말 나를 지켜 줄까",
-      "description": "위장 금고는 사진 금고 앱 안의 무해한 두 번째 금고입니다. 작동 방식, 위장 금고가 있는 앱, 그리고 솔직한 한계를 정리했습니다.",
-      "headline": "위장 금고란 무엇이고, 정말 나를 지켜 줄까?",
-      "summary": "사진 금고 앱의 위장 금고가 작동하는 방식, 두 가지 종류, 한계, 잘 설정하는 법.",
+      "source": "2026-11-28",
+      "title": "위장 금고란? 강요 코드·긴급 삭제와의 차이",
+      "description": "위장 금고는 두 번째 코드로 무해한 사진을 여는 기능입니다. 강요 코드, 긴급 삭제와의 차이, 지원 앱, 각각의 한계를 정리했습니다.",
+      "headline": "위장 금고란 무엇이고, 강요 코드와는 어떻게 다를까?",
+      "summary": "위장 금고, 강요 코드, 긴급 삭제가 각각 어떻게 작동하고 어떻게 다른지, 어떤 앱에 있는지, 그리고 어느 것도 지키지 못하는 것.",
       "crumb": "위장 금고란?",
       "keyword": "위장 금고 앱",
       "published": "2026-11-17",
-      "updated": "2026-11-20"
+      "updated": "2026-12-03"
     },
     "/guides/are-photo-vault-apps-safe": {
-      "noindex": true,
-      "source": "2026-10-26",
-      "title": "사진 금고 앱은 안전할까? 확인할 것",
-      "description": "사진 금고 앱은 정말 안전할까? 실제 위험, 앱 17개의 App Store 페이지가 보여 주는 것, 사진을 맡기기 전 체크리스트.",
-      "headline": "사진 금고 앱은 안전할까? 믿기 전에 확인할 것",
-      "summary": "사진 금고 앱의 실제 위험, 앱 17개의 App Store 페이지가 보여 주는 것, 확인용 체크리스트.",
+      "source": "2026-11-28",
+      "title": "사진 금고 앱은 안전할까? 7가지 체크리스트",
+      "description": "사진을 암호화하는 금고 앱도, PIN 뒤에 숨기기만 하는 앱도 있습니다. 믿기 전 7가지 확인, 앱 19개의 개인정보 라벨, Keepsafe.",
+      "headline": "사진 금고 앱은 안전할까? 믿기 전에 확인할 7가지",
+      "summary": "사진 금고 앱이 안전한지, 암호화를 확인하는 7가지, 앱 19개의 개인정보 보호 라벨, Keepsafe의 장단점.",
       "crumb": "금고 앱은 안전할까?",
       "keyword": "사진 금고 앱 안전",
       "published": "2026-11-17",
-      "updated": "2026-11-17"
+      "updated": "2026-12-03"
     },
     "/guides/lock-photos-iphone-face-id": {
-      "noindex": true,
-      "source": "2026-11-18",
+      "source": "2026-11-28",
       "title": "iPhone 사진 잠그는 방법(Face ID·패턴)",
-      "description": "iPhone 사진 잠금: '가려진 항목' 앨범, Face ID로 여는 사진 앱, 잠긴 메모, 사용법 유도, 자체 패턴이 있는 금고 앱까지.",
-      "headline": "iPhone 사진을 Face ID, 암호, 패턴으로 잠그는 방법",
-      "summary": "iPhone 사진을 Face ID나 별도 코드로 지키는 모든 방법과 각각 충분한 경우.",
+      "description": "iPhone 사진에 Face ID 걸기: 사진을 가리면 '가려진 항목' 앨범이 잠깁니다. 사진 앱 전체, 메모, 자체 코드 앨범 잠금까지.",
+      "headline": "iPhone 사진을 Face ID로 잠그는 방법, 단계별 안내",
+      "summary": "설정 › 앱 › 사진에서 사진에 Face ID를 거는 방법과 사진 앱 잠금, 잠긴 메모, 금고 앱, 그리고 각각이 막지 못하는 것.",
       "crumb": "사진 잠그기",
       "keyword": "아이폰 사진 잠금",
       "published": "2026-11-16",
-      "updated": "2026-11-18"
+      "updated": "2026-12-03"
     },
     "/best-photo-vault-apps-iphone": {
-      "noindex": true,
-      "source": "2026-11-22",
-      "title": "2026 iPhone 사진 금고 앱 추천 비교",
-      "description": "iPhone 사진 금고 앱 17개 비교: 암호화, 백업, 위장 금고, 추적, 한국 App Store 가격까지. 출처와 날짜를 함께 밝혔습니다.",
-      "headline": "2026년 iPhone 사진 금고 앱 추천 비교",
-      "summary": "iPhone 사진 금고 앱 17개와 Apple '가려진 항목' 앨범을 방법과 출처와 함께 나란히 비교.",
+      "source": "2026-11-28",
+      "title": "iPhone 사진 금고 앱 추천 17개 비교(2026)",
+      "description": "iPhone 사진 금고 앱, 어떤 게 가장 좋을까? 17개를 암호화, 백업, 위장 금고, 광고, 한국 App Store 가격으로 비교했습니다.",
+      "headline": "iPhone 사진 금고 앱, 어떤 게 가장 좋을까? 17개 비교",
+      "summary": "필요별로 가장 좋은 iPhone 사진 금고 앱과, 17개 금고 앱 및 Apple 가려진 항목 앨범의 나란한 비교. 출처 포함.",
       "crumb": "사진 금고 앱 비교",
       "keyword": "사진 금고 앱 추천",
       "published": "2026-11-18",
-      "updated": "2026-11-24"
+      "updated": "2026-12-03"
     },
     "/guides/how-to-hide-videos-on-iphone": {
-      "noindex": true,
-      "source": "2026-11-18",
-      "title": "아이폰 동영상 숨기기 방법 (iOS 26)",
-      "description": "아이폰 동영상을 가려진 항목 앨범, 잠긴 메모, 금고 앱으로 숨기는 법. 4K 비디오, Live Photo, iCloud 용량에서 달라지는 점.",
-      "headline": "iPhone에서 비디오 숨기는 방법: 재생은 그대로",
-      "summary": "iPhone에서 비디오를 숨기는 방법과, 큰 비디오도 계속 가져오고 재생되도록 확인할 점.",
+      "source": "2026-11-28",
+      "title": "아이폰 동영상 숨기기: 재생은 그대로",
+      "description": "아이폰 동영상을 '가려진 항목' 앨범이나 금고 앱으로 숨기는 법. 잠긴 메모에 비디오를 못 넣는 이유와 큰 비디오, iCloud에서 확인할 점.",
+      "headline": "아이폰 동영상 숨기는 방법: 재생은 그대로",
+      "summary": "iPhone에서 비디오를 숨기는 방법, 잠긴 메모에 비디오를 넣을 수 없는 이유, 큰 비디오도 계속 가져오고 재생되도록 확인할 점.",
       "crumb": "비디오 숨기기",
       "keyword": "아이폰 동영상 숨기기",
       "published": "2026-11-18",
-      "updated": "2026-11-18"
+      "updated": "2026-12-03"
     },
     "/guides/how-encrypted-photo-vaults-work": {
-      "noindex": true,
-      "source": "2026-10-26",
-      "title": "사진 금고 앱 암호화 원리, 쉽게 정리",
-      "description": "사진 금고의 암호화란? 키, Argon2id, AES-256-GCM, 암호화된 백업을 전문 용어 없이 설명하고, 숨기기만 하는 앱 구별법까지.",
+      "source": "2026-11-28",
+      "title": "사진 금고 앱 원리: 암호화 쉽게 정리",
+      "description": "사진 금고 앱의 암호화 원리. 키, Argon2id, AES-256-GCM, 암호화된 백업을 쉽게 설명하고 다른 앱 9개의 설명도 비교합니다.",
       "headline": "암호화된 사진 금고의 원리, 쉽게 설명합니다",
-      "summary": "키, 키 유도, AES-256-GCM, 암호화된 백업을 전문 용어 없이 설명합니다.",
+      "summary": "키, 키 늘이기, AES-256-GCM, 암호화된 백업을 전문 용어 없이 설명합니다.",
       "crumb": "암호화 원리",
       "keyword": "사진 금고 앱 암호화 원리",
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-03"
     },
     "/guides/vaultaire-vs-keepsafe": {
-      "noindex": true,
-      "source": "2026-11-12",
-      "title": "Vaultaire vs Keepsafe 비교",
+      "source": "2026-11-28",
+      "title": "Vaultaire vs Keepsafe 비교(2026)",
       "description": "Vaultaire는 계정 없이 내 iCloud에 백업, Keepsafe는 이메일 계정과 자체 클라우드. 가격, 암호화, 위장 금고를 비교합니다.",
       "headline": "Vaultaire vs Keepsafe: 나에게 맞는 사진 금고는?",
-      "summary": "App Store 앱 정보로 비교한 계정, 백업, 가격, 암호화, 위장 금고.",
+      "summary": "App Store 페이지와 각 회사 웹사이트로 비교한 계정, 백업, 한국 가격, 암호화, 위장 금고.",
       "crumb": "Vaultaire vs Keepsafe",
       "keyword": "vaultaire keepsafe 비교",
       "published": "2026-11-22",
-      "updated": "2026-11-22"
+      "updated": "2026-12-03"
     },
     "/features/pattern-lock": {
-      "noindex": true,
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "패턴 잠금 사진 금고 Noxium의 원리",
       "description": "Noxium은 볼트 25개 중 6개 이상을 지나는 패턴으로 열립니다. 패턴이 키가 되는 원리, 패턴의 수, 강한 패턴 고르는 법.",
       "headline": "패턴 잠금: Noxium은 PIN이 아니라 모양으로 열립니다",
@@ -276,23 +260,21 @@
       "crumb": "패턴 잠금",
       "keyword": "사진 금고 패턴 잠금",
       "published": "2026-11-22",
-      "updated": "2026-11-22"
+      "updated": "2026-12-03"
     },
     "/features/on-device-encryption": {
-      "noindex": true,
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "암호화 사진 금고 앱: Noxium이 암호화하는 것",
-      "description": "Noxium은 사진·비디오·메모를 iPhone에서 AES-256-GCM으로 암호화합니다. 키는 패턴에서 Argon2id로. 범위와 한계.",
+      "description": "Noxium은 iPhone의 사진·비디오·메모를 AES-256-GCM으로 암호화합니다. 키는 패턴에서 Argon2id로 생성. 범위와 한계.",
       "headline": "기기 내 암호화: Noxium이 무엇을, 어떻게 암호화하나",
       "summary": "Noxium이 iPhone에서 암호화하는 것, 패턴에서 파일까지의 키 사슬, 암호화의 한계.",
       "crumb": "기기 내 암호화",
       "keyword": "아이폰 암호화 사진 금고 앱",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/encrypted-icloud-backup": {
-      "noindex": true,
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "사진 금고 암호화 iCloud 백업: Noxium",
       "description": "Noxium은 금고의 암호화된 사본을 내 iCloud에 백업합니다. 무엇이 올라가는지, 새 iPhone에서 복원하는 법, 못 하는 일.",
       "headline": "암호화된 iCloud 백업: 내 금고를 내 iCloud에, 다른 누구도 못 읽게",
@@ -300,40 +282,101 @@
       "crumb": "암호화된 iCloud 백업",
       "keyword": "사진 금고 icloud 백업",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/": {
-      "noindex": true,
-      "source": "2026-11-12",
+      "source": "2026-11-29",
       "title": "Noxium 기능: 패턴 잠금, 암호화, 위장 금고",
       "description": "사진 금고 Noxium의 기능을 하나씩: 패턴 잠금, 기기 내 암호화, 암호화된 iCloud 백업, 위장 금고 등.",
       "crumb": "기능",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/recovery-phrase": {
-      "noindex": true,
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "사진 금고 복구 문구: Noxium의 예비 키",
       "description": "패턴을 잊어도 Noxium 복구 문구로 금고를 엽니다. 누구도 대신 재설정할 수 없습니다. 원리, 보관법, 한계를 설명합니다.",
       "headline": "복구 문구: 나만 가진 예비 키",
-      "summary": "패턴을 잊었을 때 Noxium의 8단어 복구 문구로 금고를 여는 방법과 안전하게 보관하는 법.",
+      "summary": "패턴을 잊었을 때 Noxium 복구 문구로 금고를 여는 방법과 안전하게 보관하는 법.",
       "crumb": "복구 문구",
       "keyword": "사진 금고 복구 문구",
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-03"
     },
     "/compare/keepsafe": {
-      "noindex": true,
-      "source": "2026-11-14",
-      "title": "Keepsafe 후기(2026): Noxium과 비교",
-      "description": "Keepsafe는 이메일 계정과 자체 클라우드로 동기화하며 무료 요금제에 광고가 있습니다. 장점, 아쉬운 점, Noxium과의 차이를 봅니다.",
+      "source": "2026-11-28",
+      "title": "Keepsafe 후기(2026): 장단점과 Noxium",
+      "description": "Keepsafe 후기: 이메일 로그인, 자체 클라우드(무료 200개), Premium 전용 위장 금고, 무료 요금제 광고. Noxium과 비교.",
       "headline": "Keepsafe 후기: 2026년 Noxium과 비교",
       "summary": "App Store 페이지와 고객센터를 바탕으로 한 공정한 Keepsafe 후기와 Noxium 비교.",
       "crumb": "Noxium vs Keepsafe",
       "keyword": "keepsafe 후기",
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-03"
+    },
+    "/compare/privault": {
+      "source": "2026-11-14",
+      "title": "Privault 후기(2026): Noxium과 비교",
+      "description": "Privault는 숫자 잠금, 위장 암호, 전체 삭제 암호가 있지만 백업 설명이 없고 2025년 2월 이후 업데이트가 없습니다.",
+      "headline": "Privault 후기: 2026년 Noxium과 비교",
+      "summary": "App Store 페이지를 바탕으로 한 공정한 Privault 후기와 Noxium 항목별 비교.",
+      "crumb": "Noxium vs Privault",
+      "keyword": "privault 후기",
+      "published": "2026-11-26",
+      "updated": "2026-11-26",
+      "noindex": true
+    },
+    "/compare/apple-hidden-album": {
+      "source": "2026-11-15",
+      "title": "가려진 항목 앨범 vs 사진 금고 앱",
+      "description": "가려진 항목 앨범은 무료이고 Face ID로 잠기지만, 암호로 열리고 모든 기기에 동기화됩니다. Noxium 같은 금고와의 비교.",
+      "headline": "가려진 항목 앨범과 사진 금고 앱, 무엇이 필요할까?",
+      "summary": "Apple 가려진 항목 앨범과 사진 금고 앱을 항목별로 비교하고, 각각 충분한 경우를 설명합니다.",
+      "crumb": "Noxium vs 가려진 항목 앨범",
+      "keyword": "가려진 항목 사진 금고 비교",
+      "published": "2026-11-27",
+      "updated": "2026-11-27"
+    },
+    "/compare/": {
+      "title": "Noxium과 다른 사진 금고 앱 비교",
+      "description": "Keepsafe, Private Photo Vault, Vaultaire 등과 Noxium을 App Store와 한국 가격으로 비교합니다.",
+      "crumb": "비교",
+      "source": "2026-11-29",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
+    },
+    "/compare/vaultaire": {
+      "title": "Vaultaire 후기(2026): Noxium과 비교",
+      "description": "Vaultaire 후기: AES-256-GCM, 5×5 패턴, 계정 없음, 무료 iCloud 백업. 장점과 아쉬운 점, Noxium과의 차이.",
+      "headline": "Vaultaire 후기: 2026년 Noxium과 비교",
+      "summary": "App Store 페이지와 웹사이트를 바탕으로 한 공정한 Vaultaire 후기와 Noxium 항목별 비교.",
+      "crumb": "Noxium vs Vaultaire",
+      "keyword": "vaultaire 후기",
+      "source": "2026-11-28",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
+    },
+    "/compare/private-photo-vault": {
+      "title": "Private Photo Vault 후기(2026)",
+      "description": "Private Photo Vault 후기. 침입 보고서와 이메일 복구는 있지만 Cloud Vault 백업은 Premium 전용입니다.",
+      "headline": "Private Photo Vault 후기: Noxium과 비교",
+      "summary": "App Store 페이지와 공식 웹사이트를 바탕으로 한 공정한 Private Photo Vault(Pic Safe) 후기와 Noxium 비교.",
+      "crumb": "Noxium vs Private Photo Vault",
+      "keyword": "private photo vault 후기",
+      "source": "2026-11-28",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
+    },
+    "/guides/photo-vault-no-subscription-no-ads": {
+      "title": "구독·광고 없는 사진 금고 앱 (2026)",
+      "description": "한 번 구매가 있는 iPhone 사진 금고 앱, 광고가 나오는 앱, 무료 요금제를 비교. 2026년 11월 한국 App Store 가격 기준.",
+      "headline": "구독도 광고도 없는 사진 금고 앱",
+      "summary": "한 번 구매가 있는 금고 앱, 광고가 나오는 앱, 결제를 멈추면 사진이 어떻게 되는지 정리했습니다.",
+      "crumb": "구독·광고 없는 금고",
+      "keyword": "사진 금고 앱 구독 없는",
+      "source": "2026-11-28",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
     }
   },
   "facts": [
