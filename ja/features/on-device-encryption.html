@@ -16,17 +16,23 @@
 
     gtag('config', 'G-WWNMHW99TP');
   </script>
-  <title>暗号化の写真保管庫アプリ Noxium の中身</title>
+  <title>暗号化の写真保管庫アプリ：Noxium が暗号化するもの</title>
   <meta name="description" content="Noxium は写真・ビデオ・メモを iPhone 上で AES-256-GCM で暗号化。鍵はパターンから Argon2id で生成。守れるものと守れないもの">
   <link rel="canonical" href="https://getnoxium.app/ja/features/on-device-encryption">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="alternate" hreflang="en" href="https://getnoxium.app/features/on-device-encryption">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/features/on-device-encryption">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/features/on-device-encryption">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/features/on-device-encryption">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/features/on-device-encryption">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/features/on-device-encryption">
   <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/features/on-device-encryption">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/features/on-device-encryption">
   <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/features/on-device-encryption">
   <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/features/on-device-encryption">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Noxium">
-  <meta property="og:title" content="暗号化の写真保管庫アプリ Noxium の中身">
+  <meta property="og:title" content="暗号化の写真保管庫アプリ：Noxium が暗号化するもの">
   <meta property="og:description" content="Noxium は写真・ビデオ・メモを iPhone 上で AES-256-GCM で暗号化。鍵はパターンから Argon2id で生成。守れるものと守れないもの">
   <meta property="og:url" content="https://getnoxium.app/ja/features/on-device-encryption">
   <meta property="og:image" content="https://getnoxium.app/assets/og/noxium-og.png">
@@ -35,9 +41,9 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="ja_JP">
   <meta property="article:published_time" content="2026-11-23">
-  <meta property="article:modified_time" content="2026-11-23">
+  <meta property="article:modified_time" content="2026-12-03">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="暗号化の写真保管庫アプリ Noxium の中身">
+  <meta name="twitter:title" content="暗号化の写真保管庫アプリ：Noxium が暗号化するもの">
   <meta name="twitter:description" content="Noxium は写真・ビデオ・メモを iPhone 上で AES-256-GCM で暗号化。鍵はパターンから Argon2id で生成。守れるものと守れないもの">
   <meta name="twitter:image" content="https://getnoxium.app/assets/og/noxium-og.png">
   <meta name="twitter:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
@@ -84,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/ja/features/on-device-encryption",
         "image": "https://getnoxium.app/assets/guides/noxium-backup.jpg",
         "datePublished": "2026-11-23",
-        "dateModified": "2026-11-23",
+        "dateModified": "2026-12-03",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -128,18 +134,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "iPhone の写真保管庫アプリは暗号化されている？",
+            "name": "iPhone の写真におすすめの暗号化アプリは？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "されているものもありますが、多くはされていません。AES-256 のような暗号方式の名前、バックアップ前のデバイス上での暗号化、メールでパスワードをリセットできないこと、を確認しましょう。 写真保管庫アプリは安全？ にチェックリストがあります。"
+              "text": "バックアップ前にデバイス上で暗号化し、暗号方式の名前を明かし、メールでパスワードをリセットできず、データを収集しないアプリです。私たちが開発する Noxium は、この 4 つをすべて満たしています。ほかのアプリとの比較は iPhone 向け写真保管庫アプリおすすめ比較 をご覧ください。"
             }
           },
           {
             "@type": "Question",
-            "name": "開発元は私の写真を見られる？",
+            "name": "開発者は私の写真を見られる？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "見られません。Noxium にはアカウントも、写真を預かるサーバーもありません。鍵は iPhone 上であなたのパターンから作られ、iCloud のバックアップもすでに暗号化されています。"
+              "text": "見られません。Noxium にはアカウントがなく、データも収集しません。鍵は iPhone 上でパターンから作られ、パターンは保存されず、iCloud に送られるのは暗号化されたデータだけです。"
             }
           },
           {
@@ -147,7 +153,7 @@
             "name": "iPhone はもともと暗号化されているのでは？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "されています。iOS は iPhone 全体を暗号化しますが、iPhone のパスコードで解除されます。パスコードを知っている人や、iPhone から作ったバックアップがあれば、「写真」ライブラリを見られます。Noxium は、あなたのパターンだけが作る鍵で 2 つ目の錠を加えます。"
+              "text": "はい、iOS は iPhone のストレージを暗号化していますが、iPhone のパスコードで解除されます。パスコードを知っている人は、写真ライブラリを見ることができます。Noxium は、パターンだけが作れる鍵で 2 つ目のロックを加えます。"
             }
           },
           {
@@ -155,15 +161,15 @@
             "name": "AES-256-GCM とは？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "256 ビットの鍵を使う AES は、業界全体で使われている標準の暗号方式です。GCM は暗号化されたデータの変更を検知するタグを付けるので、壊れたり書き換えられたりしたファイルは開きません。"
+              "text": "256 ビットの鍵を使う AES を、Galois/Counter Mode で動かしたものです。NIST は GCM を認証付き暗号として定めており、データを隠すと同時に、どんな変更も検出します。改ざんされたデータは、誤った内容を表示するのではなく、開けなくなります。"
             }
           },
           {
             "@type": "Question",
-            "name": "暗号化で Noxium は遅くなる？",
+            "name": "それでも「高度なデータ保護」は必要？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Argon2id はわざと遅く作られているので、ロック解除には少し時間がかかります。閲覧は速く、サムネールが先に表示され、ビデオは再生しながら 1 MiB ずつ復号されます。"
+              "text": "Noxium のバックアップには不要です。アップロードされる前に暗号化されているからです。iCloud 写真やデバイスのバックアップなど、iCloud のそれ以外のデータをエンドツーエンドで暗号化するのが「高度なデータ保護」です。"
             }
           }
         ]
@@ -230,79 +236,91 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>機能</p>
         <h1>デバイス上の暗号化：Noxium が何を、どう暗号化するか</h1>
         <!-- build:byline -->
-        <p class="byline"><span>著者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>最終更新日：<time datetime="2026-11-23">2026年11月23日</time></span></p>
+        <p class="byline"><span>著者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>公開日：<time datetime="2026-11-23">2026年11月23日</time></span><span aria-hidden="true">·</span><span>最終更新日：<time datetime="2026-12-03">2026年12月3日</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">結論</span>
-          <p>Noxium は、すべての写真・ビデオ・メモを、保存やバックアップの前に iPhone 上で暗号化します。鍵はパターンから Argon2id で作られ、ファイルは AES-256-GCM で封印されます。名前・日付・場所も暗号化され、パターンはどこにも保存されません。</p>
+          <p>Noxium は、iPhone 上のすべての写真・ビデオ・メモを、保存やバックアップの前に暗号化します。鍵はパターンから Argon2id（libsodium）で作られ、ファイルは AES-256-GCM（Apple CryptoKit）で封印されます。名前・日付・場所も暗号化され、パターン自体はどこにも保存されません。iPhone はもともとストレージを暗号化していますが、それはパスコードで開きます。Noxium は、パターンでしか開かない 2 つ目のロックを加えます。</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>多くの写真保管庫アプリは、普通の画像ファイルの前に PIN の画面を置いているだけです。パソコンへのバックアップ、フォレンジックツール、不具合など、別の経路でそのファイルにたどり着いた人には、写真がそのまま見えます。暗号化された写真保管庫アプリが保存するのは、かき混ぜられたデータだけ。ファイルをコピーしても、鍵がなければ役に立ちません。このページでは、私たちが開発している保管庫 Noxium が iPhone 上で何を、どんな道具で暗号化し、保護がどこで終わるのかを正確に説明します。</p>
+        <p>私たちが開発する暗号化写真保管庫 Noxium は、iPhone 上のすべての写真・ビデオ・メモを、パターンから作った鍵で暗号化します。プライベートな写真のために iPhone の暗号化アプリを探しているなら、このページが役に立ちます。Noxium が何をどのツールで暗号化するか、iPhone にもとからある暗号化と何が違うか、暗号化アプリに何を求めるべきか、そして暗号化が守れなくなる場面を説明します。</p>
 
-        <h2 id="how">Noxium の暗号化のしくみは？</h2>
-        <p>Noxium は「鍵の中に鍵」を使います。パターンが 1 つの鍵を作り、その鍵が保管庫の鍵を開け、保管庫の鍵がファイルごとに別々の鍵を開けます。指から写真までのつながりは次のとおりです。</p>
+        <h2 id="how">Noxium の暗号化はどう動く？</h2>
+        <p>パターンが鍵を作り、その鍵がすべてのファイルを封印します。指先から写真までの流れは次のとおりです。</p>
         <ol class="steps">
-          <li><strong>パターンの鍵。</strong><a href="/ja/features/pattern-lock">パターン</a>を描くと、Argon2id（libsodium）がそれを 256 ビットの鍵に引き伸ばします。メモリ 64 MiB、3 回のパス、ランダムなソルトを使います。遅さこそが狙いで、推測のたびに本物の時間とメモリがかかります。</li>
-          <li><strong>保管庫の鍵。</strong>保管庫ごとにランダムな 256 ビットの鍵があります。この鍵は、Apple の CryptoKit の AES-256-GCM で、パターンの鍵によって封印された形でしか保存されません。</li>
-          <li><strong>ファイルの鍵。</strong>写真・ビデオ・メモ 1 つずつに、保管庫の鍵で封印されたランダムな鍵があります。サムネールは、ファイルの鍵から導いた別の鍵を使います。</li>
-          <li><strong>ファイルそのもの。</strong>各ファイルは 1 MiB ずつのブロックに分けて AES-256-GCM で暗号化され、ブロックごとに認証タグが付きます。長いビデオもファイル全体を先に復号せずに再生でき、書き換えられたり壊れたりしたブロックは、壊れたデータを表示する代わりに開くのを拒みます。</li>
+          <li><strong>パターンが鍵になる。</strong><a href="/ja/features/pattern-lock">パターン</a>を描くと、Noxium はそれを libsodium ライブラリの Argon2id に通します。Argon2id はメモリハードな関数で、わざと遅く、大量のメモリを使うように作られているため、攻撃者にとって 1 回ごとの推測が高くつきます（<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>）。</li>
+          <li><strong>ファイルは AES-256-GCM で封印される。</strong>Noxium はこれに Apple の CryptoKit を使います。GCM は「認証付き暗号」で、データを秘密に保つだけでなく、データへのどんな変更も検出します（<a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D</a>）。Apple の CryptoKit のドキュメントは、封印を「暗号化と認証タグの付与」、開封を「復号とメッセージの検証」と説明しています（<a href="https://developer.apple.com/documentation/cryptokit/aes/gcm" rel="noopener">CryptoKit AES.GCM</a>）。</li>
+          <li><strong>パターンは保存されない。</strong>iPhone にも iCloud にも、パターンのコピーはありません。正しいパターンがなければ Noxium は鍵を作れず、ファイルは封印されたままです。</li>
         </ol>
-        <p>パターンを変えても封印し直すのは保管庫の鍵だけなので、写真が何千枚あっても一瞬で済みます。<a href="/ja/features/recovery-phrase">復元フレーズ</a>は、同じ保管庫の鍵にかけた 2 つ目の封印です。背景にある考え方を数式なしで知りたいなら、<a href="/ja/guides/how-encrypted-photo-vaults-work">暗号化された写真保管庫のしくみ</a>をお読みください。</p>
+        <p>これはすべて iPhone の中で行われ、Noxium にはサインインするアカウントもありません。数式抜きの考え方は<a href="/ja/guides/how-encrypted-photo-vaults-work">暗号化された写真保管庫のしくみ</a>で解説しています。</p>
 
-        <h2 id="what">具体的に何が暗号化される？</h2>
-        <p>保管庫に入れたものすべてと、それにまつわる情報です。ファイル名や日付の一覧だけでも多くのことがわかるので、これは大切です。</p>
+        <h2 id="what">Noxium は具体的に何を暗号化する？</h2>
+        <p>保管庫に入れたものすべてと、それに付随する情報です。名前・日付・場所の一覧だけでも多くのことがわかるため、これは重要です。</p>
         <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="enc-caption">
           <table class="data-table">
-            <caption id="enc-caption">Noxium が iPhone 上で暗号化するもの</caption>
+            <caption id="enc-caption">Noxium が暗号化するもの</caption>
             <thead><tr><th scope="col">データ</th><th scope="col">暗号化</th></tr></thead>
             <tbody>
-              <tr><th scope="row">写真、ビデオ、Live Photos</th><td class="yes">あり。AES-256-GCM、ファイルごとに 1 つの鍵</td></tr>
-              <tr><th scope="row">サムネールとプレビュー</th><td class="yes">あり。専用の導出鍵を使用</td></tr>
-              <tr><th scope="row">名前・日付・場所</th><td class="yes">あり</td></tr>
-              <tr><th scope="row">アルバム名とメモ</th><td class="yes">あり</td></tr>
-              <tr><th scope="row">パターン</th><td>そもそも保存しない</td></tr>
-              <tr><th scope="row">iCloud バックアップ</th><td class="yes">あり。アップロードするのは暗号化済みのデータだけ</td></tr>
+              <tr><th scope="row">写真、ビデオ、Live Photos</th><td class="yes">あり。デバイス上で AES-256-GCM により暗号化</td></tr>
+              <tr><th scope="row">メモ</th><td class="yes">あり</td></tr>
+              <tr><th scope="row">名前、日付、場所</th><td class="yes">あり</td></tr>
+              <tr><th scope="row">パターン</th><td>そもそも保存されない</td></tr>
+              <tr><th scope="row">iCloud バックアップ</th><td class="yes">デバイスの外に出るのは暗号化済みのデータだけ</td></tr>
             </tbody>
           </table>
         </div>
-        <p>ストレージ上の保管庫ファイルはランダムな名前を持ち、iOS でいちばん強いファイル保護クラスを使うため、iPhone がロックされている間は iOS によってもロックされます。iPhone 自体のバックアップからは意図的に外しており、代わりに Noxium が独自の<a href="/ja/features/encrypted-icloud-backup">暗号化 iCloud バックアップ</a>を作ります。</p>
+        <p>バックアップは Apple の CloudKit を通して自分専用の iCloud に保存され、アップロードされるのは暗号化済みのデータだけです。詳しくは<a href="/ja/features/encrypted-icloud-backup">暗号化 iCloud バックアップ</a>をご覧ください。</p>
 
-        <h2 id="share">共有メニューから追加した写真は？</h2>
-        <p>Noxium のメインアプリが開く前に暗号化されます。ほかのアプリで<span class="path">Noxiumに送信</span>を使うと、共有拡張機能が各ファイルを新しい鍵で暗号化し、その鍵を公開鍵に向けて封印します。拡張機能が保管庫の鍵を持つことはありません。次にロックを解除したとき、Noxium が封筒を開けてファイルを保管庫に移します。</p>
+        <h2 id="iphone">iPhone はもともと暗号化されているのでは？</h2>
+        <p>そのとおりですが、iPhone のパスコードで開きます。Apple の「Data Protection（データ保護）」は、新しく作られるファイルごとに 256 ビットの鍵を割り当てます（<a href="https://support.apple.com/guide/security/data-protection-overview-secf6276da8a/web" rel="noopener">Apple Platform Security: Data Protection overview</a>、英語）。いちばん強い保護クラスでは、それらの鍵がパスコードとデバイスから導かれる鍵に結び付けられます（<a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web" rel="noopener">Apple Platform Security: Data Protection classes</a>、英語）。これは紛失・盗難にあった iPhone を守ります。しかしパスコードを知っている人には無力です。iOS にとって、その人はあなた本人だからです。</p>
+        <p>iCloud は別の問題です。標準のデータ保護では、iCloud バックアップと iCloud 写真は暗号化されますが、鍵は Apple が持っています。エンドツーエンドで暗号化されるのは「高度なデータ保護」をオンにした場合だけです（<a href="https://support.apple.com/ja-jp/102651" rel="noopener">Apple サポート：iCloud データセキュリティの概要</a>）。Noxium はその両方の上にもう 1 層を加えます。パターンだけが作れる鍵を、データが iPhone を出る前にかけるのです。</p>
 
-        <h2 id="setup">オンにするには？</h2>
-        <p>その必要はありません。暗号化は無料でも Pro でも、すべての保管庫・すべての項目で常にオンです。</p>
+        <h2 id="choose">写真用の iPhone 暗号化アプリに求めるべきことは？</h2>
+        <p>自分が何をしているかを正確に説明できるアプリを選びましょう。プライベートな写真のための良い暗号化アプリは、次の条件を満たします。</p>
+        <ul>
+          <li><strong>バックアップの前に、デバイス上で暗号化する。</strong>先にアップロードしてから暗号化するなら、誰かが暗号化されていない写真を手にしていたことになります。</li>
+          <li><strong>使っている技術の名前を出す。</strong>「AES-256-GCM」や「Argon2id」は確かめられます。「銀行レベルのセキュリティ」は確かめられません。</li>
+          <li><strong>メールでパスワードをリセットできない。</strong>会社があなたのコードをリセットできるなら、別の誰かを中に入れることもできます。復元フレーズのように、あなただけが持つ予備の鍵のほうが安全な設計です。</li>
+          <li><strong>付随する情報も暗号化する。</strong>ファイル名・日付・場所は、写真と同じくらい多くを明かすことがあります。</li>
+          <li><strong>何も収集しない。</strong>App Store のプライバシーラベルを確認しましょう。Noxium のラベルは「データの収集なし」です。広告なし、アカウントなし、解析なし。</li>
+          <li><strong>守れないものを明かす。</strong>どのアプリにも限界があります。限界がないと言うアプリは、正直ではありません。</li>
+        </ul>
+        <p>保管庫アプリを価格と確認日付きで並べて比べるなら、<a href="/ja/best-photo-vault-apps-iphone">iPhone 向け写真保管庫アプリおすすめ比較</a>をご覧ください。</p>
+
+        <h2 id="setup">暗号化をオンにする必要はある？</h2>
+        <p>ありません。Noxium の中のものは、無料プランでも Pro でも、すべてデバイス上で暗号化されます。必要なのは、写真を移して元の写真を片付けることです。</p>
         <ol class="steps">
-          <li><strong>パターンを設定する。</strong>Noxium を初めて開いたら、6 本以上のボルトを通るパターンを描きます。これで最初の保管庫とその鍵が作られます。</li>
-          <li><strong>写真を追加する。</strong>「写真」から読み込むか、内蔵カメラで撮るか、<span class="path">Noxiumに送信</span>を使います。各項目は追加と同時に暗号化されます。</li>
-          <li><strong>元の写真を削除する。</strong>「写真」アプリに残ったコピーは保護されません。<span class="path">設定 › App設定 › “写真”からの削除を提案</span>をオンにすると（<a href="/features/import-export">読み込みと書き出し</a>を参照）、読み込み後に Noxium が削除を提案します。そのあと「写真」で<span class="path">コレクション › ユーティリティ › 最近削除した項目</span>を空にしましょう。</li>
+          <li><strong>パターンを設定する。</strong>25 個のボルトのうち 6 個以上をなぞって描き、設定時に表示される復元フレーズを書き留めます。</li>
+          <li><strong>写真を追加する。</strong>ライブラリから読み込む（HEIC、ProRAW、Live Photos に対応）、Noxium 内蔵のカメラで撮る、またはほかのアプリの共有メニューから<span class="path">Noxium に送信</span>を使います。</li>
+          <li><strong>元の写真を削除する。</strong>「写真」アプリに残ったコピーは Noxium では守られません。「写真」で削除し、さらに<span class="path">最近削除した項目</span>からも削除します。Apple は削除した写真をここに 30 日間保管します（<a href="https://support.apple.com/ja-jp/104967" rel="noopener">Apple サポート：iPhone で写真を削除する</a>）。</li>
         </ol>
         <figure class="shot">
-          <img src="/assets/guides/noxium-backup.jpg" alt="Noxium のバックアップ画面：保管庫は iPhone 上で暗号化され、ユーザー自身の iCloud にプライベートにバックアップされる" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>暗号化はまず iPhone 上で行われます。バックアップされるのは暗号化された結果だけです。</figcaption>
+          <img src="/assets/guides/noxium-backup.jpg" alt="Noxium の iCloud バックアップ設定画面。写真、ビデオ、メモ、アルバムがバックアップ対象として表示され、「iPhone で暗号化されてから、自分の iCloud にプライベートにバックアップされます。」という一文がある" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>暗号化はまず iPhone の中で行われます。バックアップされるのは暗号化された結果だけです。</figcaption>
         </figure>
 
-        <h2 id="limits">暗号化で防げないことは？</h2>
-        <p>暗号化が守るのは保存中のファイルです。写真を見ている最中や、保管庫の外にあるコピーは守れません。</p>
+        <h2 id="limits">暗号化で守れないものは？</h2>
+        <p>暗号化が守るのは保存されたファイルです。見ている最中の写真や、保管庫の外にあるコピーは守れません。</p>
         <ul>
-          <li><strong>開いたままの保管庫。</strong>ロックが解除されている間は、iPhone を手にした人にもあなたと同じものが見えます。<span class="path">設定 › 離れたあとにロック</span>と<span class="path">伏せたときにロック</span>を使いましょう。</li>
-          <li><strong>弱いパターン。</strong>Argon2id は推測を遅らせますが、Z の形のパターンならやはりすぐに当てられます。</li>
+          <li><strong>開いている保管庫。</strong>ロックが解除されている間は、iPhone を持っている人なら誰でもあなたと同じものが見えます。</li>
+          <li><strong>弱いパターン。</strong>Argon2id は推測を遅くしますが、Z 字型のパターンはそれでもすぐに当てられます。</li>
           <li><strong>ほかの場所にあるコピー。</strong>「写真」や iCloud 写真に残った元の写真、スクリーンショット、書き出したファイルは、Noxium では暗号化されません。</li>
           <li><strong>乗っ取られた iPhone。</strong>スパイウェアや、悪意あるコードが動く脱獄済みの iPhone は、保管庫が開いている間の画面を見ることができます。</li>
-          <li><strong>強要。</strong>誰かにパターンを描くよう強要されたら、暗号化は助けになりません。助けになるのは<a href="/ja/guides/what-is-a-decoy-vault">おとり保管庫</a>です。</li>
+          <li><strong>強要。</strong>パターンを描くよう強要されたら、暗号化では防げません。2 つ目のパターンで開く<a href="/ja/guides/what-is-a-decoy-vault">おとり保管庫</a>があれば、見せても問題のないものを見せられます。</li>
+          <li><strong>すべての鍵の紛失。</strong>パターンを忘れ、復元フレーズもなくした場合、保管庫は誰にも復号できません。私たちにも、Apple にもできません。</li>
         </ul>
-        <p>保管庫の中身は App スイッチャーや画面収録中には隠されるので、ちらっと見られる程度なら防げます。ただしスパイウェアへの対策にはなりません。</p>
+        <p>Noxium は App スイッチャーと画面収録中に保管庫の中身を隠します。これはちらりと見られるのは防ぎますが、スパイウェアは防げません。スクリーンショットを止められる iPhone アプリはありません。詳しくは<a href="/guides/photo-vault-screenshot-protection">写真保管庫のスクリーンショット対策</a>（英語）をご覧ください。</p>
 
-        <h2 id="plans">無料？ Pro？</h2>
-        <p>暗号化はどのプランでも同じです。無料プランには写真 150 枚、ビデオ 10 本、メモ無制限、そして iCloud への完全なバックアップと復元が含まれます。Noxium Pro では、項目無制限、緊急消去、iPhone と iPad の同期、カスタムアイコン、アルバムのパターン、共有保管庫が加わります。Pro が終わっても、保管庫にすでにあるものはすべて、表示・書き出し・バックアップを引き続き行えます。</p>
+        <h2 id="plans">暗号化は無料？ Pro だけ？</h2>
+        <p>どのプランでも同じです。無料プランでは写真 150 枚、ビデオ 10 本、メモは無制限に保存でき、おとり保管庫 1 つと iCloud への完全なバックアップ・復元が付きます。Noxium Pro では、項目数の無制限、緊急消去、iPhone と iPad の同期、カスタム App アイコン、アルバムのパターン、共有保管庫が加わります。Pro が終了しても、保管庫にすでにあるものはすべて、表示・書き出し・バックアップをこれまでどおり行えます。</p>
 
         <div class="cta-card">
-          <p class="cta-card-title">しくみを説明できる暗号化</p>
-          <p>パターンには Argon2id、各ファイルには AES-256-GCM、そしてあなた自身の iCloud には暗号化されたデータだけ。</p>
+          <p class="cta-card-title">中身を説明できる暗号化</p>
+          <p>パターンには Argon2id、ファイルごとに AES-256-GCM。自分の iCloud に置かれるのは暗号化されたデータだけです。</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="ベータに参加" data-label-live="App Store でダウンロード">App Store でダウンロード</a>
           <!-- build:status -->
           <span class="release-status">iPhone と iPad 向けに App Store で配信中。</span>
@@ -312,28 +330,38 @@
         <h2 id="faq">よくある質問</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>iPhone の写真保管庫アプリは暗号化されている？</span></span></summary>
-            <div class="faq-body"><p>されているものもありますが、多くはされていません。AES-256 のような暗号方式の名前、バックアップ前のデバイス上での暗号化、メールでパスワードをリセットできないこと、を確認しましょう。<a href="/ja/guides/are-photo-vault-apps-safe">写真保管庫アプリは安全？</a>にチェックリストがあります。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>iPhone の写真におすすめの暗号化アプリは？</span></span></summary>
+            <div class="faq-body"><p>バックアップ前にデバイス上で暗号化し、暗号方式の名前を明かし、メールでパスワードをリセットできず、データを収集しないアプリです。私たちが開発する Noxium は、この 4 つをすべて満たしています。ほかのアプリとの比較は<a href="/ja/best-photo-vault-apps-iphone">iPhone 向け写真保管庫アプリおすすめ比較</a>をご覧ください。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>開発元は私の写真を見られる？</span></span></summary>
-            <div class="faq-body"><p>見られません。Noxium にはアカウントも、写真を預かるサーバーもありません。鍵は iPhone 上であなたのパターンから作られ、iCloud のバックアップもすでに暗号化されています。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>開発者は私の写真を見られる？</span></span></summary>
+            <div class="faq-body"><p>見られません。Noxium にはアカウントがなく、データも収集しません。鍵は iPhone 上でパターンから作られ、パターンは保存されず、iCloud に送られるのは暗号化されたデータだけです。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>iPhone はもともと暗号化されているのでは？</span></span></summary>
-            <div class="faq-body"><p>されています。iOS は iPhone 全体を暗号化しますが、iPhone のパスコードで解除されます。パスコードを知っている人や、iPhone から作ったバックアップがあれば、「写真」ライブラリを見られます。Noxium は、あなたのパターンだけが作る鍵で 2 つ目の錠を加えます。</p></div>
+            <div class="faq-body"><p>はい、iOS は iPhone のストレージを暗号化していますが、iPhone のパスコードで解除されます。パスコードを知っている人は、写真ライブラリを見ることができます。Noxium は、パターンだけが作れる鍵で 2 つ目のロックを加えます。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>AES-256-GCM とは？</span></span></summary>
-            <div class="faq-body"><p>256 ビットの鍵を使う AES は、業界全体で使われている標準の暗号方式です。GCM は暗号化されたデータの変更を検知するタグを付けるので、壊れたり書き換えられたりしたファイルは開きません。</p></div>
+            <div class="faq-body"><p>256 ビットの鍵を使う AES を、Galois/Counter Mode で動かしたものです。NIST は GCM を認証付き暗号として定めており、データを隠すと同時に、どんな変更も検出します。改ざんされたデータは、誤った内容を表示するのではなく、開けなくなります。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>暗号化で Noxium は遅くなる？</span></span></summary>
-            <div class="faq-body"><p>Argon2id はわざと遅く作られているので、ロック解除には少し時間がかかります。閲覧は速く、サムネールが先に表示され、ビデオは再生しながら 1 MiB ずつ復号されます。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>それでも「高度なデータ保護」は必要？</span></span></summary>
+            <div class="faq-body"><p>Noxium のバックアップには不要です。アップロードされる前に暗号化されているからです。iCloud 写真やデバイスのバックアップなど、iCloud のそれ以外のデータをエンドツーエンドで暗号化するのが「高度なデータ保護」です。</p></div>
           </details>
         </div>
 
-        <p><em>誤りや古い情報を見つけたら、<a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> までお知らせください。修正します。</em></p>
+        <h2 id="sources">出典</h2>
+        <ul>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>（英語）：Argon2id はメモリハードで、推測のコストを引き上げる。2026 年 11 月 29 日に確認。</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D</a> と <a href="https://developer.apple.com/documentation/cryptokit/aes/gcm">Apple CryptoKit, AES.GCM</a>（英語）：GCM は認証付き暗号。CryptoKit は認証タグを付けて封印し、開封時にそれを検証する。2026 年 11 月 29 日に確認。</li>
+          <li>Apple Platform Security（英語）：<a href="https://support.apple.com/guide/security/data-protection-overview-secf6276da8a/web">Data Protection overview</a>（新しいファイルごとに 256 ビットの鍵）と <a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web">Data Protection classes</a>（パスコードとデバイスから導かれるクラス鍵）。2026 年 11 月 29 日に確認。</li>
+          <li><a href="https://support.apple.com/ja-jp/102651">Apple サポート：iCloud データセキュリティの概要</a>：iCloud バックアップと写真がエンドツーエンドで暗号化されるのは「高度なデータ保護」をオンにした場合だけ。2026 年 11 月 29 日に確認。</li>
+          <li><a href="https://support.apple.com/ja-jp/104967">Apple サポート：iPhone や iPad で写真を削除する</a>：「最近削除した項目」は写真を 30 日間保管する。2026 年 11 月 29 日に確認。</li>
+        </ul>
+
+        <p class="how-made"><em>このガイドの作り方：AI の助けを借りて下書きし、Noxium を開発する Inertia Projects が上記の出典と照らし合わせて確認しました。</em></p>
+        <p><em>誤りや古い情報がありましたら、<a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> までお知らせください。修正します。</em></p>
       </article>
 
       <aside class="article-aside" aria-label="このページの内容">
@@ -342,11 +370,12 @@
           <ol>
             <li><a href="#how">しくみ</a></li>
             <li><a href="#what">暗号化されるもの</a></li>
-            <li><a href="#share">共有メニューからの追加</a></li>
-            <li><a href="#setup">オンにする</a></li>
-            <li><a href="#limits">守れないこと</a></li>
-            <li><a href="#plans">無料か Pro か</a></li>
+            <li><a href="#iphone">iPhone の暗号化との違い</a></li>
+            <li><a href="#choose">アプリ選びのポイント</a></li>
+            <li><a href="#setup">オンにする方法</a></li>
+            <li><a href="#limits">守れないもの</a></li>
             <li><a href="#faq">よくある質問</a></li>
+            <li><a href="#sources">出典</a></li>
           </ol>
         </nav>
         <!-- build:related -->

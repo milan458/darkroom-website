@@ -274,8 +274,7 @@
       "updated": "2026-12-03"
     },
     "/features/on-device-encryption": {
-      "noindex": true,
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "App cassaforte per foto cifrata: cosa cifra Noxium",
       "description": "Noxium cifra ogni foto, video e nota sull’iPhone con AES-256-GCM, con una chiave ricavata dalla tua sequenza tramite Argon2id. Cosa copre e cosa no.",
       "headline": "Cifratura sul dispositivo: cosa cifra Noxium, e come",
@@ -283,7 +282,7 @@
       "crumb": "Cifratura sul dispositivo",
       "keyword": "app cassaforte foto cifrata iphone",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/encrypted-icloud-backup": {
       "noindex": true,

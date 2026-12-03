@@ -21,7 +21,13 @@
   <link rel="canonical" href="https://getnoxium.app/zh-hant/features/on-device-encryption">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="alternate" hreflang="en" href="https://getnoxium.app/features/on-device-encryption">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/features/on-device-encryption">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/features/on-device-encryption">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/features/on-device-encryption">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/features/on-device-encryption">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/features/on-device-encryption">
   <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/features/on-device-encryption">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/features/on-device-encryption">
   <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/features/on-device-encryption">
   <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/features/on-device-encryption">
   <meta property="og:type" content="article">
@@ -35,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="zh_TW">
   <meta property="article:published_time" content="2026-11-23">
-  <meta property="article:modified_time" content="2026-11-23">
+  <meta property="article:modified_time" content="2026-12-03">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="加密照片保險庫 App：Noxium 加密了什麼">
   <meta name="twitter:description" content="Noxium 在 iPhone 上以 AES-256-GCM 加密每張照片、影片和備忘錄，金鑰由你的圖形經 Argon2id 產生。保護什麼、不保護什麼。">
@@ -84,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/zh-hant/features/on-device-encryption",
         "image": "https://getnoxium.app/assets/guides/noxium-backup.jpg",
         "datePublished": "2026-11-23",
-        "dateModified": "2026-11-23",
+        "dateModified": "2026-12-03",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -128,10 +134,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "iPhone 的照片保險庫 App 有加密嗎？",
+            "name": "iPhone 照片最好的加密 App 是哪一款？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "有些有，很多沒有。請找有沒有寫出 AES-256 之類的加密演算法、備份前是否在裝置上加密，以及能不能用電子郵件重設密碼。我們的 照片保險庫 App 安全嗎？ 指南有一份檢查清單。"
+              "text": "最好的 App 會在備份前於裝置上加密、說出它用的加密演算法、無法用電子郵件重設你的密碼，而且不收集資料。我們開發的 Noxium 四項都做到。其他 App 的比較請看 最佳 iPhone 照片保險庫 App 比較 。"
             }
           },
           {
@@ -139,7 +145,7 @@
             "name": "開發者看得到我的照片嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "看不到。Noxium 沒有帳號，也沒有保存你照片的伺服器。金鑰在你的 iPhone 上由你的圖形產生，你 iCloud 裡的備份也已經加密。"
+              "text": "看不到。Noxium 沒有帳號，也不收集資料。你的金鑰在你的 iPhone 上由圖形產生，圖形從不儲存，送到你 iCloud 的只有加密過的資料。"
             }
           },
           {
@@ -147,7 +153,7 @@
             "name": "iPhone 不是本來就有加密嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "有。iOS 會加密整支手機，但它用你的 iPhone 密碼解鎖。任何知道密碼的人，或從手機做出的備份，都能看到你的「照片」圖庫。Noxium 再加一道鎖，金鑰只有你的圖形能產生。"
+              "text": "是的，iOS 會加密手機的儲存空間，但它用你的 iPhone 密碼解鎖。知道密碼的人就能看你的照片圖庫。Noxium 再加上第二道鎖，用的是只有你的圖形能產生的金鑰。"
             }
           },
           {
@@ -155,15 +161,15 @@
             "name": "AES-256-GCM 是什麼？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "使用 256 位元金鑰的 AES 是業界通用的標準加密演算法。GCM 會加上一個能偵測加密資料任何變更的標籤，所以損壞或被竄改的檔案打不開。"
+              "text": "使用 256 位元金鑰的 AES，搭配 Galois/Counter Mode（GCM）。NIST 將 GCM 定為認證加密，既能隱藏資料，也能偵測任何更動。被竄改的資料會直接打不開，而不是顯示錯誤的內容。"
             }
           },
           {
             "@type": "Question",
-            "name": "加密會讓 Noxium 變慢嗎？",
+            "name": "我還需要進階資料保護嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "解鎖會刻意花一點時間，因為 Argon2id 本來就設計得很慢。瀏覽很快：縮圖會先出現，影片則是邊播放邊以 1 MiB 區塊解密。"
+              "text": "對 Noxium 的備份來說不需要：它在上傳前就已加密。至於 iCloud 的其他資料，例如 iCloud 照片和裝置備份，要靠進階資料保護才會端對端加密。"
             }
           }
         ]
@@ -230,80 +236,92 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>功能</p>
         <h1>裝置端加密：Noxium 加密了什麼，又是怎麼加密</h1>
         <!-- build:byline -->
-        <p class="byline"><span>作者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>最後更新：<time datetime="2026-11-23">2026年11月23日</time></span></p>
+        <p class="byline"><span>作者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>發表於<time datetime="2026-11-23">2026年11月23日</time></span><span aria-hidden="true">·</span><span>最後更新：<time datetime="2026-12-03">2026年12月3日</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">簡短回答</span>
-          <p>Noxium 會在你的 iPhone 上，先把每張照片、每部影片和每則備忘錄加密，才儲存或備份。金鑰由你的圖形經 Argon2id 產生，檔案則以 AES-256-GCM 封存。名稱、日期和地點也會加密，而你的圖形從不儲存。</p>
+          <p>Noxium 會在任何東西被儲存或備份之前，先加密你 iPhone 上的每張照片、每段影片和每則備忘錄。金鑰由你的圖形經 Argon2id（libsodium）產生，檔案則以 AES-256-GCM（Apple CryptoKit）封存。名稱、日期和地點也會加密，而你的圖形從不儲存。你的 iPhone 本來就會加密儲存空間，但那是用你的密碼解鎖；Noxium 再加上一道只有你的圖形能打開的鎖。</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>很多照片保險庫 App 只是在一般圖片檔前面擋一個 PIN 碼畫面。只要有人透過電腦備份、鑑識工具或程式錯誤等其他管道拿到這些檔案，照片就直接攤在那裡。加密的照片保險庫 App 只儲存打亂後的資料，所以沒有你的金鑰，複製檔案也沒用。這頁精確說明我們開發的保險庫 Noxium 在你的 iPhone 上加密了什麼、用了哪些工具，以及保護到哪裡為止。</p>
+        <p>Noxium 是我們開發的加密照片保險庫，它用從你的圖形產生的金鑰，加密你 iPhone 上的每張照片、每段影片和每則備忘錄。如果你正在找一款保護私密照片的 iPhone 加密 App，這一頁就是為你寫的：它說明 Noxium 加密什麼、用哪些工具、和 iPhone 本身的加密有什麼不同、挑選任何加密 App 時該看什麼，以及加密在哪裡就保護不了你。</p>
 
         <h2 id="how">Noxium 的加密如何運作？</h2>
-        <p>Noxium 採用「金鑰裡的金鑰」。你的圖形產生一把金鑰，這把金鑰打開保險庫金鑰，保險庫金鑰再為每個檔案打開各自的金鑰。從手指到照片的鏈條如下：</p>
+        <p>你的圖形產生金鑰，金鑰封存每個檔案。從你的手指到一張照片，整條鏈是這樣的：</p>
         <ol class="steps">
-          <li><strong>圖形金鑰。</strong>你畫下<a href="/zh-hant/features/pattern-lock">圖形</a>時，Argon2id（來自 libsodium）會用 64 MiB 記憶體、3 次運算和隨機鹽值，把它延展成 256 位元的金鑰。慢正是重點：每次猜測都要花上真正的時間和記憶體。</li>
-          <li><strong>保險庫金鑰。</strong>每個保險庫都有自己的隨機 256 位元金鑰。它只以被圖形金鑰封存的形式儲存，使用 Apple CryptoKit 的 AES-256-GCM。</li>
-          <li><strong>檔案金鑰。</strong>每張照片、每部影片、每則備忘錄都有自己的隨機金鑰，由保險庫金鑰封存。縮圖使用從檔案金鑰衍生出的另一把金鑰。</li>
-          <li><strong>檔案本身。</strong>每個檔案以 1 MiB 為一個區塊，用 AES-256-GCM 加密，每個區塊都有自己的驗證標籤。長影片不必先解密整個檔案就能播放；被更改或損壞的區塊會拒絕打開，而不是顯示損壞的資料。</li>
+          <li><strong>你的圖形變成金鑰。</strong>當你畫出<a href="/zh-hant/features/pattern-lock">圖形</a>時，Noxium 會把它交給 libsodium 函式庫中的 Argon2id 處理。Argon2id 是一種記憶體困難（memory-hard）函式：它刻意又慢又吃記憶體，讓攻擊者每猜一次都要付出高昂代價（<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>）。</li>
+          <li><strong>檔案以 AES-256-GCM 封存。</strong>Noxium 用 Apple 的 CryptoKit 來做這件事。GCM 是「認證加密」：它讓資料保密，也能偵測資料遭到的任何更動（<a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D</a>）。Apple 的 CryptoKit 文件把封存描述為加密加上認證標籤，把開啟描述為解密並驗證訊息（<a href="https://developer.apple.com/documentation/cryptokit/aes/gcm" rel="noopener">CryptoKit AES.GCM</a>）。</li>
+          <li><strong>圖形從不儲存。</strong>不論 iPhone 或 iCloud 上，都沒有圖形的任何副本。沒有正確的圖形，Noxium 就產生不了金鑰，檔案會一直保持封存。</li>
         </ol>
-        <p>更改圖形只會重新封存保險庫金鑰，所以就算有上千張照片，也是一下子就完成。你的<a href="/zh-hant/features/recovery-phrase">復原短語</a>是同一把保險庫金鑰上的第二道封印。想不用數學了解背後的概念，請讀<a href="/zh-hant/guides/how-encrypted-photo-vaults-work">加密照片保險庫如何運作</a>。</p>
+        <p>這一切都在 iPhone 上完成，Noxium 也沒有任何需要登入的帳號。想了解背後的概念而不碰數學，請看<a href="/zh-hant/guides/how-encrypted-photo-vaults-work">加密照片保險庫如何運作</a>。</p>
 
-        <h2 id="what">到底加密了哪些東西？</h2>
-        <p>你放進保險庫的一切，以及與它們相關的細節。這很重要，因為光是一份檔名和日期清單，就能透露很多事。</p>
+        <h2 id="what">Noxium 到底加密了什麼？</h2>
+        <p>你放進保險庫的所有東西，加上它們的相關資訊。這很重要，因為光是一份名稱、日期和地點的清單，就可能透露很多事。</p>
         <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="enc-caption">
           <table class="data-table">
-            <caption id="enc-caption">Noxium 在 iPhone 上加密的內容</caption>
-            <thead><tr><th scope="col">資料</th><th scope="col">加密？</th></tr></thead>
+            <caption id="enc-caption">Noxium 加密的內容</caption>
+            <thead><tr><th scope="col">資料</th><th scope="col">是否加密</th></tr></thead>
             <tbody>
-              <tr><th scope="row">照片、影片、原況照片</th><td class="yes">是，AES-256-GCM，每個檔案一把金鑰</td></tr>
-              <tr><th scope="row">縮圖和預覽</th><td class="yes">是，使用各自的衍生金鑰</td></tr>
+              <tr><th scope="row">照片、影片和原況照片</th><td class="yes">是，在裝置上以 AES-256-GCM 加密</td></tr>
+              <tr><th scope="row">備忘錄</th><td class="yes">是</td></tr>
               <tr><th scope="row">名稱、日期和地點</th><td class="yes">是</td></tr>
-              <tr><th scope="row">相簿名稱和備忘錄</th><td class="yes">是</td></tr>
               <tr><th scope="row">你的圖形</th><td>完全不儲存</td></tr>
-              <tr><th scope="row">iCloud 備份</th><td class="yes">是，只上傳已加密的資料</td></tr>
+              <tr><th scope="row">iCloud 備份</th><td class="yes">離開裝置的只有加密過的資料</td></tr>
             </tbody>
           </table>
         </div>
-        <p>在儲存空間裡，保險庫檔案使用隨機名稱，並採用 iOS 最強的檔案保護等級，所以 iPhone 上鎖時，iOS 也會把它們鎖住。它們刻意不納入 iPhone 本身的備份；Noxium 改為製作自己的<a href="/zh-hant/features/encrypted-icloud-backup">加密 iCloud 備份</a>。</p>
+        <p>備份透過 Apple 的 CloudKit 存到你自己的私人 iCloud，上傳的只有加密過的資料。詳情請看<a href="/zh-hant/features/encrypted-icloud-backup">加密 iCloud 備份</a>。</p>
 
-        <h2 id="share">從分享選單加入的照片呢？</h2>
-        <p>它們在 Noxium 主程式開啟之前就已加密。你在其他 App 使用<span class="path">傳送到Noxium</span>時，分享延伸功能會用一把新金鑰加密每個檔案，再把那把金鑰封存給一把公開金鑰。延伸功能從來不持有你的保險庫金鑰。下次解鎖時，Noxium 會打開信封，把檔案移進你的保險庫。</p>
+        <h2 id="iphone">iPhone 不是本來就有加密嗎？</h2>
+        <p>是的，但它用你的 iPhone 密碼解鎖。Apple 的「Data Protection（資料保護）」會為每個新檔案配一把專屬的 256 位元金鑰（<a href="https://support.apple.com/guide/security/data-protection-overview-secf6276da8a/web" rel="noopener">Apple Platform Security: Data Protection overview</a>，英文），而最強的保護類別會把這些金鑰綁定到一把由你的密碼和裝置推導出的金鑰（<a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web" rel="noopener">Apple Platform Security: Data Protection classes</a>，英文）。這能保護遺失或被偷的手機，但對知道你密碼的人毫無作用，因為對 iOS 來說，那個人就是你。</p>
+        <p>iCloud 是另一回事。在標準資料保護下，iCloud 備份和 iCloud 照片都有加密，但金鑰在 Apple 手上。只有開啟「進階資料保護」，它們才會端對端加密（<a href="https://support.apple.com/zh-tw/102651" rel="noopener">Apple 支援：iCloud 資料安全性概覽</a>）。Noxium 在兩者之上再加一層：一把只有你的圖形能產生的金鑰，在任何資料離開手機之前就套用上去。</p>
 
-        <h2 id="setup">怎麼開啟？</h2>
-        <p>不用特別開啟。不論免費或 Pro，每個保險庫、每個項目都一直有加密。</p>
+        <h2 id="choose">最好的 iPhone 照片加密 App 應該做到什麼？</h2>
+        <p>找一款能清楚說出自己做了什麼的 App。好的私密照片加密 App 會：</p>
+        <ul>
+          <li><strong>在裝置上加密，而且在任何備份之前。</strong>如果照片先上傳、之後才加密，就代表有別人曾經持有未加密的照片。</li>
+          <li><strong>說出它用的工具。</strong>「AES-256-GCM」和「Argon2id」可以查證，「銀行等級的安全性」不行。</li>
+          <li><strong>無法用電子郵件重設你的密碼。</strong>如果公司能重設你的密碼，它也能讓別人進來。只有你持有的備用鑰匙，例如復原短語，才是更安全的設計。</li>
+          <li><strong>連相關資訊也加密。</strong>檔名、日期和地點透露的內容，可能跟照片一樣多。</li>
+          <li><strong>什麼都不收集。</strong>看看 App Store 的隱私權標籤。Noxium 的標籤寫著「未收集資料」：沒有廣告、沒有帳號、沒有分析。</li>
+          <li><strong>說明它保護不了什麼。</strong>每個 App 都有極限。聲稱沒有極限的 App，並沒有對你說實話。</li>
+        </ul>
+        <p>想並排比較各款保險庫 App，並附上價格與查核日期，請看<a href="/zh-hant/best-photo-vault-apps-iphone">最佳 iPhone 照片保險庫 App 比較</a>。</p>
+
+        <h2 id="setup">需要自己開啟加密嗎？</h2>
+        <p>不需要。Noxium 裡的一切都在裝置上加密，免費方案和 Pro 都一樣。你需要做的是把照片搬進來，並清掉原始檔。</p>
         <ol class="steps">
-          <li><strong>設定你的圖形。</strong>第一次打開 Noxium 時，畫一個至少經過 6 顆螺栓的圖形。這會建立你的第一個保險庫和它的金鑰。</li>
-          <li><strong>加入照片。</strong>從「照片」匯入、用內建相機拍攝，或使用<span class="path">傳送到Noxium</span>。每個項目在加入時就會加密。</li>
-          <li><strong>刪除原始檔。</strong>留在「照片」App 的副本不受保護。開啟<span class="path">設定 › App設定 › 提供從「照片」刪除的選項</span>（請看<a href="/features/import-export">匯入與匯出</a>），Noxium 就會在匯入後提議刪除它們，接著在「照片」清空<span class="path">選集 › 更多項目 › 最近刪除</span>。</li>
+          <li><strong>設定你的圖形。</strong>畫過 25 個螺栓中的至少 6 個，並寫下設定時拿到的復原短語。</li>
+          <li><strong>加入照片。</strong>從你的照片圖庫匯入（支援 HEIC、ProRAW 和原況照片），用 Noxium 內建的相機拍攝，或在其他 App 的分享選單中使用<span class="path">傳送到 Noxium</span>。</li>
+          <li><strong>刪除原始檔。</strong>留在「照片」App 的副本不受 Noxium 保護。在「照片」中刪除後，再到<span class="path">最近刪除</span>刪除一次；Apple 會把刪除的照片在那裡保留 30 天（<a href="https://support.apple.com/zh-tw/104967" rel="noopener">Apple 支援：在 iPhone 上刪除照片</a>）。</li>
         </ol>
         <figure class="shot">
-          <img src="/assets/guides/noxium-backup.jpg" alt="Noxium 備份畫面：保險庫在 iPhone 上加密，並私密備份到使用者自己的 iCloud" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>加密先在 iPhone 上完成。備份的只有加密後的結果。</figcaption>
+          <img src="/assets/guides/noxium-backup.jpg" alt="Noxium 的 iCloud 備份設定畫面：照片、影片、備忘錄和相簿都標示為已備份，並寫著「在 iPhone 上加密，然後私密地備份到你自己的 iCloud。」" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>加密先在 iPhone 上完成，備份的只有加密後的結果。</figcaption>
         </figure>
 
-        <h2 id="limits">加密擋不住什麼？</h2>
-        <p>加密保護的是存放中的檔案。它保護不了你正在看的照片，也保護不了保險庫外的副本。</p>
+        <h2 id="limits">加密保護不了什麼？</h2>
+        <p>加密保護的是儲存的檔案。它無法保護你正在看的照片，也無法保護保險庫以外的副本。</p>
         <ul>
-          <li><strong>打開中的保險庫。</strong>解鎖期間，任何拿著手機的人都看得到你看到的東西。使用<span class="path">設定 › 離開後鎖定</span>和<span class="path">螢幕朝下時鎖定</span>。</li>
-          <li><strong>太弱的圖形。</strong>Argon2id 會減慢猜測，但 Z 字形的圖形還是很快會被猜到。</li>
-          <li><strong>其他地方的副本。</strong>還留在「照片」或 iCloud 照片裡的原始檔、截圖，以及你匯出的檔案，都不會被 Noxium 加密。</li>
-          <li><strong>被入侵的 iPhone。</strong>間諜軟體，或執行惡意程式碼的越獄手機，可以在保險庫打開時看到畫面。</li>
-          <li><strong>被逼迫。</strong>如果有人逼你畫出圖形，加密幫不上忙。<a href="/zh-hant/guides/what-is-a-decoy-vault">偽裝保險庫</a>可以。</li>
+          <li><strong>開著的保險庫。</strong>解鎖期間，任何拿著手機的人都看得到你看到的東西。</li>
+          <li><strong>太弱的圖形。</strong>Argon2id 會拖慢猜測，但 Z 字形的圖形還是很快就會被猜中。</li>
+          <li><strong>其他地方的副本。</strong>仍在「照片」或 iCloud 照片裡的原始檔、截圖，以及你匯出的檔案，Noxium 都不會加密。</li>
+          <li><strong>被入侵的 iPhone。</strong>間諜軟體，或執行惡意程式碼的越獄手機，可以在保險庫開啟時看到螢幕。</li>
+          <li><strong>被脅迫。</strong>如果有人逼你畫出圖形，加密幫不上忙。用第二個圖形打開的<a href="/zh-hant/guides/what-is-a-decoy-vault">偽裝保險庫</a>，能讓你拿出無害的內容給對方看。</li>
+          <li><strong>弄丟所有鑰匙。</strong>如果你忘了圖形，又弄丟了復原短語，就沒有人能解密保險庫：我們不能，Apple 也不能。</li>
         </ul>
-        <p>保險庫內容在 App 切換器和螢幕錄影時會被隱藏，足以應付不經意的瞥見，但不能防禦間諜軟體。</p>
+        <p>Noxium 會在 App 切換器和螢幕錄影時隱藏保險庫內容。這能擋住旁人隨意一瞥，擋不住間諜軟體。沒有任何 iPhone App 能阻止截圖；請看<a href="/guides/photo-vault-screenshot-protection">照片保險庫的截圖防護</a>（英文）。</p>
 
-        <h2 id="plans">是免費還是 Pro？</h2>
-        <p>每個方案的加密都一樣。免費方案可存 150 張照片、10 部影片和不限量備忘錄，並有完整的 iCloud 備份與回復。Noxium Pro 加上項目不限、緊急清除、iPhone 與 iPad 同步、自訂圖像、相簿圖形和共享保險庫。Pro 結束後，你仍可完整檢視、匯出和備份保險庫裡現有的一切。</p>
+        <h2 id="plans">加密是免費的，還是 Pro 才有？</h2>
+        <p>每個方案都一樣。免費方案可存 150 張照片、10 段影片和無限備忘錄，附 1 個偽裝保險庫，以及完整的 iCloud 備份與回復。Noxium Pro 加上無限項目、緊急清除、iPhone 和 iPad 同步、自訂 App 圖像、相簿圖形和共享保險庫。如果 Pro 到期，你仍能完整檢視、匯出和備份保險庫裡已有的一切。</p>
 
         <div class="cta-card">
-          <p class="cta-card-title">說得出原理的加密</p>
-          <p>圖形用 Argon2id，每個檔案用 AES-256-GCM，你自己的 iCloud 裡只有加密資料。</p>
-          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="加入 Beta" data-label-live="在 App Store 下載">在 App Store 下載</a>
+          <p class="cta-card-title">說得清楚的加密</p>
+          <p>圖形用 Argon2id，每個檔案用 AES-256-GCM，你自己的 iCloud 裡只有加密過的資料。</p>
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="加入測試" data-label-live="在 App Store 下載">在 App Store 下載</a>
           <!-- build:status -->
           <span class="release-status">可在 App Store 下載，支援 iPhone 和 iPad。</span>
           <!-- /build:status -->
@@ -312,28 +330,38 @@
         <h2 id="faq">常見問題</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>iPhone 的照片保險庫 App 有加密嗎？</span></span></summary>
-            <div class="faq-body"><p>有些有，很多沒有。請找有沒有寫出 AES-256 之類的加密演算法、備份前是否在裝置上加密，以及能不能用電子郵件重設密碼。我們的<a href="/zh-hant/guides/are-photo-vault-apps-safe">照片保險庫 App 安全嗎？</a>指南有一份檢查清單。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>iPhone 照片最好的加密 App 是哪一款？</span></span></summary>
+            <div class="faq-body"><p>最好的 App 會在備份前於裝置上加密、說出它用的加密演算法、無法用電子郵件重設你的密碼，而且不收集資料。我們開發的 Noxium 四項都做到。其他 App 的比較請看<a href="/zh-hant/best-photo-vault-apps-iphone">最佳 iPhone 照片保險庫 App 比較</a>。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>開發者看得到我的照片嗎？</span></span></summary>
-            <div class="faq-body"><p>看不到。Noxium 沒有帳號，也沒有保存你照片的伺服器。金鑰在你的 iPhone 上由你的圖形產生，你 iCloud 裡的備份也已經加密。</p></div>
+            <div class="faq-body"><p>看不到。Noxium 沒有帳號，也不收集資料。你的金鑰在你的 iPhone 上由圖形產生，圖形從不儲存，送到你 iCloud 的只有加密過的資料。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>iPhone 不是本來就有加密嗎？</span></span></summary>
-            <div class="faq-body"><p>有。iOS 會加密整支手機，但它用你的 iPhone 密碼解鎖。任何知道密碼的人，或從手機做出的備份，都能看到你的「照片」圖庫。Noxium 再加一道鎖，金鑰只有你的圖形能產生。</p></div>
+            <div class="faq-body"><p>是的，iOS 會加密手機的儲存空間，但它用你的 iPhone 密碼解鎖。知道密碼的人就能看你的照片圖庫。Noxium 再加上第二道鎖，用的是只有你的圖形能產生的金鑰。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>AES-256-GCM 是什麼？</span></span></summary>
-            <div class="faq-body"><p>使用 256 位元金鑰的 AES 是業界通用的標準加密演算法。GCM 會加上一個能偵測加密資料任何變更的標籤，所以損壞或被竄改的檔案打不開。</p></div>
+            <div class="faq-body"><p>使用 256 位元金鑰的 AES，搭配 Galois/Counter Mode（GCM）。NIST 將 GCM 定為認證加密，既能隱藏資料，也能偵測任何更動。被竄改的資料會直接打不開，而不是顯示錯誤的內容。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>加密會讓 Noxium 變慢嗎？</span></span></summary>
-            <div class="faq-body"><p>解鎖會刻意花一點時間，因為 Argon2id 本來就設計得很慢。瀏覽很快：縮圖會先出現，影片則是邊播放邊以 1 MiB 區塊解密。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>我還需要進階資料保護嗎？</span></span></summary>
+            <div class="faq-body"><p>對 Noxium 的備份來說不需要：它在上傳前就已加密。至於 iCloud 的其他資料，例如 iCloud 照片和裝置備份，要靠進階資料保護才會端對端加密。</p></div>
           </details>
         </div>
 
-        <p><em>發現錯誤或過時的資訊嗎？請寄信到 <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> 告訴我們，我們會修正。</em></p>
+        <h2 id="sources">資料來源</h2>
+        <ul>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>（英文）：Argon2id 屬於記憶體困難函式，會提高猜測的成本。2026 年 11 月 29 日查核。</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D</a> 與 <a href="https://developer.apple.com/documentation/cryptokit/aes/gcm">Apple CryptoKit, AES.GCM</a>（英文）：GCM 是認證加密；CryptoKit 封存時附上認證標籤，開啟時驗證它。2026 年 11 月 29 日查核。</li>
+          <li>Apple Platform Security（英文）：<a href="https://support.apple.com/guide/security/data-protection-overview-secf6276da8a/web">Data Protection overview</a>（每個新檔案一把 256 位元金鑰）與 <a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web">Data Protection classes</a>（由密碼和裝置推導出的類別金鑰）。2026 年 11 月 29 日查核。</li>
+          <li><a href="https://support.apple.com/zh-tw/102651">Apple 支援：iCloud 資料安全性概覽</a>：iCloud 備份和照片只有在開啟進階資料保護時才會端對端加密。2026 年 11 月 29 日查核。</li>
+          <li><a href="https://support.apple.com/zh-tw/104967">Apple 支援：在 iPhone 或 iPad 上刪除照片</a>：「最近刪除」會保留照片 30 天。2026 年 11 月 29 日查核。</li>
+        </ul>
+
+        <p class="how-made"><em>本指南的製作方式：在 AI 協助下起草，再由開發 Noxium 的 Inertia Projects 依上列資料來源查核。</em></p>
+        <p><em>有錯誤或過時的內容嗎？請寫信到 <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>，我們會修正。</em></p>
       </article>
 
       <aside class="article-aside" aria-label="本頁內容">
@@ -342,11 +370,12 @@
           <ol>
             <li><a href="#how">運作方式</a></li>
             <li><a href="#what">加密的內容</a></li>
-            <li><a href="#share">從分享選單加入</a></li>
-            <li><a href="#setup">開啟方式</a></li>
+            <li><a href="#iphone">iPhone 本身的加密</a></li>
+            <li><a href="#choose">挑選重點</a></li>
+            <li><a href="#setup">如何開啟</a></li>
             <li><a href="#limits">保護不了的事</a></li>
-            <li><a href="#plans">免費或 Pro</a></li>
             <li><a href="#faq">常見問題</a></li>
+            <li><a href="#sources">資料來源</a></li>
           </ol>
         </nav>
         <!-- build:related -->

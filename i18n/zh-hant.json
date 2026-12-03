@@ -329,7 +329,7 @@
       "updated": "2026-12-03"
     },
     "/features/on-device-encryption": {
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "加密照片保險庫 App：Noxium 加密了什麼",
       "description": "Noxium 在 iPhone 上以 AES-256-GCM 加密每張照片、影片和備忘錄，金鑰由你的圖形經 Argon2id 產生。保護什麼、不保護什麼。",
       "headline": "裝置端加密：Noxium 加密了什麼，又是怎麼加密",
@@ -337,7 +337,7 @@
       "crumb": "裝置端加密",
       "keyword": "iphone 加密照片保險庫 app",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/encrypted-icloud-backup": {
       "source": "2026-11-13",

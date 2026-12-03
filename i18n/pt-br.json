@@ -274,8 +274,7 @@
       "updated": "2026-12-03"
     },
     "/features/on-device-encryption": {
-      "noindex": true,
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "App cofre de fotos criptografado: o que o Noxium protege",
       "description": "O Noxium criptografa cada foto, vídeo e nota no iPhone com AES-256-GCM, com chave vinda do seu padrão pelo Argon2id. O que está coberto e o que não está.",
       "headline": "Criptografia no aparelho: o que o Noxium criptografa, e como",
@@ -283,7 +282,7 @@
       "crumb": "Criptografia no aparelho",
       "keyword": "app cofre de fotos criptografado iphone",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/encrypted-icloud-backup": {
       "noindex": true,

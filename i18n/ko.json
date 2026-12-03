@@ -274,16 +274,15 @@
       "updated": "2026-12-03"
     },
     "/features/on-device-encryption": {
-      "noindex": true,
-      "source": "2026-11-13",
+      "source": "2026-11-29",
       "title": "암호화 사진 금고 앱: Noxium이 암호화하는 것",
-      "description": "Noxium은 사진·비디오·메모를 iPhone에서 AES-256-GCM으로 암호화합니다. 키는 패턴에서 Argon2id로. 범위와 한계.",
+      "description": "Noxium은 iPhone의 사진·비디오·메모를 AES-256-GCM으로 암호화합니다. 키는 패턴에서 Argon2id로 생성. 범위와 한계.",
       "headline": "기기 내 암호화: Noxium이 무엇을, 어떻게 암호화하나",
       "summary": "Noxium이 iPhone에서 암호화하는 것, 패턴에서 파일까지의 키 사슬, 암호화의 한계.",
       "crumb": "기기 내 암호화",
       "keyword": "아이폰 암호화 사진 금고 앱",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/encrypted-icloud-backup": {
       "noindex": true,
