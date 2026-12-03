@@ -21,7 +21,13 @@
   <link rel="canonical" href="https://getnoxium.app/ja/features/pattern-lock">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="alternate" hreflang="en" href="https://getnoxium.app/features/pattern-lock">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/features/pattern-lock">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/features/pattern-lock">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/features/pattern-lock">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/features/pattern-lock">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/features/pattern-lock">
   <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/features/pattern-lock">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/features/pattern-lock">
   <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/features/pattern-lock">
   <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/features/pattern-lock">
   <meta property="og:type" content="article">
@@ -35,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="ja_JP">
   <meta property="article:published_time" content="2026-11-22">
-  <meta property="article:modified_time" content="2026-11-22">
+  <meta property="article:modified_time" content="2026-12-03">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="パターンロックの写真保管庫 Noxium">
   <meta name="twitter:description" content="Noxium は 25 本中 6 本以上のボルトを通るパターンで開きます。パターンが鍵になるしくみ、パターンの数、強いパターンの選び方。">
@@ -84,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/ja/features/pattern-lock",
         "image": "https://getnoxium.app/assets/guides/noxium-lock.jpg",
         "datePublished": "2026-11-22",
-        "dateModified": "2026-11-22",
+        "dateModified": "2026-12-03",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -131,7 +137,7 @@
             "name": "パターンロックは PIN より安全？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "安全になり得ます。Noxium の 5×5 プレートで 6 本のパターンなら約 1,900 万通り、4 桁の PIN は 10,000 通りです。ただし人は予測しやすいパターンを選びがちなので、安全性を高めるのは長く不規則なパターンです。"
+              "text": "パターンが長く不規則なら、安全になりえます。25 本から 6 本を順番に選ぶ並びは最大 127,512,000 通りで、4 桁の PIN は 10,000 通りです。ただし研究によると、人は予測しやすいパターンを選びがちで、予測しやすいパターンはランダムな PIN より弱くなります。"
             }
           },
           {
@@ -139,15 +145,7 @@
             "name": "パターンは iPhone に保存される？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "いいえ。Noxium が保存するのは、パターンから作った鍵で封印した保管庫の鍵だけです。描くたびにその鍵を作り直し、封印を開けようとします。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "間違ったパターンを描くと？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "何も開きません。5 回間違えると 30 秒、10 回で 5 分、15 回で 30 分待つ必要があります。"
+              "text": "いいえ。Noxium はパターンを一切保存しません。描くたびに Argon2id でパターンを鍵に変え、保管庫を復号できる鍵になるのは正しいパターンだけです。"
             }
           },
           {
@@ -155,15 +153,23 @@
             "name": "パターンを忘れたら？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "ロック画面で パターンを忘れた場合 をタップし、復元フレーズを入力します。パターンをリセットできる人はいません。私たちにも Apple にもできません。詳しくは 写真保管庫のパスワードを忘れたとき をご覧ください。"
+              "text": "設定時に書き留めた復元フレーズを使えば、保管庫を開けます。パターンをリセットできる人はいません。私たちも Apple もできません。ほかのアプリについては、 写真保管庫のパスワードを忘れたとき を参照してください。"
             }
           },
           {
             "@type": "Question",
-            "name": "新しい iPhone でも同じパターンを使える？",
+            "name": "パターンの代わりに Face ID を使える？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "使えます。同じ Apple アカウントでサインインした新しい iPhone で 保管庫を復元 を選び、同じパターンを描きます。Face ID はその iPhone でもう一度オンにする必要があります。"
+              "text": "メイン保管庫なら使えます。Face ID で開けられます。それでもパターンは必要です。鍵の元になるのはパターンで、おとり保管庫は専用のパターンで開くからです。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "新しい iPhone でも同じパターンが必要？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。Noxium は保管庫の暗号化されたコピーを、あなた自身の iCloud にバックアップします。新しい iPhone でパターンを描けば、保管庫が復元されます。"
             }
           }
         ]
@@ -230,89 +236,89 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>機能</p>
         <h1>パターンロック：Noxium は PIN ではなく形で開く</h1>
         <!-- build:byline -->
-        <p class="byline"><span>著者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>最終更新日：<time datetime="2026-11-22">2026年11月22日</time></span></p>
+        <p class="byline"><span>著者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>公開日：<time datetime="2026-11-22">2026年11月22日</time></span><span aria-hidden="true">·</span><span>最終更新日：<time datetime="2026-12-03">2026年12月3日</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">結論</span>
-          <p>Noxium は、25 本のボルトが並ぶ 5×5 のボルトプレート上で、6 本以上のボルトを通るパターンを描くと開きます。パターンは写真の前に置かれた画面ではありません。写真を復号する鍵そのものになり、どこにも保存されません。設定すれば、メインの保管庫は Face ID でも開けます。</p>
+          <p>Noxium は、25 本のボルトが並ぶ 5×5 のボルトプレート上で、6 本以上のボルトを通るパターンを描くと開きます。パターンは写真の手前に置かれた画面ではありません。Noxium はパターンを Argon2id で写真を復号する鍵に変え、パターンそのものはどこにも保存しません。メイン保管庫は Face ID でも開けます。パターンの強さは予測されにくさで決まります。6 本より多くのボルトを使い、文字や単純な形は避けてください。</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>ほとんどの写真保管庫アプリは 4 桁の PIN を求めます。組み合わせは 10,000 通りしかなく、誕生日や西暦を選ぶ人も多いものです。私たちが開発している写真保管庫 Noxium は、代わりにもっと大きなグリッド上のパターンを使います。親指 1 本ですばやく描けて、推測しにくく、保管庫を開けられる唯一のものです。このページでは、パターンロックのしくみ、強いパターンの選び方、そしてできないことを説明します。</p>
+        <p>パターンロックの写真保管庫は、PIN を入力する代わりに形を描くと開きます。私たちが開発する写真保管庫 Noxium では、その形を 25 本中 6 本以上のボルトに通して描きます。描いた形は保存済みのコピーと照合されるのではなく、保管庫の暗号化の鍵に変わります。このページは、プライベートな写真を守るのにパターンで十分か迷っている人に向けたものです。Noxium のロックのしくみ、強いパターンの選び方、パターンでは守れないことを説明します。</p>
 
-        <h2 id="how">パターンロックのしくみは？</h2>
-        <p>パターンは iPhone 上で暗号化の鍵に変わり、その鍵が保管庫を開けます。パターンを保存済みのコピーと照合することはありません。保存済みのコピーがそもそもないからです。</p>
+        <h2 id="how">Noxium のパターンロックのしくみは？</h2>
+        <p>パターンは iPhone 上で鍵になり、その鍵が保管庫を復号します。Noxium はパターンを一切保存しないので、照合に使われるコピーも、盗まれるコピーも存在しません。</p>
         <ol class="steps">
-          <li><strong>描く。</strong>プレートには 5 本ずつ 5 列、計 25 本のボルトがあります。パターンは 6 本以上に触れる必要があります。まだ使っていないボルトの上を線がまっすぐ通ると、Android のパターンロックと同じく、そのボルトが自動で加わります。</li>
-          <li><strong>パターンが鍵になる。</strong>Noxium はパターンを Argon2id（libsodium）に通します。メモリ 64 MiB、3 回のパスです。わざと遅くしてあり、推測のたびに時間とメモリがかかります。</li>
-          <li><strong>鍵が保管庫の鍵を開ける。</strong>保管庫ごとにランダムな鍵があり、パターンの鍵で AES-256-GCM により封印されています。封印が開けば中に入れます。開かなければ、何も開かず、何も表示されません。</li>
+          <li><strong>パターンを描く。</strong>プレートには 5 列 × 5 行で 25 本のボルトが並んでいます。パターンはそのうち 6 本以上を通る必要があります。</li>
+          <li><strong>パターンが鍵になる。</strong>Noxium はパターンを libsodium ライブラリの Argon2id に通します。Argon2id は、わざと遅く、大量のメモリを必要とするように作られたパスワードハッシュ関数です。そのため攻撃者は 1 回推測するたびに、実際の時間とハードウェアを費やすことになります（<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>）。libsodium も同じ関数を、パスワードのようなエントロピーの低い入力から鍵を導き出す方法として説明しています（<a href="https://doc.libsodium.org/password_hashing/default_phf" rel="noopener">libsodium のドキュメント</a>）。</li>
+          <li><strong>鍵がファイルを開く。</strong>保管庫の中身はすべて、Apple の CryptoKit の AES-256-GCM で封印されています。正しい鍵なら写真が開きます。違う鍵では何も復号されません。</li>
         </ol>
-        <p>チェックの中身は「この鍵で開く保管庫があるか」なので、1 つのロック画面で複数の保管庫を扱えます。<a href="/ja/guides/what-is-a-decoy-vault">おとり保管庫</a>は、単に専用のパターンを持つ保管庫です。Noxium は毎回すべての保管庫を試すので、保管庫がいくつあっても、間違ったパターンの見え方は同じです。暗号のしくみをやさしく知りたいなら、<a href="/ja/guides/how-encrypted-photo-vaults-work">暗号化された写真保管庫のしくみ</a>と<a href="/ja/features/on-device-encryption">デバイス上の暗号化</a>のページをご覧ください。</p>
-
-        <h2 id="strength">パターンは何通りある？</h2>
-        <p>Noxium の 5×5 プレートには、ちょうど 6 本のボルトに触れるパターンが 19,174,112 通りあります。アプリと同じ描画ルールで数えました。パターンが長くなると、桁違いに増えます。</p>
-        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="count-caption">
-          <table class="data-table">
-            <caption id="count-caption">ロックの種類別、あり得るコードの数</caption>
-            <thead><tr><th scope="col">ロック</th><th scope="col">あり得るコード</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">4 桁の PIN</th><td>10,000</td></tr>
-              <tr><th scope="row">6 桁の PIN</th><td>1,000,000</td></tr>
-              <tr><th scope="row">Android の 3×3 パターン（4〜9 点）</th><td>389,112</td></tr>
-              <tr><th scope="row">Noxium 5×5、ちょうど 6 本</th><td>19,174,112</td></tr>
-              <tr><th scope="row">Noxium 5×5、ちょうど 7 本</th><td>261,248,096</td></tr>
-              <tr><th scope="row">Noxium 5×5、ちょうど 8 本</th><td>3,428,210,784</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>これはあり得る数であって、人が実際に選ぶものの数ではありません。Android のパターンロックの研究では、多くの人が隅から始まり、左から右、上から下へ進む短い形を描くことがわかっています。そうした形は、大きな数が意味を持つずっと前に当てられてしまいます。数が守ってくれるのは、パターンがありきたりでない場合だけです。</p>
-
-        <h2 id="choose">強いパターンの選び方は？</h2>
-        <p>6 本より多くのボルトを使い、向きを変え、文字や単純な形は避けましょう。目安は次のとおりです。</p>
-        <ul>
-          <li><strong>8 本以上にする。</strong>ボルトが 1 本増えるごとに、あり得るパターンはおよそ 13 倍になります。</li>
-          <li><strong>隅から始めない。</strong>どのパターンロックでも、左上の隅がいちばん多い始点です。</li>
-          <li><strong>自分の線をまたぐ。</strong>斜めの線や、チェスのナイトのような跳び（横に 2、下に 1）は、まっすぐな線より珍しいものです。</li>
-          <li><strong>文字、イニシャル、輪郭は避ける。</strong>L、Z、四角、自分のイニシャルは、真っ先に試されます。</li>
-          <li><strong>iPhone のパスコードやおとりのパターンとは違うものにする。</strong>Noxium は、すでに別の保管庫を開くパターンを受け付けません。</li>
-        </ul>
-
-        <h2 id="setup">設定のしかたは？</h2>
-        <p>パターンは Noxium を初めて開いたときに描き、あとから保管庫の中でいつでも変更できます。</p>
-        <ol class="steps">
-          <li><strong>パターンを描く。</strong><span class="path">パターンを設定</span>で、6 本以上のボルトを通って描きます。足りないときは、何本描いたかを Noxium が知らせます。</li>
-          <li><strong>もう一度描く。</strong><span class="path">ステップ2/2</span>で同じパターンを求められます。一致しなければ、最初からやり直しです。</li>
-          <li><strong>復元フレーズを保存する。</strong>設定の最後に、パターンを忘れたときの予備の鍵となる<a href="/ja/features/recovery-phrase">復元フレーズ</a>が表示されます。</li>
-          <li><strong>あとで変更する。</strong>保管庫を開き、<span class="path">設定 › パターンを変更</span>をタップして新しいパターンを描きます。変わるのは保管庫の鍵の封印だけで、写真は暗号化し直されません。</li>
-        </ol>
+        <p>ここが、普通のファイルを隠すだけのロック画面との違いです。Noxium のデータをコピーしても、パターンから作られる鍵がなければ役に立ちません。背景にある考え方をやさしく知りたい人は、<a href="/ja/guides/how-encrypted-photo-vaults-work">暗号化された写真保管庫のしくみ</a>を読んでください。</p>
         <figure class="shot">
-          <img src="/assets/guides/noxium-lock.jpg" alt="Noxium のロック画面：5×5 のボルトプレートの上にパターンが描かれている" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>ロック画面：25 本のうち 6 本以上のボルトを通って描きます。</figcaption>
+          <img src="/assets/guides/noxium-lock.jpg" alt="Noxium のロック画面：5×5 のボルトプレートに、6 本のボルトを通るパターンが赤で描かれている" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>ロック画面：25 本のボルトのうち 6 本以上を通して描きます。このスクリーンショットは、アプリの名前が Darkroom から変わる前に撮影したものです。</figcaption>
         </figure>
 
-        <h2 id="faceid">Face ID はどう関わる？</h2>
-        <p>Face ID はメインの保管庫へのショートカットで、パターンの代わりではありません。<span class="path">設定 › ロック</span>でオンにすると、Noxium はメインの保管庫の鍵を iPhone のキーチェーンに保存します。Face ID に結びつけられ、このデバイスだけに置かれ、iCloud には同期されません。誰かがあなたの iPhone に新しい顔を登録すると、保存した鍵は使えなくなり、パターンを描き直すことになります。おとり保管庫は Face ID を使わず、専用のパターンでしか開きません。ほかのアプリや「写真」アプリを Face ID でロックする方法は<a href="/ja/guides/lock-photos-iphone-face-id">iPhone で写真にロックをかける方法</a>をご覧ください。</p>
+        <h2 id="strength">パターンは何通りある？</h2>
+        <p>理論上は、4 桁の PIN よりはるかに多くなります。25 本から異なる 6 本を順番に選ぶと、25 × 24 × 23 × 22 × 21 × 20 = 127,512,000 通りの並びになります。ただし、すべての並びが一筆で描けるわけではないので、6 本のパターンの実際の数はこの上限より少なくなります。ボルトが 1 本増えるごとに、上限はさらに何倍にもなります。</p>
+        <!-- build:chart-patterns -->
+        <figure class="chart" id="chart-patterns">
+          <table class="chart-table">
+            <caption>ロックの種類ごとの可能なコード数</caption>
+            <thead><tr><th scope="col">ロック</th><th scope="col"><span class="sr-only">ロックの種類ごとの可能なコード数</span></th><th scope="col">可能なコード数</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">4 桁の PIN</th><td class="chart-bar" aria-hidden="true"><span style="width:6.0%"></span></td><td class="chart-num">10,000</td></tr>
+              <tr><th scope="row">6 桁の PIN</th><td class="chart-bar" aria-hidden="true"><span style="width:34.3%"></span></td><td class="chart-num">1,000,000</td></tr>
+              <tr class="is-noxium"><th scope="row">25 本のボルトのうち 6 本（順番あり）</th><td class="chart-bar" aria-hidden="true"><span style="width:64.1%"></span></td><td class="chart-num">最大 127,512,000</td></tr>
+              <tr class="is-noxium"><th scope="row">25 本のボルトのうち 7 本（順番あり）</th><td class="chart-bar" aria-hidden="true"><span style="width:82.2%"></span></td><td class="chart-num">最大 2,422,728,000</td></tr>
+              <tr class="is-noxium"><th scope="row">25 本のボルトのうち 8 本（順番あり）</th><td class="chart-bar" aria-hidden="true"><span style="width:100.0%"></span></td><td class="chart-num">最大 43,609,104,000</td></tr>
+            </tbody>
+          </table>
+          <figcaption>単純な計算です。パターンの行は上限値で、すべての並びが一筆で描けるわけではありません。 棒は対数目盛りです。右へ 1 目盛り進むごとにコード数は 10 倍になります。</figcaption>
+        </figure>
+        <!-- /build:chart-patterns -->
+        <p>これは「ありうる数」であって、人が実際に選ぶ数ではありません。Android の 3×3 パターンロックを調べた研究では、集めたパターンの半数について、実際のパターンはランダムな 3 桁の PIN と同じくらい破られやすく、左上の角から描き始める人が多いことがわかりました（<a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf" rel="noopener">Aviv、Maguire、Luning Prak、USEC 2016</a>）。Noxium のプレートは大きくても、使う人間は同じです。予測しやすい形は、大きな数字が意味を持つずっと前に当てられてしまいます。</p>
+
+        <h2 id="choose">強いパターンの選び方は？</h2>
+        <p>6 本より多くのボルトを使い、向きを変え、あなたを知る人に推測されそうなものは避けます。</p>
+        <ul>
+          <li><strong>8 本以上にする。</strong>ボルトが 1 本増えるごとに、ありうるパターンの数が何倍にもなります。</li>
+          <li><strong>左上の角から始めない。</strong>パターンロックの研究では、よくある描き始めの位置です。</li>
+          <li><strong>向きを変え、自分の線と交差させる。</strong>左から右、上から下へのまっすぐな線は、真っ先に試されます。</li>
+          <li><strong>文字、イニシャル、輪郭は使わない。</strong>L、Z、四角、自分のイニシャルはすぐに思いつく推測です。NIST のパスワードのガイドラインも、文字のパスワードについて同じことを述べています。よく使われる値や予想しやすい値は拒否すべきだ、というものです（<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>）。</li>
+          <li><strong>保管庫ごとに別のパターンにする。</strong><a href="/ja/guides/what-is-a-decoy-vault">おとり保管庫</a>は 2 つ目のパターンで開くので、2 つがまったく似ないようにしてください。</li>
+          <li><strong>iPhone のパスコードと同じ形を使わない。</strong>一方を知られても、もう一方まで知られないようにします。</li>
+        </ul>
+
+        <h2 id="setup">設定のしかたと Face ID の役割は？</h2>
+        <p>パターンは Noxium の設定時に決めます。設定の最後に、書き留めておく復元フレーズが表示されます。</p>
+        <ol class="steps">
+          <li><strong>パターンを描く。</strong>6 本以上のボルトを通します。長いほど強くなります。</li>
+          <li><strong>復元フレーズを書き留める。</strong>パターンを忘れても、<a href="/ja/features/recovery-phrase">復元フレーズ</a>で保管庫を開けます。パターンをリセットできる人はいません。私たちも Apple もできません。</li>
+          <li><strong>Face ID を使うか決める。</strong>メイン保管庫は Face ID で開けるので、誰かに見られているかもしれない場面で毎回パターンを描かずに済みます。</li>
+        </ol>
+        <p>Face ID は便利な機能であって、パターンの代わりではありません。Apple によると、Face ID のデータはデバイスの外に出ることはなく、iCloud にバックアップされることもありません。また Apple は、再起動後、48 時間ロック解除していないとき、顔の照合に 5 回失敗したときなど、iPhone が代わりにパスコードを求める場合を挙げています（<a href="https://support.apple.com/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>）。保管庫の鍵の元になるのは、あくまでパターンです。Face ID がないものとしてパターンを選んでください。おとり保管庫は、それぞれ専用のパターンで開きます。</p>
 
         <h2 id="limits">パターンロックで守れないことは？</h2>
-        <p>パターンが守られるのは、描くその瞬間がプライベートなときだけです。次の限界は正直に受け止めておきましょう。</p>
+        <p>パターンが守られるかどうかは、描く瞬間にかかっています。限界は次のとおりです。</p>
         <ul>
-          <li><strong>見られている。</strong>パターンは PIN より肩越しに見えやすいものです。画面を傾けて描くか、人前では Face ID を使いましょう。</li>
-          <li><strong>指の跡。</strong>よく描くパターンは、画面の脂で軌跡が見えることがあります。ときどき画面を拭きましょう。</li>
-          <li><strong>短い、またはありきたりなパターン。</strong>パターンが Z なら、1,900 万通りという数字は意味がありません。</li>
-          <li><strong>開けるよう強要される。</strong>描くことを強要する相手は、どんなロックでも止められません。そのための<a href="/features/decoy-vault">おとり保管庫</a>です。</li>
-          <li><strong>ロック解除したまま置いた iPhone。</strong>保管庫が開いている間は、iPhone を手にした誰でも中を見られます。<span class="path">設定 › 離れたあとにロック</span>を<span class="path">すぐに</span>にしましょう。</li>
+          <li><strong>見られている。</strong>パターンは PIN より肩越しに読み取られやすいものです。画面の向きを変えるか、人前では Face ID を使ってください。</li>
+          <li><strong>指の跡。</strong>画面に残った指の跡から、入力した内容がわかることがあります。NIST のモバイル脅威カタログはこの攻撃を挙げ、画面をこまめに拭くよう勧めています（<a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html" rel="noopener">NIST Mobile Threat Catalogue, AUT-4</a>）。</li>
+          <li><strong>短いパターン、わかりやすいパターン。</strong>Argon2id で 1 回ごとの推測は遅くなりますが、Z のような形はやはり最初に試されます。</li>
+          <li><strong>無理やり開けさせられる。</strong>パターンを描くよう強要する相手は、どんなロックでも止められません。そのためにおとり保管庫があります。</li>
+          <li><strong>開いたままの保管庫。</strong>保管庫のロックが解除されている間は、iPhone を持った人なら誰でも、あなたと同じものが見えます。保管庫を開いたまま iPhone を人に渡さないでください。</li>
+          <li><strong>保管庫の外にあるコピー。</strong>写真アプリに残したオリジナル、スクリーンショット、書き出したファイルは、パターンでは守られません。</li>
         </ul>
-        <p>間違った推測も遅らせます。5 回間違えると次の試行まで 30 秒、10 回で 5 分、15 回で 30 分待つことになります。</p>
 
-        <h2 id="plans">無料？ Pro？</h2>
-        <p>パターンロックは、無料でも Pro でも、すべての Noxium 保管庫に含まれます。無料プランには写真 150 枚、ビデオ 10 本、メモ無制限、おとり保管庫 1 つ、そして iCloud への完全なバックアップと復元が含まれます。Noxium Pro では項目が無制限になり、1 つのアルバムに別のパターンをかける<a href="/features/album-patterns">アルバムのパターン</a>が加わります。</p>
+        <h2 id="plans">パターンロックは無料？ Pro？</h2>
+        <p>Noxium の保管庫はどれもパターンで開きます。無料プランでも Pro でも同じです。無料プランには、写真 150 枚、ビデオ 10 本、無制限のメモ、おとり保管庫 1 つ、iCloud へのバックアップと復元のすべてが含まれます。Noxium Pro では、項目数が無制限になり、アルバムのパターン（1 つのアルバムに別のパターンをかける機能）が加わります。ほかに、緊急消去パターン、iPhone と iPad の同期、カスタム App アイコン、共有保管庫も使えます。</p>
 
         <div class="cta-card">
-          <p class="cta-card-title">ロックであり、鍵でもある</p>
-          <p>パターンそのものは保存されません。Argon2id で引き伸ばされ、保管庫を開ける鍵になります。</p>
+          <p class="cta-card-title">錠前が、そのまま鍵になる</p>
+          <p>パターンは保存されません。Argon2id で引き延ばされ、保管庫を開く鍵になります。</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="ベータに参加" data-label-live="App Store でダウンロード">App Store でダウンロード</a>
           <!-- build:status -->
           <span class="release-status">iPhone と iPad 向けに App Store で配信中。</span>
@@ -323,27 +329,37 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>パターンロックは PIN より安全？</span></span></summary>
-            <div class="faq-body"><p>安全になり得ます。Noxium の 5×5 プレートで 6 本のパターンなら約 1,900 万通り、4 桁の PIN は 10,000 通りです。ただし人は予測しやすいパターンを選びがちなので、安全性を高めるのは長く不規則なパターンです。</p></div>
+            <div class="faq-body"><p>パターンが長く不規則なら、安全になりえます。25 本から 6 本を順番に選ぶ並びは最大 127,512,000 通りで、4 桁の PIN は 10,000 通りです。ただし研究によると、人は予測しやすいパターンを選びがちで、予測しやすいパターンはランダムな PIN より弱くなります。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>パターンは iPhone に保存される？</span></span></summary>
-            <div class="faq-body"><p>いいえ。Noxium が保存するのは、パターンから作った鍵で封印した保管庫の鍵だけです。描くたびにその鍵を作り直し、封印を開けようとします。</p></div>
-          </details>
-          <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>間違ったパターンを描くと？</span></span></summary>
-            <div class="faq-body"><p>何も開きません。5 回間違えると 30 秒、10 回で 5 分、15 回で 30 分待つ必要があります。</p></div>
+            <div class="faq-body"><p>いいえ。Noxium はパターンを一切保存しません。描くたびに Argon2id でパターンを鍵に変え、保管庫を復号できる鍵になるのは正しいパターンだけです。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>パターンを忘れたら？</span></span></summary>
-            <div class="faq-body"><p>ロック画面で<span class="path">パターンを忘れた場合</span>をタップし、復元フレーズを入力します。パターンをリセットできる人はいません。私たちにも Apple にもできません。詳しくは<a href="/ja/guides/forgot-photo-vault-password">写真保管庫のパスワードを忘れたとき</a>をご覧ください。</p></div>
+            <div class="faq-body"><p>設定時に書き留めた復元フレーズを使えば、保管庫を開けます。パターンをリセットできる人はいません。私たちも Apple もできません。ほかのアプリについては、<a href="/ja/guides/forgot-photo-vault-password">写真保管庫のパスワードを忘れたとき</a>を参照してください。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>新しい iPhone でも同じパターンを使える？</span></span></summary>
-            <div class="faq-body"><p>使えます。同じ Apple アカウントでサインインした新しい iPhone で<span class="path">保管庫を復元</span>を選び、同じパターンを描きます。Face ID はその iPhone でもう一度オンにする必要があります。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>パターンの代わりに Face ID を使える？</span></span></summary>
+            <div class="faq-body"><p>メイン保管庫なら使えます。Face ID で開けられます。それでもパターンは必要です。鍵の元になるのはパターンで、おとり保管庫は専用のパターンで開くからです。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>新しい iPhone でも同じパターンが必要？</span></span></summary>
+            <div class="faq-body"><p>はい。Noxium は保管庫の暗号化されたコピーを、あなた自身の iCloud にバックアップします。新しい iPhone でパターンを描けば、保管庫が復元されます。</p></div>
           </details>
         </div>
 
-        <p><em>誤りや古い情報を見つけたら、<a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> までお知らせください。修正します。</em></p>
+        <h2 id="sources">出典</h2>
+        <ul>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>：Argon2id は大量のメモリを必要とし（memory-hard）、総当たりによる推測のコストを上げるよう設計されている。2026 年 11 月 29 日に確認。</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium documentation, the pwhash API</a>：Argon2id は libsodium の標準の関数で、エントロピーの低い入力から鍵を導き出す。2026 年 11 月 29 日に確認。</li>
+          <li><a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf">Aviv, Maguire and Luning Prak, "Analyzing the Impact of Collection Methods and Demographics for Android's Pattern Unlock", USEC 2016</a>：データの半数では、ユーザが選んだパターンの強さはランダムな 3 桁の PIN と同程度。左上から始める人が多い。2026 年 11 月 29 日に確認。</li>
+          <li><a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html">NIST Mobile Threat Catalogue, AUT-4</a> と <a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>：指の跡を使う攻撃と画面の清掃。よく使われる、予想しやすいシークレットの拒否。2026 年 11 月 29 日に確認。</li>
+          <li><a href="https://support.apple.com/102381">Apple Support: About Face ID advanced technology</a>：Face ID のデータはデバイスにとどまること、iPhone が代わりにパスコードを求める場合。2026 年 11 月 29 日に確認。</li>
+        </ul>
+
+        <p class="how-made"><em>このガイドの作り方：AI の助けを借りて下書きし、Noxium を開発する Inertia Projects が上記の出典と照らし合わせて確認しました。</em></p>
+        <p><em>誤りや古い情報がありましたら、<a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> までお知らせください。修正します。</em></p>
       </article>
 
       <aside class="article-aside" aria-label="このページの内容">
@@ -353,11 +369,11 @@
             <li><a href="#how">しくみ</a></li>
             <li><a href="#strength">パターンの数</a></li>
             <li><a href="#choose">強いパターンの選び方</a></li>
-            <li><a href="#setup">設定</a></li>
-            <li><a href="#faceid">Face ID</a></li>
+            <li><a href="#setup">設定と Face ID</a></li>
             <li><a href="#limits">守れないこと</a></li>
             <li><a href="#plans">無料か Pro か</a></li>
             <li><a href="#faq">よくある質問</a></li>
+            <li><a href="#sources">出典</a></li>
           </ol>
         </nav>
         <!-- build:related -->

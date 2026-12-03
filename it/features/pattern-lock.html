@@ -19,7 +19,17 @@
   <title>Cassaforte foto con sequenza: come funziona Noxium</title>
   <meta name="description" content="Noxium si apre con una sequenza su 6 o più dei 25 bulloni. Come diventa la tua chiave, quante sequenze esistono e come sceglierne una robusta.">
   <link rel="canonical" href="https://getnoxium.app/it/features/pattern-lock">
-  <meta name="robots" content="noindex, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="alternate" hreflang="en" href="https://getnoxium.app/features/pattern-lock">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/features/pattern-lock">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/features/pattern-lock">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/features/pattern-lock">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/features/pattern-lock">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/features/pattern-lock">
+  <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/features/pattern-lock">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/features/pattern-lock">
+  <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/features/pattern-lock">
+  <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/features/pattern-lock">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Noxium">
   <meta property="og:title" content="Cassaforte foto con sequenza: come funziona Noxium">
@@ -31,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="it_IT">
   <meta property="article:published_time" content="2026-11-22">
-  <meta property="article:modified_time" content="2026-11-22">
+  <meta property="article:modified_time" content="2026-12-03">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Cassaforte foto con sequenza: come funziona Noxium">
   <meta name="twitter:description" content="Noxium si apre con una sequenza su 6 o più dei 25 bulloni. Come diventa la tua chiave, quante sequenze esistono e come sceglierne una robusta.">
@@ -80,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/it/features/pattern-lock",
         "image": "https://getnoxium.app/assets/guides/noxium-lock.jpg",
         "datePublished": "2026-11-22",
-        "dateModified": "2026-11-22",
+        "dateModified": "2026-12-03",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -127,7 +137,7 @@
             "name": "Un blocco con sequenza è più sicuro di un PIN?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Può esserlo. Una sequenza di 6 bulloni sulla piastra 5×5 di Noxium ha circa 19 milioni di possibilità, contro 10.000 di un PIN di 4 cifre. Ma la gente sceglie sequenze prevedibili, quindi è una sequenza lunga e irregolare a renderlo più sicuro."
+              "text": "Può esserlo, se la sequenza è lunga e irregolare. Sei bulloni in ordine tra 25 permettono al massimo 127.512.000 successioni, contro le 10.000 di un PIN di 4 cifre. Ma gli studi mostrano che le persone scelgono sequenze prevedibili, e una sequenza prevedibile è più debole di un PIN casuale."
             }
           },
           {
@@ -135,15 +145,7 @@
             "name": "La mia sequenza viene salvata sul telefono?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Noxium conserva solo la chiave della cassaforte, sigillata con una chiave ricavata dalla sequenza. Quando tracci, ricostruisce quella chiave e prova ad aprire il sigillo."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Cosa succede se traccio la sequenza sbagliata?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Non si apre niente. Dopo 5 tentativi sbagliati Noxium ti fa aspettare 30 secondi, poi 5 minuti dopo 10 e 30 minuti dopo 15."
+              "text": "No. Noxium non salva mai la tua sequenza. Ogni volta che la disegni la trasforma in chiavi tramite Argon2id, e solo la sequenza giusta produce chiavi che decifrano la cassaforte."
             }
           },
           {
@@ -151,15 +153,23 @@
             "name": "E se dimentico la sequenza?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Tocca Hai dimenticato la sequenza? nella schermata di blocco e inserisci la frase di recupero. Nessuno può reimpostare una sequenza: né noi, né Apple. Di più in password della cassaforte dimenticata ."
+              "text": "Usa la frase di recupero che hai scritto durante la configurazione; apre la tua cassaforte. Nessuno può reimpostare una sequenza: né noi, né Apple. Per le altre app, vedi password della cassaforte per foto dimenticata ."
             }
           },
           {
             "@type": "Question",
-            "name": "Posso usare la stessa sequenza su un nuovo iPhone?",
+            "name": "Posso usare Face ID invece di una sequenza?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sì. Su un nuovo iPhone collegato allo stesso Account Apple, scegli Ripristina la cassaforte e traccia la stessa sequenza. Lì Face ID va riattivato."
+              "text": "Per la cassaforte principale, sì: Face ID può aprirla. Ti serve comunque una sequenza, perché le tue chiavi nascono da lei, e una cassaforte esca si apre con la propria sequenza."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Serve la stessa sequenza su un nuovo iPhone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sì. Noxium fa il backup di una copia cifrata della tua cassaforte nel tuo iCloud. Su un nuovo iPhone disegni la tua sequenza e la cassaforte si ripristina."
             }
           }
         ]
@@ -226,89 +236,89 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Funzione</p>
         <h1>Blocco con sequenza: Noxium si apre con una forma, non con un PIN</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Di <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Aggiornato il <time datetime="2026-11-22">22 novembre 2026</time></span></p>
+        <p class="byline"><span>Di <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Pubblicato il <time datetime="2026-11-22">22 novembre 2026</time></span><span aria-hidden="true">·</span><span>Aggiornato il <time datetime="2026-12-03">3 dicembre 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">In breve</span>
-          <p>Noxium si apre quando tracci una sequenza che passa per almeno 6 bulloni su una piastra di 5×5 bulloni. La sequenza non è una schermata davanti alle foto: diventa la chiave che le decifra, e non viene mai salvata. Face ID può aprire la cassaforte principale una volta configurato.</p>
+          <p>Noxium si apre quando disegni una sequenza che passa per almeno 6 bulloni su una piastra di 5×5 bulloni, 25 in tutto. La sequenza non è uno schermo davanti alle tue foto: Noxium la trasforma, tramite Argon2id, nelle chiavi che le decifrano, e la sequenza in sé non viene mai salvata. Face ID può aprire la cassaforte principale. Una sequenza è robusta solo quanto è imprevedibile: usa più di 6 bulloni ed evita lettere e forme semplici.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>La maggior parte delle app cassaforte chiede un PIN di 4 cifre. Sono 10.000 codici, e la gente sceglie compleanni e anni. Noxium, la cassaforte per foto che sviluppiamo, usa invece una sequenza su una griglia più grande. Si traccia in fretta con un pollice, è difficile da indovinare ed è l’unica cosa che può aprire la tua cassaforte. Questa pagina spiega come funziona il blocco con sequenza, come sceglierne una robusta e cosa non può fare.</p>
+        <p>Una cassaforte per foto con sequenza si apre quando disegni una forma invece di digitare un PIN. In Noxium, la cassaforte per foto che sviluppiamo, quella forma si disegna su almeno 6 dei 25 bulloni e diventa le chiavi di cifratura della tua cassaforte, invece di essere confrontata con una copia salvata. Questa pagina è per chi sta valutando se una sequenza è abbastanza sicura per le foto private: come funziona il blocco di Noxium, come scegliere una sequenza robusta e cosa una sequenza non può proteggere.</p>
 
-        <h2 id="how">Come funziona il blocco con sequenza?</h2>
-        <p>La tua sequenza diventa una chiave di cifratura sull’iPhone, e quella chiave apre la cassaforte. Niente confronta la sequenza con una copia salvata, perché non c’è nessuna copia salvata.</p>
+        <h2 id="how">Come funziona il blocco con sequenza di Noxium?</h2>
+        <p>La tua sequenza diventa una chiave sull’iPhone, e quella chiave decifra la cassaforte. Noxium non salva mai la sequenza, quindi non esiste una copia salvata da confrontare o da rubare.</p>
         <ol class="steps">
-          <li><strong>Tracci.</strong> La piastra ha 25 bulloni in 5 file da 5. Una sequenza deve toccarne almeno 6. Se la linea passa dritta sopra un bullone che non hai ancora usato, viene aggiunto da solo, come nei blocchi con sequenza di Android.</li>
-          <li><strong>La sequenza diventa una chiave.</strong> Noxium fa passare la sequenza da Argon2id (di libsodium) con 64 MiB di memoria e 3 passaggi. È lento di proposito, così ogni tentativo costa tempo e memoria.</li>
-          <li><strong>La chiave apre la chiave della cassaforte.</strong> Ogni cassaforte ha una propria chiave casuale, sigillata con la chiave della sequenza tramite AES-256-GCM. Se il sigillo si apre, sei dentro. Se no, non si apre niente e non si vede niente.</li>
+          <li><strong>Disegni.</strong> La piastra ha 25 bulloni in 5 file da 5. Una sequenza deve passare per almeno 6 di essi.</li>
+          <li><strong>La sequenza diventa una chiave.</strong> Noxium la fa passare per Argon2id, con la libreria libsodium. Argon2id è una funzione di hashing delle password pensata per essere lenta e richiedere molta memoria, così ogni tentativo costa a chi attacca tempo e hardware reali (<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>). libsodium descrive la stessa funzione come un modo per derivare una chiave da un input a bassa entropia, come una password (<a href="https://doc.libsodium.org/password_hashing/default_phf" rel="noopener">documentazione di libsodium</a>).</li>
+          <li><strong>La chiave apre i tuoi file.</strong> Tutto ciò che è nella cassaforte è sigillato con AES-256-GCM di CryptoKit di Apple. Con la chiave giusta, le tue foto si aprono. Con quella sbagliata, non si decifra niente.</li>
         </ol>
-        <p>Dato che il controllo è “questa chiave apre una cassaforte?”, una sola schermata di blocco può servire più casseforti. Una <a href="/it/guides/what-is-a-decoy-vault">cassaforte esca</a> ha semplicemente la propria sequenza. Noxium prova tutte le casseforti ogni volta, quindi una sequenza sbagliata appare uguale qualunque sia il numero di casseforti. Per la crittografia in parole semplici, vedi <a href="/it/guides/how-encrypted-photo-vaults-work">come funzionano le casseforti per foto cifrate</a> e la nostra pagina sulla <a href="/it/features/on-device-encryption">cifratura sul dispositivo</a>.</p>
-
-        <h2 id="strength">Quante sequenze esistono?</h2>
-        <p>Sulla piastra 5×5 di Noxium ci sono 19.174.112 sequenze diverse che toccano esattamente 6 bulloni. Le abbiamo contate con le stesse regole di tracciamento dell’app. Le sequenze più lunghe ne aggiungono moltissime:</p>
-        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="count-caption">
-          <table class="data-table">
-            <caption id="count-caption">Codici possibili per tipo di blocco</caption>
-            <thead><tr><th scope="col">Blocco</th><th scope="col">Codici possibili</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">PIN di 4 cifre</th><td>10.000</td></tr>
-              <tr><th scope="row">PIN di 6 cifre</th><td>1.000.000</td></tr>
-              <tr><th scope="row">Sequenza Android 3×3 (da 4 a 9 punti)</th><td>389.112</td></tr>
-              <tr><th scope="row">Noxium 5×5, esattamente 6 bulloni</th><td>19.174.112</td></tr>
-              <tr><th scope="row">Noxium 5×5, esattamente 7 bulloni</th><td>261.248.096</td></tr>
-              <tr><th scope="row">Noxium 5×5, esattamente 8 bulloni</th><td>3.428.210.784</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>Sono conteggi di ciò che è possibile, non di ciò che la gente sceglie. Gli studi sui blocchi con sequenza di Android hanno visto che quasi tutti tracciano forme brevi che partono da un angolo e vanno da sinistra a destra e dall’alto in basso. Una forma così si indovina molto prima che i grandi numeri contino. Il conteggio ti protegge solo se la tua sequenza non è ovvia.</p>
-
-        <h2 id="choose">Come si sceglie una sequenza robusta?</h2>
-        <p>Usa più di 6 bulloni, cambia direzione ed evita lettere e forme semplici. Qualche regola pratica:</p>
-        <ul>
-          <li><strong>Arriva a 8 bulloni o più.</strong> Ogni bullone in più moltiplica le sequenze possibili per circa 13.</li>
-          <li><strong>Non partire da un angolo.</strong> L’angolo in alto a sinistra è l’inizio più comune in qualsiasi blocco con sequenza.</li>
-          <li><strong>Incrocia la tua stessa linea.</strong> Diagonali e salti a L come il cavallo degli scacchi (due di lato, uno in basso) sono più rari delle linee dritte.</li>
-          <li><strong>Lascia stare lettere, iniziali e contorni.</strong> Una L, una Z, un quadrato o la tua iniziale sono la prima cosa che si prova.</li>
-          <li><strong>Rendila diversa dal codice dell’iPhone e da ogni sequenza esca.</strong> Noxium rifiuta una sequenza che apre già un’altra cassaforte.</li>
-        </ul>
-
-        <h2 id="setup">Come si configura?</h2>
-        <p>Tracci la sequenza la prima volta che apri Noxium, e puoi cambiarla quando vuoi dall’interno della cassaforte.</p>
-        <ol class="steps">
-          <li><strong>Traccia la sequenza.</strong> In <span class="path">Imposta la sequenza</span>, traccia passando per almeno 6 bulloni. Se ne usi meno, Noxium ti dice quanti ne hai tracciati.</li>
-          <li><strong>Tracciala di nuovo.</strong> Il <span class="path">Passo 2 di 2</span> chiede la stessa sequenza. Se le due non coincidono, ricominci.</li>
-          <li><strong>Salva la frase di recupero.</strong> La configurazione finisce con una <a href="/it/features/recovery-phrase">frase di recupero</a>, la chiave di riserva se dimentichi la sequenza.</li>
-          <li><strong>Cambiala più avanti.</strong> Apri la cassaforte, tocca <span class="path">Impostazioni › Cambia sequenza</span> e traccia la nuova. Cambia solo il sigillo della chiave della cassaforte; le foto non vengono ricifrate.</li>
-        </ol>
+        <p>Questa è la differenza rispetto a una schermata di blocco che nasconde soltanto dei file normali: una copia dei dati di Noxium è inutile senza la chiave creata dalla tua sequenza. Per le idee alla base, spiegate in parole semplici, leggi <a href="/it/guides/how-encrypted-photo-vaults-work">come funzionano le casseforti per foto cifrate</a>.</p>
         <figure class="shot">
-          <img src="/assets/guides/noxium-lock.jpg" alt="Schermata di blocco di Noxium: una piastra di 5×5 bulloni con una sequenza tracciata sopra" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>La schermata di blocco: traccia passando per almeno 6 dei 25 bulloni.</figcaption>
+          <img src="/assets/guides/noxium-lock.jpg" alt="La schermata di blocco di Noxium: una piastra di 5×5 bulloni con una sequenza di 6 bulloni disegnata in rosso" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>La schermata di blocco: disegna su almeno 6 dei 25 bulloni. Questo screenshot è stato fatto prima che l’app cambiasse nome da Darkroom a Noxium.</figcaption>
         </figure>
 
-        <h2 id="faceid">Che ruolo ha Face ID?</h2>
-        <p>Face ID è una scorciatoia verso la cassaforte principale, non un sostituto della sequenza. Quando lo attivi in <span class="path">Impostazioni › Blocco</span>, Noxium tiene la chiave della cassaforte principale nel portachiavi dell’iPhone, legata a Face ID e solo su questo dispositivo. Non si sincronizza mai con iCloud. Se qualcuno aggiunge un nuovo volto al tuo iPhone, la chiave salvata smette di funzionare e tracci di nuovo la sequenza. Le casseforti esca non usano mai Face ID: si aprono solo con la propria sequenza. Per bloccare altre app e l’app Foto con Face ID, vedi <a href="/it/guides/lock-photos-iphone-face-id">come bloccare le foto su iPhone</a>.</p>
+        <h2 id="strength">Quante sequenze esistono?</h2>
+        <p>In teoria, più di quante ne possa offrire qualsiasi PIN di 4 cifre. Scegliere 6 bulloni diversi in ordine tra 25 dà 25 × 24 × 23 × 22 × 21 × 20 = 127.512.000 successioni. Non tutte si possono disegnare con una sola linea, quindi il numero reale di sequenze da 6 bulloni è più basso di questo tetto. Ogni bullone in più moltiplica di nuovo il tetto:</p>
+        <!-- build:chart-patterns -->
+        <figure class="chart" id="chart-patterns">
+          <table class="chart-table">
+            <caption>Codici possibili per tipo di blocco</caption>
+            <thead><tr><th scope="col">Blocco</th><th scope="col"><span class="sr-only">Codici possibili per tipo di blocco</span></th><th scope="col">Codici possibili</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">PIN a 4 cifre</th><td class="chart-bar" aria-hidden="true"><span style="width:6.0%"></span></td><td class="chart-num">10.000</td></tr>
+              <tr><th scope="row">PIN a 6 cifre</th><td class="chart-bar" aria-hidden="true"><span style="width:34.3%"></span></td><td class="chart-num">1.000.000</td></tr>
+              <tr class="is-noxium"><th scope="row">6 bulloni su 25, in ordine</th><td class="chart-bar" aria-hidden="true"><span style="width:64.1%"></span></td><td class="chart-num">Al massimo 127.512.000</td></tr>
+              <tr class="is-noxium"><th scope="row">7 bulloni su 25, in ordine</th><td class="chart-bar" aria-hidden="true"><span style="width:82.2%"></span></td><td class="chart-num">Al massimo 2.422.728.000</td></tr>
+              <tr class="is-noxium"><th scope="row">8 bulloni su 25, in ordine</th><td class="chart-bar" aria-hidden="true"><span style="width:100.0%"></span></td><td class="chart-num">Al massimo 43.609.104.000</td></tr>
+            </tbody>
+          </table>
+          <figcaption>Semplice calcolo; le righe delle sequenze sono limiti massimi, perché non ogni successione si traccia con un solo tratto. Le barre usano una scala logaritmica: ogni passo verso destra vale dieci volte più codici.</figcaption>
+        </figure>
+        <!-- /build:chart-patterns -->
+        <p>Questi numeri contano ciò che è possibile, non ciò che le persone scelgono. Uno studio sul blocco con sequenza 3×3 di Android ha rilevato che, per metà delle sequenze raccolte, le sequenze reali delle persone erano facili da forzare più o meno quanto un PIN casuale di 3 cifre, e che l’angolo in alto a sinistra era un punto di partenza frequente (<a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf" rel="noopener">Aviv, Maguire e Luning Prak, USEC 2016</a>). La piastra di Noxium è più grande, ma le persone sono le stesse. Una forma prevedibile viene indovinata molto prima che i grandi numeri contino.</p>
+
+        <h2 id="choose">Come si sceglie una sequenza robusta?</h2>
+        <p>Usa più di 6 bulloni, cambia direzione ed evita tutto ciò che chi ti conosce potrebbe indovinare.</p>
+        <ul>
+          <li><strong>Arriva a 8 bulloni o più.</strong> Ogni bullone in più moltiplica il numero di sequenze possibili.</li>
+          <li><strong>Non partire dall’angolo in alto a sinistra.</strong> Negli studi sui blocchi con sequenza è un punto di partenza frequente.</li>
+          <li><strong>Cambia direzione e incrocia la tua stessa linea.</strong> Le linee dritte da sinistra a destra e dall’alto in basso sono le prime cose che si provano.</li>
+          <li><strong>Lascia perdere lettere, iniziali e contorni.</strong> Una L, una Z, un quadrato o la tua iniziale sono tentativi ovvi. Le linee guida del NIST sulle password dicono lo stesso per le password di testo: i valori comuni e prevedibili vanno rifiutati (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</li>
+          <li><strong>Usa una sequenza diversa per ogni cassaforte.</strong> Una <a href="/it/guides/what-is-a-decoy-vault">cassaforte esca</a> si apre con una seconda sequenza, quindi fai in modo che le due non si somiglino per niente.</li>
+          <li><strong>Non riusare la forma del codice del tuo iPhone.</strong> Se qualcuno scopre l’uno, non deve scoprire anche l’altra.</li>
+        </ul>
+
+        <h2 id="setup">Come si configura, e che ruolo ha Face ID?</h2>
+        <p>Scegli la sequenza quando configuri Noxium, e la configurazione termina con una frase di recupero da scrivere.</p>
+        <ol class="steps">
+          <li><strong>Disegna la tua sequenza.</strong> Passa per almeno 6 bulloni. Più è lunga, meglio è.</li>
+          <li><strong>Scrivi la tua frase di recupero.</strong> Se un giorno dimentichi la sequenza, la <a href="/it/features/recovery-phrase">frase di recupero</a> apre la tua cassaforte. Nessuno può reimpostare una sequenza: né noi, né Apple.</li>
+          <li><strong>Decidi su Face ID.</strong> Face ID può aprire la cassaforte principale, così non devi disegnare la sequenza ogni volta che qualcuno potrebbe guardare.</li>
+        </ol>
+        <p>Face ID è una comodità, non un sostituto della sequenza. Apple dice che i dati di Face ID non lasciano il dispositivo e non vengono mai inclusi nei backup di iCloud. Apple elenca anche i casi in cui l’iPhone chiede invece il codice, per esempio dopo un riavvio, dopo 48 ore senza sblocco o dopo 5 tentativi di riconoscimento del volto non riusciti (<a href="https://support.apple.com/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>). La tua sequenza resta la chiave dietro la cassaforte, quindi sceglila come se Face ID non esistesse. Una cassaforte esca si apre con la propria sequenza.</p>
 
         <h2 id="limits">Da cosa non protegge il blocco con sequenza?</h2>
-        <p>Una sequenza è privata solo quanto il momento in cui la tracci. Sii onesto con te stesso su questi limiti:</p>
+        <p>Una sequenza è privata solo quanto il momento in cui la disegni. Questi sono i suoi limiti:</p>
         <ul>
-          <li><strong>Qualcuno che guarda.</strong> Una sequenza si vede da sopra la spalla più facilmente di un PIN. Tracciala con lo schermo girato, o usa Face ID in pubblico.</li>
-          <li><strong>Le ditate.</strong> Uno schermo unto può mostrare il percorso di una sequenza che tracci spesso. Pulisci lo schermo ogni tanto.</li>
-          <li><strong>Una sequenza corta o ovvia.</strong> I 19 milioni non significano niente se la tua sequenza è una Z.</li>
-          <li><strong>Essere costretti ad aprirla.</strong> Nessun blocco ferma chi ti obbliga a tracciarla. Per questo c’è la <a href="/features/decoy-vault">cassaforte esca</a>.</li>
-          <li><strong>Un telefono sbloccato lasciato aperto.</strong> Finché la cassaforte è aperta, chiunque tenga il telefono può vederla. Imposta <span class="path">Impostazioni › Blocca dopo l’uscita</span> su <span class="path">Subito</span>.</li>
+          <li><strong>Qualcuno che guarda.</strong> Una sequenza si segue da sopra la spalla più facilmente di un PIN. Inclina lo schermo per nasconderlo, oppure usa Face ID in pubblico.</li>
+          <li><strong>Le ditate.</strong> Le impronte sullo schermo possono rivelare ciò che inserisci. Il catalogo delle minacce mobili del NIST elenca questo attacco e consiglia di pulire spesso lo schermo (<a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html" rel="noopener">NIST Mobile Threat Catalogue, AUT-4</a>).</li>
+          <li><strong>Una sequenza corta o ovvia.</strong> Argon2id rende lento ogni tentativo, ma una Z resta comunque uno dei primi tentativi.</li>
+          <li><strong>Essere costretti ad aprirla.</strong> Nessun blocco ferma chi ti costringe a disegnare la sequenza. È a questo che serve una cassaforte esca.</li>
+          <li><strong>Una cassaforte aperta.</strong> Finché la cassaforte è sbloccata, chiunque tenga in mano il telefono vede quello che vedi tu. Non passare il telefono a nessuno con la cassaforte aperta.</li>
+          <li><strong>Copie fuori dalla cassaforte.</strong> Gli originali rimasti nell’app Foto, gli screenshot e i file esportati non sono protetti dalla tua sequenza.</li>
         </ul>
-        <p>Anche i tentativi sbagliati vengono rallentati. Dopo 5 sequenze sbagliate Noxium aspetta 30 secondi prima del tentativo successivo, dopo 10 aspetta 5 minuti e dopo 15 aspetta 30 minuti.</p>
 
-        <h2 id="plans">È gratis o Pro?</h2>
-        <p>Il blocco con sequenza fa parte di ogni cassaforte Noxium, gratis e Pro. Il piano gratuito include 150 foto, 10 video, note illimitate, 1 cassaforte esca e backup e ripristino completi su iCloud. Noxium Pro aggiunge elementi illimitati e le <a href="/features/album-patterns">sequenze album</a>, che mettono una sequenza a parte su un singolo album.</p>
+        <h2 id="plans">Il blocco con sequenza è gratis o Pro?</h2>
+        <p>Ogni cassaforte di Noxium si apre con una sequenza, sia con il piano gratuito sia con Pro. Il piano gratuito include 150 foto, 10 video, note illimitate, 1 cassaforte esca e backup e ripristino iCloud completi. Noxium Pro aggiunge elementi illimitati e sequenze per album, che mettono una sequenza separata su un singolo album, oltre alla sequenza di cancellazione d’emergenza, alla sincronizzazione iPhone e iPad, alle icone app personalizzate e alle casseforti condivise.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">Una serratura che è anche la chiave</p>
-          <p>La tua sequenza non viene mai salvata. Viene allungata con Argon2id nella chiave che apre la cassaforte.</p>
+          <p>La tua sequenza non viene mai salvata. Argon2id la trasforma nella chiave che apre la tua cassaforte.</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="Unisciti alla beta" data-label-live="Scarica dall’App Store">Scarica dall’App Store</a>
           <!-- build:status -->
           <span class="release-status">Disponibile sull’App Store per iPhone e iPad.</span>
@@ -319,27 +329,37 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Un blocco con sequenza è più sicuro di un PIN?</span></span></summary>
-            <div class="faq-body"><p>Può esserlo. Una sequenza di 6 bulloni sulla piastra 5×5 di Noxium ha circa 19 milioni di possibilità, contro 10.000 di un PIN di 4 cifre. Ma la gente sceglie sequenze prevedibili, quindi è una sequenza lunga e irregolare a renderlo più sicuro.</p></div>
+            <div class="faq-body"><p>Può esserlo, se la sequenza è lunga e irregolare. Sei bulloni in ordine tra 25 permettono al massimo 127.512.000 successioni, contro le 10.000 di un PIN di 4 cifre. Ma gli studi mostrano che le persone scelgono sequenze prevedibili, e una sequenza prevedibile è più debole di un PIN casuale.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>La mia sequenza viene salvata sul telefono?</span></span></summary>
-            <div class="faq-body"><p>No. Noxium conserva solo la chiave della cassaforte, sigillata con una chiave ricavata dalla sequenza. Quando tracci, ricostruisce quella chiave e prova ad aprire il sigillo.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Cosa succede se traccio la sequenza sbagliata?</span></span></summary>
-            <div class="faq-body"><p>Non si apre niente. Dopo 5 tentativi sbagliati Noxium ti fa aspettare 30 secondi, poi 5 minuti dopo 10 e 30 minuti dopo 15.</p></div>
+            <div class="faq-body"><p>No. Noxium non salva mai la tua sequenza. Ogni volta che la disegni la trasforma in chiavi tramite Argon2id, e solo la sequenza giusta produce chiavi che decifrano la cassaforte.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>E se dimentico la sequenza?</span></span></summary>
-            <div class="faq-body"><p>Tocca <span class="path">Hai dimenticato la sequenza?</span> nella schermata di blocco e inserisci la frase di recupero. Nessuno può reimpostare una sequenza: né noi, né Apple. Di più in <a href="/it/guides/forgot-photo-vault-password">password della cassaforte dimenticata</a>.</p></div>
+            <div class="faq-body"><p>Usa la frase di recupero che hai scritto durante la configurazione; apre la tua cassaforte. Nessuno può reimpostare una sequenza: né noi, né Apple. Per le altre app, vedi <a href="/it/guides/forgot-photo-vault-password">password della cassaforte per foto dimenticata</a>.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Posso usare la stessa sequenza su un nuovo iPhone?</span></span></summary>
-            <div class="faq-body"><p>Sì. Su un nuovo iPhone collegato allo stesso Account Apple, scegli <span class="path">Ripristina la cassaforte</span> e traccia la stessa sequenza. Lì Face ID va riattivato.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Posso usare Face ID invece di una sequenza?</span></span></summary>
+            <div class="faq-body"><p>Per la cassaforte principale, sì: Face ID può aprirla. Ti serve comunque una sequenza, perché le tue chiavi nascono da lei, e una cassaforte esca si apre con la propria sequenza.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Serve la stessa sequenza su un nuovo iPhone?</span></span></summary>
+            <div class="faq-body"><p>Sì. Noxium fa il backup di una copia cifrata della tua cassaforte nel tuo iCloud. Su un nuovo iPhone disegni la tua sequenza e la cassaforte si ripristina.</p></div>
           </details>
         </div>
 
-        <p><em>Hai trovato un errore o un’informazione superata? Scrivi a <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> e la correggeremo.</em></p>
+        <h2 id="sources">Fonti</h2>
+        <ul>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>: Argon2id richiede molta memoria (memory-hard) ed è pensato per rendere più costosi i tentativi a forza bruta. Verificata il 29 novembre 2026.</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium documentation, the pwhash API</a>: Argon2id è la funzione predefinita di libsodium e deriva una chiave da un input a bassa entropia. Verificata il 29 novembre 2026.</li>
+          <li><a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf">Aviv, Maguire and Luning Prak, "Analyzing the Impact of Collection Methods and Demographics for Android's Pattern Unlock", USEC 2016</a>: per metà dei dati, le sequenze scelte dagli utenti sono robuste più o meno quanto un PIN casuale di 3 cifre; partire dall’angolo in alto a sinistra è frequente. Verificato il 29 novembre 2026.</li>
+          <li><a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html">NIST Mobile Threat Catalogue, AUT-4</a> e <a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>: attacchi basati sulle ditate e pulizia dello schermo; rifiuto dei segreti comuni e prevedibili. Verificati il 29 novembre 2026.</li>
+          <li><a href="https://support.apple.com/102381">Apple Support: About Face ID advanced technology</a>: i dati di Face ID restano sul dispositivo, e quando l’iPhone chiede invece il codice. Verificata il 29 novembre 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>Come è stata fatta questa guida: scritta con l’aiuto dell’IA, poi verificata sulle fonti qui sopra da Inertia Projects, che sviluppa Noxium.</em></p>
+        <p><em>Qualcosa di sbagliato o superato? Scrivi a <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> e lo correggeremo.</em></p>
       </article>
 
       <aside class="article-aside" aria-label="In questa pagina">
@@ -349,11 +369,11 @@
             <li><a href="#how">Come funziona</a></li>
             <li><a href="#strength">Quante sequenze</a></li>
             <li><a href="#choose">Scegliere una sequenza robusta</a></li>
-            <li><a href="#setup">Configurarla</a></li>
-            <li><a href="#faceid">Face ID</a></li>
+            <li><a href="#setup">Configurazione e Face ID</a></li>
             <li><a href="#limits">Cosa non protegge</a></li>
             <li><a href="#plans">Gratis o Pro</a></li>
             <li><a href="#faq">Domande frequenti</a></li>
+            <li><a href="#sources">Fonti</a></li>
           </ol>
         </nav>
         <!-- build:related -->

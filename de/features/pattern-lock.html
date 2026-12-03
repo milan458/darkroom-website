@@ -19,7 +19,17 @@
   <title>Foto-Tresor mit Mustersperre: So funktioniert Noxium</title>
   <meta name="description" content="Noxium öffnet sich mit einem Muster über 6+ von 25 Bolzen. Wie das Muster zum Schlüssel wird, wie viele Muster es gibt und wie du ein starkes wählst.">
   <link rel="canonical" href="https://getnoxium.app/de/features/pattern-lock">
-  <meta name="robots" content="noindex, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="alternate" hreflang="en" href="https://getnoxium.app/features/pattern-lock">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/features/pattern-lock">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/features/pattern-lock">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/features/pattern-lock">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/features/pattern-lock">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/features/pattern-lock">
+  <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/features/pattern-lock">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/features/pattern-lock">
+  <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/features/pattern-lock">
+  <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/features/pattern-lock">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Noxium">
   <meta property="og:title" content="Foto-Tresor mit Mustersperre: So funktioniert Noxium">
@@ -31,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="de_DE">
   <meta property="article:published_time" content="2026-11-22">
-  <meta property="article:modified_time" content="2026-11-22">
+  <meta property="article:modified_time" content="2026-12-03">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Foto-Tresor mit Mustersperre: So funktioniert Noxium">
   <meta name="twitter:description" content="Noxium öffnet sich mit einem Muster über 6+ von 25 Bolzen. Wie das Muster zum Schlüssel wird, wie viele Muster es gibt und wie du ein starkes wählst.">
@@ -80,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/de/features/pattern-lock",
         "image": "https://getnoxium.app/assets/guides/noxium-lock.jpg",
         "datePublished": "2026-11-22",
-        "dateModified": "2026-11-22",
+        "dateModified": "2026-12-03",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -127,7 +137,7 @@
             "name": "Ist eine Mustersperre sicherer als eine PIN?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sie kann es sein. Ein Muster über 6 Bolzen auf der 5×5-Platte von Noxium hat rund 19 Millionen Möglichkeiten, eine 4-stellige PIN 10.000. Aber Menschen wählen vorhersehbare Muster, also macht erst ein langes, unregelmäßiges Muster sie sicherer."
+              "text": "Sie kann es sein, wenn das Muster lang und unregelmäßig ist. 6 Bolzen in fester Reihenfolge aus 25 erlauben höchstens 127.512.000 Abfolgen, eine 4-stellige PIN 10.000. Studien zeigen aber, dass Menschen vorhersehbare Muster wählen, und ein vorhersehbares Muster ist schwächer als eine zufällige PIN."
             }
           },
           {
@@ -135,15 +145,7 @@
             "name": "Wird mein Muster auf dem Handy gespeichert?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nein. Noxium bewahrt nur den Tresorschlüssel auf, versiegelt mit einem Schlüssel aus deinem Muster. Wenn du zeichnest, baut es diesen Schlüssel neu und versucht, das Siegel zu öffnen."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Was passiert, wenn ich das falsche Muster zeichne?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Nichts öffnet sich. Nach 5 falschen Versuchen lässt Noxium dich 30 Sekunden warten, nach 10 dann 5 Minuten und nach 15 dann 30 Minuten."
+              "text": "Nein. Noxium speichert dein Muster nie. Bei jedem Zeichnen macht es daraus per Argon2id die Schlüssel, und nur das richtige Muster ergibt Schlüssel, die den Tresor entschlüsseln."
             }
           },
           {
@@ -151,15 +153,23 @@
             "name": "Was ist, wenn ich mein Muster vergesse?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Tippe auf dem Sperrbildschirm auf Muster vergessen? und gib deine Wiederherstellungsphrase ein. Niemand kann ein Muster zurücksetzen, weder wir noch Apple. Mehr unter Foto-Tresor-Passwort vergessen ."
+              "text": "Nutze die Wiederherstellungsphrase, die du bei der Einrichtung aufgeschrieben hast; sie öffnet deinen Tresor. Niemand kann ein Muster zurücksetzen, weder wir noch Apple. Für andere Apps siehe Foto-Tresor-Passwort vergessen ."
             }
           },
           {
             "@type": "Question",
-            "name": "Kann ich dasselbe Muster auf einem neuen iPhone nutzen?",
+            "name": "Kann ich Face ID statt eines Musters nutzen?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Ja. Wähle auf einem neuen iPhone, das mit demselben Apple Account angemeldet ist, Tresor wiederherstellen und zeichne dasselbe Muster. Face ID musst du dort erneut einschalten."
+              "text": "Für den Haupttresor ja: Face ID kann ihn öffnen. Ein Muster brauchst du trotzdem, denn aus ihm entstehen deine Schlüssel, und ein Tarntresor öffnet sich mit seinem eigenen Muster."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Brauche ich auf einem neuen iPhone dasselbe Muster?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Noxium sichert eine verschlüsselte Kopie deines Tresors in deiner eigenen iCloud. Auf einem neuen iPhone zeichnest du dein Muster, und der Tresor wird wiederhergestellt."
             }
           }
         ]
@@ -226,89 +236,89 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Funktion</p>
         <h1>Mustersperre: So öffnet sich Noxium mit einer Form statt einer PIN</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Von <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Zuletzt aktualisiert am <time datetime="2026-11-22">22. November 2026</time></span></p>
+        <p class="byline"><span>Von <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Veröffentlicht am <time datetime="2026-11-22">22. November 2026</time></span><span aria-hidden="true">·</span><span>Zuletzt aktualisiert am <time datetime="2026-12-03">3. Dezember 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Kurz gesagt</span>
-          <p>Noxium öffnet sich, wenn du ein Muster über mindestens 6 Bolzen auf einer 5×5-Platte mit 25 Bolzen zeichnest. Das Muster ist kein Bildschirm vor deinen Fotos: Es wird zu dem Schlüssel, der sie entschlüsselt, und es wird nie gespeichert. Face ID kann den Haupttresor öffnen, sobald du es eingerichtet hast.</p>
+          <p>Noxium öffnet sich, wenn du ein Muster über mindestens 6 Bolzen auf einer 5×5-Platte mit 25 Bolzen zeichnest. Das Muster ist kein Bildschirm vor deinen Fotos: Noxium macht daraus per Argon2id die Schlüssel, die sie entschlüsseln, und das Muster selbst wird nie gespeichert. Face ID kann den Haupttresor öffnen. Ein Muster ist nur so stark, wie es unvorhersehbar ist. Nutze also mehr als 6 Bolzen und meide Buchstaben und einfache Formen.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Die meisten Foto-Tresor-Apps fragen nach einer 4-stelligen PIN. Das sind 10.000 Codes, und viele wählen Geburtstage und Jahreszahlen. Noxium, der Foto-Tresor, den wir entwickeln, nutzt stattdessen ein Muster auf einem größeren Raster. Es ist mit einem Daumen schnell gezeichnet, schwer zu erraten und das Einzige, was deinen Tresor öffnen kann. Diese Seite erklärt, wie die Mustersperre funktioniert, wie du ein starkes Muster wählst und was sie nicht kann.</p>
+        <p>Ein Foto-Tresor mit Mustersperre öffnet sich, wenn du eine Form zeichnest, statt eine PIN einzutippen. In Noxium, dem Foto-Tresor, den wir entwickeln, zeichnest du diese Form über mindestens 6 von 25 Bolzen. Sie wird in die Verschlüsselungsschlüssel deines Tresors verwandelt, statt mit einer gespeicherten Kopie verglichen zu werden. Diese Seite ist für alle, die überlegen, ob ein Muster für private Fotos sicher genug ist: wie die Sperre von Noxium funktioniert, wie du ein starkes Muster wählst und was ein Muster nicht schützen kann.</p>
 
-        <h2 id="how">Wie funktioniert die Mustersperre?</h2>
-        <p>Dein Muster wird auf dem iPhone zu einem Schlüssel, und dieser Schlüssel öffnet den Tresor. Nichts vergleicht dein Muster mit einer gespeicherten Kopie, denn es gibt keine gespeicherte Kopie.</p>
+        <h2 id="how">Wie funktioniert die Mustersperre von Noxium?</h2>
+        <p>Dein Muster wird auf dem iPhone zu einem Schlüssel, und dieser Schlüssel entschlüsselt den Tresor. Noxium speichert das Muster nie. Es gibt also keine gespeicherte Kopie, mit der man vergleichen oder die man stehlen könnte.</p>
         <ol class="steps">
-          <li><strong>Du zeichnest.</strong> Die Platte hat 25 Bolzen in 5 Reihen zu je 5. Ein Muster muss mindestens 6 davon berühren. Führt deine Linie geradewegs über einen Bolzen, den du noch nicht benutzt hast, wird er automatisch hinzugefügt, wie bei Android-Mustersperren.</li>
-          <li><strong>Aus dem Muster wird ein Schlüssel.</strong> Noxium schickt das Muster durch Argon2id (aus libsodium) mit 64 MiB Speicher und 3 Durchläufen. Das ist absichtlich langsam, damit jeder Rateversuch Zeit und Speicher kostet.</li>
-          <li><strong>Der Schlüssel öffnet den Tresorschlüssel.</strong> Jeder Tresor hat einen eigenen Zufallsschlüssel, mit dem Musterschlüssel per AES-256-GCM versiegelt. Geht das Siegel auf, bist du drin. Wenn nicht, öffnet sich nichts und nichts wird angezeigt.</li>
+          <li><strong>Du zeichnest.</strong> Die Platte hat 25 Bolzen in 5 Reihen zu je 5. Ein Muster muss mindestens 6 davon berühren.</li>
+          <li><strong>Aus dem Muster wird ein Schlüssel.</strong> Noxium schickt es durch Argon2id aus der Bibliothek libsodium. Argon2id ist eine Passwort-Hashfunktion, die absichtlich langsam ist und viel Speicher braucht. So kostet jeder Rateversuch einen Angreifer echte Zeit und Hardware (<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>). libsodium beschreibt dieselbe Funktion als Weg, einen Schlüssel aus einer Eingabe mit wenig Entropie abzuleiten, etwa aus einem Passwort (<a href="https://doc.libsodium.org/password_hashing/default_phf" rel="noopener">libsodium-Dokumentation</a>).</li>
+          <li><strong>Der Schlüssel öffnet deine Dateien.</strong> Alles im Tresor ist mit AES-256-GCM aus Apples CryptoKit versiegelt. Mit dem richtigen Schlüssel öffnen sich deine Fotos. Mit dem falschen wird nichts entschlüsselt.</li>
         </ol>
-        <p>Weil die Prüfung lautet „Öffnet dieser Schlüssel einen Tresor?“, kann ein Sperrbildschirm mehrere Tresore bedienen. Ein <a href="/de/guides/what-is-a-decoy-vault">Tarntresor</a> hat einfach sein eigenes Muster. Noxium probiert jedes Mal alle Tresore, daher sieht ein falsches Muster gleich aus, egal wie viele Tresore es gibt. Die Kryptografie in einfachen Worten erklären <a href="/de/guides/how-encrypted-photo-vaults-work">So funktionieren verschlüsselte Foto-Tresore</a> und unsere Seite zur <a href="/de/features/on-device-encryption">Verschlüsselung auf dem Gerät</a>.</p>
-
-        <h2 id="strength">Wie viele Muster gibt es?</h2>
-        <p>Auf der 5×5-Platte von Noxium gibt es 19.174.112 verschiedene Muster, die genau 6 Bolzen berühren. Wir haben sie mit denselben Zeichenregeln gezählt, die die App verwendet. Längere Muster fügen weit mehr hinzu:</p>
-        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="count-caption">
-          <table class="data-table">
-            <caption id="count-caption">Mögliche Codes nach Art der Sperre</caption>
-            <thead><tr><th scope="col">Sperre</th><th scope="col">Mögliche Codes</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">4-stellige PIN</th><td>10.000</td></tr>
-              <tr><th scope="row">6-stellige PIN</th><td>1.000.000</td></tr>
-              <tr><th scope="row">Android-Muster 3×3 (4 bis 9 Punkte)</th><td>389.112</td></tr>
-              <tr><th scope="row">Noxium 5×5, genau 6 Bolzen</th><td>19.174.112</td></tr>
-              <tr><th scope="row">Noxium 5×5, genau 7 Bolzen</th><td>261.248.096</td></tr>
-              <tr><th scope="row">Noxium 5×5, genau 8 Bolzen</th><td>3.428.210.784</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>Das sind Zahlen dessen, was möglich ist, nicht dessen, was Menschen wählen. Studien zu Android-Mustersperren ergaben, dass die meisten kurze Formen zeichnen, die in einer Ecke beginnen und von links nach rechts und oben nach unten verlaufen. So eine Form ist erraten, lange bevor die großen Zahlen eine Rolle spielen. Die Anzahl schützt dich nur, wenn dein Muster nicht offensichtlich ist.</p>
-
-        <h2 id="choose">Wie wählst du ein starkes Muster?</h2>
-        <p>Nutze mehr als 6 Bolzen, wechsle die Richtung und meide Buchstaben und einfache Formen. Ein paar Faustregeln:</p>
-        <ul>
-          <li><strong>Geh auf 8 oder mehr Bolzen.</strong> Jeder zusätzliche Bolzen vervielfacht die möglichen Muster ungefähr um 13.</li>
-          <li><strong>Fang nicht in einer Ecke an.</strong> Die Ecke oben links ist bei jeder Mustersperre der häufigste Start.</li>
-          <li><strong>Kreuz deine eigene Linie.</strong> Diagonalen und Sprünge wie beim Springer im Schach (zwei zur Seite, einen nach unten) sind seltener als gerade Linien.</li>
-          <li><strong>Lass Buchstaben, Initialen und Umrisse weg.</strong> Ein L, ein Z, ein Quadrat oder deine Initiale probiert man zuerst.</li>
-          <li><strong>Nimm etwas anderes als deinen iPhone-Code und jedes Tarnmuster.</strong> Noxium lehnt ein Muster ab, das schon einen anderen Tresor öffnet.</li>
-        </ul>
-
-        <h2 id="setup">Wie richtest du sie ein?</h2>
-        <p>Du zeichnest dein Muster, wenn du Noxium zum ersten Mal öffnest, und kannst es jederzeit im Tresor ändern.</p>
-        <ol class="steps">
-          <li><strong>Zeichne dein Muster.</strong> Unter <span class="path">Muster festlegen</span> zeichnest du über mindestens 6 Bolzen. Nutzt du weniger, sagt dir Noxium, wie viele du gezeichnet hast.</li>
-          <li><strong>Zeichne es noch einmal.</strong> <span class="path">Schritt 2 von 2</span> fragt nach demselben Muster. Stimmen beide nicht überein, beginnst du von vorn.</li>
-          <li><strong>Sichere deine Wiederherstellungsphrase.</strong> Die Einrichtung endet mit einer <a href="/de/features/recovery-phrase">Wiederherstellungsphrase</a>, dem Ersatzschlüssel, falls du dein Muster vergisst.</li>
-          <li><strong>Ändere es später.</strong> Öffne den Tresor, tippe auf <span class="path">Einstellungen › Muster ändern</span> und zeichne das neue. Nur das Siegel des Tresorschlüssels ändert sich; deine Fotos werden nicht neu verschlüsselt.</li>
-        </ol>
+        <p>Das ist der Unterschied zu einer Sperre, die nur gewöhnliche Dateien verdeckt: Eine Kopie der Daten von Noxium ist ohne den Schlüssel aus deinem Muster nutzlos. Die Ideen dahinter in einfachen Worten erklärt <a href="/de/guides/how-encrypted-photo-vaults-work">So funktionieren verschlüsselte Foto-Tresore</a>.</p>
         <figure class="shot">
-          <img src="/assets/guides/noxium-lock.jpg" alt="Sperrbildschirm von Noxium: eine 5×5-Platte mit Bolzen, über die ein Muster gezeichnet ist" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>Der Sperrbildschirm: Zeichne über mindestens 6 der 25 Bolzen.</figcaption>
+          <img src="/assets/guides/noxium-lock.jpg" alt="Sperrbildschirm von Noxium: eine 5×5-Platte mit Bolzen, über die in Rot ein Muster aus 6 Bolzen gezeichnet ist" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>Der Sperrbildschirm: Zeichne über mindestens 6 der 25 Bolzen. Das Bildschirmfoto entstand, bevor die App von Darkroom in Noxium umbenannt wurde.</figcaption>
         </figure>
 
-        <h2 id="faceid">Welche Rolle spielt Face ID?</h2>
-        <p>Face ID ist eine Abkürzung zum Haupttresor, kein Ersatz für das Muster. Schaltest du es unter <span class="path">Einstellungen › Sperren</span> ein, legt Noxium den Schlüssel des Haupttresors im Schlüsselbund des iPhone ab, an Face ID gebunden und nur auf diesem Gerät. Er wird nie mit iCloud synchronisiert. Fügt jemand ein neues Gesicht zu deinem iPhone hinzu, funktioniert der gespeicherte Schlüssel nicht mehr, und du zeichnest dein Muster erneut. Tarntresore nutzen nie Face ID: Sie öffnen sich nur mit ihrem eigenen Muster. Wie du andere Apps und die Fotos-App mit Face ID sperrst, steht unter <a href="/de/guides/lock-photos-iphone-face-id">Fotos auf dem iPhone sperren</a>.</p>
+        <h2 id="strength">Wie viele Muster gibt es?</h2>
+        <p>Theoretisch mehr, als eine 4-stellige PIN bieten kann. Wählst du 6 verschiedene Bolzen in fester Reihenfolge aus 25, ergibt das 25 × 24 × 23 × 22 × 21 × 20 = 127.512.000 Abfolgen. Nicht jede Abfolge lässt sich als eine Linie zeichnen, daher liegt die echte Zahl der Muster mit 6 Bolzen unter dieser Obergrenze. Jeder weitere Bolzen vervielfacht die Obergrenze erneut:</p>
+        <!-- build:chart-patterns -->
+        <figure class="chart" id="chart-patterns">
+          <table class="chart-table">
+            <caption>Mögliche Codes nach Art der Sperre</caption>
+            <thead><tr><th scope="col">Sperre</th><th scope="col"><span class="sr-only">Mögliche Codes nach Art der Sperre</span></th><th scope="col">Mögliche Codes</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">4-stellige PIN</th><td class="chart-bar" aria-hidden="true"><span style="width:6.0%"></span></td><td class="chart-num">10.000</td></tr>
+              <tr><th scope="row">6-stellige PIN</th><td class="chart-bar" aria-hidden="true"><span style="width:34.3%"></span></td><td class="chart-num">1.000.000</td></tr>
+              <tr class="is-noxium"><th scope="row">6 von 25 Bolzen, in Reihenfolge</th><td class="chart-bar" aria-hidden="true"><span style="width:64.1%"></span></td><td class="chart-num">Höchstens 127.512.000</td></tr>
+              <tr class="is-noxium"><th scope="row">7 von 25 Bolzen, in Reihenfolge</th><td class="chart-bar" aria-hidden="true"><span style="width:82.2%"></span></td><td class="chart-num">Höchstens 2.422.728.000</td></tr>
+              <tr class="is-noxium"><th scope="row">8 von 25 Bolzen, in Reihenfolge</th><td class="chart-bar" aria-hidden="true"><span style="width:100.0%"></span></td><td class="chart-num">Höchstens 43.609.104.000</td></tr>
+            </tbody>
+          </table>
+          <figcaption>Einfache Rechnung; die Musterzeilen sind Obergrenzen, weil sich nicht jede Folge in einem Zug zeichnen lässt. Die Balken nutzen eine logarithmische Skala: Jeder Schritt nach rechts sind zehnmal so viele Codes.</figcaption>
+        </figure>
+        <!-- /build:chart-patterns -->
+        <p>Das sind Zahlen dessen, was möglich ist, nicht dessen, was Menschen wählen. Eine Studie zur 3×3-Mustersperre von Android ergab: Bei der Hälfte der gesammelten Muster waren die echten Muster der Leute etwa so leicht zu knacken wie eine zufällige 3-stellige PIN, und die Ecke oben links war ein häufiger Startpunkt (<a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf" rel="noopener">Aviv, Maguire und Luning Prak, USEC 2016</a>). Die Platte von Noxium ist größer, aber die Menschen sind dieselben. Eine vorhersehbare Form ist erraten, lange bevor die großen Zahlen eine Rolle spielen.</p>
+
+        <h2 id="choose">Wie wählst du ein starkes Muster?</h2>
+        <p>Nutze mehr als 6 Bolzen, wechsle die Richtung und meide alles, was jemand erraten könnte, der dich kennt.</p>
+        <ul>
+          <li><strong>Geh auf 8 oder mehr Bolzen.</strong> Jeder zusätzliche Bolzen vervielfacht die Zahl der möglichen Muster.</li>
+          <li><strong>Fang nicht in der Ecke oben links an.</strong> In Studien zu Mustersperren ist sie ein häufiger Startpunkt.</li>
+          <li><strong>Wechsle die Richtung und kreuze deine eigene Linie.</strong> Gerade Linien von links nach rechts und von oben nach unten probiert man zuerst.</li>
+          <li><strong>Lass Buchstaben, Initialen und Umrisse weg.</strong> Ein L, ein Z, ein Quadrat oder deine Initiale sind naheliegende Versuche. Die Passwort-Richtlinie des NIST sagt dasselbe über Text-Passwörter: Häufige und erwartbare Werte sollten abgelehnt werden (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</li>
+          <li><strong>Nimm für jeden Tresor ein anderes Muster.</strong> Ein <a href="/de/guides/what-is-a-decoy-vault">Tarntresor</a> öffnet sich mit einem zweiten Muster. Die beiden sollten sich also überhaupt nicht ähneln.</li>
+          <li><strong>Nutze nicht die Form deines iPhone-Codes.</strong> Wer das eine erfährt, sollte nicht auch das andere kennen.</li>
+        </ul>
+
+        <h2 id="setup">Wie richtest du sie ein, und welche Rolle spielt Face ID?</h2>
+        <p>Du wählst dein Muster, wenn du Noxium einrichtest, und die Einrichtung endet mit einer Wiederherstellungsphrase, die du aufschreibst.</p>
+        <ol class="steps">
+          <li><strong>Zeichne dein Muster.</strong> Berühre mindestens 6 Bolzen. Länger ist besser.</li>
+          <li><strong>Schreib deine Wiederherstellungsphrase auf.</strong> Falls du dein Muster je vergisst, öffnet die <a href="/de/features/recovery-phrase">Wiederherstellungsphrase</a> deinen Tresor. Niemand kann ein Muster zurücksetzen, weder wir noch Apple.</li>
+          <li><strong>Entscheide dich bei Face ID.</strong> Face ID kann den Haupttresor öffnen. Dann musst du dein Muster nicht jedes Mal zeichnen, wenn jemand zusehen könnte.</li>
+        </ol>
+        <p>Face ID ist eine Bequemlichkeit, kein Ersatz für das Muster. Laut Apple verlassen Face ID-Daten das Gerät nicht und werden nie in iCloud gesichert. Apple nennt auch Fälle, in denen das iPhone stattdessen nach dem Code fragt, etwa nach einem Neustart, nach 48 Stunden ohne Entsperren oder nach 5 fehlgeschlagenen Gesichtserkennungen (<a href="https://support.apple.com/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>). Dein Muster bleibt der Schlüssel hinter dem Tresor. Wähle es also so, als gäbe es Face ID nicht. Ein Tarntresor öffnet sich mit seinem eigenen Muster.</p>
 
         <h2 id="limits">Wovor schützt die Mustersperre nicht?</h2>
-        <p>Ein Muster ist nur so privat wie der Moment, in dem du es zeichnest. Sei ehrlich zu dir, was diese Grenzen angeht:</p>
+        <p>Ein Muster ist nur so privat wie der Moment, in dem du es zeichnest. Das sind seine Grenzen:</p>
         <ul>
-          <li><strong>Jemand schaut zu.</strong> Muster sieht man über die Schulter leichter als eine PIN. Zeichne mit abgewandtem Bildschirm oder nutze unterwegs Face ID.</li>
-          <li><strong>Fingerspuren.</strong> Ein fettiger Bildschirm kann den Weg eines oft gezeichneten Musters zeigen. Wisch den Bildschirm ab und zu ab.</li>
-          <li><strong>Ein kurzes oder offensichtliches Muster.</strong> Die 19 Millionen bedeuten nichts, wenn dein Muster ein Z ist.</li>
-          <li><strong>Du wirst gezwungen, ihn zu öffnen.</strong> Keine Sperre hält jemanden auf, der dich zwingt, das Muster zu zeichnen. Dafür gibt es den <a href="/features/decoy-vault">Tarntresor</a>.</li>
-          <li><strong>Ein entsperrtes Handy, das offen herumliegt.</strong> Solange der Tresor offen ist, kann jeder, der das Handy hält, ihn sehen. Stell <span class="path">Einstellungen › Nach dem Verlassen sperren</span> auf <span class="path">Sofort</span>.</li>
+          <li><strong>Jemand schaut zu.</strong> Einem Muster kann man über die Schulter leichter folgen als einer PIN. Dreh den Bildschirm weg oder nutze unterwegs Face ID.</li>
+          <li><strong>Fingerspuren.</strong> Abdrücke auf dem Bildschirm können verraten, was du eingibst. Der Mobile Threat Catalogue des NIST führt diesen Angriff auf und rät, den Bildschirm oft zu reinigen (<a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html" rel="noopener">NIST Mobile Threat Catalogue, AUT-4</a>).</li>
+          <li><strong>Ein kurzes oder offensichtliches Muster.</strong> Argon2id macht jeden Versuch langsam, aber ein Z gehört trotzdem zu den ersten Versuchen.</li>
+          <li><strong>Du wirst gezwungen, ihn zu öffnen.</strong> Keine Sperre hält jemanden auf, der dich zwingt, das Muster zu zeichnen. Dafür gibt es den Tarntresor.</li>
+          <li><strong>Ein offener Tresor.</strong> Solange der Tresor entsperrt ist, sieht jeder, der das Handy hält, was du siehst. Gib das Handy nicht mit offenem Tresor aus der Hand.</li>
+          <li><strong>Kopien außerhalb des Tresors.</strong> Originale in der Fotos-App, Bildschirmfotos und exportierte Dateien schützt dein Muster nicht.</li>
         </ul>
-        <p>Auch falsche Versuche werden gebremst. Nach 5 falschen Mustern wartet Noxium 30 Sekunden bis zum nächsten Versuch, nach 10 wartet es 5 Minuten und nach 15 wartet es 30 Minuten.</p>
 
-        <h2 id="plans">Ist sie kostenlos oder Pro?</h2>
-        <p>Die Mustersperre gehört zu jedem Noxium-Tresor, kostenlos und mit Pro. Der kostenlose Plan umfasst 150 Fotos, 10 Videos, unbegrenzt Notizen, 1 Tarntresor sowie vollständiges iCloud-Backup und Wiederherstellen. Noxium Pro fügt unbegrenzte Objekte und <a href="/features/album-patterns">Albummuster</a> hinzu, die ein eigenes Muster auf ein einzelnes Album legen.</p>
+        <h2 id="plans">Ist die Mustersperre kostenlos oder Pro?</h2>
+        <p>Jeder Noxium-Tresor öffnet sich mit einem Muster, im kostenlosen Plan und mit Pro. Der kostenlose Plan umfasst 150 Fotos, 10 Videos, unbegrenzt Notizen, 1 Tarntresor sowie volles iCloud-Backup und Wiederherstellung. Noxium Pro bringt unbegrenzt viele Objekte und Albummuster, die ein eigenes Muster auf ein einzelnes Album legen. Dazu kommen das Notlöschmuster, iPhone- und iPad-Synchronisierung, eigene App-Symbole und geteilte Tresore.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">Ein Schloss, das zugleich der Schlüssel ist</p>
-          <p>Dein Muster wird nie gespeichert. Es wird mit Argon2id zu dem Schlüssel gestreckt, der deinen Tresor öffnet.</p>
+          <p>Dein Muster wird nie gespeichert. Argon2id streckt es zu dem Schlüssel, der deinen Tresor öffnet.</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="Beta beitreten" data-label-live="Im App Store laden">Im App Store laden</a>
           <!-- build:status -->
           <span class="release-status">Im App Store für iPhone und iPad erhältlich.</span>
@@ -319,26 +329,36 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Ist eine Mustersperre sicherer als eine PIN?</span></span></summary>
-            <div class="faq-body"><p>Sie kann es sein. Ein Muster über 6 Bolzen auf der 5×5-Platte von Noxium hat rund 19 Millionen Möglichkeiten, eine 4-stellige PIN 10.000. Aber Menschen wählen vorhersehbare Muster, also macht erst ein langes, unregelmäßiges Muster sie sicherer.</p></div>
+            <div class="faq-body"><p>Sie kann es sein, wenn das Muster lang und unregelmäßig ist. 6 Bolzen in fester Reihenfolge aus 25 erlauben höchstens 127.512.000 Abfolgen, eine 4-stellige PIN 10.000. Studien zeigen aber, dass Menschen vorhersehbare Muster wählen, und ein vorhersehbares Muster ist schwächer als eine zufällige PIN.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Wird mein Muster auf dem Handy gespeichert?</span></span></summary>
-            <div class="faq-body"><p>Nein. Noxium bewahrt nur den Tresorschlüssel auf, versiegelt mit einem Schlüssel aus deinem Muster. Wenn du zeichnest, baut es diesen Schlüssel neu und versucht, das Siegel zu öffnen.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Was passiert, wenn ich das falsche Muster zeichne?</span></span></summary>
-            <div class="faq-body"><p>Nichts öffnet sich. Nach 5 falschen Versuchen lässt Noxium dich 30 Sekunden warten, nach 10 dann 5 Minuten und nach 15 dann 30 Minuten.</p></div>
+            <div class="faq-body"><p>Nein. Noxium speichert dein Muster nie. Bei jedem Zeichnen macht es daraus per Argon2id die Schlüssel, und nur das richtige Muster ergibt Schlüssel, die den Tresor entschlüsseln.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Was ist, wenn ich mein Muster vergesse?</span></span></summary>
-            <div class="faq-body"><p>Tippe auf dem Sperrbildschirm auf <span class="path">Muster vergessen?</span> und gib deine Wiederherstellungsphrase ein. Niemand kann ein Muster zurücksetzen, weder wir noch Apple. Mehr unter <a href="/de/guides/forgot-photo-vault-password">Foto-Tresor-Passwort vergessen</a>.</p></div>
+            <div class="faq-body"><p>Nutze die Wiederherstellungsphrase, die du bei der Einrichtung aufgeschrieben hast; sie öffnet deinen Tresor. Niemand kann ein Muster zurücksetzen, weder wir noch Apple. Für andere Apps siehe <a href="/de/guides/forgot-photo-vault-password">Foto-Tresor-Passwort vergessen</a>.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Kann ich dasselbe Muster auf einem neuen iPhone nutzen?</span></span></summary>
-            <div class="faq-body"><p>Ja. Wähle auf einem neuen iPhone, das mit demselben Apple Account angemeldet ist, <span class="path">Tresor wiederherstellen</span> und zeichne dasselbe Muster. Face ID musst du dort erneut einschalten.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Kann ich Face ID statt eines Musters nutzen?</span></span></summary>
+            <div class="faq-body"><p>Für den Haupttresor ja: Face ID kann ihn öffnen. Ein Muster brauchst du trotzdem, denn aus ihm entstehen deine Schlüssel, und ein Tarntresor öffnet sich mit seinem eigenen Muster.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Brauche ich auf einem neuen iPhone dasselbe Muster?</span></span></summary>
+            <div class="faq-body"><p>Ja. Noxium sichert eine verschlüsselte Kopie deines Tresors in deiner eigenen iCloud. Auf einem neuen iPhone zeichnest du dein Muster, und der Tresor wird wiederhergestellt.</p></div>
           </details>
         </div>
 
+        <h2 id="sources">Quellen</h2>
+        <ul>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>: Argon2id ist speicherintensiv (memory-hard) und soll das Raten per Brute Force teurer machen. Geprüft am 29. November 2026.</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium documentation, the pwhash API</a>: Argon2id ist die Standardfunktion von libsodium und leitet einen Schlüssel aus einer Eingabe mit wenig Entropie ab. Geprüft am 29. November 2026.</li>
+          <li><a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf">Aviv, Maguire and Luning Prak, "Analyzing the Impact of Collection Methods and Demographics for Android's Pattern Unlock", USEC 2016</a>: Selbst gewählte Muster sind bei der Hälfte des Datensatzes etwa so stark wie eine zufällige 3-stellige PIN; Starts oben links sind häufig. Geprüft am 29. November 2026.</li>
+          <li><a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html">NIST Mobile Threat Catalogue, AUT-4</a> und <a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>: Angriffe über Fingerspuren und das Reinigen des Bildschirms; häufige, erwartbare Geheimnisse ablehnen. Geprüft am 29. November 2026.</li>
+          <li><a href="https://support.apple.com/102381">Apple Support: About Face ID advanced technology</a>: Face ID-Daten bleiben auf dem Gerät, und wann das iPhone stattdessen nach dem Code fragt. Geprüft am 29. November 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>So ist dieser Ratgeber entstanden: mit KI-Hilfe entworfen und dann von Inertia Projects, dem Entwickler von Noxium, anhand der obigen Quellen geprüft.</em></p>
         <p><em>Etwas falsch oder veraltet? Schreib an <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>, dann korrigieren wir es.</em></p>
       </article>
 
@@ -346,14 +366,14 @@
         <nav class="toc" aria-label="Inhaltsverzeichnis">
           <p class="toc-title">Auf dieser Seite</p>
           <ol>
-            <li><a href="#how">So funktioniert sie</a></li>
+            <li><a href="#how">So funktioniert es</a></li>
             <li><a href="#strength">Wie viele Muster</a></li>
-            <li><a href="#choose">Starkes Muster wählen</a></li>
-            <li><a href="#setup">Einrichten</a></li>
-            <li><a href="#faceid">Face ID</a></li>
+            <li><a href="#choose">Ein starkes Muster wählen</a></li>
+            <li><a href="#setup">Einrichtung und Face ID</a></li>
             <li><a href="#limits">Was sie nicht schützt</a></li>
             <li><a href="#plans">Kostenlos oder Pro</a></li>
             <li><a href="#faq">Häufige Fragen</a></li>
+            <li><a href="#sources">Quellen</a></li>
           </ol>
         </nav>
         <!-- build:related -->
