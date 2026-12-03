@@ -126,13 +126,12 @@
       "updated": "2026-11-13"
     },
     "/guides/": {
-      "noindex": true,
-      "source": "2026-10-26",
+      "source": "2026-11-29",
       "title": "Guide per proteggere le foto private su iPhone",
       "description": "Guide chiare per nascondere, bloccare, salvare e trasferire le foto private su iPhone e iPad, dal team della cassaforte per foto Noxium.",
       "crumb": "Guide",
       "published": "2026-11-13",
-      "updated": "2026-11-13"
+      "updated": "2026-12-03"
     },
     "/guides/photo-vault-lost-photos": {
       "noindex": true,
@@ -303,13 +302,12 @@
       "updated": "2026-11-23"
     },
     "/features/": {
-      "noindex": true,
-      "source": "2026-11-12",
+      "source": "2026-11-29",
       "title": "Funzioni di Noxium: sequenza, cifratura, cassaforte esca",
       "description": "Cosa fa la cassaforte per foto Noxium, funzione per funzione: blocco con sequenza, cifratura sul dispositivo, backup iCloud cifrato, casseforti esca.",
       "crumb": "Funzioni",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/recovery-phrase": {
       "noindex": true,
@@ -357,6 +355,14 @@
       "keyword": "album nascosti o cassaforte foto",
       "published": "2026-11-27",
       "updated": "2026-11-27"
+    },
+    "/compare/": {
+      "title": "Noxium a confronto con altre app cassaforte per foto",
+      "description": "Noxium a confronto con Keepsafe, Private Photo Vault, Vaultaire e altre casseforti per foto, punto per punto, con i prezzi dell’App Store italiano.",
+      "crumb": "Confronti",
+      "source": "2026-11-29",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
     }
   },
   "facts": [

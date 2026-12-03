@@ -123,12 +123,12 @@
       "updated": "2026-11-13"
     },
     "/guides/": {
-      "source": "2026-10-26",
+      "source": "2026-11-29",
       "title": "iPhoneの写真プライバシーガイド一覧",
       "description": "iPhoneとiPadでプライベートな写真を隠す・ロックする・バックアップする・移行する方法。Noxium写真保管庫の開発チームが解説します。",
       "crumb": "ガイド",
       "published": "2026-11-13",
-      "updated": "2026-11-13"
+      "updated": "2026-12-03"
     },
     "/guides/photo-vault-lost-photos": {
       "source": "2026-11-11",
@@ -285,12 +285,12 @@
       "updated": "2026-11-23"
     },
     "/features/": {
-      "source": "2026-11-12",
+      "source": "2026-11-29",
       "title": "Noxium の機能：パターンロック・暗号化",
       "description": "写真保管庫 Noxium の機能を 1 つずつ。パターンロック、デバイス上の暗号化、暗号化 iCloud バックアップ、おとり保管庫など。",
       "crumb": "機能",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/recovery-phrase": {
       "source": "2026-11-13",
@@ -336,6 +336,14 @@
       "keyword": "非表示アルバム 写真保管庫 比較",
       "published": "2026-11-27",
       "updated": "2026-11-27"
+    },
+    "/compare/": {
+      "title": "Noxium とほかの写真保管庫アプリの比較",
+      "description": "Keepsafe、Private Photo Vault、Vaultaire などと Noxium を、App Store と日本の価格で項目ごとに比較。",
+      "crumb": "比較",
+      "source": "2026-11-29",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
     }
   },
   "facts": [

@@ -126,13 +126,12 @@
       "updated": "2026-11-13"
     },
     "/guides/": {
-      "noindex": true,
-      "source": "2026-10-26",
+      "source": "2026-11-29",
       "title": "Anleitungen: private Fotos auf dem iPhone schützen",
       "description": "Klare Anleitungen zum Verstecken, Sperren, Sichern und Umziehen privater Fotos auf iPhone und iPad. Vom Team hinter dem Noxium Foto-Tresor.",
       "crumb": "Anleitungen",
       "published": "2026-11-13",
-      "updated": "2026-11-13"
+      "updated": "2026-12-03"
     },
     "/guides/photo-vault-lost-photos": {
       "noindex": true,
@@ -303,13 +302,12 @@
       "updated": "2026-11-23"
     },
     "/features/": {
-      "noindex": true,
-      "source": "2026-11-12",
+      "source": "2026-11-29",
       "title": "Noxium Funktionen: Mustersperre, Verschlüsselung, Tarntresor",
       "description": "Was der Noxium Foto-Tresor kann, Funktion für Funktion: Mustersperre, Verschlüsselung auf dem Gerät, verschlüsseltes iCloud-Backup, Tarntresore und mehr.",
       "crumb": "Funktionen",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/recovery-phrase": {
       "noindex": true,
@@ -357,6 +355,14 @@
       "keyword": "album ausgeblendet oder foto tresor",
       "published": "2026-11-27",
       "updated": "2026-11-27"
+    },
+    "/compare/": {
+      "title": "Noxium im Vergleich mit anderen Foto-Tresor-Apps",
+      "description": "Noxium im Vergleich mit Keepsafe, Private Photo Vault, Vaultaire und weiteren Foto-Tresoren, Punkt für Punkt, mit Preisen aus dem deutschen App Store.",
+      "crumb": "Vergleiche",
+      "source": "2026-11-29",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
     }
   },
   "facts": [

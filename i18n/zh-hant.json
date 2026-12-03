@@ -189,12 +189,12 @@
       "updated": "2026-11-13"
     },
     "/guides/": {
-      "source": "2026-10-26",
+      "source": "2026-11-29",
       "title": "iPhone 照片隱私指南總覽",
       "description": "教你在 iPhone 和 iPad 上隱藏、鎖定、備份和搬移私密照片。由 Noxium 照片保險庫團隊撰寫。",
       "crumb": "指南",
       "published": "2026-11-13",
-      "updated": "2026-11-13"
+      "updated": "2026-12-03"
     },
     "/guides/photo-vault-lost-photos": {
       "source": "2026-11-11",
@@ -351,12 +351,12 @@
       "updated": "2026-11-23"
     },
     "/features/": {
-      "source": "2026-11-12",
+      "source": "2026-11-29",
       "title": "Noxium 功能：圖形鎖、加密、偽裝保險庫",
       "description": "Noxium 照片保險庫的功能逐一介紹：圖形鎖、裝置端加密、加密 iCloud 備份、偽裝保險庫等。",
       "crumb": "功能",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/recovery-phrase": {
       "source": "2026-11-13",
@@ -402,6 +402,14 @@
       "keyword": "已隱藏相簿 照片保險庫 比較",
       "published": "2026-11-27",
       "updated": "2026-11-27"
+    },
+    "/compare/": {
+      "title": "Noxium 和其他照片保險庫 App 的比較",
+      "description": "根據 App Store 頁面和台灣價格，逐項比較 Keepsafe、Private Photo Vault、Vaultaire 等與 Noxium。",
+      "crumb": "比較",
+      "source": "2026-11-29",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
     }
   }
 }

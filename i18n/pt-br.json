@@ -126,13 +126,12 @@
       "updated": "2026-11-13"
     },
     "/guides/": {
-      "noindex": true,
-      "source": "2026-10-26",
+      "source": "2026-11-29",
       "title": "Guias para proteger suas fotos privadas no iPhone",
       "description": "Guias diretos para esconder, bloquear, fazer backup e passar fotos íntimas no iPhone e no iPad, da equipe do cofre de fotos Noxium.",
       "crumb": "Guias",
       "published": "2026-11-13",
-      "updated": "2026-11-13"
+      "updated": "2026-12-03"
     },
     "/guides/photo-vault-lost-photos": {
       "noindex": true,
@@ -303,13 +302,12 @@
       "updated": "2026-11-23"
     },
     "/features/": {
-      "noindex": true,
-      "source": "2026-11-12",
+      "source": "2026-11-29",
       "title": "Recursos do Noxium: padrão, criptografia, cofre isca",
       "description": "O que o cofre de fotos Noxium faz, recurso por recurso: bloqueio por padrão, criptografia no aparelho, backup criptografado no iCloud, cofres isca e mais.",
       "crumb": "Recursos",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/recovery-phrase": {
       "noindex": true,
@@ -357,6 +355,14 @@
       "keyword": "itens ocultos ou cofre de fotos",
       "published": "2026-11-27",
       "updated": "2026-11-27"
+    },
+    "/compare/": {
+      "title": "Noxium comparado com outros apps de cofre de fotos",
+      "description": "O Noxium comparado com Keepsafe, Private Photo Vault, Vaultaire e outros cofres de fotos para iPhone, ponto a ponto, com preços da App Store do Brasil.",
+      "crumb": "Comparações",
+      "source": "2026-11-29",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
     }
   },
   "facts": [

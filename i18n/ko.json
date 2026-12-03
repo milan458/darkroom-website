@@ -126,13 +126,12 @@
       "updated": "2026-11-13"
     },
     "/guides/": {
-      "noindex": true,
-      "source": "2026-10-26",
+      "source": "2026-11-29",
       "title": "아이폰 사진 보호 가이드 모음",
       "description": "iPhone과 iPad에서 개인 사진을 숨기고, 잠그고, 백업하고, 옮기는 방법. Noxium 사진 금고를 만드는 팀이 정리했습니다.",
       "crumb": "가이드",
       "published": "2026-11-13",
-      "updated": "2026-11-13"
+      "updated": "2026-12-03"
     },
     "/guides/photo-vault-lost-photos": {
       "noindex": true,
@@ -303,13 +302,12 @@
       "updated": "2026-11-23"
     },
     "/features/": {
-      "noindex": true,
-      "source": "2026-11-12",
+      "source": "2026-11-29",
       "title": "Noxium 기능: 패턴 잠금, 암호화, 위장 금고",
       "description": "사진 금고 Noxium의 기능을 하나씩: 패턴 잠금, 기기 내 암호화, 암호화된 iCloud 백업, 위장 금고 등.",
       "crumb": "기능",
       "published": "2026-11-23",
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     "/features/recovery-phrase": {
       "noindex": true,
@@ -357,6 +355,14 @@
       "keyword": "가려진 항목 사진 금고 비교",
       "published": "2026-11-27",
       "updated": "2026-11-27"
+    },
+    "/compare/": {
+      "title": "Noxium과 다른 사진 금고 앱 비교",
+      "description": "Keepsafe, Private Photo Vault, Vaultaire 등과 Noxium을 App Store와 한국 가격으로 비교합니다.",
+      "crumb": "비교",
+      "source": "2026-11-29",
+      "published": "2026-12-03",
+      "updated": "2026-12-03"
     }
   },
   "facts": [
