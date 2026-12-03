@@ -280,10 +280,12 @@ import charts  # noqa: E402
 def render_chart(chart_id, page):
     lang = lang_of(page)
     try:
-        return charts.render(chart_id, lang, lambda k: t(k, lang), human_date_l, LOCALES)
+        return charts.render(chart_id, lang, lambda k: t(k, lang), human_date_l, LOCALES, facts_for(lang))
     except KeyError:
         warn(f"{page['file']}: unknown chart build:chart-{chart_id}")
-        return ""
+    except ValueError as e:
+        warn(f"{page['file']}: chart-{chart_id}: {e}")
+    return ""
 
 
 # ---------- meta ----------

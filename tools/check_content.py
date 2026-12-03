@@ -154,7 +154,9 @@ def check_page(page, errors, warnings):
             errors.append(f"image without alt: {img[:80]}")
         if "width=" not in img or "height=" not in img:
             errors.append(f"image without width/height: {img[:80]}")
-    check_noxium_claims(text, errors, lang)
+    # Charts (tools/charts.py) check their own Noxium prices against the facts at build time, and show
+    # derived totals (3 × a yearly price) that aren't facts themselves.
+    check_noxium_claims(strip(re.sub(r'<figure class="chart".*?</figure>', " ", article, flags=re.S)), errors, lang)
 
     kw = page.get("keyword", "")
     if kw and lang == "en":
