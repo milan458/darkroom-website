@@ -569,6 +569,44 @@
       "draft": false
     },
     {
+      "path": "/guides/how-to-turn-off-airdrop",
+      "file": "guides/how-to-turn-off-airdrop.html",
+      "type": "guide",
+      "ct": "g-airdrop-off",
+      "crumb": "Turn off AirDrop",
+      "keyword": "how to turn off airdrop",
+      "cluster": "security",
+      "related": ["/guides/how-to-hide-photos-on-iphone", "/free-tools/photo-metadata-remover", "/guides/how-to-hide-apps-on-iphone"],
+      "title": "How to Turn Off AirDrop on iPhone, iPad and Mac (iOS 27)",
+      "headline": "How to turn off AirDrop on iPhone, iPad and Mac",
+      "description": "Turn off AirDrop with Receiving Off, block it with Screen Time, and stop strangers sending photos: AirDrop codes, Sensitive Content Warning and more.",
+      "summary": "Turn AirDrop off or limit it on iPhone, iPad and Mac, block it completely, and stop strangers sending you photos.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "priority": "0.7",
+      "image": "/assets/guides/noxium-promises.jpg",
+      "draft": false
+    },
+    {
+      "path": "/guides/lock-notes-iphone",
+      "file": "guides/lock-notes-iphone.html",
+      "type": "guide",
+      "ct": "g-lock-notes",
+      "crumb": "Lock notes on iPhone",
+      "keyword": "how to lock notes on iphone",
+      "cluster": "hide-lock",
+      "related": ["/guides/app-to-hide-photos", "/guides/how-to-hide-apps-on-iphone", "/features/encrypted-notes"],
+      "title": "How to Lock Notes on iPhone: Passcode, Password or Face ID",
+      "headline": "How to lock notes on iPhone",
+      "description": "Lock a note on iPhone in 3 taps and pick the right lock: passcode or a separate password. Notes you can't lock, a forgotten password, and how secure it is.",
+      "summary": "Lock notes on iPhone, choose between your passcode and a Notes password, and know what a locked note does and doesn't hide.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "priority": "0.7",
+      "image": "/assets/guides/noxium-promises.jpg",
+      "draft": false
+    },
+    {
       "path": "/guides/",
       "file": "guides/index.html",
       "type": "page",
@@ -1495,8 +1533,8 @@
       "headline": "Generate a strong password or passphrase",
       "description": "Make a strong random password or an easy-to-type passphrase. Generated in your browser with the Web Crypto API; nothing is sent or saved.",
       "summary": "Random passwords and word passphrases made in your browser with a secure random generator.",
-      "published": "2026-12-07",
-      "updated": "2026-12-07",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
       "priority": "0.7"
     },
     {
@@ -1533,8 +1571,8 @@
       "headline": "How strong is your password?",
       "description": "Check how strong a password is and roughly how long it would take to guess. Checked in your browser; the password is never sent anywhere.",
       "summary": "Test a password's strength and estimated guessing time without sending it anywhere.",
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
       "priority": "0.7"
     },
     {
@@ -1552,8 +1590,8 @@
       "headline": "See where and when a photo was taken",
       "description": "Read a photo's EXIF data: GPS location, date, camera, lens and settings, including iPhone HEIC photos. Runs in your browser; no upload.",
       "summary": "Read the hidden EXIF data in a photo, from GPS location to camera settings, without uploading it.",
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
       "priority": "0.7"
     },
     {
@@ -1571,8 +1609,8 @@
       "headline": "Encrypt a message with a password",
       "description": "Lock a note or message with a password using AES-256-GCM, then decrypt it here later. Runs in your browser; the text and password stay with you.",
       "summary": "Lock a message with a password using AES-256-GCM, and unlock it later, all in your browser.",
-      "published": "2026-12-19",
-      "updated": "2026-12-19",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
       "priority": "0.7"
     },
     {
@@ -1590,8 +1628,8 @@
       "headline": "Make a photo smaller",
       "description": "Compress JPEG, PNG and WebP photos by quality or to a target size, and resize them. Runs in your browser, so the photos never leave your device.",
       "summary": "Shrink JPEG, PNG and WebP photos by quality, size or dimensions, without uploading them.",
-      "published": "2026-12-22",
-      "updated": "2026-12-22",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
       "priority": "0.7"
     },
     {
@@ -1609,8 +1647,8 @@
       "headline": "How long would it take to guess your passcode?",
       "description": "Compare how many guesses a 4-digit, 6-digit or alphanumeric passcode, or a pattern lock, allows, and how long guessing all of them would take.",
       "summary": "Compare 4-digit, 6-digit and alphanumeric passcodes and pattern locks by how long guessing them takes.",
-      "published": "2026-12-25",
-      "updated": "2026-12-25",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
       "priority": "0.7"
     },
     {
@@ -1628,8 +1666,8 @@
       "headline": "Encrypt a file with a password",
       "description": "Encrypt any file with a password using AES-256-GCM, and decrypt it here later. Runs in your browser; the file never leaves your device.",
       "summary": "Lock any file with a password using AES-256-GCM, and unlock it later, all in your browser.",
-      "published": "2026-12-28",
-      "updated": "2026-12-28",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
       "priority": "0.7"
     },
     {
@@ -1647,8 +1685,8 @@
       "headline": "Hide a secret message inside a picture",
       "description": "Hide text inside a picture so it looks unchanged, with an optional password, then read it back here. Runs in your browser; nothing is uploaded.",
       "summary": "Tuck a short message inside an ordinary-looking picture, with an optional password, and read it back later.",
-      "published": "2026-12-31",
-      "updated": "2026-12-31",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
       "priority": "0.7"
     },
     {
@@ -1666,8 +1704,8 @@
       "headline": "Check a file's SHA-256 checksum",
       "description": "Get the SHA-256, SHA-1 or SHA-512 checksum of any file and compare it with the one a site publishes. Runs in your browser; no upload.",
       "summary": "Work out a file's SHA-256, SHA-1 or SHA-512 checksum and check it matches, without uploading it.",
-      "published": "2027-01-03",
-      "updated": "2027-01-03",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
       "priority": "0.7"
     },
     {
