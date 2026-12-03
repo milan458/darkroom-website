@@ -19,7 +19,17 @@
   <title>App cassaforte per foto cifrata: cosa cifra Noxium</title>
   <meta name="description" content="Noxium cifra ogni foto, video e nota sull’iPhone con AES-256-GCM, con una chiave ricavata dalla tua sequenza tramite Argon2id. Cosa copre e cosa no.">
   <link rel="canonical" href="https://getnoxium.app/it/features/on-device-encryption">
-  <meta name="robots" content="noindex, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="alternate" hreflang="en" href="https://getnoxium.app/features/on-device-encryption">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/features/on-device-encryption">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/features/on-device-encryption">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/features/on-device-encryption">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/features/on-device-encryption">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/features/on-device-encryption">
+  <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/features/on-device-encryption">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/features/on-device-encryption">
+  <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/features/on-device-encryption">
+  <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/features/on-device-encryption">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Noxium">
   <meta property="og:title" content="App cassaforte per foto cifrata: cosa cifra Noxium">
@@ -31,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="it_IT">
   <meta property="article:published_time" content="2026-11-23">
-  <meta property="article:modified_time" content="2026-11-23">
+  <meta property="article:modified_time" content="2026-12-03">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="App cassaforte per foto cifrata: cosa cifra Noxium">
   <meta name="twitter:description" content="Noxium cifra ogni foto, video e nota sull’iPhone con AES-256-GCM, con una chiave ricavata dalla tua sequenza tramite Argon2id. Cosa copre e cosa no.">
@@ -80,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/it/features/on-device-encryption",
         "image": "https://getnoxium.app/assets/guides/noxium-backup.jpg",
         "datePublished": "2026-11-23",
-        "dateModified": "2026-11-23",
+        "dateModified": "2026-12-03",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -124,10 +134,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Le app cassaforte per foto su iPhone sono cifrate?",
+            "name": "Qual è la migliore app di cifratura per le foto dell’iPhone?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Alcune sì, molte no. Cerca un algoritmo con un nome, come AES-256, la cifratura sul dispositivo prima del backup e nessun reset della password via email. La nostra guida le app cassaforte per foto sono sicure? ha una checklist."
+              "text": "La migliore cifra sul dispositivo prima del backup, dichiara il suo algoritmo di cifratura, non può reimpostare la password via email e non raccoglie dati. Noxium, che sviluppiamo noi, fa tutte e quattro le cose. Confronta le altre in le migliori app cassaforte per foto su iPhone ."
             }
           },
           {
@@ -135,31 +145,31 @@
             "name": "Lo sviluppatore può vedere le mie foto?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Noxium non ha account né server che conservano le tue foto. Le chiavi nascono dalla sequenza sul tuo iPhone, e il backup nel tuo iCloud è già cifrato."
+              "text": "No. Noxium non ha account e non raccoglie dati. Le tue chiavi derivano dalla tua sequenza sul tuo iPhone, la sequenza non viene mai salvata, e nel tuo iCloud finiscono solo dati cifrati."
             }
           },
           {
             "@type": "Question",
-            "name": "Ma l’iPhone non è già cifrato?",
+            "name": "L’iPhone non è già cifrato?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sì, iOS cifra tutto il telefono, ma si sblocca con il codice dell’iPhone. Chi conosce il codice, o un backup fatto dal telefono, può vedere la tua libreria di Foto. Noxium aggiunge una seconda serratura con una chiave che solo la tua sequenza genera."
+              "text": "Sì, iOS cifra la memoria del telefono, ma si sblocca con il codice del tuo iPhone. Chi conosce il codice può vedere la tua libreria di Foto. Noxium aggiunge una seconda serratura, con una chiave che solo la tua sequenza genera."
             }
           },
           {
             "@type": "Question",
-            "name": "Cos’è AES-256-GCM?",
+            "name": "Che cos’è AES-256-GCM?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "AES con una chiave a 256 bit è l’algoritmo standard del settore. GCM aggiunge un’etichetta che rileva ogni modifica ai dati cifrati, quindi i file danneggiati o alterati non si aprono."
+              "text": "AES con una chiave a 256 bit, in modalità Galois/Counter. Il NIST definisce GCM come cifratura autenticata: nasconde i dati e rileva qualsiasi modifica. I dati alterati non si aprono, invece di mostrare qualcosa di sbagliato."
             }
           },
           {
             "@type": "Question",
-            "name": "La cifratura rende Noxium lento?",
+            "name": "Mi serve ancora la Protezione avanzata dei dati?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Lo sblocco richiede un attimo di proposito, perché Argon2id è lento per scelta. La navigazione è veloce: prima arrivano le miniature, e i video si decifrano in blocchi da 1 MiB mentre li guardi."
+              "text": "Per il backup di Noxium no: è cifrato prima di essere caricato. Per il resto del tuo iCloud, come Foto di iCloud e i backup del dispositivo, è la Protezione avanzata dei dati a renderli cifrati end-to-end."
             }
           }
         ]
@@ -183,7 +193,7 @@
           <a href="/#features">Funzioni</a>
           <a href="/#security">Sicurezza</a>
           <a href="/#pricing">Prezzi</a>
-          <a href="/compare/">Confronta</a>
+          <a href="/it/compare/">Confronta</a>
           <a href="/it/guides/">Guide</a>
         </div>
 
@@ -226,78 +236,90 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Funzione</p>
         <h1>Cifratura sul dispositivo: cosa cifra Noxium, e come</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Di <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Aggiornato il <time datetime="2026-11-23">23 novembre 2026</time></span></p>
+        <p class="byline"><span>Di <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Pubblicato il <time datetime="2026-11-23">23 novembre 2026</time></span><span aria-hidden="true">·</span><span>Aggiornato il <time datetime="2026-12-03">3 dicembre 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">In breve</span>
-          <p>Noxium cifra ogni foto, video e nota sul tuo iPhone prima di salvarli o farne il backup. Le chiavi nascono dalla tua sequenza tramite Argon2id, e i file sono sigillati con AES-256-GCM. Anche nomi, date e luoghi sono cifrati, e la tua sequenza non viene mai salvata.</p>
+          <p>Noxium cifra ogni foto, video e nota sul tuo iPhone prima che qualcosa venga salvato o incluso nel backup. Le chiavi derivano dalla tua sequenza tramite Argon2id (libsodium), e i file vengono sigillati con AES-256-GCM (Apple CryptoKit). Anche nomi, date e luoghi sono cifrati, e la tua sequenza non viene mai salvata. Il tuo iPhone cifra già la sua memoria, ma questa si sblocca con il codice; Noxium aggiunge una seconda serratura che solo la tua sequenza apre.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Molte app cassaforte per foto mostrano una schermata col PIN davanti a normali file immagine. Se qualcuno arriva a quei file per un’altra strada, con un backup sul computer, uno strumento forense o un bug, le foto sono lì e basta. Un’app cassaforte per foto cifrata conserva solo dati rimescolati, quindi una copia dei file è inutile senza la tua chiave. Questa pagina spiega esattamente cosa cifra Noxium, la cassaforte che sviluppiamo, sul tuo iPhone, con quali strumenti, e dove finisce la protezione.</p>
+        <p>Noxium, la cassaforte per foto cifrata che sviluppiamo, cifra ogni foto, video e nota sul tuo iPhone, con chiavi che derivano dalla tua sequenza. Se cerchi un’app di cifratura per iPhone per le foto private, questa pagina fa per te: spiega cosa cifra Noxium e con quali strumenti, in cosa si distingue dalla cifratura che il tuo iPhone ha già, cosa pretendere da qualsiasi app di cifratura e dove la cifratura smette di proteggerti.</p>
 
         <h2 id="how">Come funziona la cifratura di Noxium?</h2>
-        <p>Noxium usa chiavi dentro chiavi. La tua sequenza genera una chiave, quella chiave apre una chiave della cassaforte, e la chiave della cassaforte apre una chiave separata per ogni file. Ecco la catena, dal dito alla foto:</p>
+        <p>La tua sequenza genera le chiavi, e le chiavi sigillano ogni file. Ecco la catena, dal tuo dito a una foto:</p>
         <ol class="steps">
-          <li><strong>Chiave della sequenza.</strong> Quando tracci la tua <a href="/it/features/pattern-lock">sequenza</a>, Argon2id (di libsodium) la allunga in una chiave a 256 bit, con 64 MiB di memoria, 3 passaggi e un salt casuale. La lentezza è il punto: ogni tentativo costa tempo e memoria veri.</li>
-          <li><strong>Chiave della cassaforte.</strong> Ogni cassaforte ha una propria chiave casuale a 256 bit. Viene conservata solo sigillata dalla chiave della sequenza, con AES-256-GCM di CryptoKit di Apple.</li>
-          <li><strong>Chiavi dei file.</strong> Ogni foto, video e nota ha una propria chiave casuale, sigillata dalla chiave della cassaforte. Le miniature usano una chiave separata derivata dalla chiave del file.</li>
-          <li><strong>Il file stesso.</strong> Ogni file è cifrato con AES-256-GCM in blocchi da 1 MiB, ognuno con la propria etichetta di autenticazione. Un video lungo si riproduce senza decifrare prima tutto il file, e un blocco modificato o danneggiato non si apre invece di mostrare dati corrotti.</li>
+          <li><strong>La tua sequenza diventa una chiave.</strong> Quando disegni la tua <a href="/it/features/pattern-lock">sequenza</a>, Noxium la fa passare per Argon2id, della libreria libsodium. Argon2id è una funzione ad alto uso di memoria: è lenta e richiede molta memoria di proposito, così ogni tentativo costa caro a un attaccante (<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>).</li>
+          <li><strong>I file vengono sigillati con AES-256-GCM.</strong> Per questo Noxium usa CryptoKit di Apple. GCM è “cifratura autenticata”: mantiene segreti i dati e rileva anche qualsiasi modifica (<a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D</a>). La documentazione di CryptoKit descrive la sigillatura come cifratura più un tag di autenticazione, e l’apertura come decifratura e verifica del messaggio (<a href="https://developer.apple.com/documentation/cryptokit/aes/gcm" rel="noopener">CryptoKit AES.GCM</a>).</li>
+          <li><strong>La sequenza non viene mai salvata.</strong> Non ne esiste alcuna copia, né sull’iPhone né su iCloud. Senza la sequenza giusta Noxium non può generare le chiavi, e i file restano sigillati.</li>
         </ol>
-        <p>Cambiare la sequenza risigilla solo la chiave della cassaforte, quindi richiede un attimo anche con migliaia di foto. La tua <a href="/it/features/recovery-phrase">frase di recupero</a> è un secondo sigillo sulla stessa chiave. Per le idee alla base, senza matematica, leggi <a href="/it/guides/how-encrypted-photo-vaults-work">come funzionano le casseforti per foto cifrate</a>.</p>
+        <p>Tutto questo avviene sull’iPhone, e Noxium non ha account a cui accedere. Per le idee di base senza matematica, leggi <a href="/it/guides/how-encrypted-photo-vaults-work">come funzionano le casseforti per foto cifrate</a>.</p>
 
-        <h2 id="what">Cosa viene cifrato, esattamente?</h2>
-        <p>Tutto ciò che metti in una cassaforte, più i dettagli che lo accompagnano. Conta, perché un elenco di nomi di file e date dice già molto da solo.</p>
+        <h2 id="what">Cosa cifra esattamente Noxium?</h2>
+        <p>Tutto ciò che metti in una cassaforte, più i dettagli che lo accompagnano. Conta, perché anche solo un elenco di nomi, date e luoghi può dire molto.</p>
         <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="enc-caption">
           <table class="data-table">
-            <caption id="enc-caption">Cosa cifra Noxium sull’iPhone</caption>
+            <caption id="enc-caption">Cosa cifra Noxium</caption>
             <thead><tr><th scope="col">Dati</th><th scope="col">Cifrati?</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Foto, video, Live Photo</th><td class="yes">Sì, AES-256-GCM, una chiave per file</td></tr>
-              <tr><th scope="row">Miniature e anteprime</th><td class="yes">Sì, con una propria chiave derivata</td></tr>
+              <tr><th scope="row">Foto, video e Live Photo</th><td class="yes">Sì, sul dispositivo, con AES-256-GCM</td></tr>
+              <tr><th scope="row">Note</th><td class="yes">Sì</td></tr>
               <tr><th scope="row">Nomi, date e luoghi</th><td class="yes">Sì</td></tr>
-              <tr><th scope="row">Nomi degli album e note</th><td class="yes">Sì</td></tr>
               <tr><th scope="row">La tua sequenza</th><td>Mai salvata</td></tr>
-              <tr><th scope="row">Il backup iCloud</th><td class="yes">Sì, vengono caricati solo dati già cifrati</td></tr>
+              <tr><th scope="row">Il backup iCloud</th><td class="yes">Escono dal dispositivo solo dati cifrati</td></tr>
             </tbody>
           </table>
         </div>
-        <p>Sul disco, i file della cassaforte hanno nomi casuali e usano la classe di protezione dei file più forte di iOS, quindi sono bloccati anche da iOS mentre l’iPhone è bloccato. Sono esclusi di proposito dal backup dell’iPhone stesso; Noxium fa invece un proprio <a href="/it/features/encrypted-icloud-backup">backup cifrato su iCloud</a>.</p>
+        <p>Il backup va nel tuo iCloud privato tramite CloudKit di Apple, e vengono caricati solo dati cifrati. Maggiori dettagli in <a href="/it/features/encrypted-icloud-backup">backup iCloud cifrato</a>.</p>
 
-        <h2 id="share">E le foto aggiunte dal menu Condividi?</h2>
-        <p>Vengono cifrate prima ancora che si apra l’app principale di Noxium. Quando usi <span class="path">Invia a Noxium</span> da un’altra app, l’estensione di condivisione cifra ogni file con una nuova chiave e sigilla quella chiave per una chiave pubblica. L’estensione non ha mai la chiave della tua cassaforte. Al successivo sblocco, Noxium apre la busta e sposta il file nella cassaforte.</p>
+        <h2 id="iphone">L’iPhone non è già cifrato?</h2>
+        <p>Sì, ma si sblocca con il codice del tuo iPhone. Il sistema “Data Protection” di Apple assegna a ogni nuovo file una propria chiave a 256 bit (<a href="https://support.apple.com/guide/security/data-protection-overview-secf6276da8a/web" rel="noopener">Apple Platform Security: Data Protection overview</a>, in inglese), e la classe di protezione più forte lega queste chiavi a una chiave derivata dal tuo codice e dal dispositivo (<a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web" rel="noopener">Apple Platform Security: Data Protection classes</a>, in inglese). Questo protegge un telefono perso o rubato. Non serve a nulla contro chi conosce il tuo codice, perché per iOS quella persona sei tu.</p>
+        <p>iCloud è un’altra questione. Con la protezione standard dei dati, il backup di iCloud e Foto di iCloud sono cifrati, ma le chiavi le ha Apple. Diventano cifrati end-to-end solo se attivi la Protezione avanzata dei dati (<a href="https://support.apple.com/it-it/102651" rel="noopener">Supporto Apple: panoramica sulla sicurezza dei dati di iCloud</a>). Noxium aggiunge uno strato sopra entrambi: una chiave che solo la tua sequenza genera, applicata prima che qualcosa lasci il telefono.</p>
 
-        <h2 id="setup">Come si attiva?</h2>
-        <p>Non serve. La cifratura è sempre attiva, per ogni cassaforte e ogni elemento, gratis o Pro.</p>
+        <h2 id="choose">Cosa deve fare la migliore app di cifratura per le foto su iPhone?</h2>
+        <p>Cerca un’app che sappia dire esattamente cosa fa. Una buona app di cifratura per foto private:</p>
+        <ul>
+          <li><strong>Cifra sul dispositivo, prima di qualsiasi backup.</strong> Se le foto vengono prima caricate e poi cifrate, qualcun altro le ha avute in chiaro.</li>
+          <li><strong>Dice quali strumenti usa.</strong> “AES-256-GCM” e “Argon2id” si possono verificare. “Sicurezza di livello bancario” no.</li>
+          <li><strong>Non può reimpostare la password via email.</strong> Se un’azienda può reimpostare il tuo codice, può anche far entrare qualcun altro. Una chiave di riserva che hai solo tu, come una frase di recupero, è il progetto più sicuro.</li>
+          <li><strong>Cifra anche i dettagli.</strong> Nomi dei file, date e luoghi possono rivelare quanto la foto stessa.</li>
+          <li><strong>Non raccoglie nulla.</strong> Controlla l’etichetta privacy sull’App Store. Quella di Noxium dice Dati non raccolti: niente pubblicità, niente account, niente analisi.</li>
+          <li><strong>Dice cosa non protegge.</strong> Ogni app ha dei limiti. Una che dice di non averne non è sincera con te.</li>
+        </ul>
+        <p>Per un confronto fianco a fianco delle app cassaforte, con prezzi e verifiche datate, vedi <a href="/it/best-photo-vault-apps-iphone">le migliori app cassaforte per foto su iPhone</a>.</p>
+
+        <h2 id="setup">Bisogna attivare la cifratura?</h2>
+        <p>No. Tutto in Noxium è cifrato sul dispositivo, nel piano gratuito e in Pro. Quello che devi fare è spostare dentro le foto e fare pulizia degli originali.</p>
         <ol class="steps">
-          <li><strong>Imposta la sequenza.</strong> La prima volta che apri Noxium, traccia una sequenza che passi per almeno 6 bulloni. Così nascono la tua prima cassaforte e la sua chiave.</li>
-          <li><strong>Aggiungi foto.</strong> Importale da Foto, scattale con la fotocamera integrata o usa <span class="path">Invia a Noxium</span>. Ogni elemento viene cifrato quando lo aggiungi.</li>
-          <li><strong>Elimina gli originali.</strong> Le copie rimaste nell’app Foto non sono protette. Attiva <span class="path">Impostazioni › Impostazioni app › Proponi eliminazione da Foto</span> (vedi <a href="/features/import-export">importazione ed esportazione</a>) così Noxium propone di eliminarle dopo un’importazione, poi svuota <span class="path">Raccolte › Altro › Eliminati di recente</span> in Foto.</li>
+          <li><strong>Imposta la tua sequenza.</strong> Tracciala su almeno 6 dei 25 bulloni, e annota la frase di recupero che ricevi durante la configurazione.</li>
+          <li><strong>Aggiungi foto.</strong> Importale dalla tua libreria (HEIC, ProRAW e Live Photo sono supportati), scattale con la fotocamera integrata di Noxium oppure usa <span class="path">Invia a Noxium</span> dal menu Condividi di un’altra app.</li>
+          <li><strong>Elimina gli originali.</strong> Le copie rimaste nell’app Foto non sono protette da Noxium. Eliminale in Foto, poi eliminale di nuovo da <span class="path">Eliminati di recente</span>, dove Apple conserva le foto eliminate per 30 giorni (<a href="https://support.apple.com/it-it/104967" rel="noopener">Supporto Apple: eliminare foto su iPhone</a>).</li>
         </ol>
         <figure class="shot">
-          <img src="/assets/guides/noxium-backup.jpg" alt="Schermata di backup di Noxium: la cassaforte è cifrata sull’iPhone e salvata in privato nell’iCloud dell’utente" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>La cifratura avviene prima sull’iPhone. Viene salvato solo il risultato cifrato.</figcaption>
+          <img src="/assets/guides/noxium-backup.jpg" alt="Schermata di configurazione del backup iCloud di Noxium: foto, video, note e album indicati come salvati, con la riga Codificato su iPhone, poi salvato in modo privato nel tuo iCloud" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>La cifratura avviene prima sull’iPhone. Nel backup finisce solo il risultato cifrato.</figcaption>
         </figure>
 
         <h2 id="limits">Da cosa non protegge la cifratura?</h2>
-        <p>La cifratura protegge i file archiviati. Non può proteggere una foto mentre la guardi, né una copia fuori dalla cassaforte.</p>
+        <p>La cifratura protegge i file salvati. Non può proteggere una foto mentre la guardi, né una copia fuori dalla cassaforte.</p>
         <ul>
-          <li><strong>Una cassaforte aperta.</strong> Finché è sbloccata, chiunque tenga il telefono vede ciò che vedi tu. Usa <span class="path">Impostazioni › Blocca dopo l’uscita</span> e <span class="path">Blocca a faccia in giù</span>.</li>
+          <li><strong>Una cassaforte aperta.</strong> Finché è sbloccata, chiunque abbia in mano il telefono vede ciò che vedi tu.</li>
           <li><strong>Una sequenza debole.</strong> Argon2id rallenta i tentativi, ma una sequenza a forma di Z si indovina comunque in fretta.</li>
-          <li><strong>Copie altrove.</strong> Gli originali ancora in Foto o Foto di iCloud, gli screenshot e i file che esporti non sono cifrati da Noxium.</li>
+          <li><strong>Copie altrove.</strong> Gli originali ancora in Foto o in Foto di iCloud, gli screenshot e i file che esporti non sono cifrati da Noxium.</li>
           <li><strong>Un iPhone compromesso.</strong> Uno spyware, o un telefono con jailbreak che esegue codice ostile, può vedere lo schermo mentre la cassaforte è aperta.</li>
-          <li><strong>Essere costretti.</strong> Se qualcuno ti obbliga a tracciare la sequenza, la cifratura non aiuta. Una <a href="/it/guides/what-is-a-decoy-vault">cassaforte esca</a> sì.</li>
+          <li><strong>La costrizione.</strong> Se qualcuno ti costringe a disegnare la sequenza, la cifratura non aiuta. Una <a href="/it/guides/what-is-a-decoy-vault">cassaforte esca</a>, aperta da una seconda sequenza, ti dà qualcosa di innocuo da mostrare.</li>
+          <li><strong>Perdere tutte le chiavi.</strong> Se dimentichi la sequenza e perdi la frase di recupero, nessuno può decifrare la cassaforte: né noi, né Apple.</li>
         </ul>
-        <p>Il contenuto della cassaforte è nascosto nel selettore delle app e durante la registrazione dello schermo, il che copre gli sguardi casuali. Non è una difesa contro lo spyware.</p>
+        <p>Noxium nasconde il contenuto della cassaforte nel selettore delle app e durante la registrazione dello schermo. Questo copre gli sguardi casuali, non lo spyware. Nessuna app per iPhone può bloccare uno screenshot; vedi <a href="/guides/photo-vault-screenshot-protection">la protezione dagli screenshot nelle casseforti per foto</a> (in inglese).</p>
 
-        <h2 id="plans">È gratis o Pro?</h2>
-        <p>La cifratura è la stessa in tutti i piani. Il piano gratuito contiene 150 foto, 10 video e note illimitate, con backup e ripristino completi su iCloud. Noxium Pro aggiunge elementi illimitati, cancellazione d’emergenza, sincronizzazione tra iPhone e iPad, icone personalizzate, sequenze album e casseforti condivise. Se Pro finisce, mantieni l’accesso completo per vedere, esportare e salvare tutto ciò che è già nella cassaforte.</p>
+        <h2 id="plans">La cifratura è gratuita o Pro?</h2>
+        <p>È la stessa in ogni piano. Il piano gratuito contiene 150 foto, 10 video e note illimitate, con 1 cassaforte esca e backup e ripristino iCloud completi. Noxium Pro aggiunge elementi illimitati, cancellazione d’emergenza, sincronizzazione iPhone e iPad, icone app personalizzate, sequenze album e casseforti condivise. Se Pro finisce, mantieni pieno accesso per vedere, esportare e fare il backup di tutto ciò che è già nella tua cassaforte.</p>
 
         <div class="cta-card">
-          <p class="cta-card-title">Una cifratura che puoi leggere</p>
+          <p class="cta-card-title">Una cifratura che puoi verificare</p>
           <p>Argon2id per la tua sequenza, AES-256-GCM per ogni file e solo dati cifrati nel tuo iCloud.</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="Unisciti alla beta" data-label-live="Scarica dall’App Store">Scarica dall’App Store</a>
           <!-- build:status -->
@@ -308,28 +330,38 @@
         <h2 id="faq">Domande frequenti</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Le app cassaforte per foto su iPhone sono cifrate?</span></span></summary>
-            <div class="faq-body"><p>Alcune sì, molte no. Cerca un algoritmo con un nome, come AES-256, la cifratura sul dispositivo prima del backup e nessun reset della password via email. La nostra guida <a href="/it/guides/are-photo-vault-apps-safe">le app cassaforte per foto sono sicure?</a> ha una checklist.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Qual è la migliore app di cifratura per le foto dell’iPhone?</span></span></summary>
+            <div class="faq-body"><p>La migliore cifra sul dispositivo prima del backup, dichiara il suo algoritmo di cifratura, non può reimpostare la password via email e non raccoglie dati. Noxium, che sviluppiamo noi, fa tutte e quattro le cose. Confronta le altre in <a href="/it/best-photo-vault-apps-iphone">le migliori app cassaforte per foto su iPhone</a>.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Lo sviluppatore può vedere le mie foto?</span></span></summary>
-            <div class="faq-body"><p>No. Noxium non ha account né server che conservano le tue foto. Le chiavi nascono dalla sequenza sul tuo iPhone, e il backup nel tuo iCloud è già cifrato.</p></div>
+            <div class="faq-body"><p>No. Noxium non ha account e non raccoglie dati. Le tue chiavi derivano dalla tua sequenza sul tuo iPhone, la sequenza non viene mai salvata, e nel tuo iCloud finiscono solo dati cifrati.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Ma l’iPhone non è già cifrato?</span></span></summary>
-            <div class="faq-body"><p>Sì, iOS cifra tutto il telefono, ma si sblocca con il codice dell’iPhone. Chi conosce il codice, o un backup fatto dal telefono, può vedere la tua libreria di Foto. Noxium aggiunge una seconda serratura con una chiave che solo la tua sequenza genera.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>L’iPhone non è già cifrato?</span></span></summary>
+            <div class="faq-body"><p>Sì, iOS cifra la memoria del telefono, ma si sblocca con il codice del tuo iPhone. Chi conosce il codice può vedere la tua libreria di Foto. Noxium aggiunge una seconda serratura, con una chiave che solo la tua sequenza genera.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Cos’è AES-256-GCM?</span></span></summary>
-            <div class="faq-body"><p>AES con una chiave a 256 bit è l’algoritmo standard del settore. GCM aggiunge un’etichetta che rileva ogni modifica ai dati cifrati, quindi i file danneggiati o alterati non si aprono.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Che cos’è AES-256-GCM?</span></span></summary>
+            <div class="faq-body"><p>AES con una chiave a 256 bit, in modalità Galois/Counter. Il NIST definisce GCM come cifratura autenticata: nasconde i dati e rileva qualsiasi modifica. I dati alterati non si aprono, invece di mostrare qualcosa di sbagliato.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>La cifratura rende Noxium lento?</span></span></summary>
-            <div class="faq-body"><p>Lo sblocco richiede un attimo di proposito, perché Argon2id è lento per scelta. La navigazione è veloce: prima arrivano le miniature, e i video si decifrano in blocchi da 1 MiB mentre li guardi.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Mi serve ancora la Protezione avanzata dei dati?</span></span></summary>
+            <div class="faq-body"><p>Per il backup di Noxium no: è cifrato prima di essere caricato. Per il resto del tuo iCloud, come Foto di iCloud e i backup del dispositivo, è la Protezione avanzata dei dati a renderli cifrati end-to-end.</p></div>
           </details>
         </div>
 
-        <p><em>Hai trovato un errore o un’informazione superata? Scrivi a <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> e la correggeremo.</em></p>
+        <h2 id="sources">Fonti</h2>
+        <ul>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a> (in inglese): Argon2id usa molta memoria e rende più costosi i tentativi. Verificato il 29 novembre 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D</a> e <a href="https://developer.apple.com/documentation/cryptokit/aes/gcm">Apple CryptoKit, AES.GCM</a> (in inglese): GCM è cifratura autenticata; CryptoKit sigilla con un tag di autenticazione e lo verifica all’apertura. Verificato il 29 novembre 2026.</li>
+          <li>Apple Platform Security (in inglese): <a href="https://support.apple.com/guide/security/data-protection-overview-secf6276da8a/web">Data Protection overview</a> (una chiave a 256 bit per ogni nuovo file) e <a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web">Data Protection classes</a> (chiavi di classe derivate dal codice e dal dispositivo). Verificato il 29 novembre 2026.</li>
+          <li><a href="https://support.apple.com/it-it/102651">Supporto Apple: panoramica sulla sicurezza dei dati di iCloud</a>: il backup di iCloud e Foto sono cifrati end-to-end solo con la Protezione avanzata dei dati. Verificato il 29 novembre 2026.</li>
+          <li><a href="https://support.apple.com/it-it/104967">Supporto Apple: eliminare foto su iPhone o iPad</a>: Eliminati di recente conserva le foto per 30 giorni. Verificato il 29 novembre 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>Come è stata fatta questa guida: scritta con l’aiuto dell’IA, poi verificata sulle fonti qui sopra da Inertia Projects, che sviluppa Noxium.</em></p>
+        <p><em>Qualcosa di sbagliato o non aggiornato? Scrivi a <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> e lo correggiamo.</em></p>
       </article>
 
       <aside class="article-aside" aria-label="In questa pagina">
@@ -338,11 +370,12 @@
           <ol>
             <li><a href="#how">Come funziona</a></li>
             <li><a href="#what">Cosa viene cifrato</a></li>
-            <li><a href="#share">Dal menu Condividi</a></li>
+            <li><a href="#iphone">L’iPhone non è cifrato?</a></li>
+            <li><a href="#choose">Cosa cercare</a></li>
             <li><a href="#setup">Attivarla</a></li>
             <li><a href="#limits">Cosa non protegge</a></li>
-            <li><a href="#plans">Gratis o Pro</a></li>
             <li><a href="#faq">Domande frequenti</a></li>
+            <li><a href="#sources">Fonti</a></li>
           </ol>
         </nav>
         <!-- build:related -->
@@ -395,7 +428,7 @@
   <li><a href="/it/guides/vaultaire-vs-keepsafe">Vaultaire o Keepsafe</a></li>
               <li><a href="/it/guides/">Tutte le guide</a></li>
               <li><a href="/it/features/">Funzioni</a></li>
-  <li><a href="/compare/">Comparisons</a></li>
+  <li><a href="/it/compare/">Confronti</a></li>
   <li><a href="/free-tools/">Free tools</a></li>
             </ul>
           </div>

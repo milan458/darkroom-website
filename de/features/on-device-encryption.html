@@ -19,7 +19,17 @@
   <title>Verschlüsselte Foto-Tresor-App: Was Noxium verschlüsselt</title>
   <meta name="description" content="Noxium verschlüsselt Fotos, Videos und Notizen auf dem iPhone mit AES-256-GCM, Schlüssel per Argon2id aus deinem Muster. Was geschützt ist, was nicht.">
   <link rel="canonical" href="https://getnoxium.app/de/features/on-device-encryption">
-  <meta name="robots" content="noindex, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="alternate" hreflang="en" href="https://getnoxium.app/features/on-device-encryption">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/features/on-device-encryption">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/features/on-device-encryption">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/features/on-device-encryption">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/features/on-device-encryption">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/features/on-device-encryption">
+  <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/features/on-device-encryption">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/features/on-device-encryption">
+  <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/features/on-device-encryption">
+  <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/features/on-device-encryption">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Noxium">
   <meta property="og:title" content="Verschlüsselte Foto-Tresor-App: Was Noxium verschlüsselt">
@@ -31,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="de_DE">
   <meta property="article:published_time" content="2026-11-23">
-  <meta property="article:modified_time" content="2026-11-23">
+  <meta property="article:modified_time" content="2026-12-03">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Verschlüsselte Foto-Tresor-App: Was Noxium verschlüsselt">
   <meta name="twitter:description" content="Noxium verschlüsselt Fotos, Videos und Notizen auf dem iPhone mit AES-256-GCM, Schlüssel per Argon2id aus deinem Muster. Was geschützt ist, was nicht.">
@@ -80,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/de/features/on-device-encryption",
         "image": "https://getnoxium.app/assets/guides/noxium-backup.jpg",
         "datePublished": "2026-11-23",
-        "dateModified": "2026-11-23",
+        "dateModified": "2026-12-03",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -124,10 +134,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Foto-Tresor-Apps auf dem iPhone verschlüsselt?",
+            "name": "Was ist die beste Verschlüsselungs-App für iPhone-Fotos?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Manche ja, viele nicht. Achte auf ein genanntes Verfahren wie AES-256, Verschlüsselung auf dem Gerät vor dem Backup und kein Zurücksetzen des Passworts per E-Mail. Unsere Anleitung Sind Foto-Tresor-Apps sicher? hat eine Checkliste."
+              "text": "Die beste verschlüsselt auf dem Gerät vor dem Backup, nennt ihr Verschlüsselungsverfahren, kann dein Passwort nicht per E-Mail zurücksetzen und sammelt keine Daten. Noxium, das wir entwickeln, erfüllt alle vier Punkte. Andere Apps vergleichst du unter die besten Foto-Tresor-Apps fürs iPhone ."
             }
           },
           {
@@ -135,7 +145,7 @@
             "name": "Kann der Entwickler meine Fotos sehen?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nein. Noxium hat keine Konten und keine Server, die deine Fotos halten. Die Schlüssel entstehen aus deinem Muster auf deinem iPhone, und das Backup in deiner iCloud ist schon verschlüsselt."
+              "text": "Nein. Noxium hat keine Konten und sammelt keine Daten. Deine Schlüssel entstehen auf deinem iPhone aus deinem Muster, das Muster wird nie gespeichert, und in deine iCloud gehen nur verschlüsselte Daten."
             }
           },
           {
@@ -143,7 +153,7 @@
             "name": "Ist das iPhone nicht schon verschlüsselt?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Doch, iOS verschlüsselt das ganze Handy, aber es entsperrt sich mit deinem iPhone-Code. Wer den Code kennt, oder ein Backup des Handys, sieht deine Fotos-Mediathek. Noxium fügt ein zweites Schloss hinzu, mit einem Schlüssel, den nur dein Muster erzeugt."
+              "text": "Doch, iOS verschlüsselt den Speicher des Handys, aber er entsperrt sich mit deinem iPhone-Code. Wer den Code kennt, kann deine Fotos-Mediathek sehen. Noxium fügt ein zweites Schloss hinzu, mit einem Schlüssel, den nur dein Muster erzeugt."
             }
           },
           {
@@ -151,15 +161,15 @@
             "name": "Was ist AES-256-GCM?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "AES mit einem 256-Bit-Schlüssel ist das branchenweit übliche Verfahren. GCM fügt ein Kennzeichen hinzu, das jede Änderung an den verschlüsselten Daten erkennt, sodass beschädigte oder veränderte Dateien sich nicht öffnen."
+              "text": "AES mit einem 256-Bit-Schlüssel im Galois/Counter Mode. Das NIST definiert GCM als authentifizierte Verschlüsselung: Sie verbirgt die Daten und erkennt jede Änderung daran. Veränderte Daten öffnen sich nicht, statt etwas Falsches anzuzeigen."
             }
           },
           {
             "@type": "Question",
-            "name": "Macht die Verschlüsselung Noxium langsam?",
+            "name": "Brauche ich trotzdem den Erweiterten Datenschutz?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Das Entsperren dauert absichtlich einen Moment, weil Argon2id bewusst langsam ist. Das Blättern ist schnell: Zuerst kommen die Vorschaubilder, und Videos werden beim Abspielen in Blöcken von 1 MiB entschlüsselt."
+              "text": "Für das Backup von Noxium nicht: Es ist verschlüsselt, bevor es hochgeladen wird. Für den Rest deiner iCloud, etwa iCloud-Fotos und Geräte-Backups, sorgt erst der Erweiterte Datenschutz für durchgängige Verschlüsselung."
             }
           }
         ]
@@ -183,7 +193,7 @@
           <a href="/#features">Funktionen</a>
           <a href="/#security">Sicherheit</a>
           <a href="/#pricing">Preise</a>
-          <a href="/compare/">Vergleich</a>
+          <a href="/de/compare/">Vergleich</a>
           <a href="/de/guides/">Anleitungen</a>
         </div>
 
@@ -226,75 +236,87 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Funktion</p>
         <h1>Verschlüsselung auf dem Gerät: Was Noxium verschlüsselt, und wie</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Von <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Zuletzt aktualisiert am <time datetime="2026-11-23">23. November 2026</time></span></p>
+        <p class="byline"><span>Von <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Veröffentlicht am <time datetime="2026-11-23">23. November 2026</time></span><span aria-hidden="true">·</span><span>Zuletzt aktualisiert am <time datetime="2026-12-03">3. Dezember 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Kurz gesagt</span>
-          <p>Noxium verschlüsselt jedes Foto, Video und jede Notiz auf deinem iPhone, bevor etwas gespeichert oder gesichert wird. Die Schlüssel entstehen aus deinem Muster per Argon2id, Dateien werden mit AES-256-GCM versiegelt. Auch Namen, Daten und Orte sind verschlüsselt, und dein Muster wird nie gespeichert.</p>
+          <p>Noxium verschlüsselt jedes Foto, jedes Video und jede Notiz auf deinem iPhone, bevor irgendetwas gespeichert oder gesichert wird. Die Schlüssel entstehen aus deinem Muster per Argon2id (libsodium), die Dateien werden mit AES-256-GCM (Apple CryptoKit) versiegelt. Auch Namen, Daten und Orte sind verschlüsselt, und dein Muster wird nie gespeichert. Dein iPhone verschlüsselt seinen Speicher zwar schon, aber der öffnet sich mit deinem Code; Noxium fügt ein zweites Schloss hinzu, das nur dein Muster öffnet.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Viele Foto-Tresor-Apps zeigen einen PIN-Bildschirm vor gewöhnlichen Bilddateien. Kommt jemand auf anderem Weg an diese Dateien, über ein Computer-Backup, ein Forensik-Tool oder einen Fehler, liegen die Fotos einfach da. Eine verschlüsselte Foto-Tresor-App speichert nur verwürfelte Daten, also ist eine Kopie der Dateien ohne deinen Schlüssel nutzlos. Diese Seite erklärt genau, was Noxium, der Tresor, den wir entwickeln, auf deinem iPhone verschlüsselt, mit welchen Werkzeugen, und wo der Schutz endet.</p>
+        <p>Noxium, der verschlüsselte Foto-Tresor, den wir entwickeln, verschlüsselt jedes Foto, jedes Video und jede Notiz auf deinem iPhone, mit Schlüsseln, die aus deinem Muster entstehen. Suchst du eine Verschlüsselungs-App fürs iPhone für private Fotos, ist diese Seite für dich: Sie erklärt, was Noxium verschlüsselt und mit welchen Werkzeugen, wie sich das von der Verschlüsselung unterscheidet, die dein iPhone schon hat, worauf du bei jeder Verschlüsselungs-App achten solltest und wo Verschlüsselung aufhört, dich zu schützen.</p>
 
         <h2 id="how">Wie funktioniert die Verschlüsselung von Noxium?</h2>
-        <p>Noxium nutzt Schlüssel in Schlüsseln. Dein Muster ergibt einen Schlüssel, dieser öffnet einen Tresorschlüssel, und der Tresorschlüssel öffnet für jede Datei einen eigenen Schlüssel. So sieht die Kette aus, vom Finger bis zum Foto:</p>
+        <p>Dein Muster erzeugt die Schlüssel, und die Schlüssel versiegeln jede Datei. So sieht die Kette aus, von deinem Finger bis zum Foto:</p>
         <ol class="steps">
-          <li><strong>Musterschlüssel.</strong> Wenn du dein <a href="/de/features/pattern-lock">Muster</a> zeichnest, streckt Argon2id (aus libsodium) es zu einem 256-Bit-Schlüssel, mit 64 MiB Speicher, 3 Durchläufen und einem zufälligen Salt. Die Langsamkeit ist der Sinn: Jeder Rateversuch kostet echte Zeit und echten Speicher.</li>
-          <li><strong>Tresorschlüssel.</strong> Jeder Tresor hat einen eigenen zufälligen 256-Bit-Schlüssel. Er wird nur versiegelt mit dem Musterschlüssel gespeichert, per AES-256-GCM aus Apples CryptoKit.</li>
-          <li><strong>Dateischlüssel.</strong> Jedes Foto, Video und jede Notiz bekommt einen eigenen Zufallsschlüssel, versiegelt mit dem Tresorschlüssel. Vorschaubilder nutzen einen eigenen, vom Dateischlüssel abgeleiteten Schlüssel.</li>
-          <li><strong>Die Datei selbst.</strong> Jede Datei wird mit AES-256-GCM in Blöcken von 1 MiB verschlüsselt, jeder mit eigenem Prüfkennzeichen. Ein langes Video spielt ab, ohne dass zuerst die ganze Datei entschlüsselt wird, und ein veränderter oder beschädigter Block öffnet sich nicht, statt kaputte Daten zu zeigen.</li>
+          <li><strong>Aus deinem Muster wird ein Schlüssel.</strong> Wenn du dein <a href="/de/features/pattern-lock">Muster</a> zeichnest, schickt Noxium es durch Argon2id aus der Bibliothek libsodium. Argon2id ist eine speicherintensive Funktion: Sie ist absichtlich langsam und braucht viel Speicher, damit jeder Rateversuch einen Angreifer viel kostet (<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>).</li>
+          <li><strong>Dateien werden mit AES-256-GCM versiegelt.</strong> Noxium nutzt dafür Apples CryptoKit. GCM ist „authentifizierte Verschlüsselung“: Sie hält die Daten geheim und erkennt außerdem jede Änderung daran (<a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D</a>). Apples CryptoKit-Dokumentation beschreibt das Versiegeln als Verschlüsselung plus Authentifizierungs-Tag und das Öffnen als Entschlüsseln und Prüfen der Nachricht (<a href="https://developer.apple.com/documentation/cryptokit/aes/gcm" rel="noopener">CryptoKit AES.GCM</a>).</li>
+          <li><strong>Das Muster wird nie gespeichert.</strong> Es gibt keine gespeicherte Kopie davon, weder auf dem iPhone noch in iCloud. Ohne das richtige Muster kann Noxium die Schlüssel nicht erzeugen, und die Dateien bleiben versiegelt.</li>
         </ol>
-        <p>Änderst du dein Muster, wird nur der Tresorschlüssel neu versiegelt; das dauert auch bei Tausenden Fotos nur einen Moment. Deine <a href="/de/features/recovery-phrase">Wiederherstellungsphrase</a> ist ein zweites Siegel um denselben Tresorschlüssel. Die Ideen dahinter, ohne Mathe, erklärt <a href="/de/guides/how-encrypted-photo-vaults-work">So funktionieren verschlüsselte Foto-Tresore</a>.</p>
+        <p>All das passiert auf dem iPhone, und Noxium hat keine Konten, bei denen man sich anmelden müsste. Die Ideen dahinter, ohne Mathe, erklärt <a href="/de/guides/how-encrypted-photo-vaults-work">So funktionieren verschlüsselte Foto-Tresore</a>.</p>
 
-        <h2 id="what">Was genau wird verschlüsselt?</h2>
-        <p>Alles, was du in einen Tresor legst, plus die Angaben dazu. Das ist wichtig, denn schon eine Liste von Dateinamen und Daten kann viel verraten.</p>
+        <h2 id="what">Was genau verschlüsselt Noxium?</h2>
+        <p>Alles, was du in einen Tresor legst, plus die Angaben dazu. Das ist wichtig, denn schon eine Liste mit Namen, Daten und Orten kann viel verraten.</p>
         <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="enc-caption">
           <table class="data-table">
-            <caption id="enc-caption">Was Noxium auf dem iPhone verschlüsselt</caption>
+            <caption id="enc-caption">Was Noxium verschlüsselt</caption>
             <thead><tr><th scope="col">Daten</th><th scope="col">Verschlüsselt?</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Fotos, Videos, Live Photos</th><td class="yes">Ja, AES-256-GCM, ein Schlüssel pro Datei</td></tr>
-              <tr><th scope="row">Vorschaubilder und Vorschauen</th><td class="yes">Ja, mit eigenem abgeleitetem Schlüssel</td></tr>
+              <tr><th scope="row">Fotos, Videos und Live Photos</th><td class="yes">Ja, auf dem Gerät, mit AES-256-GCM</td></tr>
+              <tr><th scope="row">Notizen</th><td class="yes">Ja</td></tr>
               <tr><th scope="row">Namen, Daten und Orte</th><td class="yes">Ja</td></tr>
-              <tr><th scope="row">Albumnamen und Notizen</th><td class="yes">Ja</td></tr>
               <tr><th scope="row">Dein Muster</th><td>Wird überhaupt nie gespeichert</td></tr>
-              <tr><th scope="row">Das iCloud-Backup</th><td class="yes">Ja, hochgeladen werden nur bereits verschlüsselte Daten</td></tr>
+              <tr><th scope="row">Das iCloud-Backup</th><td class="yes">Nur verschlüsselte Daten verlassen das Gerät</td></tr>
             </tbody>
           </table>
         </div>
-        <p>Auf dem Speicher tragen Tresordateien zufällige Namen und nutzen die stärkste Dateischutzklasse von iOS, sind also zusätzlich von iOS gesperrt, solange das iPhone gesperrt ist. Aus dem eigenen Backup des iPhone sind sie absichtlich ausgenommen; Noxium macht stattdessen ein eigenes <a href="/de/features/encrypted-icloud-backup">verschlüsseltes iCloud-Backup</a>.</p>
+        <p>Das Backup landet über Apples CloudKit in deiner eigenen, privaten iCloud, und hochgeladen werden nur verschlüsselte Daten. Mehr dazu unter <a href="/de/features/encrypted-icloud-backup">verschlüsseltes iCloud-Backup</a>.</p>
 
-        <h2 id="share">Und Fotos, die über das Teilen-Menü kommen?</h2>
-        <p>Sie werden verschlüsselt, bevor die Haupt-App von Noxium überhaupt startet. Nutzt du in einer anderen App <span class="path">An Noxium senden</span>, verschlüsselt die Teilen-Erweiterung jede Datei mit einem neuen Schlüssel und versiegelt diesen Schlüssel für einen öffentlichen Schlüssel. Die Erweiterung hat deinen Tresorschlüssel nie. Beim nächsten Entsperren öffnet Noxium den Umschlag und verschiebt die Datei in deinen Tresor.</p>
+        <h2 id="iphone">Ist das iPhone nicht schon verschlüsselt?</h2>
+        <p>Doch, aber es entsperrt sich mit deinem iPhone-Code. Apples Datenschutzsystem „Data Protection“ gibt jeder neuen Datei einen eigenen 256-Bit-Schlüssel (<a href="https://support.apple.com/guide/security/data-protection-overview-secf6276da8a/web" rel="noopener">Apple Platform Security: Data Protection overview</a>, Englisch), und die stärkste Schutzklasse bindet diese Schlüssel an einen Schlüssel, der aus deinem Code und dem Gerät abgeleitet wird (<a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web" rel="noopener">Apple Platform Security: Data Protection classes</a>, Englisch). Das schützt ein verlorenes oder gestohlenes Handy. Gegen jemanden, der deinen Code kennt, hilft es nicht, denn für iOS ist diese Person du.</p>
+        <p>iCloud ist eine eigene Frage. Beim Standard-Datenschutz sind iCloud-Backup und iCloud-Fotos verschlüsselt, aber Apple hat die Schlüssel. Durchgängig verschlüsselt werden sie erst, wenn du den Erweiterten Datenschutz einschaltest (<a href="https://support.apple.com/de-de/102651" rel="noopener">Apple Support: Übersicht über die Datensicherheit von iCloud</a>). Noxium legt eine Schicht über beides: einen Schlüssel, den nur dein Muster erzeugt, angewendet, bevor irgendetwas das Handy verlässt.</p>
 
-        <h2 id="setup">Wie schaltest du sie ein?</h2>
-        <p>Gar nicht nötig. Die Verschlüsselung ist immer an, für jeden Tresor und jedes Objekt, kostenlos und mit Pro.</p>
+        <h2 id="choose">Was sollte die beste Verschlüsselungs-App fürs iPhone für Fotos können?</h2>
+        <p>Achte auf eine App, die genau sagen kann, was sie tut. Eine gute Verschlüsselungs-App für private Fotos:</p>
+        <ul>
+          <li><strong>Verschlüsselt auf dem Gerät, vor jedem Backup.</strong> Werden Fotos erst hochgeladen und später verschlüsselt, hatte sie jemand anderes unverschlüsselt.</li>
+          <li><strong>Nennt ihre Werkzeuge.</strong> „AES-256-GCM“ und „Argon2id“ lassen sich überprüfen. „Sicherheit wie bei einer Bank“ nicht.</li>
+          <li><strong>Kann dein Passwort nicht per E-Mail zurücksetzen.</strong> Wenn eine Firma deinen Code zurücksetzen kann, kann sie auch jemand anderen hineinlassen. Ein Ersatzschlüssel, den nur du hast, etwa eine Wiederherstellungsphrase, ist das sicherere Konzept.</li>
+          <li><strong>Verschlüsselt auch die Angaben.</strong> Dateinamen, Daten und Orte können so viel verraten wie das Foto selbst.</li>
+          <li><strong>Sammelt nichts.</strong> Sieh dir das Datenschutzetikett im App Store an. Bei Noxium steht dort Keine Daten erfasst: keine Werbung, keine Konten, keine Analysen.</li>
+          <li><strong>Sagt, was sie nicht schützt.</strong> Jede App hat Grenzen. Eine, die behauptet, keine zu haben, ist nicht ehrlich zu dir.</li>
+        </ul>
+        <p>Einen direkten Vergleich von Tresor-Apps, mit Preisen und datierten Prüfungen, findest du unter <a href="/de/best-photo-vault-apps-iphone">die besten Foto-Tresor-Apps fürs iPhone</a>.</p>
+
+        <h2 id="setup">Musst du die Verschlüsselung einschalten?</h2>
+        <p>Nein. In Noxium ist alles auf dem Gerät verschlüsselt, im kostenlosen Plan und mit Pro. Was du tun musst: deine Fotos hineinlegen und die Originale aufräumen.</p>
         <ol class="steps">
-          <li><strong>Leg dein Muster fest.</strong> Beim ersten Öffnen von Noxium zeichnest du ein Muster über mindestens 6 Bolzen. Damit entstehen dein erster Tresor und sein Schlüssel.</li>
-          <li><strong>Füg Fotos hinzu.</strong> Importiere aus Fotos, nimm sie mit der eingebauten Kamera auf oder nutze <span class="path">An Noxium senden</span>. Jedes Objekt wird beim Hinzufügen verschlüsselt.</li>
-          <li><strong>Entferne die Originale.</strong> Kopien, die in der Fotos-App bleiben, sind nicht geschützt. Schalte <span class="path">Einstellungen › App-Einstellungen › Löschen aus Fotos anbieten</span> ein (siehe <a href="/features/import-export">Import und Export</a>), damit Noxium nach einem Import anbietet, sie zu löschen, und leere danach in Fotos <span class="path">Sammlungen › Dienstprogramme › Zuletzt gelöscht</span>.</li>
+          <li><strong>Leg dein Muster fest.</strong> Zieh über mindestens 6 der 25 Bolzen und schreib dir die Wiederherstellungsphrase auf, die du bei der Einrichtung bekommst.</li>
+          <li><strong>Füg Fotos hinzu.</strong> Importiere sie aus deiner Mediathek (HEIC, ProRAW und Live Photos werden unterstützt), nimm sie mit der eingebauten Kamera von Noxium auf oder nutze <span class="path">An Noxium senden</span> im Teilen-Menü einer anderen App.</li>
+          <li><strong>Lösch die Originale.</strong> Kopien, die in der Fotos-App bleiben, schützt Noxium nicht. Lösch sie in Fotos und dann noch einmal aus <span class="path">Zuletzt gelöscht</span>, wo Apple gelöschte Fotos 30 Tage lang aufbewahrt (<a href="https://support.apple.com/de-de/104967" rel="noopener">Apple Support: Fotos auf dem iPhone löschen</a>).</li>
         </ol>
         <figure class="shot">
-          <img src="/assets/guides/noxium-backup.jpg" alt="Backup-Bildschirm von Noxium: Der Tresor ist auf dem iPhone verschlüsselt und privat in der iCloud des Nutzers gesichert" width="559" height="1216" loading="lazy" decoding="async">
+          <img src="/assets/guides/noxium-backup.jpg" alt="Einrichtungsbildschirm von Noxium für das iCloud-Backup: Fotos, Videos, Notizen und Alben als gesichert markiert, mit der Zeile Auf deinem iPhone verschlüsselt und dann privat in deiner eigenen iCloud gesichert" width="559" height="1216" loading="lazy" decoding="async">
           <figcaption>Zuerst wird auf dem iPhone verschlüsselt. Gesichert wird nur das verschlüsselte Ergebnis.</figcaption>
         </figure>
 
-        <h2 id="limits">Wovor schützt die Verschlüsselung nicht?</h2>
-        <p>Verschlüsselung schützt gespeicherte Dateien. Sie kann ein Foto nicht schützen, während du es ansiehst, und keine Kopie außerhalb des Tresors.</p>
+        <h2 id="limits">Wovor schützt Verschlüsselung nicht?</h2>
+        <p>Verschlüsselung schützt gespeicherte Dateien. Sie kann ein Foto nicht schützen, während du es ansiehst, und auch keine Kopie außerhalb des Tresors.</p>
         <ul>
-          <li><strong>Ein offener Tresor.</strong> Solange er entsperrt ist, sieht jeder, der das Handy hält, was du siehst. Nutze <span class="path">Einstellungen › Nach dem Verlassen sperren</span> und <span class="path">Sperren, wenn mit Display nach unten</span>.</li>
+          <li><strong>Ein offener Tresor.</strong> Solange er entsperrt ist, sieht jeder, der das Handy hält, was du siehst.</li>
           <li><strong>Ein schwaches Muster.</strong> Argon2id bremst das Raten, aber ein Z-förmiges Muster ist trotzdem schnell erraten.</li>
           <li><strong>Kopien anderswo.</strong> Originale, die noch in Fotos oder iCloud-Fotos liegen, Bildschirmfotos und Dateien, die du exportierst, verschlüsselt Noxium nicht.</li>
           <li><strong>Ein kompromittiertes iPhone.</strong> Spyware oder ein gejailbreaktes iPhone mit feindlichem Code kann den Bildschirm sehen, während der Tresor offen ist.</li>
-          <li><strong>Zwang.</strong> Zwingt dich jemand, dein Muster zu zeichnen, hilft die Verschlüsselung nicht. Ein <a href="/de/guides/what-is-a-decoy-vault">Tarntresor</a> schon.</li>
+          <li><strong>Zwang.</strong> Zwingt dich jemand, dein Muster zu zeichnen, hilft Verschlüsselung nicht. Ein <a href="/de/guides/what-is-a-decoy-vault">Tarntresor</a>, der sich mit einem zweiten Muster öffnet, gibt dir etwas Harmloses zum Zeigen.</li>
+          <li><strong>Alle Schlüssel verloren.</strong> Vergisst du dein Muster und verlierst deine Wiederherstellungsphrase, kann niemand den Tresor entschlüsseln: nicht wir, nicht Apple.</li>
         </ul>
-        <p>Tresorinhalte sind im App-Umschalter und bei Bildschirmaufnahmen verborgen; das hilft gegen flüchtige Blicke. Gegen Spyware schützt es nicht.</p>
+        <p>Noxium verbirgt Tresorinhalte im App-Umschalter und bei Bildschirmaufnahmen. Das hilft gegen flüchtige Blicke, nicht gegen Spyware. Keine iPhone-App kann ein Bildschirmfoto verhindern; mehr dazu unter <a href="/guides/photo-vault-screenshot-protection">Bildschirmfoto-Schutz bei Foto-Tresoren</a> (auf Englisch).</p>
 
-        <h2 id="plans">Ist sie kostenlos oder Pro?</h2>
-        <p>Die Verschlüsselung ist in jedem Plan gleich. Der kostenlose Plan umfasst 150 Fotos, 10 Videos und unbegrenzt Notizen, mit vollständigem iCloud-Backup und Wiederherstellen. Noxium Pro fügt unbegrenzte Objekte, Notlöschung, Synchronisierung zwischen iPhone und iPad, eigene App-Symbole, Albummuster und geteilte Tresore hinzu. Endet Pro, behältst du vollen Zugriff, um alles im Tresor anzusehen, zu exportieren und zu sichern.</p>
+        <h2 id="plans">Ist die Verschlüsselung kostenlos oder Pro?</h2>
+        <p>Sie ist in jedem Plan gleich. Der kostenlose Plan umfasst 150 Fotos, 10 Videos und unbegrenzt Notizen, mit 1 Tarntresor und vollständigem iCloud-Backup und Wiederherstellen. Noxium Pro fügt unbegrenzte Objekte, Notlöschung, iPhone- und iPad-Synchronisierung, eigene App-Symbole, Albummuster und geteilte Tresore hinzu. Endet Pro, behältst du vollen Zugriff, um alles, was schon in deinem Tresor liegt, anzusehen, zu exportieren und zu sichern.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">Verschlüsselung, über die du nachlesen kannst</p>
@@ -308,27 +330,37 @@
         <h2 id="faq">Häufige Fragen</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Sind Foto-Tresor-Apps auf dem iPhone verschlüsselt?</span></span></summary>
-            <div class="faq-body"><p>Manche ja, viele nicht. Achte auf ein genanntes Verfahren wie AES-256, Verschlüsselung auf dem Gerät vor dem Backup und kein Zurücksetzen des Passworts per E-Mail. Unsere Anleitung <a href="/de/guides/are-photo-vault-apps-safe">Sind Foto-Tresor-Apps sicher?</a> hat eine Checkliste.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Was ist die beste Verschlüsselungs-App für iPhone-Fotos?</span></span></summary>
+            <div class="faq-body"><p>Die beste verschlüsselt auf dem Gerät vor dem Backup, nennt ihr Verschlüsselungsverfahren, kann dein Passwort nicht per E-Mail zurücksetzen und sammelt keine Daten. Noxium, das wir entwickeln, erfüllt alle vier Punkte. Andere Apps vergleichst du unter <a href="/de/best-photo-vault-apps-iphone">die besten Foto-Tresor-Apps fürs iPhone</a>.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Kann der Entwickler meine Fotos sehen?</span></span></summary>
-            <div class="faq-body"><p>Nein. Noxium hat keine Konten und keine Server, die deine Fotos halten. Die Schlüssel entstehen aus deinem Muster auf deinem iPhone, und das Backup in deiner iCloud ist schon verschlüsselt.</p></div>
+            <div class="faq-body"><p>Nein. Noxium hat keine Konten und sammelt keine Daten. Deine Schlüssel entstehen auf deinem iPhone aus deinem Muster, das Muster wird nie gespeichert, und in deine iCloud gehen nur verschlüsselte Daten.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Ist das iPhone nicht schon verschlüsselt?</span></span></summary>
-            <div class="faq-body"><p>Doch, iOS verschlüsselt das ganze Handy, aber es entsperrt sich mit deinem iPhone-Code. Wer den Code kennt, oder ein Backup des Handys, sieht deine Fotos-Mediathek. Noxium fügt ein zweites Schloss hinzu, mit einem Schlüssel, den nur dein Muster erzeugt.</p></div>
+            <div class="faq-body"><p>Doch, iOS verschlüsselt den Speicher des Handys, aber er entsperrt sich mit deinem iPhone-Code. Wer den Code kennt, kann deine Fotos-Mediathek sehen. Noxium fügt ein zweites Schloss hinzu, mit einem Schlüssel, den nur dein Muster erzeugt.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Was ist AES-256-GCM?</span></span></summary>
-            <div class="faq-body"><p>AES mit einem 256-Bit-Schlüssel ist das branchenweit übliche Verfahren. GCM fügt ein Kennzeichen hinzu, das jede Änderung an den verschlüsselten Daten erkennt, sodass beschädigte oder veränderte Dateien sich nicht öffnen.</p></div>
+            <div class="faq-body"><p>AES mit einem 256-Bit-Schlüssel im Galois/Counter Mode. Das NIST definiert GCM als authentifizierte Verschlüsselung: Sie verbirgt die Daten und erkennt jede Änderung daran. Veränderte Daten öffnen sich nicht, statt etwas Falsches anzuzeigen.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Macht die Verschlüsselung Noxium langsam?</span></span></summary>
-            <div class="faq-body"><p>Das Entsperren dauert absichtlich einen Moment, weil Argon2id bewusst langsam ist. Das Blättern ist schnell: Zuerst kommen die Vorschaubilder, und Videos werden beim Abspielen in Blöcken von 1 MiB entschlüsselt.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Brauche ich trotzdem den Erweiterten Datenschutz?</span></span></summary>
+            <div class="faq-body"><p>Für das Backup von Noxium nicht: Es ist verschlüsselt, bevor es hochgeladen wird. Für den Rest deiner iCloud, etwa iCloud-Fotos und Geräte-Backups, sorgt erst der Erweiterte Datenschutz für durchgängige Verschlüsselung.</p></div>
           </details>
         </div>
 
+        <h2 id="sources">Quellen</h2>
+        <ul>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a> (Englisch): Argon2id ist speicherintensiv und macht das Raten teurer. Geprüft am 29. November 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D</a> und <a href="https://developer.apple.com/documentation/cryptokit/aes/gcm">Apple CryptoKit, AES.GCM</a> (Englisch): GCM ist authentifizierte Verschlüsselung; CryptoKit versiegelt mit einem Authentifizierungs-Tag und prüft es beim Öffnen. Geprüft am 29. November 2026.</li>
+          <li>Apple Platform Security (Englisch): <a href="https://support.apple.com/guide/security/data-protection-overview-secf6276da8a/web">Data Protection overview</a> (ein 256-Bit-Schlüssel für jede neue Datei) und <a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web">Data Protection classes</a> (Klassenschlüssel, abgeleitet aus Code und Gerät). Geprüft am 29. November 2026.</li>
+          <li><a href="https://support.apple.com/de-de/102651">Apple Support: Übersicht über die Datensicherheit von iCloud</a>: iCloud-Backup und Fotos sind nur mit dem Erweiterten Datenschutz durchgängig verschlüsselt. Geprüft am 29. November 2026.</li>
+          <li><a href="https://support.apple.com/de-de/104967">Apple Support: Fotos auf dem iPhone oder iPad löschen</a>: „Zuletzt gelöscht“ bewahrt Fotos 30 Tage lang auf. Geprüft am 29. November 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>So ist dieser Ratgeber entstanden: mit KI-Hilfe entworfen und dann von Inertia Projects, dem Entwickler von Noxium, anhand der obigen Quellen geprüft.</em></p>
         <p><em>Etwas falsch oder veraltet? Schreib an <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>, dann korrigieren wir es.</em></p>
       </article>
 
@@ -338,11 +370,12 @@
           <ol>
             <li><a href="#how">So funktioniert sie</a></li>
             <li><a href="#what">Was verschlüsselt wird</a></li>
-            <li><a href="#share">Import über Teilen</a></li>
+            <li><a href="#iphone">Ist das iPhone nicht verschlüsselt?</a></li>
+            <li><a href="#choose">Worauf du achten solltest</a></li>
             <li><a href="#setup">Einschalten</a></li>
             <li><a href="#limits">Was sie nicht schützt</a></li>
-            <li><a href="#plans">Kostenlos oder Pro</a></li>
             <li><a href="#faq">Häufige Fragen</a></li>
+            <li><a href="#sources">Quellen</a></li>
           </ol>
         </nav>
         <!-- build:related -->
@@ -395,7 +428,7 @@
   <li><a href="/de/guides/vaultaire-vs-keepsafe">Vaultaire oder Keepsafe</a></li>
               <li><a href="/de/guides/">Alle Anleitungen</a></li>
               <li><a href="/de/features/">Funktionen</a></li>
-  <li><a href="/compare/">Comparisons</a></li>
+  <li><a href="/de/compare/">Vergleiche</a></li>
   <li><a href="/free-tools/">Free tools</a></li>
             </ul>
           </div>

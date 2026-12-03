@@ -21,7 +21,13 @@
   <link rel="canonical" href="https://getnoxium.app/zh-hant/features/encrypted-icloud-backup">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="alternate" hreflang="en" href="https://getnoxium.app/features/encrypted-icloud-backup">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/features/encrypted-icloud-backup">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/features/encrypted-icloud-backup">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/features/encrypted-icloud-backup">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/features/encrypted-icloud-backup">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/features/encrypted-icloud-backup">
   <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/features/encrypted-icloud-backup">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/features/encrypted-icloud-backup">
   <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/features/encrypted-icloud-backup">
   <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/features/encrypted-icloud-backup">
   <meta property="og:type" content="article">
@@ -35,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="zh_TW">
   <meta property="article:published_time" content="2026-11-23">
-  <meta property="article:modified_time" content="2026-11-23">
+  <meta property="article:modified_time" content="2026-12-03">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="照片保險庫加密 iCloud 備份：Noxium">
   <meta name="twitter:description" content="Noxium 把保險庫的加密副本備份到你自己的 iCloud。會上傳什麼、怎麼在新 iPhone 回復，以及做不到的事。">
@@ -84,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/zh-hant/features/encrypted-icloud-backup",
         "image": "https://getnoxium.app/assets/guides/noxium-backup.jpg",
         "datePublished": "2026-11-23",
-        "dateModified": "2026-11-23",
+        "dateModified": "2026-12-03",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -131,7 +137,7 @@
             "name": "照片保險庫 App 會備份到 iCloud 嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "有些會，有些用自家雲端，有些只把照片留在手機上。依賴它之前，先在 App 設定裡找找備份選項。Noxium 會加密後備份到你自己的 iCloud。"
+              "text": "有些會，有些用自家的雲端，有些只把照片留在手機上。依賴它之前，先看看該 App 的設定和說明頁面。Noxium 會先在 iPhone 上加密，再備份到你自己的 iCloud。"
             }
           },
           {
@@ -139,15 +145,15 @@
             "name": "保險庫裡的照片會出現在 iCloud 照片嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "不會。Noxium 的備份放在專屬的私人 CloudKit 空間，不在 iCloud 照片裡，而且是加密的。「照片」App 和 iCloud.com 都不會出現任何內容。Apple 的「已隱藏」相簿則是另一回事：請看 「已隱藏」相簿真的私密嗎？"
+              "text": "不會。Noxium 的備份透過 CloudKit 儲存，和 iCloud 照片分開，而且是加密的。Apple 的「已隱藏」相簿則是另一回事：請看 iPhone 的「已隱藏」相簿真的私密嗎？"
             }
           },
           {
             "@type": "Question",
-            "name": "備份會用到我的 iCloud 空間嗎？",
+            "name": "備份會佔用我的 iCloud 儲存空間嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "會。它計入你的 iCloud 方案。設定 › iCloud備份會顯示用量，iCloud 滿了時 Noxium 也會告訴你。"
+              "text": "會。Apple 的 CloudKit 文件說明，App 私人資料庫中的資料會計入你的 iCloud 儲存空間配額。"
             }
           },
           {
@@ -155,15 +161,15 @@
             "name": "可以用另一個 Apple 帳號回復嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "不行。備份存在建立它的那個 Apple 帳號的 iCloud 中，所以新 iPhone 必須登入那個帳號。"
+              "text": "不行。備份存在建立它的那個 Apple 帳號的私人 iCloud 中，所以新 iPhone 必須登入那個帳號。"
             }
           },
           {
             "@type": "Question",
-            "name": "我需要進階資料保護嗎？",
+            "name": "我需要「進階資料保護」嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Noxium 的備份不需要，因為它無論如何都會在上傳前加密。不過對 iCloud 的其他部分（例如照片和裝置備份）來說，還是值得開啟。"
+              "text": "Noxium 的備份不需要，因為無論如何它都會在上傳前加密。不過，為了 iCloud 的其他內容，例如照片和裝置備份，還是值得開啟。"
             }
           }
         ]
@@ -187,7 +193,7 @@
           <a href="/#features">功能</a>
           <a href="/#security">安全性</a>
           <a href="/#pricing">價格</a>
-          <a href="/compare/">比較</a>
+          <a href="/zh-hant/compare/">比較</a>
           <a href="/zh-hant/guides/">指南</a>
         </div>
 
@@ -230,85 +236,88 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>功能</p>
         <h1>加密 iCloud 備份：你的保險庫存在你的 iCloud，其他人都讀不到</h1>
         <!-- build:byline -->
-        <p class="byline"><span>作者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>最後更新：<time datetime="2026-11-23">2026年11月23日</time></span></p>
+        <p class="byline"><span>作者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>發表於<time datetime="2026-11-23">2026年11月23日</time></span><span aria-hidden="true">·</span><span>最後更新：<time datetime="2026-12-03">2026年12月3日</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">簡短回答</span>
-          <p>Noxium 會把保險庫的加密副本備份到你自己的私人 iCloud（CloudKit）。離開 iPhone 的只有加密資料，所以 Apple 會存放，但讀不到。在新 iPhone 上畫出你的圖形，保險庫就會回復。備份與回復都包含在免費方案中。</p>
+          <p>是的，Noxium 會備份到 iCloud：保險庫的加密副本會存到你自己的私人 iCloud（CloudKit），離開 iPhone 的只有加密過的資料。在新 iPhone 上畫出你的圖形，保險庫就會回復。備份和回復都包含在免費方案中。如果你忘了圖形，又遺失了復原短語，任何人都打不開這份備份。</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>沒有備份的照片保險庫，只要手機摔一次就可能全部不見。沒有加密的備份，又讓保險庫失去意義。我們開發的 Noxium 兩者兼顧：它把自己的備份存在你的 iCloud，而裡面的一切都先在你的 iPhone 上加密。中間沒有 Noxium 帳號，也沒有 Noxium 伺服器。這頁說明會上傳什麼、回復如何運作，以及備份做不到的事。</p>
+        <p>Noxium 是我們開發的照片保險庫，它會把保險庫的加密副本備份到你自己的私人 iCloud，離開 iPhone 的永遠只有加密過的資料。這一頁寫給想找「iCloud 備份也能保持私密」的照片保險庫的人：會上傳什麼、和 Apple 自己的 iCloud 備份有什麼不同、怎麼在新 iPhone 上回復，以及這份備份做不到的事。</p>
 
-        <h2 id="how">加密備份如何運作？</h2>
-        <p>Noxium 在 iPhone 上加密每個項目，然後只把這些加密資料上傳到你 iCloud 裡的私人 CloudKit 資料庫。Apple 的伺服器負責保存，但金鑰始終跟著你的圖形。</p>
+        <h2 id="how">Noxium 的加密備份怎麼運作？</h2>
+        <p>Noxium 會先在 iPhone 上加密所有內容，再透過 Apple 的 CloudKit 把加密後的資料放進你自己的 iCloud。中間沒有 Noxium 帳號，也沒有 Noxium 伺服器。</p>
         <ol class="steps">
-          <li><strong>先加密。</strong>每張照片、每部影片、每則備忘錄和縮圖在儲存時就已經用 AES-256-GCM 加密（請看<a href="/zh-hant/features/on-device-encryption">裝置端加密</a>）。備份直接沿用這些加密資料。</li>
-          <li><strong>上傳到你的 iCloud。</strong>每個保險庫在你的私人 iCloud 資料庫中都有自己的空間，裡面放著保險庫的封存金鑰、加密的詳細資料和加密的項目。</li>
-          <li><strong>鎖定時也繼續。</strong>因為備份只處理加密資料，保險庫鎖定後上傳仍會繼續。</li>
-          <li><strong>用你的圖形回復。</strong>在新 iPhone 上，你的圖形會重建打開 iCloud 中保險庫金鑰的那把金鑰。其他東西都做不到。</li>
+          <li><strong>先加密。</strong>照片、影片和備忘錄，以及它們的名稱、日期和地點，都會在裝置上以 AES-256-GCM 加密，使用的金鑰來自你的圖形（請看<a href="/zh-hant/features/on-device-encryption">裝置端加密</a>）。</li>
+          <li><strong>上傳到你的私人 iCloud。</strong>加密資料會送到 CloudKit。根據 Apple 的文件，App 的私人資料庫屬於單一 iCloud 帳號，預設只有該使用者能存取；App 開發者無法在 Apple 的開發者工具中看到這些資料（<a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase" rel="noopener">CloudKit privateCloudDatabase</a>）。</li>
+          <li><strong>用你的圖形回復。</strong>在新 iPhone 上畫出你的圖形，保險庫就會回復。你的圖形從不儲存，所以也從不會送到 iCloud。</li>
         </ol>
-        <p>這份備份和 iPhone 本身的 iCloud 備份是分開的。Noxium 刻意把保險庫檔案排除在裝置備份和「快速開始」轉移之外，讓私密照片不會留在一般備份裡。把它們帶回來的，是 Noxium 自己的加密備份。</p>
+        <p>所以這份備份有兩層保護：Apple 對你 iCloud 帳號的保護，以及 Apple 沒有金鑰的 Noxium 加密。就算面對 Apple，也能讓你的照片保持私密的，是第二層。</p>
+        <figure class="shot">
+          <img src="/assets/guides/noxium-backup.jpg" alt="Noxium 的 iCloud 備份設定畫面：照片、影片、備忘錄和相簿都標示為已備份，並寫著「在 iPhone 上加密，然後私密地備份到你自己的 iCloud。」" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>離開 iPhone 的只有加密資料，而且會存到你自己的私人 iCloud。</figcaption>
+        </figure>
 
-        <h2 id="what">哪些會進 iCloud，哪些不會？</h2>
+        <h2 id="what">哪些會上傳到 iCloud，哪些不會？</h2>
+        <p>上傳的只有加密資料。逐項來看是這樣：</p>
         <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="up-caption">
           <table class="data-table">
-            <caption id="up-caption">Noxium 上傳到你私人 iCloud 的內容</caption>
-            <thead><tr><th scope="col">資料</th><th scope="col">存入 iCloud？</th></tr></thead>
+            <caption id="up-caption">Noxium 的備份放進你私人 iCloud 的內容</caption>
+            <thead><tr><th scope="col">資料</th><th scope="col">在 iCloud 中？</th></tr></thead>
             <tbody>
-              <tr><th scope="row">照片、影片、備忘錄、縮圖</th><td>是，已加密</td></tr>
-              <tr><th scope="row">名稱、日期、地點、相簿名稱</th><td>是，已加密</td></tr>
-              <tr><th scope="row">每個保險庫的金鑰</th><td>只以你的圖形（和復原短語）封存的形式</td></tr>
-              <tr><th scope="row">鹽值和 Argon2id 設定</th><td>是，讓新 iPhone 能重建你的金鑰</td></tr>
-              <tr><th scope="row">你的圖形或復原短語</th><td>否，絕不</td></tr>
-              <tr><th scope="row">Face ID 金鑰</th><td>否，留在這支 iPhone 的鑰匙圈中</td></tr>
+              <tr><th scope="row">照片、影片和備忘錄</th><td>會，先在 iPhone 上加密</td></tr>
+              <tr><th scope="row">名稱、日期和地點</th><td>會，先在 iPhone 上加密</td></tr>
+              <tr><th scope="row">任何未加密的內容</th><td>不會。離開裝置的只有加密資料</td></tr>
+              <tr><th scope="row">你的圖形</th><td>不會。它不會儲存在任何地方</td></tr>
+              <tr><th scope="row">你的臉部資料（Face ID）</th><td>不會。Apple 表示它從不離開裝置</td></tr>
             </tbody>
           </table>
         </div>
-        <p>不論有沒有開啟 Apple 的「進階資料保護」，都是如此。在標準的 iCloud 保護下，Apple 可以解密你的 iCloud 備份和 iCloud 照片（Apple 在<a href="https://support.apple.com/zh-tw/102651" rel="noopener">iCloud 資料安全性概覽</a>中列出這些類別）。Noxium 的備份不同：Apple 收到的，只有已經用它沒有的金鑰加密過的資料。</p>
+        <p>Face ID 這一列是 Apple 的規則，不是我們的：Apple 表示 Face ID 資料不會離開你的裝置，也從不會備份到 iCloud 或其他任何地方（<a href="https://support.apple.com/zh-tw/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>）。</p>
 
-        <h2 id="setup">怎麼設定和檢查？</h2>
-        <p>在設定時開啟，換手機前再檢查一次。</p>
+        <h2 id="icloud">這和 iCloud 備份、iCloud 照片有什麼不同？</h2>
+        <p>標準的 iCloud 備份和 iCloud 照片，金鑰由 Apple 持有。Noxium 的備份，Apple 沒有任何金鑰。</p>
+        <p>根據 Apple 的 iCloud 資料安全概覽，在標準資料保護下，iCloud 備份和照片在傳輸中和 Apple 伺服器上都有加密，但使用的是 Apple 保管的金鑰。只有在你開啟「進階資料保護」後，它們才會採用端對端加密。同一頁也說明，CloudKit 中的第三方 App 資料在傳輸中和伺服器上都有加密；開啟「進階資料保護」後，CloudKit 的加密欄位和資產會採用端對端加密（<a href="https://support.apple.com/zh-tw/102651" rel="noopener">Apple 支援：iCloud 資料安全性概覽</a>）。</p>
+        <p>Noxium 不依賴這兩種設定中的任何一種。因為資料在上傳前就已在你的 iPhone 上加密，無論有沒有開啟「進階資料保護」，Apple 收到的都只有它讀不了的資料。不過，為了 iCloud 的其他內容，「進階資料保護」還是值得開啟。</p>
+
+        <h2 id="restore">怎麼在新 iPhone 上回復保險庫？</h2>
+        <p>登入同一個 Apple 帳號，安裝 Noxium，畫出你的圖形。保險庫就會從你的 iCloud 回復。</p>
         <ol class="steps">
-          <li><strong>開啟。</strong>設定時選擇<span class="path">備份到iCloud</span>。你的 iPhone 必須登入 iCloud。之後也可以在<span class="path">設定 › iCloud備份 › 備份此保險庫</span>開啟。</li>
-          <li><strong>檢查狀態。</strong><span class="path">設定 › iCloud備份</span>會顯示保險庫上次備份的時間，以及還有多少項目在等候。點一下<span class="path">立即備份</span>就會馬上開始。</li>
-          <li><strong>選擇影片的上傳方式。</strong><span class="path">影片僅使用Wi-Fi</span>預設為開啟，所以大型影片會等 Wi-Fi。</li>
-          <li><strong>每個保險庫都要備份。</strong>偽裝保險庫有自己的備份開關。狀態只計算你目前所在的保險庫，所以從不會洩漏還有其他保險庫。</li>
-          <li><strong>注意儲存空間。</strong>備份會佔用你的 iCloud 儲存空間。<span class="path">iCloud已使用空間</span>會顯示用了多少。如果 iCloud 已滿，Noxium 會暫停，並告訴你大約還需要多少空間。</li>
+          <li><strong>使用同一個 Apple 帳號。</strong>CloudKit 私人資料庫屬於單一 iCloud 帳號，所以新 iPhone 必須登入建立這份備份的帳號。</li>
+          <li><strong>安裝 Noxium。</strong>需要 iOS 17 或以上版本。</li>
+          <li><strong>畫出你的圖形。</strong>和舊 iPhone 上用的是同一個。保險庫就會回復。</li>
+          <li><strong>忘了圖形？</strong>設定時寫下的<a href="/zh-hant/features/recovery-phrase">復原短語</a>可以打開你的保險庫。沒有人能重設圖形：我們不行，Apple 也不行。</li>
         </ol>
-        <figure class="shot">
-          <img src="/assets/guides/noxium-backup.jpg" alt="Noxium 備份畫面：保險庫在 iPhone 上加密，並私密備份到使用者自己的 iCloud" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>離開 iPhone 的只有加密資料，存放在你的私人 iCloud。</figcaption>
-        </figure>
+        <p>完整的檢查清單，包括清除舊手機前要做的事，請看<a href="/zh-hant/guides/move-photo-vault-to-new-iphone">把照片保險庫移到新 iPhone</a>。</p>
 
-        <h2 id="restore">怎麼在新 iPhone 上回復？</h2>
-        <p>登入同一個 Apple 帳號，打開 Noxium，畫出你的圖形。完整檢查清單請看<a href="/zh-hant/guides/move-photo-vault-to-new-iphone">如何把照片保險庫移到新 iPhone</a>。</p>
+        <h2 id="check">換手機前，怎麼確認備份沒問題？</h2>
+        <p>在清除任何東西之前，先確定回復真的可行。</p>
         <ol class="steps">
-          <li><strong>找到備份。</strong>第一次開啟時，Noxium 會在你的 iCloud 中尋找備份，並顯示<span class="path">回復你的保險庫</span>。</li>
-          <li><strong>畫出圖形。</strong>畫出你在舊 iPhone 上用的圖形，或選擇<span class="path">使用復原短語回復</span>。</li>
-          <li><strong>馬上瀏覽。</strong>詳細資料和縮圖會先到。選擇原尺寸照片要<span class="path">現在</span>下載，還是<span class="path">打開時</span>下載。</li>
-          <li><strong>打開其他保險庫。</strong>其他保險庫（例如偽裝保險庫）會留在 iCloud，直到你畫出它們的圖形。之後可以使用<span class="path">設定 › iCloud備份 › 從iCloud回復</span>。</li>
+          <li><strong>確認 iCloud 有足夠空間。</strong>根據 Apple 的文件，App 私人 CloudKit 資料庫中的資料會計入你的 iCloud 儲存空間配額。要查看儲存空間，請打開 <span class="path">設定 › [你的姓名] › iCloud</span>（<a href="https://support.apple.com/zh-tw/108922" rel="noopener">Apple Support: Manage your iCloud storage</a>）。如果空間吃緊，請看<a href="/guides/photo-vault-storage-space">為什麼照片保險庫會佔用儲存空間</a>。</li>
+          <li><strong>先保持舊 iPhone 原狀，</strong>直到新 iPhone 有了你的保險庫。</li>
+          <li><strong>在新 iPhone 上回復，</strong>並打開幾張照片、一部影片和一則備忘錄。</li>
+          <li><strong>然後才清除舊 iPhone，</strong>前提是你已經看到項目在新 iPhone 上能打開。</li>
         </ol>
-        <p>空間不夠？<span class="path">釋放空間</span>會移除已經備份的原尺寸副本。預覽會保留，原始檔會在你打開時重新下載。</p>
 
-        <h2 id="limits">備份保護不了什麼？</h2>
+        <h2 id="limits">這份備份保護不了什麼？</h2>
         <ul>
-          <li><strong>兩把鑰匙都忘了。</strong>如果你同時遺失圖形和<a href="/zh-hant/features/recovery-phrase">復原短語</a>，沒有人能打開備份：我們不行，Apple 也不行。</li>
-          <li><strong>有人進了你的 iCloud，而且有時間慢慢猜。</strong>你的 iCloud 存有封存的金鑰和鹽值。進入你 Apple 帳號的人可以離線嘗試圖形。Argon2id 讓每次猜測都很慢，但太短或太明顯的圖形還是可能被破解。請用強密碼和雙重認證保護你的 Apple 帳號。</li>
-          <li><strong>Apple 看得到的。</strong>Apple 看得到 Noxium 在你的 iCloud 存放資料，以及大約有多少。它看不到照片和照片的詳細資料。</li>
-          <li><strong>刪除備份。</strong>備份存在你的 iCloud。如果 Apple 帳號遺失或資料被刪除，備份也會跟著消失。關閉<span class="path">備份此保險庫</span>會停止新的上傳，但已經在 iCloud 的內容會保留。</li>
-          <li><strong>即時同步。</strong>備份是用來回復保險庫的；讓 iPhone 和 iPad 保持一致，是另一項 Pro 功能。</li>
+          <li><strong>兩把鑰匙都忘了。</strong>如果你遺失了圖形和復原短語，任何人都打不開這份備份：我們不行，Apple 也不行。</li>
+          <li><strong>進入你 Apple 帳號、有時間慢慢猜的人。</strong>備份是用來自你圖形的金鑰加密的，所以面對猜測，它的強度就等於你圖形的強度。Argon2id 讓每次嘗試都很慢，但太短或太明顯的圖形還是可能被破解。請用強密碼和雙重認證保護你的 Apple 帳號。</li>
+          <li><strong>失去 Apple 帳號。</strong>備份存在你的 iCloud。如果你失去這個帳號，或那裡的資料被刪除，備份也會一起消失。</li>
+          <li><strong>保險庫以外的副本。</strong>留在 iCloud 照片裡的原始檔、截圖和匯出的檔案，受 Apple 的設定管理，不歸 Noxium 管。</li>
+          <li><strong>即時同步。</strong>備份是用來回復保險庫的。讓 iPhone 和 iPad 保持一致，是另一項 Pro 功能：iPhone 和 iPad 同步。</li>
         </ul>
 
-        <h2 id="plans">是免費還是 Pro？</h2>
-        <p>完整的 iCloud 備份與回復屬於免費方案，免費方案可存 150 張照片、10 部影片、不限量備忘錄和 1 個偽裝保險庫。Noxium Pro 加上項目不限和 <a href="/features/iphone-ipad-sync">iPhone 與 iPad 同步</a>等功能。Pro 結束後，你仍可完整檢視、匯出和備份保險庫裡現有的一切。</p>
+        <h2 id="plans">iCloud 備份是免費還是 Pro？</h2>
+        <p>完整的 iCloud 備份和回復都包含在免費方案中；免費方案可存放 150 張照片、10 部影片、無限備忘錄和 1 個偽裝保險庫。Noxium Pro 則加入無限項目和 iPhone 和 iPad 同步等功能。Pro 結束後，你仍能完整查看、匯出和備份保險庫裡已有的所有內容。</p>
 
         <div class="cta-card">
           <p class="cta-card-title">換新手機？一切都會回來。</p>
-          <p>加密備份存到你自己的私人 iCloud。在新 iPhone 上畫出你的圖形，保險庫就會回復。</p>
+          <p>加密備份會存到你自己的私人 iCloud。在新 iPhone 上畫出你的圖形，保險庫就會回復。</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="加入 Beta" data-label-live="在 App Store 下載">在 App Store 下載</a>
           <!-- build:status -->
           <span class="release-status">可在 App Store 下載，支援 iPhone 和 iPad。</span>
@@ -319,26 +328,35 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>照片保險庫 App 會備份到 iCloud 嗎？</span></span></summary>
-            <div class="faq-body"><p>有些會，有些用自家雲端，有些只把照片留在手機上。依賴它之前，先在 App 設定裡找找備份選項。Noxium 會加密後備份到你自己的 iCloud。</p></div>
+            <div class="faq-body"><p>有些會，有些用自家的雲端，有些只把照片留在手機上。依賴它之前，先看看該 App 的設定和說明頁面。Noxium 會先在 iPhone 上加密，再備份到你自己的 iCloud。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>保險庫裡的照片會出現在 iCloud 照片嗎？</span></span></summary>
-            <div class="faq-body"><p>不會。Noxium 的備份放在專屬的私人 CloudKit 空間，不在 iCloud 照片裡，而且是加密的。「照片」App 和 iCloud.com 都不會出現任何內容。Apple 的「已隱藏」相簿則是另一回事：請看<a href="/zh-hant/guides/is-iphone-hidden-album-private">「已隱藏」相簿真的私密嗎？</a></p></div>
+            <div class="faq-body"><p>不會。Noxium 的備份透過 CloudKit 儲存，和 iCloud 照片分開，而且是加密的。Apple 的「已隱藏」相簿則是另一回事：請看<a href="/zh-hant/guides/is-iphone-hidden-album-private">iPhone 的「已隱藏」相簿真的私密嗎？</a></p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>備份會用到我的 iCloud 空間嗎？</span></span></summary>
-            <div class="faq-body"><p>會。它計入你的 iCloud 方案。設定 › iCloud備份會顯示用量，iCloud 滿了時 Noxium 也會告訴你。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>備份會佔用我的 iCloud 儲存空間嗎？</span></span></summary>
+            <div class="faq-body"><p>會。Apple 的 CloudKit 文件說明，App 私人資料庫中的資料會計入你的 iCloud 儲存空間配額。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>可以用另一個 Apple 帳號回復嗎？</span></span></summary>
-            <div class="faq-body"><p>不行。備份存在建立它的那個 Apple 帳號的 iCloud 中，所以新 iPhone 必須登入那個帳號。</p></div>
+            <div class="faq-body"><p>不行。備份存在建立它的那個 Apple 帳號的私人 iCloud 中，所以新 iPhone 必須登入那個帳號。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>我需要進階資料保護嗎？</span></span></summary>
-            <div class="faq-body"><p>Noxium 的備份不需要，因為它無論如何都會在上傳前加密。不過對 iCloud 的其他部分（例如照片和裝置備份）來說，還是值得開啟。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>我需要「進階資料保護」嗎？</span></span></summary>
+            <div class="faq-body"><p>Noxium 的備份不需要，因為無論如何它都會在上傳前加密。不過，為了 iCloud 的其他內容，例如照片和裝置備份，還是值得開啟。</p></div>
           </details>
         </div>
 
+        <h2 id="sources">資料來源</h2>
+        <ul>
+          <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple Developer: CloudKit privateCloudDatabase</a>：預設只有使用者本人能存取自己的私人資料庫，開發者入口網站看不到，而且會計入使用者的 iCloud 儲存空間配額。2026 年 11 月 29 日查核。</li>
+          <li><a href="https://support.apple.com/zh-tw/102651">Apple 支援：iCloud 資料安全性概覽</a>：在有無「進階資料保護」的情況下，iCloud 備份、照片和第三方 App 的 CloudKit 資料由誰持有金鑰。2026 年 11 月 29 日查核。</li>
+          <li><a href="https://support.apple.com/zh-tw/102381">Apple Support: About Face ID advanced technology</a>：Face ID 資料從不離開裝置，也不會送到 iCloud。2026 年 11 月 29 日查核。</li>
+          <li><a href="https://support.apple.com/zh-tw/108922">Apple Support: Manage your iCloud storage</a>：在 iPhone 上查看 iCloud 儲存空間的位置。2026 年 11 月 29 日查核。</li>
+        </ul>
+
+        <p class="how-made"><em>本指南的製作方式：在 AI 協助下起草，再由開發 Noxium 的 Inertia Projects 依上列資料來源查核。</em></p>
         <p><em>發現錯誤或過時的資訊嗎？請寄信到 <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> 告訴我們，我們會修正。</em></p>
       </article>
 
@@ -347,12 +365,13 @@
           <p class="toc-title">本頁內容</p>
           <ol>
             <li><a href="#how">運作方式</a></li>
-            <li><a href="#what">存入 iCloud 的內容</a></li>
-            <li><a href="#setup">設定</a></li>
-            <li><a href="#restore">在新 iPhone 回復</a></li>
-            <li><a href="#limits">保護不了的事</a></li>
-            <li><a href="#plans">免費或 Pro</a></li>
+            <li><a href="#what">哪些會上傳到 iCloud</a></li>
+            <li><a href="#icloud">與 iCloud 備份的差別</a></li>
+            <li><a href="#restore">在新 iPhone 上回復</a></li>
+            <li><a href="#check">換機前先確認</a></li>
+            <li><a href="#limits">保護不了什麼</a></li>
             <li><a href="#faq">常見問題</a></li>
+            <li><a href="#sources">資料來源</a></li>
           </ol>
         </nav>
         <!-- build:related -->
@@ -405,7 +424,7 @@
   <li><a href="/zh-hant/guides/vaultaire-vs-keepsafe">Vaultaire 和 Keepsafe</a></li>
               <li><a href="/zh-hant/guides/">全部指南</a></li>
               <li><a href="/zh-hant/features/">功能</a></li>
-  <li><a href="/compare/">Comparisons</a></li>
+  <li><a href="/zh-hant/compare/">比較</a></li>
   <li><a href="/free-tools/">Free tools</a></li>
             </ul>
           </div>
