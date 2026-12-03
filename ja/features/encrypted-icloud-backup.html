@@ -277,11 +277,11 @@
             </tbody>
           </table>
         </div>
-        <p>Face ID の行は、私たちではなく Apple のルールです。Apple は、Face ID のデータはデバイスの外に出ず、iCloud などにバックアップされることもないとしています（<a href="https://support.apple.com/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>）。</p>
+        <p>Face ID の行は、私たちではなく Apple のルールです。Apple は、Face ID のデータはデバイスの外に出ず、iCloud などにバックアップされることもないとしています（<a href="https://support.apple.com/ja-jp/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>）。</p>
 
         <h2 id="icloud">iCloud バックアップや iCloud 写真とどう違う？</h2>
         <p>標準の iCloud バックアップと iCloud 写真の鍵は、Apple が持っています。Noxium のバックアップの鍵は、Apple にはありません。</p>
-        <p>Apple の iCloud データセキュリティの概要によると、標準のデータ保護では、iCloud バックアップと写真は転送中も Apple のサーバ上でも暗号化されますが、鍵は Apple が保管しています。エンドツーエンドで暗号化されるのは、「高度なデータ保護」をオンにしたときだけです。同じページには、CloudKit 内のサードパーティ App のデータは転送中とサーバ上で暗号化され、「高度なデータ保護」をオンにすると CloudKit の暗号化されたフィールドとアセットがエンドツーエンドで暗号化される、とも書かれています（<a href="https://support.apple.com/en-us/102651" rel="noopener">Apple Support: iCloud data security overview</a>）。</p>
+        <p>Apple の iCloud データセキュリティの概要によると、標準のデータ保護では、iCloud バックアップと写真は転送中も Apple のサーバ上でも暗号化されますが、鍵は Apple が保管しています。エンドツーエンドで暗号化されるのは、「高度なデータ保護」をオンにしたときだけです。同じページには、CloudKit 内のサードパーティ App のデータは転送中とサーバ上で暗号化され、「高度なデータ保護」をオンにすると CloudKit の暗号化されたフィールドとアセットがエンドツーエンドで暗号化される、とも書かれています（<a href="https://support.apple.com/ja-jp/102651" rel="noopener">Apple サポート：iCloud データセキュリティの概要</a>）。</p>
         <p>Noxium はどちらの設定にも左右されません。データはアップロード前に iPhone 上で暗号化されるため、「高度なデータ保護」のオン・オフにかかわらず、Apple が受け取るのは読めないデータだけです。それでも、iCloud のほかのデータのために「高度なデータ保護」をオンにする価値はあります。</p>
 
         <h2 id="restore">新しい iPhone で保管庫を復元するには？</h2>
@@ -297,7 +297,7 @@
         <h2 id="check">機種変更の前にバックアップを確認するには？</h2>
         <p>何かを消去する前に、復元できることを確かめましょう。</p>
         <ol class="steps">
-          <li><strong>iCloud の空き容量を確保する。</strong>Apple のドキュメントによると、App のプライベート CloudKit データベースのデータは、iCloud ストレージの容量に含まれます。ストレージは <span class="path">設定 › [ユーザ名] › iCloud</span> で確認できます（<a href="https://support.apple.com/108922" rel="noopener">Apple Support: Manage your iCloud storage</a>）。容量が足りないときは、<a href="/guides/photo-vault-storage-space">写真保管庫がストレージを使う理由</a>を参照してください。</li>
+          <li><strong>iCloud の空き容量を確保する。</strong>Apple のドキュメントによると、App のプライベート CloudKit データベースのデータは、iCloud ストレージの容量に含まれます。ストレージは <span class="path">設定 › [ユーザ名] › iCloud</span> で確認できます（<a href="https://support.apple.com/ja-jp/108922" rel="noopener">Apple Support: Manage your iCloud storage</a>）。容量が足りないときは、<a href="/guides/photo-vault-storage-space">写真保管庫がストレージを使う理由</a>を参照してください。</li>
           <li><strong>古い iPhone はそのままにしておく。</strong>新しい iPhone に保管庫が戻るまでは触りません。</li>
           <li><strong>新しい iPhone で復元し、</strong>写真を何枚か、ビデオとメモを 1 つずつ開いてみる。</li>
           <li><strong>それから古い iPhone を消去する。</strong>新しい iPhone で項目が開けるのを確認してからにしましょう。</li>
@@ -351,9 +351,9 @@
         <h2 id="sources">出典</h2>
         <ul>
           <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple Developer: CloudKit privateCloudDatabase</a>：デフォルトではユーザ本人だけが自分のプライベートデータベースにアクセスでき、開発者ポータルには表示されず、ユーザの iCloud ストレージの容量に含まれる。2026 年 11 月 29 日に確認。</li>
-          <li><a href="https://support.apple.com/en-us/102651">Apple Support: iCloud data security overview</a>：「高度なデータ保護」の有無によって、iCloud バックアップ、写真、サードパーティ App の CloudKit データの鍵を誰が持つか。2026 年 11 月 29 日に確認。</li>
-          <li><a href="https://support.apple.com/102381">Apple Support: About Face ID advanced technology</a>：Face ID のデータはデバイスの外に出ず、iCloud にも送られない。2026 年 11 月 29 日に確認。</li>
-          <li><a href="https://support.apple.com/108922">Apple Support: Manage your iCloud storage</a>：iPhone で iCloud ストレージを確認する場所。2026 年 11 月 29 日に確認。</li>
+          <li><a href="https://support.apple.com/ja-jp/102651">Apple サポート：iCloud データセキュリティの概要</a>：「高度なデータ保護」の有無によって、iCloud バックアップ、写真、サードパーティ App の CloudKit データの鍵を誰が持つか。2026 年 11 月 29 日に確認。</li>
+          <li><a href="https://support.apple.com/ja-jp/102381">Apple Support: About Face ID advanced technology</a>：Face ID のデータはデバイスの外に出ず、iCloud にも送られない。2026 年 11 月 29 日に確認。</li>
+          <li><a href="https://support.apple.com/ja-jp/108922">Apple Support: Manage your iCloud storage</a>：iPhone で iCloud ストレージを確認する場所。2026 年 11 月 29 日に確認。</li>
         </ul>
 
         <p class="how-made"><em>このガイドの作り方：AI の助けを借りて下書きし、Noxium を開発する Inertia Projects が上記の出典と照らし合わせて確認しました。</em></p>

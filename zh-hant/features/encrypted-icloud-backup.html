@@ -277,11 +277,11 @@
             </tbody>
           </table>
         </div>
-        <p>Face ID 這一列是 Apple 的規則，不是我們的：Apple 表示 Face ID 資料不會離開你的裝置，也從不會備份到 iCloud 或其他任何地方（<a href="https://support.apple.com/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>）。</p>
+        <p>Face ID 這一列是 Apple 的規則，不是我們的：Apple 表示 Face ID 資料不會離開你的裝置，也從不會備份到 iCloud 或其他任何地方（<a href="https://support.apple.com/zh-tw/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>）。</p>
 
         <h2 id="icloud">這和 iCloud 備份、iCloud 照片有什麼不同？</h2>
         <p>標準的 iCloud 備份和 iCloud 照片，金鑰由 Apple 持有。Noxium 的備份，Apple 沒有任何金鑰。</p>
-        <p>根據 Apple 的 iCloud 資料安全概覽，在標準資料保護下，iCloud 備份和照片在傳輸中和 Apple 伺服器上都有加密，但使用的是 Apple 保管的金鑰。只有在你開啟「進階資料保護」後，它們才會採用端對端加密。同一頁也說明，CloudKit 中的第三方 App 資料在傳輸中和伺服器上都有加密；開啟「進階資料保護」後，CloudKit 的加密欄位和資產會採用端對端加密（<a href="https://support.apple.com/en-us/102651" rel="noopener">Apple Support: iCloud data security overview</a>）。</p>
+        <p>根據 Apple 的 iCloud 資料安全概覽，在標準資料保護下，iCloud 備份和照片在傳輸中和 Apple 伺服器上都有加密，但使用的是 Apple 保管的金鑰。只有在你開啟「進階資料保護」後，它們才會採用端對端加密。同一頁也說明，CloudKit 中的第三方 App 資料在傳輸中和伺服器上都有加密；開啟「進階資料保護」後，CloudKit 的加密欄位和資產會採用端對端加密（<a href="https://support.apple.com/zh-tw/102651" rel="noopener">Apple 支援：iCloud 資料安全性概覽</a>）。</p>
         <p>Noxium 不依賴這兩種設定中的任何一種。因為資料在上傳前就已在你的 iPhone 上加密，無論有沒有開啟「進階資料保護」，Apple 收到的都只有它讀不了的資料。不過，為了 iCloud 的其他內容，「進階資料保護」還是值得開啟。</p>
 
         <h2 id="restore">怎麼在新 iPhone 上回復保險庫？</h2>
@@ -297,7 +297,7 @@
         <h2 id="check">換手機前，怎麼確認備份沒問題？</h2>
         <p>在清除任何東西之前，先確定回復真的可行。</p>
         <ol class="steps">
-          <li><strong>確認 iCloud 有足夠空間。</strong>根據 Apple 的文件，App 私人 CloudKit 資料庫中的資料會計入你的 iCloud 儲存空間配額。要查看儲存空間，請打開 <span class="path">設定 › [你的姓名] › iCloud</span>（<a href="https://support.apple.com/108922" rel="noopener">Apple Support: Manage your iCloud storage</a>）。如果空間吃緊，請看<a href="/guides/photo-vault-storage-space">為什麼照片保險庫會佔用儲存空間</a>。</li>
+          <li><strong>確認 iCloud 有足夠空間。</strong>根據 Apple 的文件，App 私人 CloudKit 資料庫中的資料會計入你的 iCloud 儲存空間配額。要查看儲存空間，請打開 <span class="path">設定 › [你的姓名] › iCloud</span>（<a href="https://support.apple.com/zh-tw/108922" rel="noopener">Apple Support: Manage your iCloud storage</a>）。如果空間吃緊，請看<a href="/guides/photo-vault-storage-space">為什麼照片保險庫會佔用儲存空間</a>。</li>
           <li><strong>先保持舊 iPhone 原狀，</strong>直到新 iPhone 有了你的保險庫。</li>
           <li><strong>在新 iPhone 上回復，</strong>並打開幾張照片、一部影片和一則備忘錄。</li>
           <li><strong>然後才清除舊 iPhone，</strong>前提是你已經看到項目在新 iPhone 上能打開。</li>
@@ -351,9 +351,9 @@
         <h2 id="sources">資料來源</h2>
         <ul>
           <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple Developer: CloudKit privateCloudDatabase</a>：預設只有使用者本人能存取自己的私人資料庫，開發者入口網站看不到，而且會計入使用者的 iCloud 儲存空間配額。2026 年 11 月 29 日查核。</li>
-          <li><a href="https://support.apple.com/en-us/102651">Apple Support: iCloud data security overview</a>：在有無「進階資料保護」的情況下，iCloud 備份、照片和第三方 App 的 CloudKit 資料由誰持有金鑰。2026 年 11 月 29 日查核。</li>
-          <li><a href="https://support.apple.com/102381">Apple Support: About Face ID advanced technology</a>：Face ID 資料從不離開裝置，也不會送到 iCloud。2026 年 11 月 29 日查核。</li>
-          <li><a href="https://support.apple.com/108922">Apple Support: Manage your iCloud storage</a>：在 iPhone 上查看 iCloud 儲存空間的位置。2026 年 11 月 29 日查核。</li>
+          <li><a href="https://support.apple.com/zh-tw/102651">Apple 支援：iCloud 資料安全性概覽</a>：在有無「進階資料保護」的情況下，iCloud 備份、照片和第三方 App 的 CloudKit 資料由誰持有金鑰。2026 年 11 月 29 日查核。</li>
+          <li><a href="https://support.apple.com/zh-tw/102381">Apple Support: About Face ID advanced technology</a>：Face ID 資料從不離開裝置，也不會送到 iCloud。2026 年 11 月 29 日查核。</li>
+          <li><a href="https://support.apple.com/zh-tw/108922">Apple Support: Manage your iCloud storage</a>：在 iPhone 上查看 iCloud 儲存空間的位置。2026 年 11 月 29 日查核。</li>
         </ul>
 
         <p class="how-made"><em>本指南的製作方式：在 AI 協助下起草，再由開發 Noxium 的 Inertia Projects 依上列資料來源查核。</em></p>

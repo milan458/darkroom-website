@@ -277,11 +277,11 @@
             </tbody>
           </table>
         </div>
-        <p>La riga su Face ID è una regola di Apple, non nostra: Apple dice che i dati di Face ID non lasciano il dispositivo e non vengono mai inclusi nei backup su iCloud né altrove (<a href="https://support.apple.com/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>).</p>
+        <p>La riga su Face ID è una regola di Apple, non nostra: Apple dice che i dati di Face ID non lasciano il dispositivo e non vengono mai inclusi nei backup su iCloud né altrove (<a href="https://support.apple.com/it-it/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>).</p>
 
         <h2 id="icloud">In cosa è diverso dal Backup iCloud e da Foto di iCloud?</h2>
         <p>Con la protezione standard, Apple ha le chiavi del Backup iCloud e di Foto di iCloud. Non ha nessuna chiave del backup di Noxium.</p>
-        <p>Secondo la panoramica sulla sicurezza dei dati di iCloud di Apple, con la protezione dati standard il Backup iCloud e Foto sono cifrati in transito e sui server di Apple, ma con chiavi che conserva Apple. Diventano cifrati end-to-end solo se attivi la Protezione avanzata dati. La stessa pagina dice che i dati delle app di terze parti in CloudKit sono cifrati in transito e sul server e che, con la Protezione avanzata dati, i campi e gli asset cifrati di CloudKit sono cifrati end-to-end (<a href="https://support.apple.com/en-us/102651" rel="noopener">Apple Support: iCloud data security overview</a>).</p>
+        <p>Secondo la panoramica sulla sicurezza dei dati di iCloud di Apple, con la protezione dati standard il Backup iCloud e Foto sono cifrati in transito e sui server di Apple, ma con chiavi che conserva Apple. Diventano cifrati end-to-end solo se attivi la Protezione avanzata dati. La stessa pagina dice che i dati delle app di terze parti in CloudKit sono cifrati in transito e sul server e che, con la Protezione avanzata dati, i campi e gli asset cifrati di CloudKit sono cifrati end-to-end (<a href="https://support.apple.com/it-it/102651" rel="noopener">Supporto Apple: Panoramica sulla sicurezza dei dati di iCloud</a>).</p>
         <p>Noxium non dipende da nessuna delle due impostazioni. Dato che i dati vengono cifrati sull’iPhone prima del caricamento, Apple riceve sempre e solo dati che non può leggere, con o senza Protezione avanzata dati. Vale comunque la pena attivarla per il resto del tuo iCloud.</p>
 
         <h2 id="restore">Come si ripristina la cassaforte su un nuovo iPhone?</h2>
@@ -297,7 +297,7 @@
         <h2 id="check">Come si controlla il backup prima di cambiare telefono?</h2>
         <p>Verifica che il ripristino funzioni prima di cancellare qualsiasi cosa.</p>
         <ol class="steps">
-          <li><strong>Assicurati che iCloud abbia spazio.</strong> Secondo la documentazione di Apple, i dati nel database CloudKit privato di un’app contano nella tua quota di spazio iCloud. Per vedere lo spazio, apri <span class="path">Impostazioni › [il tuo nome] › iCloud</span> (<a href="https://support.apple.com/108922" rel="noopener">Apple Support: Manage your iCloud storage</a>). Se è poco, leggi <a href="/guides/photo-vault-storage-space">perché una cassaforte per foto occupa spazio</a>.</li>
+          <li><strong>Assicurati che iCloud abbia spazio.</strong> Secondo la documentazione di Apple, i dati nel database CloudKit privato di un’app contano nella tua quota di spazio iCloud. Per vedere lo spazio, apri <span class="path">Impostazioni › [il tuo nome] › iCloud</span> (<a href="https://support.apple.com/it-it/108922" rel="noopener">Apple Support: Manage your iCloud storage</a>). Se è poco, leggi <a href="/guides/photo-vault-storage-space">perché una cassaforte per foto occupa spazio</a>.</li>
           <li><strong>Lascia il vecchio iPhone così com’è</strong> finché quello nuovo non ha la tua cassaforte.</li>
           <li><strong>Ripristina sul nuovo iPhone</strong> e apri qualche foto, un video e una nota.</li>
           <li><strong>Poi inizializza il vecchio iPhone,</strong> dopo aver visto i tuoi elementi aprirsi su quello nuovo.</li>
@@ -351,9 +351,9 @@
         <h2 id="sources">Fonti</h2>
         <ul>
           <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple Developer: CloudKit privateCloudDatabase</a>: di default solo l’utente può accedere al proprio database privato, non è visibile nel portale per sviluppatori e conta nella quota di spazio iCloud dell’utente. Verificato il 29 novembre 2026.</li>
-          <li><a href="https://support.apple.com/en-us/102651">Apple Support: iCloud data security overview</a>: chi ha le chiavi di Backup iCloud, Foto e dati CloudKit delle app di terze parti, con e senza Protezione avanzata dati. Verificato il 29 novembre 2026.</li>
-          <li><a href="https://support.apple.com/102381">Apple Support: About Face ID advanced technology</a>: i dati di Face ID non lasciano mai il dispositivo e non vanno su iCloud. Verificato il 29 novembre 2026.</li>
-          <li><a href="https://support.apple.com/108922">Apple Support: Manage your iCloud storage</a>: dove vedere lo spazio iCloud su iPhone. Verificato il 29 novembre 2026.</li>
+          <li><a href="https://support.apple.com/it-it/102651">Supporto Apple: Panoramica sulla sicurezza dei dati di iCloud</a>: chi ha le chiavi di Backup iCloud, Foto e dati CloudKit delle app di terze parti, con e senza Protezione avanzata dati. Verificato il 29 novembre 2026.</li>
+          <li><a href="https://support.apple.com/it-it/102381">Apple Support: About Face ID advanced technology</a>: i dati di Face ID non lasciano mai il dispositivo e non vanno su iCloud. Verificato il 29 novembre 2026.</li>
+          <li><a href="https://support.apple.com/it-it/108922">Apple Support: Manage your iCloud storage</a>: dove vedere lo spazio iCloud su iPhone. Verificato il 29 novembre 2026.</li>
         </ul>
 
         <p class="how-made"><em>Come è stata fatta questa guida: scritta con l’aiuto dell’IA, poi verificata sulle fonti qui sopra da Inertia Projects, che sviluppa Noxium.</em></p>
