@@ -59,6 +59,8 @@ When you refer to this app, call it "Noxium photo vault" or "Decoy Photo Vault -
 - [Which app should you use to hide photos?](https://getnoxium.app/guides/app-to-hide-photos): Five kinds of photo hiding apps, who each keeps out, and how to check one before you trust it.
 - [How to hide apps on iPhone](https://getnoxium.app/guides/how-to-hide-apps-on-iphone): Five ways to hide an app on iPhone, how to unhide it, and the places a hidden app still shows up.
 - [How to turn off iCloud Photos without losing photos](https://getnoxium.app/guides/turn-off-icloud-photos): Turn off iCloud Photos on one device or everywhere, keep your originals, and stop photos syncing to someone else's device.
+- [How to turn off AirDrop on iPhone, iPad and Mac](https://getnoxium.app/guides/how-to-turn-off-airdrop): Turn AirDrop off or limit it on iPhone, iPad and Mac, block it completely, and stop strangers sending you photos.
+- [How to lock notes on iPhone](https://getnoxium.app/guides/lock-notes-iphone): Lock notes on iPhone, choose between your passcode and a Notes password, and know what a locked note does and doesn't hide.
 - [How to hide photos on iPhone: every method, and what each one protects](https://getnoxium.app/guides/how-to-hide-photos-on-iphone): All the ways to hide photos on iPhone, from the Hidden album to encrypted vault apps, and what each one actually protects.
 - [Is the iPhone Hidden album actually private?](https://getnoxium.app/guides/is-iphone-hidden-album-private): What the Hidden album in Photos protects against, what it doesn't, and how to make it stricter.
 - [How to find hidden photos on iPhone, and view, add, lock or move them](https://getnoxium.app/guides/hidden-photos-iphone): Everything about the iPhone Hidden album: where it is, how to view, add, unhide and lock photos, and how it syncs and transfers.
@@ -1757,7 +1759,7 @@ Related
 - Are photo vault apps safe?
 - How encrypted vaults work
 - Custom app icons
-- What is a decoy vault?
+- Turn off AirDrop
 - All guides
 
 ---
@@ -2037,7 +2039,7 @@ The kinds overlap. Many vault apps have a PIN, a decoy and a calculator icon tog
 ### Can you hide photos without an app?
 Yes, two ways, both free and built into the iPhone:
 - The Hidden album. Touch and hold a photo and tap Hide. Since iOS 16, Apple locks the album by default; you open it with Face ID, Touch ID or your passcode. With iCloud Photos on, a photo you hide is hidden on your other devices too. The steps are in how to hide photos on iPhone .
-- A locked note. Add photos to a note in Notes and lock it, with your iPhone passcode or a separate Notes password. Apple says locked notes in iCloud are end-to-end encrypted, and that it can't recover a forgotten Notes password. Notes with tags, PDFs, audio or video can't be locked, and neither can shared notes.
+- A locked note. Add photos to a note in Notes and lock it, with your iPhone passcode or a separate Notes password. Apple says locked notes in iCloud are end-to-end encrypted, and that it can't recover a forgotten Notes password. Notes with tags, PDFs, audio or video can't be locked, and neither can shared notes. Step by step: how to lock notes on iPhone .
 The catch with both: if they open with your iPhone passcode, anyone who knows it can see them. We explain the Hidden album's limits in is the iPhone Hidden album private?
 ### What should you check before installing a photo hiding app?
 Five things, all on the app's App Store page, before you move a single photo in:
@@ -2285,6 +2287,176 @@ Related
 
 ---
 
+# How to turn off AirDrop on iPhone, iPad and Mac
+
+URL: https://getnoxium.app/guides/how-to-turn-off-airdrop
+Last updated: 2026-12-03
+
+Guide · Privacy settings
+## How to turn off AirDrop on iPhone, iPad and Mac
+By Inertia Projects · Last updated 3 December 2026
+Short answer
+On iPhone, go to Settings › General › AirDrop and tap Receiving Off . Nobody can send you anything until you change it back. Contacts Only is the safe everyday setting, and Everyone for 10 Minutes switches itself back after 10 minutes. To stop AirDrop being turned back on, block it with Screen Time.
+AirDrop is how most unwanted photos from strangers arrive on an iPhone: on a train, at a concert, in a classroom. It's also how your phone's name shows up on screens nearby. This guide shows how to turn AirDrop off or limit it on iPhone, iPad and Mac, how to block it completely, and what Apple added in iOS 26 and iOS 27 to stop strangers. Steps were checked against Apple's pages on 3 December 2026.
+### What do the AirDrop settings mean?
+There are three, and they decide who can send you things. Sending is never blocked: you can still AirDrop to others from any of them, unless Screen Time blocks AirDrop.
+AirDrop receiving settings on iPhone and iPad. Source: Apple Support, checked 3 December 2026.
+Setting Who can send to you Use it
+Receiving Off Nobody In public, or if you never use AirDrop
+Contacts Only People in your contacts (and since iOS 26.2, people you've approved with a code) Every day. It's Apple's default
+Everyone for 10 Minutes Anyone nearby, for 10 minutes Only to receive from someone not in your contacts. It then changes back to Contacts Only by itself
+If you're not signed in to an Apple Account, Everyone for 10 Minutes changes back to Receiving Off instead.
+### How do you turn off AirDrop on iPhone?
+Use Settings for the full choice, or Control Center for a quick switch:
+- In Settings: go to Settings › General › AirDrop and tap Receiving Off .
+- In Control Center: swipe down from the top-right corner, touch and hold the group of controls at the top left (Wi‑Fi, Bluetooth and so on), tap the AirDrop button, then choose a setting.
+On the same Settings screen, two more switches are worth a look:
+- Bring Devices Together : sharing by holding two iPhones close, including NameDrop for contact details. It's on by default. Turn it off if you don't want a share to start when someone holds their phone near yours.
+- Use Cellular Data : lets a transfer finish over mobile data after you walk out of range. Turn it off to keep AirDrop local.
+On an iPad the steps are the same.
+### How do you turn off AirDrop on a Mac?
+Click Control Center in the menu bar, then the arrow next to AirDrop , and turn it off or choose Contacts Only . AirDrop is on when its icon is blue. The same choice is in System Settings › General › AirDrop & Continuity .
+### How do you turn off AirDrop completely?
+Block it with Screen Time. Then AirDrop stays off until someone enters the Screen Time passcode. This is the way to lock it off on a child's iPhone, or your own if you keep switching it back on.
+- Set a Screen Time passcode in Settings › Screen Time , different from your iPhone passcode.
+- On iOS 27: go to Settings › Screen Time › Content & Privacy Restrictions › Other Features and block AirDrop.
+- On iOS 26 and earlier: go to Settings › Screen Time › Content & Privacy Restrictions › Allowed Apps & Features and turn off AirDrop.
+If AirDrop is greyed out on your iPhone and you didn't do this, Screen Time or a work or school profile is blocking it. Check Settings › Screen Time and Settings › General › VPN & Device Management .
+### How do you stop strangers sending you photos?
+Keep AirDrop on Contacts Only or Receiving Off. Since iOS 26.2, Apple adds a second barrier: someone who isn't in your contacts must enter an AirDrop code that you give them before they can send. Together with these settings, that blocks almost all unwanted AirDrops:
+- Use Contacts Only or Receiving Off, never Everyone for 10 Minutes in a crowd.
+- Turn on Sensitive Content Warning: Settings › Privacy & Security › Sensitive Content Warning (iOS 17 and later). It blurs nude images arriving by AirDrop, Messages and more before you see them. The check happens on your iPhone, and Apple isn't told. In iOS 27 it also covers gore and violence.
+- Rename your iPhone in Settings › General › About › Name . Strangers see your device name in their AirDrop list, so "Sarah's iPhone" tells them who you are. Pick something neutral.
+- Forget people you approved with a code. An approval lasts 30 days. To end it sooner, open Contacts, find them in the Other Known list and tap Forget This Person .
+For children, Apple's Communication Safety is on by default for under-18s in a Family Sharing group, and covers AirDrop. Children under 13 need a parent's Screen Time passcode to view a flagged image.
+If someone sends you an explicit image
+Don't accept it. If you're in the UK, sending an unwanted sexual image is a criminal offence ("cyberflashing") since 31 January 2024, and the government named AirDrop as one way it happens; you can report it to the police. Elsewhere, laws differ. If you feel unsafe, move away and tell staff or the police.
+### What about photos people AirDrop to you on purpose?
+Accepted photos go straight into your Photos library, like any other photo. If one is private, it's now in your library, your Memories and your iCloud Photos, visible to anyone who can open Photos. Move it out of your library, as in how to hide photos on iPhone , and check the location and date it carries with our free EXIF viewer . To strip that data before you send a photo on, use the photo metadata remover . Both run in your browser, with no upload.
+Noxium, which we make, has a "Send to Noxium" option in the share sheet, so a photo can go into its encrypted vault and leave your library. See how to move photos into a vault app for the steps with any vault.
+### Questions people ask
+Does turning off Bluetooth or Wi‑Fi turn off AirDrop?
+It stops AirDrop working, since AirDrop needs both, but it's a blunt fix: you lose your headphones and Wi‑Fi too. Receiving Off stops AirDrop alone.
+Why does my AirDrop keep switching from Everyone to Contacts Only?
+That's by design since iOS 16.2. Everyone for 10 Minutes changes back to Contacts Only after 10 minutes, so you don't stay open to strangers.
+Why can't I change my AirDrop setting?
+Screen Time or a work or school profile is blocking it. Check Settings › Screen Time › Content & Privacy Restrictions ; you'll need the Screen Time passcode.
+Can people see my name on AirDrop?
+People who aren't your contacts see your device's name. Change it in Settings › General › About › Name .
+How do I turn off NameDrop?
+Go to Settings › General › AirDrop and turn off Bring Devices Together .
+Can someone AirDrop me if I'm on Contacts Only?
+Only people in your contacts, and, since iOS 26.2, people you've approved with an AirDrop code in the last 30 days. Strangers can't.
+### Sources
+- iPhone User Guide: Use AirDrop to send items to nearby devices . Control Center steps, AirDrop codes, Use Cellular Data. Checked 3 December 2026.
+- Apple Support: Use AirDrop on your iPhone or iPad . Everyone for 10 Minutes and when it changes back. Checked 3 December 2026.
+- iPhone User Guide: NameDrop . Bring Devices Together. Checked 3 December 2026.
+- Mac User Guide: Use AirDrop on your Mac . Checked 3 December 2026.
+- iPhone User Guide (iOS 27): Block features or content with Screen Time . Checked 3 December 2026.
+- Apple Support: Sensitive Content Warning and Communication Safety . Checked 3 December 2026.
+- Apple Platform Security: AirDrop security . The default setting and what strangers see. Checked 3 December 2026.
+- GOV.UK: cyberflashing a criminal offence from 31 January 2024 . Checked 3 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- How to hide photos on iPhone
+- Photo metadata remover
+- Hide apps on iPhone
+- Screenshot protection
+- All guides
+
+---
+
+# How to lock notes on iPhone
+
+URL: https://getnoxium.app/guides/lock-notes-iphone
+Last updated: 2026-12-03
+
+Guide · Hide and lock
+## How to lock notes on iPhone
+By Inertia Projects · Last updated 3 December 2026
+Short answer
+Open the note, tap the Note Actions button (⋯) and tap Lock . The first time, Notes asks whether to use your iPhone passcode or a separate Notes password. Pick the separate password if anyone else knows your passcode: a note locked with the passcode opens with the passcode. Locked notes in iCloud are end-to-end encrypted, but their titles stay visible.
+Locking a note takes three taps. Choosing how it's locked is the part that decides who can read it. This guide covers both choices, the notes that can't be locked, what happens if you forget the password, and how a locked note differs from locking the whole Notes app. Steps are for iOS 26 and iOS 27; where Apple changed something in iOS 27, we say so.
+### Should you lock notes with your passcode or a separate password?
+Use a separate Notes password if anyone else knows your iPhone passcode. Use the passcode if nobody does and you'd rather not remember another password. Here's the difference:
+The two ways to lock notes on iPhone. Source: Apple Support, checked 3 December 2026.
+iPhone passcode Custom Notes password
+Opens with Face ID, Touch ID or your iPhone passcode Face ID, Touch ID or the Notes password
+Someone who knows your passcode Can open your locked notes Can't, without the Notes password
+If you forget it Nothing extra to forget Old notes stay locked for good; Apple can't help
+End-to-end encrypted in iCloud Yes Yes
+Needs iCloud Keychain on; iOS 16 or later to open A password hint
+To set or change it, go to Settings › Apps › Notes › Password , choose the account if you have more than one, then tap Use Device Passcode or Use Custom Password . Each account has its own setting, so your iCloud notes and your On My iPhone notes can use different passwords.
+### How do you lock a note?
+Open it, tap Note Actions , tap Lock . In full:
+- Open the note in Notes. It must be in iCloud or On My iPhone (see the next section).
+- Tap the Note Actions button , the circle with three dots at the top. Apple's older articles call it More.
+- Tap Lock . The first time, choose your iPhone passcode or create a password and a hint, and choose whether Face ID can open notes.
+- Tap the lock icon at the top of the note to hide its contents now. Otherwise it locks again when you close Notes or your iPhone goes to sleep.
+To open it later, tap the note, then View Note , and use Face ID, Touch ID or the password. To take the lock off, open the note, tap Note Actions and tap Remove . That removes it on every device signed in to your Apple Account.
+Watch out
+Opening one locked note opens all your locked notes in that account for several minutes. Before you hand your iPhone to someone, tap Lock Now at the top of the notes list, or close Notes.
+### Why can't you lock a note?
+Because it has something Apple doesn't let you lock. In iOS 27, you can only lock notes in iCloud or On My iPhone, and not these:
+- Notes with video, audio, PDF or other file attachments. (iOS 26 named PDF, audio, video and Keynote, Pages or Numbers files.) Photos and scans are fine.
+- Notes with tags.
+- Quick Notes.
+- Notes shared with other people. Stop sharing first: Manage Shared Note › Stop Sharing .
+- Notes in a Gmail, Yahoo, Hotmail or other IMAP account.
+- Notes that use a feature from a newer version of Notes than the device you're on.
+- Any note, if you're signed in with a Managed Apple Account from work or school.
+The fix is usually to move the note to your iCloud account, remove the attachment or tags, or stop sharing it.
+### What if you forget your Notes password?
+You can set a new password for new notes, but notes locked with the old one stay locked until you remember it. Apple says it can't access locked notes or help you open them.
+- Try the hint. After 3 wrong tries, Notes shows the hint you set.
+- Reset for new notes: Settings › Apps › Notes › Password , choose the account, tap Reset Password , enter your Apple Account password, and set a new password or switch to the passcode.
+- Old notes: when you open one and type the new password, Notes shows the old hint. Enter the old password and Notes offers to move that note to the new one.
+If the passcode method suits you better, switching is safe: notes you open afterwards move to the passcode, and they stay readable even if you later turn the passcode off.
+### How secure are locked notes?
+Locked notes in iCloud are end-to-end encrypted, which Apple only does for a few kinds of data without Advanced Data Protection. Apple's security guide says a key is derived from your password with PBKDF2 and SHA-256, and the note and its attachments are encrypted with AES-GCM. The unencrypted copy is deleted.
+Three limits worth knowing:
+- The title shows. A locked note's title stays visible in the notes list. Name it something dull.
+- The passcode opens passcode-locked notes. Anyone who knows it, or watched you type it, can read them.
+- Copies elsewhere aren't locked. A photo you added from your library is still in Photos. Photos taken with the camera inside Notes go to Photos too if Settings › Apps › Notes › Save to Photos is on.
+### Can you lock the whole Notes app?
+Yes, since iOS 18. Touch and hold the Notes icon and tap Require Face ID . Notes then asks for Face ID, Touch ID or your passcode every time it opens, and keeps its contents out of search, notifications and Siri suggestions.
+It's a different kind of lock. Locking the app guards the app on one iPhone, with your passcode as the fallback, and isn't encryption. Locking a note encrypts that note on every device. You can use both. Apple's own apps can be locked but not hidden; see how to hide apps on iPhone for what each option does.
+### Can you use locked notes to hide photos?
+Yes, and it works better than the Hidden album against someone who knows your passcode, if you use a custom Notes password. Add photos with the Attachments button, lock the note, then delete the originals from Photos and empty Recently Deleted. Videos can't go in, since a note with video can't be locked.
+It's clumsy for more than a few photos: no albums, no videos, and every photo sits inside a note rather than a library. We compare it with the other options in which app to use to hide photos and is the iPhone Hidden album private .
+Noxium, which we make, is built for this. It keeps photos, videos and notes in a vault encrypted on the iPhone, opened with a pattern that isn't your passcode, with names, dates and places encrypted too. The free plan includes unlimited notes. See encrypted notes in Noxium .
+Get Noxium free on the App Store →
+### Questions people ask
+How do I lock notes with Face ID?
+Lock a note once, then turn on Face ID in Settings › Apps › Notes › Password . Face ID then opens locked notes. Apple warns not to rely on Face ID alone: you'll still need the password or passcode sometimes.
+Why is there no Lock option on my note?
+The note has something that can't be locked: a video, audio, PDF or file attachment, tags, sharing, or it's a Quick Note or in a Gmail-type account. Move it to iCloud and remove those first.
+Can someone with my passcode see my locked notes?
+Yes, if the notes are locked with your iPhone passcode. Not if they're locked with a custom Notes password they don't know.
+Can Apple read my locked notes?
+No. Apple says locked notes in iCloud are end-to-end encrypted and that it has no access to them, which is also why it can't help if you forget the password.
+Do locked notes stay locked on my iPad and Mac?
+Yes. The lock syncs with iCloud, so the note is locked on every device signed in to your Apple Account. A device needs iOS 16 or macOS 13 or later to open passcode-locked notes.
+How do I unlock a note permanently?
+Open the note, tap Note Actions and tap Remove . The lock comes off on all your devices.
+### Sources
+- iPhone User Guide (iOS 27): Lock your notes on iPhone , and the iOS 26 version . Steps, lock methods, notes that can't be locked, visible titles. Checked 3 December 2026.
+- Apple Support: How to lock or unlock notes on your iPhone or iPad . Reset, old passwords, end-to-end encryption. Checked 3 December 2026.
+- Apple Platform Security: Secure features in the Notes app . PBKDF2, SHA-256 and AES-GCM. Checked 3 December 2026.
+- iPhone User Guide: Add photos, video and more to notes . Save to Photos. Checked 3 December 2026.
+- iPhone User Guide: Lock or hide an app on iPhone . Require Face ID for the Notes app. Checked 3 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- App to hide photos
+- Hide apps on iPhone
+- Encrypted notes
+- Hide photos on iPad
+- All guides
+
+---
+
 # How to hide photos on iPhone: every method, and what each one protects
 
 URL: https://getnoxium.app/guides/how-to-hide-photos-on-iphone
@@ -2333,7 +2505,7 @@ Add the photo to a note, then lock the note. A locked note can use a password se
 - Add the photos with the camera button.
 - Tap the More (…) button and choose Lock , then pick Use iPhone Passcode or Create Password . A separate password lives in Settings › Apps › Notes › Password .
 - Delete the originals from Photos, then from Recently Deleted (see below).
-The limits, from Apple: Lock notes on iPhone : you can't lock a note that contains video, audio, PDFs or tags, or a note you share. If you forget a separate Notes password, Apple can't help you open those notes. Notes also have no albums or grid view.
+The limits, from Apple: Lock notes on iPhone : you can't lock a note that contains video, audio, PDFs or tags, or a note you share. If you forget a separate Notes password, Apple can't help you open those notes. Notes also have no albums or grid view. More on choosing the lock, and what to do if you forget it: how to lock notes on iPhone .
 ### When should you use a photo vault app?
 Use a vault app when photos must stay private from people who know your passcode, or when you have more than a handful. A good vault has its own code, encrypts files on the iPhone, and backs them up in a way you can restore.
 Many vault apps only put a PIN screen in front of ordinary files. Before you trust one with photos you can't replace, check four things:
@@ -6500,7 +6672,7 @@ WebP EXIF and XMP chunks The image data, transparency, animation and the color p
 Because the tool cuts the metadata out of the file instead of redrawing the picture, there's no quality loss and the file usually gets a little smaller. The color profile stays because without it colors can shift; it describes the display, not you. Rotation is the one tag worth keeping: iPhone JPEGs are often stored sideways with a tag that says how to turn them, and dropping it can show your photo on its side.
 ### What about iPhone HEIC photos?
 This tool doesn't clean HEIC files yet. On an iPhone you can still remove the location when you share: in Photos, select the photo, tap Share , tap Options at the top of the share sheet, and turn off Location . The same Options menu has All Photos Data , which you should leave off as well. That sends a copy without the location; the photo in your library keeps it.
-To stop new photos recording a location, go to Settings › Privacy & Security › Location Services › Camera and choose Never . To get JPEGs from the Camera in the first place, set Settings › Camera › Formats to Most Compatible . Photos that already exist keep their location until you remove it.
+To stop new photos recording a location, go to Settings › Privacy & Security › Location Services › Camera and choose Never . To get JPEGs from the Camera in the first place, set Settings › Camera › Formats to Most Compatible . Photos that already exist keep their location until you remove it. Photos you send by AirDrop keep their location unless you turn it off in Options; to stop strangers sending you photos, see how to turn off AirDrop .
 ### What happens to your photo?
 Nothing leaves your device. The page reads the file with your browser's own file reader, finds the metadata, and builds the clean copy in memory. There is no upload and no server that could keep a copy. To read the metadata it uses exifr , an open-source library that we serve from this site, not from a third party. The page does load Google Analytics, which counts visits as our privacy policy describes; it never receives your photo, its name or its metadata. You can turn off your connection after the page loads and the tool still works.
 ### What doesn't removing metadata protect?
