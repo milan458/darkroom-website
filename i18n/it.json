@@ -237,16 +237,15 @@
       "updated": "2026-11-18"
     },
     "/guides/how-encrypted-photo-vaults-work": {
-      "noindex": true,
-      "source": "2026-10-26",
-      "title": "Come funziona una cassaforte per foto cifrata",
-      "description": "La cifratura in una cassaforte per foto, senza gergo: chiavi, Argon2id, AES-256-GCM e backup. E come riconoscere quella che si limita a nascondere.",
+      "source": "2026-11-28",
+      "title": "Come funziona una cassaforte per foto cifrata: guida facile",
+      "description": "Come un’app cassaforte per foto cifra le tue foto: chiavi, Argon2id, AES-256-GCM e backup cifrati, senza gergo, e cosa dicono di usare 9 app rivali.",
       "headline": "Come funzionano le casseforti per foto cifrate, spiegato semplice",
-      "summary": "Chiavi, derivazione della chiave, AES-256-GCM e backup cifrati, spiegati senza gergo.",
+      "summary": "Chiavi, stiramento della chiave, AES-256-GCM e backup cifrati, spiegati senza gergo.",
       "crumb": "Come funziona la cifratura",
       "keyword": "cassaforte foto cifrata",
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-03"
     },
     "/guides/vaultaire-vs-keepsafe": {
       "noindex": true,

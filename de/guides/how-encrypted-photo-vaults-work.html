@@ -16,14 +16,24 @@
 
     gtag('config', 'G-WWNMHW99TP');
   </script>
-  <title>Wie funktioniert ein verschlüsselter Foto-Tresor?</title>
-  <meta name="description" content="Was Verschlüsselung im Foto-Tresor heißt: Schlüssel, Argon2id, AES-256-GCM und Backups, einfach erklärt. Und wie du Tresore erkennst, die nur verstecken.">
+  <title>Wie funktionieren Foto-Tresor-Apps? Verschlüsselung erklärt</title>
+  <meta name="description" content="Wie eine Foto-Tresor-App Fotos verschlüsselt: Schlüssel, Argon2id, AES-256-GCM und verschlüsselte Backups, einfach erklärt. Und was 9 andere Apps angeben.">
   <link rel="canonical" href="https://getnoxium.app/de/guides/how-encrypted-photo-vaults-work">
-  <meta name="robots" content="noindex, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="alternate" hreflang="en" href="https://getnoxium.app/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/guides/how-encrypted-photo-vaults-work">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Noxium">
-  <meta property="og:title" content="Wie funktioniert ein verschlüsselter Foto-Tresor?">
-  <meta property="og:description" content="Was Verschlüsselung im Foto-Tresor heißt: Schlüssel, Argon2id, AES-256-GCM und Backups, einfach erklärt. Und wie du Tresore erkennst, die nur verstecken.">
+  <meta property="og:title" content="Wie funktionieren Foto-Tresor-Apps? Verschlüsselung erklärt">
+  <meta property="og:description" content="Wie eine Foto-Tresor-App Fotos verschlüsselt: Schlüssel, Argon2id, AES-256-GCM und verschlüsselte Backups, einfach erklärt. Und was 9 andere Apps angeben.">
   <meta property="og:url" content="https://getnoxium.app/de/guides/how-encrypted-photo-vaults-work">
   <meta property="og:image" content="https://getnoxium.app/assets/og/noxium-og.png">
   <meta property="og:image:width" content="1200">
@@ -31,10 +41,10 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="de_DE">
   <meta property="article:published_time" content="2026-11-20">
-  <meta property="article:modified_time" content="2026-11-20">
+  <meta property="article:modified_time" content="2026-12-03">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Wie funktioniert ein verschlüsselter Foto-Tresor?">
-  <meta name="twitter:description" content="Was Verschlüsselung im Foto-Tresor heißt: Schlüssel, Argon2id, AES-256-GCM und Backups, einfach erklärt. Und wie du Tresore erkennst, die nur verstecken.">
+  <meta name="twitter:title" content="Wie funktionieren Foto-Tresor-Apps? Verschlüsselung erklärt">
+  <meta name="twitter:description" content="Wie eine Foto-Tresor-App Fotos verschlüsselt: Schlüssel, Argon2id, AES-256-GCM und verschlüsselte Backups, einfach erklärt. Und was 9 andere Apps angeben.">
   <meta name="twitter:image" content="https://getnoxium.app/assets/og/noxium-og.png">
   <meta name="twitter:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta name="apple-itunes-app" content="app-id=6824616093">
@@ -75,12 +85,12 @@
         "@type": "Article",
         "@id": "https://getnoxium.app/de/guides/how-encrypted-photo-vaults-work#article",
         "headline": "So funktionieren verschlüsselte Foto-Tresore, einfach erklärt",
-        "description": "Was Verschlüsselung im Foto-Tresor heißt: Schlüssel, Argon2id, AES-256-GCM und Backups, einfach erklärt. Und wie du Tresore erkennst, die nur verstecken.",
+        "description": "Wie eine Foto-Tresor-App Fotos verschlüsselt: Schlüssel, Argon2id, AES-256-GCM und verschlüsselte Backups, einfach erklärt. Und was 9 andere Apps angeben.",
         "url": "https://getnoxium.app/de/guides/how-encrypted-photo-vaults-work",
         "mainEntityOfPage": "https://getnoxium.app/de/guides/how-encrypted-photo-vaults-work",
         "image": "https://getnoxium.app/assets/guides/noxium-lock.jpg",
         "datePublished": "2026-11-20",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-03",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -121,18 +131,26 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Foto-Tresor-Apps verschlüsselt?",
+            "name": "Wie funktioniert eine Tresor-App?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Manche ja, manche nicht. Viele zeigen nur einen PIN-Bildschirm vor gewöhnlichen Dateien. Achte auf ein genanntes Verfahren wie AES-256 und auf Verschlüsselung auf dem Gerät vor dem Backup."
+              "text": "Sie speichert deine Fotos in der App hinter einem eigenen Code. Eine gute verschlüsselt außerdem jedes Foto mit einem Schlüssel, den nur dein Code öffnet, sodass die gespeicherten Dateien ohne ihn unlesbar sind."
             }
           },
           {
             "@type": "Question",
-            "name": "Was bedeutet Verschlüsselung nach militärischem Standard?",
+            "name": "Was ist die beste Verschlüsselungs-App fürs iPhone?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Meist nur AES, das Standardverfahren. Es sagt nichts darüber, wie der Schlüssel entsteht oder aufbewahrt wird, und das ist wichtiger."
+              "text": "Die eine beste gibt es nicht. Wähle einen Tresor, der sein Verfahren nennt (etwa AES-256-GCM), vor dem Backup auf dem Gerät verschlüsselt und deinen Code nicht per E-Mail zurücksetzen kann. Wir vergleichen Apps in unserem Vergleich der Tresor-Apps ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sind Foto-Tresor-Apps verschlüsselt?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Manche ja, manche sagen es nicht. Von den 9 Beschreibungen und Hilfeseiten anderer Anbieter in unserer Tabelle nennen 2 AES-256-GCM, 2 weitere AES, und 2 erwähnen Verschlüsselung gar nicht."
             }
           },
           {
@@ -140,7 +158,7 @@
             "name": "Was ist Argon2id?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Eine Schlüsselableitungsfunktion, die ein Passwort oder Muster langsam und mit viel Arbeitsspeicher in einen Schlüssel umwandelt, sodass das Erraten von Codes teuer wird."
+              "text": "Eine Schlüsselableitungsfunktion, die ein Passwort oder Muster in einen Schlüssel umwandelt und dabei für jeden Versuch eine feste Menge Speicher und Zeit braucht, sodass das Erraten von Codes teuer wird. Sie ist in RFC 9106 standardisiert."
             }
           },
           {
@@ -148,7 +166,7 @@
             "name": "Kann ein verschlüsselter Tresor gehackt werden?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Die Verschlüsselung selbst ist nicht die Schwachstelle. Kurze Codes, Codes, die jemand anderes gesehen hat, und unverschlüsselte Kopien an anderen Orten schon. Nutze einen langen Code und entferne die Originale nach dem Import."
+              "text": "Das Verfahren selbst ist nicht die Schwachstelle. Kurze Codes, Codes, die jemand anderes gesehen hat, und unverschlüsselte Kopien an anderen Orten schon. Nutze einen langen Code und entferne die Originale nach dem Import."
             }
           }
         ]
@@ -215,80 +233,105 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Anleitung · Verschlüsselung erklärt</p>
         <h1>So funktionieren verschlüsselte Foto-Tresore, einfach erklärt</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Von <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Zuletzt aktualisiert am <time datetime="2026-11-20">20. November 2026</time></span></p>
+        <p class="byline"><span>Von <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Veröffentlicht am <time datetime="2026-11-20">20. November 2026</time></span><span aria-hidden="true">·</span><span>Zuletzt aktualisiert am <time datetime="2026-12-03">3. Dezember 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Kurz gesagt</span>
-          <p>Ein verschlüsselter Foto-Tresor verwürfelt jedes Foto mit einem geheimen Schlüssel, sodass die Datei ohne ihn unlesbar ist. Deine PIN, dein Passwort oder dein Muster wird auf deinem iPhone in diesen Schlüssel umgewandelt (oder in einen Schlüssel, der ihn öffnet), und zwar absichtlich langsam, damit Raten teuer wird. Ein Tresor, der nur einen PIN-Bildschirm vor normale Dateien stellt, versteckt Fotos, verschlüsselt sie aber nicht.</p>
+          <p>Eine verschlüsselnde Foto-Tresor-App verwürfelt jedes Foto mit einem geheimen Schlüssel, sodass die gespeicherte Datei ohne ihn unlesbar ist. Deine PIN, dein Passwort oder dein Muster wird auf deinem iPhone in diesen Schlüssel umgewandelt (oder in einen Schlüssel, der ihn öffnet), und zwar absichtlich langsam, damit Raten teuer wird. Ein Tresor, der nur einen PIN-Bildschirm vor gewöhnliche Dateien stellt, versteckt Fotos, verschlüsselt sie aber nicht.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Tresor-Apps lieben das Wort „verschlüsselt“, manche legen noch „militärischen Standard“ drauf. Beides sagt dir wenig. Diese Anleitung erklärt ohne Mathe, was echte Verschlüsselung in einem Foto-Tresor bedeutet, damit du die Versprechen einer App lesen und einordnen kannst.</p>
+        <p>Eine Foto-Tresor-App verschlüsselt jedes Foto mit einem geheimen Schlüssel, sodass die Datei auf deinem iPhone oder in der Cloud ohne diesen Schlüssel unlesbar ist. Dein Code (eine PIN, ein Passwort oder ein Muster) öffnet den Schlüssel. Also ist der Code das, was ein Angreifer erraten muss. Dieser Ratgeber ist für alle, die „Wie funktioniert eine Tresor-App?“ oder „beste Verschlüsselungs-App fürs iPhone“ gesucht haben und die Sicherheitsversprechen eines Tresors lesen und verstehen wollen, ganz ohne Mathe.</p>
+        <p>Tresor-Apps lieben das Wort „verschlüsselt“. Für sich allein sagt es wenig. Die Abschnitte unten erklären, was zu echter Verschlüsselung gehört, was einige bekannte Apps über ihre sagen und wovor keine Verschlüsselung schützt.</p>
 
         <h2 id="lock-vs-encrypt">Was ist der Unterschied zwischen Verstecken und Verschlüsseln?</h2>
         <p>Verstecken stellt eine Tür vor ein normales Foto. Verschlüsseln macht aus dem Foto selbst unlesbare Daten.</p>
-        <p>Ein Tresor, der nur versteckt, speichert deine Fotos als gewöhnliche Bilddateien in der App und zeigt einen PIN-Bildschirm, bevor er sie anzeigt. Wer auf anderem Weg an diese Dateien kommt (ein Computer-Backup, ein Forensik-Tool, ein Fehler in der App), sieht die Fotos. Ein verschlüsselnder Tresor speichert nur verwürfelte Daten. Ohne den Schlüssel ist selbst eine perfekte Kopie der Dateien nutzlos.</p>
-
-        <h2 id="keys">Was ist ein Schlüssel?</h2>
-        <p>Ein Schlüssel ist eine lange Zufallszahl, mit der die Verschlüsselung Daten verwürfelt und wieder entwürfelt. Ein 256-Bit-Schlüssel hat etwa 10<sup>77</sup> mögliche Werte, weit mehr, als irgendein Computer durchprobieren könnte. Den Schlüssel selbst errät also niemand.</p>
-        <p>Deshalb greifen Angreifer nicht den Schlüssel an, sondern das, was ihn öffnet: deinen Code.</p>
+        <p>Ein Tresor, der nur versteckt, speichert deine Fotos als gewöhnliche Bilddateien in der App und zeigt einen PIN-Bildschirm, bevor er sie anzeigt. Wer auf anderem Weg an diese Dateien kommt (ein Computer-Backup, ein Forensik-Tool, ein Fehler in der App), sieht die Fotos. Ein verschlüsselnder Tresor speichert nur verwürfelte Daten. Ohne den Schlüssel ist selbst eine perfekte Kopie der Dateien nutzlos. Das iPhone-eigene Album „Ausgeblendet“ gehört zur ersten Sorte: <a href="/de/guides/is-iphone-hidden-album-private">Ist das Album „Ausgeblendet“ privat?</a> erklärt, warum.</p>
 
         <h2 id="stretching">Wie wird aus einer PIN oder einem Muster ein Schlüssel?</h2>
-        <p>Über eine Schlüsselableitungsfunktion, die deinen Code in einen Schlüssel umwandelt. Gute Funktionen sind absichtlich langsam und brauchen viel Arbeitsspeicher, sodass jeder Rateversuch echte Zeit kostet.</p>
-        <p>Das ist wichtig, weil Codes kurz sind. Eine 4-stellige PIN hat 10.000 Möglichkeiten. Dauert ein Versuch eine Mikrosekunde, probiert ein Computer alle in einer Hundertstelsekunde durch. Dauert jeder Versuch eine halbe Sekunde und braucht viel Speicher, dauert dieselbe Suche bei einer 4-stelligen PIN über eine Stunde, und mit jedem zusätzlichen Zeichen oder Punkt wächst sie enorm. Ein langes, zufälliges Passwort lässt sich praktisch nicht mehr erraten.</p>
+        <p>Über eine Schlüsselableitungsfunktion: ein Rezept, das deinen Code in einen Schlüssel verwandelt. Gute sind absichtlich langsam, die besten brauchen außerdem viel Arbeitsspeicher, sodass jeder Rateversuch echte Zeit und Hardware kostet.</p>
+        <p>Ein Schlüssel ist eine lange Zufallszahl. AES, das Verschlüsselungsverfahren, das die US-Normungsbehörde NIST in FIPS 197 standardisiert hat, nutzt Schlüssel mit 128, 192 oder 256 Bit (<a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST: AES</a>, Englisch). Ein 256-Bit-Schlüssel hat 2<sup>256</sup> mögliche Werte, etwa 10<sup>77</sup>. Den Schlüssel selbst errät also niemand. Angreifer nehmen sich stattdessen den Code vor, der ihn öffnet.</p>
+        <p>Deshalb ist das Strecken so wichtig. Eine 4-stellige PIN hat 10.000 Möglichkeiten. Dauert jeder Versuch eine Mikrosekunde, probiert ein Computer alle in einer Hundertstelsekunde durch. Dauert jeder Versuch eine halbe Sekunde, braucht dieselbe Suche etwa 83 Minuten, und jedes zusätzliche Zeichen oder jeder zusätzliche Bolzen vervielfacht sie.</p>
         <ul>
-          <li><strong>Argon2id</strong> ist die derzeit empfohlene Wahl. Es ist „speicherhart“, also teuer, mit Grafikkarten oder Spezialchips zu beschleunigen.</li>
-          <li><strong>PBKDF2</strong> ist älter und immer noch verbreitet. Es ist langsam, aber mit spezieller Hardware billiger anzugreifen.</li>
+          <li><strong>Argon2id</strong> ist eine „speicherharte“ Funktion: Jeder Versuch braucht eine feste Menge Arbeitsspeicher und Zeit, was spezielle Knack-Hardware verteuert. Ihr Standard, RFC 9106, macht Argon2id zu der Variante, die jede Umsetzung unterstützen muss, und nennt 64 MiB Speicher mit 3 Durchläufen als zweite empfohlene Einstellung für Geräte mit weniger Speicher (<a href="https://www.rfc-editor.org/rfc/rfc9106" rel="noopener">RFC 9106</a>, Englisch).</li>
+          <li><strong>Funktionen nach Art von PBKDF2</strong> wiederholen einen Hash sehr oft. Sie sind langsam, brauchen aber wenig Speicher. Die NIST-Richtlinie zur passwortbasierten Schlüsselableitung ist SP 800-132; 2023 kündigte NIST an, sie überarbeiten zu wollen (<a href="https://csrc.nist.gov/pubs/sp/800/132/final" rel="noopener">NIST SP 800-132</a>, Englisch).</li>
           <li><strong>Ein einfacher Hash oder gar nichts</strong> bedeutet, dass Rateversuche fast nichts kosten.</li>
         </ul>
-        <p>Noxium, unsere App, nutzt Argon2id mit 64 MiB Speicher und 3 Durchläufen, dazu ein zufälliges 128-Bit-Salt, damit dasselbe Muster nie zweimal denselben Schlüssel ergibt. Auf unserer Seite zur <a href="/de/features/pattern-lock">Mustersperre von Noxium</a> siehst du, wie viele Muster das 5×5-Raster erlaubt.</p>
+        <p>Dazu kommt ein zufälliges „Salt“, damit derselbe Code in zwei Tresoren nie denselben Schlüssel ergibt. Laut RFC 9106 reicht ein 128-Bit-Salt für alle Anwendungen. Noxium, unsere App, leitet seine Schlüssel per Argon2id aus deinem Muster ab, und das Muster wird nie gespeichert. Auf unserer <a href="/de/features/pattern-lock">Seite zur Mustersperre</a> siehst du, wie viele Muster die 5×5-Platte mit Bolzen erlaubt.</p>
 
-        <h2 id="aes">Was bedeutet AES-256-GCM?</h2>
-        <p>Es ist das Verfahren, das die Fotos verwürfelt, in einem Modus, der auch Manipulation erkennt.</p>
+        <h2 id="aes">Was bedeuten AES-256-GCM und „Schlüssel in Schlüsseln“?</h2>
+        <p>AES-256-GCM ist das Verfahren, das die Fotos verwürfelt, in einem Modus, der auch Manipulation erkennt.</p>
         <ul>
-          <li><strong>AES</strong> ist das Standardverfahren, das Behörden, Banken und dein iPhone selbst nutzen.</li>
+          <li><strong>AES</strong> ist das Standardverfahren (<a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST FIPS 197</a>, Englisch).</li>
           <li><strong>256</strong> ist die Schlüssellänge in Bit.</li>
-          <li><strong>GCM</strong> fügt ein Prüfkennzeichen hinzu: Wird auch nur ein Bit der verschlüsselten Datei verändert oder beschädigt, schlägt die Entschlüsselung fehl, statt ein kaputtes Foto zu liefern.</li>
+          <li><strong>GCM</strong> ist ein Modus, den NIST „authentifizierte Verschlüsselung“ nennt (<a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D</a>, Englisch). Wird die verschlüsselte Datei verändert oder beschädigt, schlägt die Entschlüsselung fehl, statt ein kaputtes Foto zu liefern.</li>
         </ul>
-        <p>„Verschlüsselung nach militärischem Standard“ heißt meist einfach AES. Interessant sind andere Fragen: Woraus entsteht der Schlüssel, wo wird er aufbewahrt, und ist auch das Backup verschlüsselt?</p>
-
-        <h2 id="wrapping">Warum nutzen gute Tresore „Schlüssel in Schlüsseln“?</h2>
-        <p>Damit du deinen Code ändern kannst, ohne jedes Foto neu zu verschlüsseln, und damit ein einzelner verratener Dateischlüssel nicht alle anderen preisgibt.</p>
+        <p>Werbewörter wie Verschlüsselung „nach militärischem Standard“ oder „auf Bankenniveau“ meinen meist einfach AES. Wichtig sind andere Fragen: Woraus entsteht der Schlüssel, wo wird er aufbewahrt, und ist auch das Backup verschlüsselt?</p>
+        <p>Gute Tresore nutzen außerdem Schlüssel in Schlüsseln, dieselbe Idee, die Apple für den Speicher des iPhone nutzt. Bei „Data Protection“, Apples Datenschutzsystem in iOS, hat jede Datei einen eigenen Schlüssel. Er wird von einem Klassenschlüssel umhüllt, und dieser wird vom Hardwareschlüssel des Geräts und bei manchen Klassen zusätzlich von deinem Code geschützt (<a href="https://support.apple.com/guide/security/sece8608431d/web" rel="noopener">Apple Platform Security: Data Protection</a>, Englisch). Ein Tresor macht dasselbe mit deinem Code:</p>
         <ol class="steps">
           <li>Dein Code wird zu einem <strong>Hüllschlüssel</strong> gestreckt.</li>
           <li>Der Hüllschlüssel öffnet einen zufälligen <strong>Tresorschlüssel</strong>, der nur verschlüsselt gespeichert ist.</li>
-          <li>Der Tresorschlüssel öffnet für jedes Foto, Video und jede Notiz einen eigenen zufälligen <strong>Dateischlüssel</strong>.</li>
+          <li>Der Tresorschlüssel öffnet die <strong>Dateischlüssel</strong>, die jedes Foto, Video und jede Notiz verschlüsseln.</li>
         </ol>
-        <p>Änderst du deinen Code, wird nur der Tresorschlüssel neu eingehüllt. Eine Wiederherstellungsphrase funktioniert genauso: Sie ist eine zweite Hülle um denselben Tresorschlüssel, also öffnet entweder der Code oder die Phrase den Tresor. Große Videos werden oft in Blöcken verschlüsselt, damit sie abspielen, ohne vorher die ganze Datei zu entschlüsseln. Noxium nutzt Blöcke von 1 MiB mit je eigenem Prüfkennzeichen. Die vollständige Schlüsselhierarchie steht in unserem <a href="/#security">Sicherheitsteil</a>, und jede Ebene wird auf unserer Seite zur <a href="/de/features/on-device-encryption">Verschlüsselung auf dem Gerät</a> erklärt.</p>
+        <p>Änderst du deinen Code, wird nur der Tresorschlüssel neu umhüllt, statt jedes Foto neu zu verschlüsseln. Eine Wiederherstellungsphrase kann eine zweite Hülle um denselben Tresorschlüssel sein, sodass entweder der Code oder die Phrase den Tresor öffnet. Die Ebenen von Noxium erklärt unsere Seite zur <a href="/de/features/on-device-encryption">Verschlüsselung auf dem Gerät</a>.</p>
 
         <h2 id="backup">Wie bleibt ein verschlüsseltes Backup privat?</h2>
-        <p>Indem auf dem iPhone verschlüsselt wird, bevor irgendetwas hochgeladen wird. Die Cloud speichert dann nur verwürfelte Daten. Das nennt man Ende-zu-Ende-Verschlüsselung.</p>
-        <p>Der Test ist einfach: Könnte die Firma deinen Code per E-Mail zurücksetzen und dir deine Fotos wiedergeben? Wenn ja, kommt sie an den Schlüssel, und das könnte auch jeder, der in ihre Systeme oder dein E-Mail-Konto eindringt. Wenn nein, kannst nur du das Backup entschlüsseln. Deshalb bedeutet es auch, den Zugang zu verlieren, wenn du Code und Wiederherstellungsphrase beide verlierst.</p>
-        <p>Noxium verschlüsselt Fotos, Vorschaubilder sowie ihre Namen, Daten und Orte auf dem iPhone und sichert dann nur diese verschlüsselten Daten in deiner eigenen privaten iCloud (CloudKit). Apple speichert sie, kann sie aber nicht lesen.</p>
+        <p>Indem auf dem iPhone verschlüsselt wird, bevor irgendetwas hochgeladen wird. Die Cloud speichert dann immer nur verwürfelte Daten. Das ist Ende-zu-Ende-Verschlüsselung.</p>
+        <p>Der Test ist einfach: Könnte die Firma deinen Code per E-Mail zurücksetzen und dir deine Fotos wiedergeben? Wenn ja, kommt sie an den Schlüssel, und das könnte auch jeder, der in ihre Systeme oder dein E-Mail-Konto eindringt. Wenn nein, kannst nur du das Backup entschlüsseln. Deshalb verlierst du auch den Zugang, wenn du sowohl deinen Code als auch deine Wiederherstellungsphrase verlierst. Ist dir das passiert, lies <a href="/de/guides/forgot-photo-vault-password">Passwort für den Foto-Tresor vergessen</a>.</p>
+        <p>Noxium verschlüsselt alles auf dem Gerät, auch Namen, Daten und Orte, und nur verschlüsselte Daten gehen in deine eigene private iCloud (CloudKit). Niemand kann dein Muster zurücksetzen: nicht wir und nicht Apple.</p>
+
+        <h2 id="ios">Verschlüsselt das iPhone meine Fotos nicht schon?</h2>
+        <p>Doch, mit Schlüsseln, die an dein Gerät und deinen Code gebunden sind. Ist das iPhone entsperrt, kann aber jeder, der es in der Hand hat, Fotos öffnen. Ein Tresor setzt deshalb ein zweites Schloss mit eigenem Schlüssel davor.</p>
+        <ul>
+          <li><strong>Auf dem iPhone.</strong> iOS verschlüsselt mit „Data Protection“ jede Datei mit einem eigenen Schlüssel, und die Schlüsselverwaltung beruht auf der Secure Enclave (<a href="https://support.apple.com/guide/security/sece3bee0835" rel="noopener">Apple Platform Security: Encryption overview</a>, Englisch). Das schützt ein verlorenes, gesperrtes iPhone. Es trennt aber nicht die Fotos einer App von jemandem, der deinen Code kennt.</li>
+          <li><strong>Das Album „Ausgeblendet“.</strong> Es lässt sich nur mit Face ID oder deinem Code öffnen, aber es ist derselbe Code, und das Album wird mit deinen anderen Geräten synchronisiert. Siehe <a href="/de/guides/lock-photos-iphone-face-id">Fotos auf dem iPhone sperren</a>.</li>
+          <li><strong>iCloud-Fotos.</strong> Beim Standard-Datenschutz hat Apple die Schlüssel. Ist der Erweiterte Datenschutz aktiv, sind iCloud-Fotos Ende-zu-Ende-verschlüsselt (<a href="https://support.apple.com/en-us/102651" rel="noopener">Apple: iCloud data security overview</a>, Englisch).</li>
+        </ul>
+        <p>Verschlüsselt ein Tresor mit einem Schlüssel aus seinem eigenen Code, öffnet ihn dein iPhone-Code allein nicht.</p>
+
+        <h2 id="spot">Woran erkennst du, ob eine Tresor-App wirklich verschlüsselt?</h2>
+        <p>Lies, was sie konkret nennt. Die eine beste Verschlüsselungs-App fürs iPhone für alle gibt es nicht, aber eine vertrauenswürdige sagt dir Folgendes:</p>
+        <ul>
+          <li>Das Verfahren und die Schlüsselableitung (zum Beispiel AES-256-GCM und Argon2id), nicht bloß „sicher“.</li>
+          <li>Dass auf dem Gerät verschlüsselt wird, vor dem Backup.</li>
+          <li>Ob sie deinen Code per E-Mail zurücksetzen kann. Wenn ja, kommt sie an deinen Schlüssel.</li>
+          <li>Dass ihr Backup mit deinem Schlüssel verschlüsselt ist, nicht bloß „sichere Cloud“.</li>
+          <li>Im Idealfall veröffentlichten Verschlüsselungscode oder eine unabhängige Prüfung.</li>
+        </ul>
+        <p>Hier steht, was eine Auswahl bekannter Tresor-Apps sagt. Wir geben ihre Angaben wieder, keine Testergebnisse.</p>
+        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="apps-caption">
+          <table class="data-table">
+            <caption id="apps-caption">Was die Beschreibung jeder App im US-App-Store (bei Keepsafe das Hilfe-Center) über Verschlüsselung sagt, geprüft am 28. November 2026</caption>
+            <thead><tr><th scope="col">App</th><th scope="col">Was sie über Verschlüsselung sagt</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/photo-vault-vaultaire/id6758529311" rel="noopener">Vaultaire</a></th><td>AES-256-GCM auf dem iPhone; ein zufälliger Dateischlüssel, den dein Muster öffnet; Backup wird verschlüsselt, bevor es in deine iCloud geht</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/obscura-encrypted-photo-vault/id6759755376" rel="noopener">Obscura</a></th><td>AES-256-GCM; 600.000 Runden Schlüsselableitung; ein Wiederherstellungsschlüssel aus 24 Wörtern; Verschlüsselungscode ist Open Source</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/encamera-encrypted-photo-vault/id1639202616" rel="noopener">Encamera</a></th><td>Verschlüsselt alle Medien; Code offen einsehbar; Verfahren in der Beschreibung nicht genannt</td></tr>
+              <tr><th scope="row"><a href="https://support.getkeepsafe.com/hc/en-us/articles/360035454311-How-does-Keepsafe-protect-my-data" rel="noopener">Keepsafe</a></th><td>256-Bit-AES, Dateien im Ruhezustand verschlüsselt, verschlüsselte Backups (Hilfe-Center)</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/secret-photos-kyms/id471303390" rel="noopener">KYMS</a></th><td>AES; Schlüssellänge und Modus nicht genannt</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/privault-private-photo-vault/id1186436980" rel="noopener">Privault</a></th><td>„Verschlüsselter Speicher“, der sich mit deinem Code öffnet; Verfahren nicht genannt</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/private-photo-vault-pic-safe/id417571834" rel="noopener">Private Photo Vault</a></th><td>„Verschlüsseltes Cloud-Backup“; Verfahren nicht genannt</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/spv-secret-photo-vault/id1449239240" rel="noopener">SPV - Secret Photo Vault</a></th><td>Nicht erwähnt; PIN-Schutz, nur auf dem Gerät gespeichert</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/hide-photos-video-hide-it-pro/id523488488" rel="noopener">Hide it Pro</a></th><td>Nicht erwähnt</td></tr>
+              <tr class="is-noxium"><th scope="row">Noxium<small>Unsere App</small></th><td>AES-256-GCM auf dem Gerät, Schlüssel per Argon2id aus deinem Muster; nur verschlüsselte Daten verlassen das Gerät</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>„Nicht erwähnt“ beweist nicht, dass eine App nicht verschlüsselt. Es heißt nur, dass du es aus dem, was der Entwickler veröffentlicht, nicht erkennen kannst. Veröffentlichter Code hilft, ist aber kein Audit. Er deckt vielleicht nur den Verschlüsselungsteil ab, und ob die App-Store-Version wirklich diesem Code entspricht, kannst du kaum prüfen. Noxium ist nicht Open Source; stattdessen beschreiben wir auf unserer Seite zur <a href="/de/features/on-device-encryption">Verschlüsselung auf dem Gerät</a>, was es nutzt. Ausführliche Bewertungen App für App findest du unter <a href="/de/best-photo-vault-apps-iphone">die besten Foto-Tresor-Apps fürs iPhone</a>.</p>
 
         <h2 id="limits">Wovor schützt Verschlüsselung nicht?</h2>
         <ul>
-          <li><strong>Jemand sieht zu, wie du deinen Code eingibst,</strong> oder zwingt dich, ihn einzugeben.</li>
-          <li><strong>Ein offener Tresor.</strong> Solange er entsperrt auf dem Bildschirm ist, sind die Fotos sichtbar. Gute Apps sperren schnell und verbergen den Inhalt im App-Umschalter.</li>
+          <li><strong>Jemand sieht zu, wie du deinen Code eingibst,</strong> oder zwingt dich, ihn einzugeben. Ein <a href="/de/guides/what-is-a-decoy-vault">Tarntresor</a> hilft im zweiten Fall, nicht im ersten.</li>
+          <li><strong>Ein offener Tresor.</strong> Solange er entsperrt auf dem Bildschirm ist, sind die Fotos sichtbar. Gute Apps verbergen den Inhalt im App-Umschalter; Noxium verbirgt ihn auch bei Bildschirmaufnahmen. Ein Bildschirmfoto kann keine verhindern: siehe <a href="/guides/photo-vault-screenshot-protection">Bildschirmfoto-Schutz in Foto-Tresoren</a>.</li>
           <li><strong>Ein kurzer Code.</strong> Langsame Schlüsselableitung hilft, aber eine 4-stellige PIN lässt sich trotzdem vollständig durchprobieren.</li>
           <li><strong>Kopien außerhalb des Tresors,</strong> etwa Originale in Fotos, Nachrichten oder „Zuletzt gelöscht“.</li>
         </ul>
-
-        <h2 id="spot">Woran erkennst du, ob ein Tresor wirklich verschlüsselt?</h2>
-        <ul>
-          <li>Er nennt das Verfahren und die Schlüsselableitung (zum Beispiel AES-256-GCM und Argon2id oder PBKDF2), nicht bloß „sicher“.</li>
-          <li>Er sagt, dass auf dem Gerät verschlüsselt wird, vor dem Backup.</li>
-          <li>Er kann deinen Code nicht per E-Mail zurücksetzen, oder er sagt ehrlich, dass er es kann.</li>
-          <li>Sein Backup wird als mit deinem Schlüssel verschlüsselt beschrieben, nicht nur als „sichere Cloud“.</li>
-          <li>Im Idealfall ist der Verschlüsselungscode Open Source oder unabhängig geprüft.</li>
-        </ul>
-        <p>Im Oktober 2026 nannten nur 2 der 17 Tresor-Apps, die wir verglichen haben, AES-256-GCM in ihrer App-Store-Beschreibung. Alle findest du in <a href="/de/best-photo-vault-apps-iphone">unserem Vergleich</a>.</p>
         <figure class="shot">
           <img src="/assets/guides/noxium-lock.jpg" alt="Sperrbildschirm von Noxium: Das Muster wird mit Argon2id zu dem Schlüssel gestreckt, der den Tresor öffnet" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>In Noxium wird dein Muster nie gespeichert. Es wird mit Argon2id zu dem Schlüssel gestreckt, der deinen Tresor öffnet.</figcaption>
+          <figcaption>In Noxium wird dein Muster nie gespeichert. Die Schlüssel entstehen per Argon2id daraus.</figcaption>
         </figure>
 
         <div class="cta-card">
@@ -303,23 +346,37 @@
         <h2 id="faq">Häufige Fragen</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Sind Foto-Tresor-Apps verschlüsselt?</span></span></summary>
-            <div class="faq-body"><p>Manche ja, manche nicht. Viele zeigen nur einen PIN-Bildschirm vor gewöhnlichen Dateien. Achte auf ein genanntes Verfahren wie AES-256 und auf Verschlüsselung auf dem Gerät vor dem Backup.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Wie funktioniert eine Tresor-App?</span></span></summary>
+            <div class="faq-body"><p>Sie speichert deine Fotos in der App hinter einem eigenen Code. Eine gute verschlüsselt außerdem jedes Foto mit einem Schlüssel, den nur dein Code öffnet, sodass die gespeicherten Dateien ohne ihn unlesbar sind.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Was bedeutet Verschlüsselung nach militärischem Standard?</span></span></summary>
-            <div class="faq-body"><p>Meist nur AES, das Standardverfahren. Es sagt nichts darüber, wie der Schlüssel entsteht oder aufbewahrt wird, und das ist wichtiger.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Was ist die beste Verschlüsselungs-App fürs iPhone?</span></span></summary>
+            <div class="faq-body"><p>Die eine beste gibt es nicht. Wähle einen Tresor, der sein Verfahren nennt (etwa AES-256-GCM), vor dem Backup auf dem Gerät verschlüsselt und deinen Code nicht per E-Mail zurücksetzen kann. Wir vergleichen Apps in <a href="/de/best-photo-vault-apps-iphone">unserem Vergleich der Tresor-Apps</a>.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Sind Foto-Tresor-Apps verschlüsselt?</span></span></summary>
+            <div class="faq-body"><p>Manche ja, manche sagen es nicht. Von den 9 Beschreibungen und Hilfeseiten anderer Anbieter in unserer Tabelle nennen 2 AES-256-GCM, 2 weitere AES, und 2 erwähnen Verschlüsselung gar nicht.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Was ist Argon2id?</span></span></summary>
-            <div class="faq-body"><p>Eine Schlüsselableitungsfunktion, die ein Passwort oder Muster langsam und mit viel Arbeitsspeicher in einen Schlüssel umwandelt, sodass das Erraten von Codes teuer wird.</p></div>
+            <div class="faq-body"><p>Eine Schlüsselableitungsfunktion, die ein Passwort oder Muster in einen Schlüssel umwandelt und dabei für jeden Versuch eine feste Menge Speicher und Zeit braucht, sodass das Erraten von Codes teuer wird. Sie ist in RFC 9106 standardisiert.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Kann ein verschlüsselter Tresor gehackt werden?</span></span></summary>
-            <div class="faq-body"><p>Die Verschlüsselung selbst ist nicht die Schwachstelle. Kurze Codes, Codes, die jemand anderes gesehen hat, und unverschlüsselte Kopien an anderen Orten schon. Nutze einen langen Code und entferne die Originale nach dem Import.</p></div>
+            <div class="faq-body"><p>Das Verfahren selbst ist nicht die Schwachstelle. Kurze Codes, Codes, die jemand anderes gesehen hat, und unverschlüsselte Kopien an anderen Orten schon. Nutze einen langen Code und entferne die Originale nach dem Import.</p></div>
           </details>
         </div>
 
+        <h2 id="sources">Quellen</h2>
+        <ul>
+          <li><a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST: AES (FIPS 197)</a>. AES als Standardverfahren und seine Schlüssellängen. Geprüft am 28. November 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D: GCM and GMAC</a>. GCM als authentifizierte Verschlüsselung. Geprüft am 28. November 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106" rel="noopener">RFC 9106: Argon2</a>. Argon2id als Hauptvariante, seine empfohlenen Einstellungen und die Salt-Länge. Geprüft am 28. November 2026.</li>
+          <li><a href="https://support.apple.com/guide/security/sece8608431d/web" rel="noopener">Apple Platform Security: Data Protection</a>. Dateischlüssel auf dem iPhone, umhüllt von Klassenschlüsseln. Geprüft am 28. November 2026.</li>
+          <li><a href="https://support.apple.com/en-us/102651" rel="noopener">Apple Support: iCloud data security overview</a>. Wann iCloud-Fotos Ende-zu-Ende-verschlüsselt sind. Geprüft am 28. November 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>So ist dieser Ratgeber entstanden: mit KI-Hilfe entworfen und dann von Inertia Projects, dem Entwickler von Noxium, anhand der obigen Quellen geprüft.</em></p>
         <p><em>Etwas falsch oder veraltet? Schreib an <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>, dann korrigieren wir es.</em></p>
       </article>
 
@@ -328,14 +385,14 @@
           <p class="toc-title">Auf dieser Seite</p>
           <ol>
             <li><a href="#lock-vs-encrypt">Verstecken oder verschlüsseln</a></li>
-            <li><a href="#keys">Was ein Schlüssel ist</a></li>
             <li><a href="#stretching">Vom Code zum Schlüssel</a></li>
-            <li><a href="#aes">AES-256-GCM</a></li>
-            <li><a href="#wrapping">Schlüssel in Schlüsseln</a></li>
+            <li><a href="#aes">AES-256-GCM und Schlüssel in Schlüsseln</a></li>
             <li><a href="#backup">Verschlüsselte Backups</a></li>
+            <li><a href="#ios">Die Verschlüsselung des iPhone</a></li>
+            <li><a href="#spot">So erkennst du echte Verschlüsselung</a></li>
             <li><a href="#limits">Was Verschlüsselung nicht kann</a></li>
-            <li><a href="#spot">So erkennst du den Unterschied</a></li>
             <li><a href="#faq">Häufige Fragen</a></li>
+            <li><a href="#sources">Quellen</a></li>
           </ol>
         </nav>
         <!-- build:related -->

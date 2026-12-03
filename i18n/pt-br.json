@@ -237,16 +237,15 @@
       "updated": "2026-11-18"
     },
     "/guides/how-encrypted-photo-vaults-work": {
-      "noindex": true,
-      "source": "2026-10-26",
-      "title": "Como funciona um cofre de fotos criptografado",
-      "description": "O que criptografia quer dizer num cofre de fotos: chaves, Argon2id, AES-256-GCM e backups, sem jargão, e como identificar um cofre que só esconde.",
+      "source": "2026-11-28",
+      "title": "Como funciona um cofre de fotos criptografado, sem jargão",
+      "description": "Como um app de cofre de fotos criptografa suas fotos: chaves, Argon2id, AES-256-GCM e backups criptografados, sem jargão, e o que 9 apps rivais dizem usar.",
       "headline": "Como funcionam os cofres de fotos criptografados, sem complicação",
-      "summary": "Chaves, derivação de chave, AES-256-GCM e backups criptografados, explicados sem jargão.",
+      "summary": "Chaves, alongamento de chave, AES-256-GCM e backups criptografados, explicados sem jargão.",
       "crumb": "Como funciona a criptografia",
       "keyword": "cofre de fotos criptografado",
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-03"
     },
     "/guides/vaultaire-vs-keepsafe": {
       "noindex": true,

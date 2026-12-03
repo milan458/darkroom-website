@@ -296,15 +296,15 @@
       "updated": "2026-11-18"
     },
     "/guides/how-encrypted-photo-vaults-work": {
-      "source": "2026-10-26",
-      "title": "照片保險庫加密原理，一次看懂",
-      "description": "照片保險庫的加密是什麼？用白話說明金鑰、Argon2id、AES-256-GCM 和加密備份，並教你分辨只是隱藏的 App。",
-      "headline": "加密照片保險庫如何運作，一次說清楚",
-      "summary": "用白話說明金鑰、金鑰衍生、AES-256-GCM 和加密備份。",
+      "source": "2026-11-28",
+      "title": "照片保險庫 App 原理：加密一次看懂",
+      "description": "照片保險庫 App 如何加密照片？用白話說明金鑰、Argon2id、AES-256-GCM 和加密備份，並整理 9 款其他 App 的說法。",
+      "headline": "加密照片保險庫如何運作，用白話說清楚",
+      "summary": "用白話說明金鑰、金鑰延展、AES-256-GCM 和加密備份。",
       "crumb": "加密原理",
       "keyword": "照片保險庫 加密 原理",
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-03"
     },
     "/guides/vaultaire-vs-keepsafe": {
       "source": "2026-11-12",

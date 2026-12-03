@@ -16,18 +16,24 @@
 
     gtag('config', 'G-WWNMHW99TP');
   </script>
-  <title>照片保險庫加密原理，一次看懂</title>
-  <meta name="description" content="照片保險庫的加密是什麼？用白話說明金鑰、Argon2id、AES-256-GCM 和加密備份，並教你分辨只是隱藏的 App。">
+  <title>照片保險庫 App 原理：加密一次看懂</title>
+  <meta name="description" content="照片保險庫 App 如何加密照片？用白話說明金鑰、Argon2id、AES-256-GCM 和加密備份，並整理 9 款其他 App 的說法。">
   <link rel="canonical" href="https://getnoxium.app/zh-hant/guides/how-encrypted-photo-vaults-work">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="alternate" hreflang="en" href="https://getnoxium.app/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/guides/how-encrypted-photo-vaults-work">
   <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/guides/how-encrypted-photo-vaults-work">
   <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/guides/how-encrypted-photo-vaults-work">
   <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/guides/how-encrypted-photo-vaults-work">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Noxium">
-  <meta property="og:title" content="照片保險庫加密原理，一次看懂">
-  <meta property="og:description" content="照片保險庫的加密是什麼？用白話說明金鑰、Argon2id、AES-256-GCM 和加密備份，並教你分辨只是隱藏的 App。">
+  <meta property="og:title" content="照片保險庫 App 原理：加密一次看懂">
+  <meta property="og:description" content="照片保險庫 App 如何加密照片？用白話說明金鑰、Argon2id、AES-256-GCM 和加密備份，並整理 9 款其他 App 的說法。">
   <meta property="og:url" content="https://getnoxium.app/zh-hant/guides/how-encrypted-photo-vaults-work">
   <meta property="og:image" content="https://getnoxium.app/assets/og/noxium-og.png">
   <meta property="og:image:width" content="1200">
@@ -35,10 +41,10 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="zh_TW">
   <meta property="article:published_time" content="2026-11-20">
-  <meta property="article:modified_time" content="2026-11-20">
+  <meta property="article:modified_time" content="2026-12-03">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="照片保險庫加密原理，一次看懂">
-  <meta name="twitter:description" content="照片保險庫的加密是什麼？用白話說明金鑰、Argon2id、AES-256-GCM 和加密備份，並教你分辨只是隱藏的 App。">
+  <meta name="twitter:title" content="照片保險庫 App 原理：加密一次看懂">
+  <meta name="twitter:description" content="照片保險庫 App 如何加密照片？用白話說明金鑰、Argon2id、AES-256-GCM 和加密備份，並整理 9 款其他 App 的說法。">
   <meta name="twitter:image" content="https://getnoxium.app/assets/og/noxium-og.png">
   <meta name="twitter:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta name="apple-itunes-app" content="app-id=6824616093">
@@ -78,13 +84,13 @@
       {
         "@type": "Article",
         "@id": "https://getnoxium.app/zh-hant/guides/how-encrypted-photo-vaults-work#article",
-        "headline": "加密照片保險庫如何運作，一次說清楚",
-        "description": "照片保險庫的加密是什麼？用白話說明金鑰、Argon2id、AES-256-GCM 和加密備份，並教你分辨只是隱藏的 App。",
+        "headline": "加密照片保險庫如何運作，用白話說清楚",
+        "description": "照片保險庫 App 如何加密照片？用白話說明金鑰、Argon2id、AES-256-GCM 和加密備份，並整理 9 款其他 App 的說法。",
         "url": "https://getnoxium.app/zh-hant/guides/how-encrypted-photo-vaults-work",
         "mainEntityOfPage": "https://getnoxium.app/zh-hant/guides/how-encrypted-photo-vaults-work",
         "image": "https://getnoxium.app/assets/guides/noxium-lock.jpg",
         "datePublished": "2026-11-20",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-03",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -125,18 +131,26 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "照片保險庫 App 有加密嗎？",
+            "name": "保險庫 App 是怎麼運作的？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "有些有，有些沒有。很多 App 只是在一般檔案前面擋一個 PIN 碼畫面。請找有沒有寫出加密演算法（例如 AES-256），以及是否在備份前就在裝置上加密。"
+              "text": "它把你的照片存在 App 裡，用自己的密碼擋著。好的 App 還會用只有你的密碼打得開的金鑰加密每張照片，所以存下來的檔案沒有密碼就讀不出來。"
             }
           },
           {
             "@type": "Question",
-            "name": "軍規等級加密是什麼意思？",
+            "name": "iPhone 最好的加密 App 是哪一款？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "通常就只是 AES 這個標準演算法。它沒有告訴你金鑰怎麼產生、存放在哪裡，而這些更重要。"
+              "text": "沒有唯一最好的。請選擇寫明加密演算法（例如 AES-256-GCM）、在備份前於裝置上加密，而且無法用電子郵件重設密碼的保險庫。我們在 保險庫 App 比較 中比較了各款 App。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "照片保險庫 App 有加密嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "有些有，有些沒說。在我們表格裡 9 款其他 App 的介紹和說明頁中，2 款寫明 AES-256-GCM，另外 2 款寫明 AES，還有 2 款完全沒提到加密。"
             }
           },
           {
@@ -144,15 +158,15 @@
             "name": "Argon2id 是什麼？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "一種金鑰衍生函數，會緩慢地、用大量記憶體把密碼或圖形轉換成加密金鑰，讓猜密碼的代價變高。"
+              "text": "一種金鑰衍生函數，把密碼或圖形轉成金鑰，每次猜測都要用掉固定份量的記憶體和時間，讓猜密碼變得很花成本。它在 RFC 9106 中標準化。"
             }
           },
           {
             "@type": "Question",
-            "name": "加密保險庫會被駭嗎？",
+            "name": "加密的保險庫會被駭嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "弱點不在加密本身，而在太短的密碼、被別人看到的密碼，以及留在其他地方的未加密副本。請用長一點的密碼，匯入後刪除原始檔。"
+              "text": "弱點不在加密演算法本身，而在太短的密碼、被別人看到的密碼，以及留在其他地方沒加密的副本。請使用長一點的密碼，匯入後刪除原始檔。"
             }
           }
         ]
@@ -217,82 +231,107 @@
         </nav>
         <!-- /build:breadcrumbs -->
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>指南 · 加密原理</p>
-        <h1>加密照片保險庫如何運作，一次說清楚</h1>
+        <h1>加密照片保險庫如何運作，用白話說清楚</h1>
         <!-- build:byline -->
-        <p class="byline"><span>作者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>最後更新：<time datetime="2026-11-20">2026年11月20日</time></span></p>
+        <p class="byline"><span>作者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>發表於<time datetime="2026-11-20">2026年11月20日</time></span><span aria-hidden="true">·</span><span>最後更新：<time datetime="2026-12-03">2026年12月3日</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">簡短回答</span>
-          <p>加密照片保險庫會用一把祕密金鑰把每張照片打亂，沒有金鑰，檔案就無法讀取。你的 PIN 碼、密碼或圖形會在手機上轉換成這把金鑰（或能打開它的金鑰），而且刻意放慢，讓猜測的代價變高。如果保險庫只是在一般檔案前面擋一個 PIN 碼畫面，那只是把照片藏起來，並沒有加密。</p>
+          <p>會加密的照片保險庫 App，會用一把祕密金鑰把每張照片打亂，存下來的檔案沒有這把金鑰就讀不出來。你的 PIN 碼、密碼或圖形會在手機上轉換成這把金鑰（或能打開它的金鑰），而且刻意轉得很慢，讓每次猜測都要付出代價。只在一般檔案前面擋一個 PIN 碼畫面的保險庫，是把照片藏起來，不是加密。</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>保險庫 App 很愛用「加密」這個詞，有些還加上「軍規等級」。這兩個詞其實都說明不了什麼。這篇指南不用數學，說明照片保險庫真正的加密是怎麼回事，讓你看懂 App 的宣傳詞到底代表什麼。</p>
+        <p>照片保險庫 App 的運作方式，是用一把祕密金鑰加密每張照片，所以存在手機或雲端的檔案，沒有這把金鑰就讀不出來。打開金鑰的是你的密碼（PIN 碼、密碼或圖形），所以攻擊者要猜的就是這組密碼。這篇指南寫給搜尋過「保險庫 App 原理」或「iPhone 加密 App 推薦」的人：不談數學，讓你看得懂保險庫的安全說明到底是什麼意思。</p>
+        <p>保險庫 App 很愛用「加密」這個詞，但光是這兩個字說明不了什麼。下面幾節會說明真正的加密包含哪些東西、幾款熱門 App 怎麼描述自己的加密，以及哪些情況是任何加密都保護不了的。</p>
 
-        <h2 id="lock-vs-encrypt">隱藏照片和加密照片有什麼不同？</h2>
-        <p>隱藏是在一般照片前面加一道門。加密是把照片本身變成無法讀取的資料。</p>
-        <p>只做隱藏的保險庫，會把照片當成一般圖片檔存在 App 裡，顯示前先跳出 PIN 碼畫面。任何人只要從別的管道拿到這些檔案（電腦備份、鑑識工具、程式錯誤），就能看到照片。會加密的保險庫只存打亂後的資料。沒有金鑰，就算把檔案完整複製下來也沒用。</p>
+        <h2 id="lock-vs-encrypt">把照片「藏起來」和「加密」有什麼不同？</h2>
+        <p>藏起來，是在一張普通照片前面裝一扇門。加密，是把照片本身變成讀不出來的資料。</p>
+        <p>只會藏的保險庫，把照片當成普通圖檔存在 App 裡，顯示之前先跳出 PIN 碼畫面。只要有人從別的管道拿到這些檔案（電腦備份、鑑識工具、程式錯誤），照片就一覽無遺。會加密的保險庫只存打亂後的資料，沒有金鑰，就算把檔案完整複製一份也沒用。iPhone 內建的「已隱藏」相簿屬於前者，原因請看<a href="/zh-hant/guides/is-iphone-hidden-album-private">iPhone 的「已隱藏」相簿安全嗎？</a>。</p>
 
-        <h2 id="keys">什麼是加密金鑰？</h2>
-        <p>金鑰是一個很長的隨機數，加密時用它把資料打亂、再還原。256 位元的金鑰大約有 10<sup>77</sup> 種可能，遠超過任何電腦能嘗試的數量，所以沒有人能猜中金鑰本身。</p>
-        <p>因此攻擊者不會去找金鑰，而是去找能打開它的東西：你的密碼。</p>
-
-        <h2 id="stretching">PIN 碼或圖形怎麼變成金鑰？</h2>
-        <p>靠「金鑰衍生函數」把你的密碼轉換成金鑰。好的金鑰衍生函數刻意又慢又吃記憶體，讓每一次猜測都要花上真正的時間。</p>
-        <p>這很重要，因為密碼都很短。4 位數的 PIN 碼只有 10,000 種可能。如果每次猜測只要 1 微秒，電腦在百分之一秒內就能全部試完。如果每次猜測要 0.5 秒和大量記憶體，同樣的搜尋就算是 4 位數 PIN 碼也要超過一小時，而且每多一個字元或圓點，時間就會大幅增加。又長又隨機的密碼，實際上就猜不出來了。</p>
+        <h2 id="stretching">PIN 碼或圖形怎麼變成加密金鑰？</h2>
+        <p>靠「金鑰衍生函數」，也就是把密碼轉成金鑰的一套做法。好的金鑰衍生函數刻意做得很慢，最好的還很吃記憶體，讓每次猜測都要付出真實的時間和硬體成本。</p>
+        <p>金鑰是一個很長的隨機數字。美國 NIST 在 FIPS 197 標準化的加密演算法 AES，使用 128、192 或 256 位元的金鑰（<a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST: AES</a>，英文）。256 位元的金鑰有 2<sup>256</sup> 種可能的值，大約是 10<sup>77</sup>，所以沒有人能猜中金鑰本身。攻擊者會轉而針對打開金鑰的密碼。</p>
+        <p>這就是「延展」重要的原因。4 位數的 PIN 碼只有 10,000 種可能。如果每次猜測只要 1 微秒，電腦在百分之一秒內就能全部試完。如果每次猜測要 0.5 秒，同樣的搜尋大約要 83 分鐘，而每多一個字元或一顆螺栓，時間都會成倍增加。</p>
         <ul>
-          <li><strong>Argon2id</strong> 是目前推薦的選擇。它屬於「記憶體密集型」，想用顯示卡或專用晶片加速，成本很高。</li>
-          <li><strong>PBKDF2</strong> 比較舊，但仍很常見。它也很慢，只是用專門硬體攻擊的成本比較低。</li>
+          <li><strong>Argon2id</strong> 是「記憶體密集型」函數：每次猜測除了時間，還需要固定份量的記憶體，墊高了專用破解硬體的成本。它的標準 RFC 9106 規定 Argon2id 是每個實作都必須支援的版本，並把 64 MiB 記憶體、3 次運算列為給記憶體較少的裝置用的第二組建議設定（<a href="https://www.rfc-editor.org/rfc/rfc9106" rel="noopener">RFC 9106</a>，英文）。</li>
+          <li><strong>PBKDF2 這類函數</strong>會把雜湊重複很多次。它們很慢，但用不到多少記憶體。NIST 針對以密碼衍生金鑰的指引是 SP 800-132，NIST 在 2023 年表示打算修訂（<a href="https://csrc.nist.gov/pubs/sp/800/132/final" rel="noopener">NIST SP 800-132</a>，英文）。</li>
           <li><strong>只用簡單的雜湊，或什麼都沒有，</strong>代表猜測幾乎不花成本。</li>
         </ul>
-        <p>我們開發的 Noxium 使用 Argon2id，搭配 64 MiB 記憶體和 3 次運算，再加上隨機的 128 位元鹽值，讓同一個圖形永遠不會產生兩次相同的金鑰。5×5 的格線能畫出多少種圖形，請看 <a href="/zh-hant/features/pattern-lock">Noxium 的圖形鎖</a>頁面。</p>
+        <p>過程中還會混入隨機的「鹽值」，讓同一組密碼在兩個保險庫裡永遠不會產生同一把金鑰。RFC 9106 指出，128 位元的鹽值對所有用途都足夠。我們開發的 Noxium 用 Argon2id 從你的圖形衍生金鑰，而圖形本身從不儲存。5×5 螺栓板能畫出多少種圖形，請看我們的<a href="/zh-hant/features/pattern-lock">圖形鎖頁面</a>。</p>
 
-        <h2 id="aes">AES-256-GCM 是什麼意思？</h2>
-        <p>它是打亂照片的加密演算法，使用的模式還能偵測竄改。</p>
+        <h2 id="aes">AES-256-GCM 和「金鑰裡的金鑰」是什麼意思？</h2>
+        <p>AES-256-GCM 是打亂照片的加密演算法，使用的模式還能偵測竄改。</p>
         <ul>
-          <li><strong>AES</strong> 是政府、銀行以及你的 iPhone 本身都在用的標準加密演算法。</li>
+          <li><strong>AES</strong> 是標準的加密演算法（<a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST FIPS 197</a>，英文）。</li>
           <li><strong>256</strong> 是金鑰長度（位元）。</li>
-          <li><strong>GCM</strong> 會加上驗證標籤：加密檔案只要有一個位元被更改或損壞，解密就會失敗，而不是產生一張壞掉的照片。</li>
+          <li><strong>GCM</strong> 是 NIST 稱為「認證加密」的模式（<a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D</a>，英文）。加密檔案只要被更改或損壞，解密就會失敗，而不是產生一張壞掉的照片。</li>
         </ul>
-        <p>「軍規等級加密」通常就只是 AES。真正值得問的是：金鑰從哪裡來、存放在哪裡，以及備份是否也有加密。</p>
-
-        <h2 id="wrapping">為什麼好的保險庫要用「金鑰裡的金鑰」？</h2>
-        <p>這樣你換密碼時，不必把每張照片重新加密；而且就算一把檔案金鑰外洩，也不會連累其他檔案。</p>
+        <p>「軍規等級」或「銀行等級」加密這類行銷用語，通常就只是 AES。真正要問的是：金鑰從哪裡來、存放在哪裡，以及備份是否也有加密。</p>
+        <p>好的保險庫也會用「金鑰裡的金鑰」，這和 Apple 保護 iPhone 儲存空間的想法一樣。在 iOS 的「Data Protection（資料保護）」中，每個檔案都有自己的金鑰，由類別金鑰包起來，類別金鑰再由裝置的硬體金鑰保護，某些類別還加上你的密碼（<a href="https://support.apple.com/guide/security/sece8608431d/web" rel="noopener">Apple Platform Security: Data Protection</a>，英文）。保險庫用你的密碼做同樣的事：</p>
         <ol class="steps">
           <li>你的密碼被延展成一把<strong>包裝金鑰</strong>。</li>
           <li>包裝金鑰打開一把隨機的<strong>保險庫金鑰</strong>，它只以加密形式存放。</li>
-          <li>保險庫金鑰再為每張照片、每部影片、每則備忘錄打開各自獨立的隨機<strong>檔案金鑰</strong>。</li>
+          <li>保險庫金鑰再打開加密每張照片、每部影片和每則備忘錄的<strong>檔案金鑰</strong>。</li>
         </ol>
-        <p>換密碼時，只需要重新包裝保險庫金鑰。復原短語也是同樣的原理：它是同一把保險庫金鑰的第二層包裝，所以用密碼或短語都能打開保險庫。大型影片通常會分段加密，不必先解密整個檔案就能播放。Noxium 使用 1 MiB 的區塊，每個區塊都有自己的驗證標籤。完整的金鑰架構請看首頁的<a href="/#security">安全性區段</a>，每一層的說明則在<a href="/zh-hant/features/on-device-encryption">裝置端加密</a>頁面。</p>
+        <p>這樣一來，換密碼時只要重新包裝保險庫金鑰，不必把每張照片重新加密。復原短語可以是同一把保險庫金鑰的第二層包裝，所以用密碼或短語都能打開保險庫。Noxium 的各層做法，在我們的<a href="/zh-hant/features/on-device-encryption">裝置端加密</a>頁面有說明。</p>
 
         <h2 id="backup">加密備份如何保持私密？</h2>
-        <p>在上傳任何東西之前就先在手機上加密，雲端從頭到尾只存放打亂後的資料。這稱為端對端加密。</p>
-        <p>判斷方法很簡單：這家公司能不能用電子郵件幫你重設密碼，再把照片還給你？如果可以，代表他們拿得到金鑰，任何入侵他們系統或你電子郵件的人也一樣。如果不行，就只有你能解密備份；這也是為什麼密碼和復原短語都遺失時，就會失去存取權。</p>
-        <p>Noxium 會在 iPhone 上把照片、縮圖，以及它們的名稱、日期和地點加密，然後只把這些加密資料備份到你自己的私人 iCloud（CloudKit）。Apple 會存放這些資料，但讀不到內容。</p>
+        <p>在上傳任何東西之前就先在手機上加密，雲端從頭到尾只存放打亂後的資料。這就是端對端加密。</p>
+        <p>判斷方法很簡單：這家公司能不能用電子郵件幫你重設密碼，再把照片還給你？如果可以，代表他們拿得到金鑰，任何入侵他們系統或你電子郵件的人也一樣。如果不行，就只有你能解密備份；這也是為什麼密碼和復原短語都弄丟，就等於失去存取權。如果已經發生了，請看<a href="/zh-hant/guides/forgot-photo-vault-password">忘記照片保險庫密碼怎麼辦</a>。</p>
+        <p>Noxium 在裝置上加密所有內容，包括名稱、日期和地點，只有加密資料會送到你自己的私人 iCloud（CloudKit）。沒有人能重設你的圖形：我們不行，Apple 也不行。</p>
+
+        <h2 id="ios">iPhone 不是已經會加密照片了嗎？</h2>
+        <p>是的，用的是綁定你的裝置和密碼的金鑰。不過 iPhone 一旦解鎖，拿著它的人都能打開「照片」，所以保險庫會再加一道有自己金鑰的鎖。</p>
+        <ul>
+          <li><strong>在 iPhone 上。</strong>iOS 透過「Data Protection（資料保護）」用各自的金鑰加密每個檔案，金鑰管理以 Secure Enclave 為基礎（<a href="https://support.apple.com/guide/security/sece3bee0835" rel="noopener">Apple Platform Security: Encryption overview</a>，英文）。這能保護遺失且已上鎖的手機，但無法把某個 App 的照片和知道你密碼的人隔開。</li>
+          <li><strong>「已隱藏」相簿。</strong>打開它需要 Face ID 或密碼，但用的是同一組密碼，而且會同步到你的其他裝置。請看<a href="/zh-hant/guides/lock-photos-iphone-face-id">如何在 iPhone 上鎖住照片</a>。</li>
+          <li><strong>iCloud 照片。</strong>在標準資料保護下，金鑰由 Apple 持有。開啟進階資料保護後，iCloud 照片就是端對端加密（<a href="https://support.apple.com/en-us/102651" rel="noopener">Apple: iCloud data security overview</a>，英文）。</li>
+        </ul>
+        <p>如果保險庫用自己的密碼產生的金鑰來加密，光有 iPhone 密碼是打不開的。</p>
+
+        <h2 id="spot">怎麼判斷保險庫 App 是否真的有加密？</h2>
+        <p>看它具體寫出了什麼。沒有一款 iPhone 加密 App 對每個人都是最好的，但值得信任的 App 會告訴你這些事：</p>
+        <ul>
+          <li>加密演算法和金鑰衍生方式（例如 AES-256-GCM 和 Argon2id），而不只是「安全」。</li>
+          <li>加密是在裝置上、備份之前進行。</li>
+          <li>它能不能用電子郵件重設你的密碼。如果可以，它就拿得到你的金鑰。</li>
+          <li>備份是用你的金鑰加密，而不只是「安全雲端」。</li>
+          <li>最好還有公開的加密程式碼或獨立審查。</li>
+        </ul>
+        <p>以下是幾款熱門保險庫 App 的說法。我們整理的是它們的宣稱，不是測試結果。</p>
+        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="apps-caption">
+          <table class="data-table">
+            <caption id="apps-caption">各 App 在美國 App Store 的介紹（Keepsafe 為其說明中心）對加密的說法，2026 年 11 月 28 日查核</caption>
+            <thead><tr><th scope="col">App</th><th scope="col">對加密的說法</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/photo-vault-vaultaire/id6758529311" rel="noopener">Vaultaire</a></th><td>在 iPhone 上用 AES-256-GCM；用你的圖形打開的隨機檔案金鑰；備份在送到你的 iCloud 之前先加密</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/obscura-encrypted-photo-vault/id6759755376" rel="noopener">Obscura</a></th><td>AES-256-GCM；60 萬輪金鑰衍生；24 個單字的復原金鑰；加密程式碼開源</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/encamera-encrypted-photo-vault/id1639202616" rel="noopener">Encamera</a></th><td>加密所有媒體；程式碼公開供審查；介紹中沒寫出加密演算法</td></tr>
+              <tr><th scope="row"><a href="https://support.getkeepsafe.com/hc/en-us/articles/360035454311-How-does-Keepsafe-protect-my-data" rel="noopener">Keepsafe</a></th><td>256 位元 AES、檔案靜態加密、加密備份（說明中心）</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/secret-photos-kyms/id471303390" rel="noopener">KYMS</a></th><td>AES；沒寫出金鑰長度和模式</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/privault-private-photo-vault/id1186436980" rel="noopener">Privault</a></th><td>用你的密碼打開的「加密儲存空間」；沒寫出加密演算法</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/private-photo-vault-pic-safe/id417571834" rel="noopener">Private Photo Vault</a></th><td>「加密雲端備份」；沒寫出加密演算法</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/spv-secret-photo-vault/id1449239240" rel="noopener">SPV - Secret Photo Vault</a></th><td>未提及；PIN 碼保護，只存在裝置上</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/hide-photos-video-hide-it-pro/id523488488" rel="noopener">Hide it Pro</a></th><td>未提及</td></tr>
+              <tr class="is-noxium"><th scope="row">Noxium<small>我們的 App</small></th><td>在裝置上用 AES-256-GCM，金鑰經 Argon2id 從你的圖形衍生；離開裝置的只有加密資料</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>「未提及」不代表那款 App 沒有加密，只代表從開發者公開的資訊看不出來。公開程式碼有幫助，但不等於稽核：它可能只涵蓋加密的部分，而且你很難確認 App Store 上的版本和那份程式碼一致。Noxium 不是開源軟體；我們改在<a href="/zh-hant/features/on-device-encryption">裝置端加密</a>頁面公開它用了什麼。想看逐一 App 的完整評比，請看<a href="/zh-hant/best-photo-vault-apps-iphone">iPhone 照片保險庫 App 推薦</a>。</p>
 
         <h2 id="limits">加密擋不住哪些情況？</h2>
         <ul>
-          <li><strong>有人看著你輸入密碼，</strong>或逼你輸入。</li>
-          <li><strong>打開中的保險庫。</strong>只要它在螢幕上處於解鎖狀態，照片就看得到。好的 App 會很快上鎖，並在 App 切換器中隱藏內容。</li>
+          <li><strong>有人看著你輸入密碼，</strong>或逼你輸入。<a href="/zh-hant/guides/what-is-a-decoy-vault">偽裝保險庫</a>能應付後者，應付不了前者。</li>
+          <li><strong>打開中的保險庫。</strong>只要它在螢幕上處於解鎖狀態，照片就看得到。好的 App 會在 App 切換器中隱藏內容；Noxium 在螢幕錄影時也會隱藏。但沒有 App 擋得住截圖，請看<a href="/guides/photo-vault-screenshot-protection">照片保險庫的截圖保護</a>。</li>
           <li><strong>太短的密碼。</strong>緩慢的金鑰衍生有幫助，但 4 位數的 PIN 碼還是能被全部試完。</li>
           <li><strong>保險庫外的副本，</strong>例如留在「照片」、「訊息」或「最近刪除」裡的原始檔。</li>
         </ul>
-
-        <h2 id="spot">怎麼判斷保險庫是否真的有加密？</h2>
-        <ul>
-          <li>它會說出加密演算法和金鑰衍生方式（例如 AES-256-GCM 和 Argon2id 或 PBKDF2），而不只是「安全」。</li>
-          <li>它說明加密是在裝置上、備份之前進行。</li>
-          <li>它無法用電子郵件重設你的密碼，或誠實說明它可以。</li>
-          <li>它說明備份是用你的金鑰加密，而不只是「安全雲端」。</li>
-          <li>最理想的是加密程式碼開放原始碼，或經過獨立審查。</li>
-        </ul>
-        <p>2026 年 10 月，我們比較的 17 款保險庫 App 中，只有 2 款在 App Store 說明裡寫出 AES-256-GCM。全部 App 請看<a href="/zh-hant/best-photo-vault-apps-iphone">我們的比較</a>。</p>
         <figure class="shot">
-          <img src="/assets/guides/noxium-lock.jpg" alt="Noxium 鎖定畫面：圖形經 Argon2id 延展成打開保險庫的金鑰" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>在 Noxium 中，你的圖形從不會被儲存。它經 Argon2id 延展成打開保險庫的金鑰。</figcaption>
+          <img src="/assets/guides/noxium-lock.jpg" alt="Noxium 的鎖定畫面：圖形經 Argon2id 延展成打開保險庫的金鑰" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>在 Noxium 中，你的圖形從不儲存。金鑰是經 Argon2id 從圖形衍生出來的。</figcaption>
         </figure>
 
         <div class="cta-card">
@@ -307,23 +346,37 @@
         <h2 id="faq">常見問題</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>照片保險庫 App 有加密嗎？</span></span></summary>
-            <div class="faq-body"><p>有些有，有些沒有。很多 App 只是在一般檔案前面擋一個 PIN 碼畫面。請找有沒有寫出加密演算法（例如 AES-256），以及是否在備份前就在裝置上加密。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>保險庫 App 是怎麼運作的？</span></span></summary>
+            <div class="faq-body"><p>它把你的照片存在 App 裡，用自己的密碼擋著。好的 App 還會用只有你的密碼打得開的金鑰加密每張照片，所以存下來的檔案沒有密碼就讀不出來。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>軍規等級加密是什麼意思？</span></span></summary>
-            <div class="faq-body"><p>通常就只是 AES 這個標準演算法。它沒有告訴你金鑰怎麼產生、存放在哪裡，而這些更重要。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>iPhone 最好的加密 App 是哪一款？</span></span></summary>
+            <div class="faq-body"><p>沒有唯一最好的。請選擇寫明加密演算法（例如 AES-256-GCM）、在備份前於裝置上加密，而且無法用電子郵件重設密碼的保險庫。我們在<a href="/zh-hant/best-photo-vault-apps-iphone">保險庫 App 比較</a>中比較了各款 App。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>照片保險庫 App 有加密嗎？</span></span></summary>
+            <div class="faq-body"><p>有些有，有些沒說。在我們表格裡 9 款其他 App 的介紹和說明頁中，2 款寫明 AES-256-GCM，另外 2 款寫明 AES，還有 2 款完全沒提到加密。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Argon2id 是什麼？</span></span></summary>
-            <div class="faq-body"><p>一種金鑰衍生函數，會緩慢地、用大量記憶體把密碼或圖形轉換成加密金鑰，讓猜密碼的代價變高。</p></div>
+            <div class="faq-body"><p>一種金鑰衍生函數，把密碼或圖形轉成金鑰，每次猜測都要用掉固定份量的記憶體和時間，讓猜密碼變得很花成本。它在 RFC 9106 中標準化。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>加密保險庫會被駭嗎？</span></span></summary>
-            <div class="faq-body"><p>弱點不在加密本身，而在太短的密碼、被別人看到的密碼，以及留在其他地方的未加密副本。請用長一點的密碼，匯入後刪除原始檔。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>加密的保險庫會被駭嗎？</span></span></summary>
+            <div class="faq-body"><p>弱點不在加密演算法本身，而在太短的密碼、被別人看到的密碼，以及留在其他地方沒加密的副本。請使用長一點的密碼，匯入後刪除原始檔。</p></div>
           </details>
         </div>
 
+        <h2 id="sources">資料來源</h2>
+        <ul>
+          <li><a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST: AES (FIPS 197)</a>。AES 作為標準加密演算法及其金鑰長度。2026 年 11 月 28 日查核。</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D: GCM and GMAC</a>。GCM 作為認證加密。2026 年 11 月 28 日查核。</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106" rel="noopener">RFC 9106: Argon2</a>。Argon2id 作為主要版本、建議設定和鹽值長度。2026 年 11 月 28 日查核。</li>
+          <li><a href="https://support.apple.com/guide/security/sece8608431d/web" rel="noopener">Apple Platform Security: Data Protection</a>。iPhone 上由類別金鑰包裝的檔案金鑰。2026 年 11 月 28 日查核。</li>
+          <li><a href="https://support.apple.com/en-us/102651" rel="noopener">Apple Support: iCloud data security overview</a>。iCloud 照片在什麼情況下是端對端加密。2026 年 11 月 28 日查核。</li>
+        </ul>
+
+        <p class="how-made"><em>本指南的製作方式：在 AI 協助下起草，再由開發 Noxium 的 Inertia Projects 依上列資料來源查核。</em></p>
         <p><em>發現錯誤或過時的資訊嗎？請寄信到 <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> 告訴我們，我們會修正。</em></p>
       </article>
 
@@ -331,15 +384,15 @@
         <nav class="toc" aria-label="目錄">
           <p class="toc-title">本頁內容</p>
           <ol>
-            <li><a href="#lock-vs-encrypt">隱藏與加密</a></li>
-            <li><a href="#keys">什麼是金鑰</a></li>
-            <li><a href="#stretching">從密碼到金鑰</a></li>
-            <li><a href="#aes">AES-256-GCM</a></li>
-            <li><a href="#wrapping">金鑰裡的金鑰</a></li>
+            <li><a href="#lock-vs-encrypt">藏起來還是加密</a></li>
+            <li><a href="#stretching">密碼如何變成金鑰</a></li>
+            <li><a href="#aes">AES-256-GCM 與金鑰裡的金鑰</a></li>
             <li><a href="#backup">加密備份</a></li>
-            <li><a href="#limits">加密的極限</a></li>
-            <li><a href="#spot">如何分辨</a></li>
+            <li><a href="#ios">iPhone 本身的加密</a></li>
+            <li><a href="#spot">怎麼判斷真的有加密</a></li>
+            <li><a href="#limits">加密做不到的事</a></li>
             <li><a href="#faq">常見問題</a></li>
+            <li><a href="#sources">資料來源</a></li>
           </ol>
         </nav>
         <!-- build:related -->

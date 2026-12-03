@@ -16,14 +16,24 @@
 
     gtag('config', 'G-WWNMHW99TP');
   </script>
-  <title>사진 금고 앱 암호화 원리, 쉽게 정리</title>
-  <meta name="description" content="사진 금고의 암호화란? 키, Argon2id, AES-256-GCM, 암호화된 백업을 전문 용어 없이 설명하고, 숨기기만 하는 앱 구별법까지.">
+  <title>사진 금고 앱 원리: 암호화 쉽게 정리</title>
+  <meta name="description" content="사진 금고 앱의 암호화 원리. 키, Argon2id, AES-256-GCM, 암호화된 백업을 쉽게 설명하고 다른 앱 9개의 설명도 비교합니다.">
   <link rel="canonical" href="https://getnoxium.app/ko/guides/how-encrypted-photo-vaults-work">
-  <meta name="robots" content="noindex, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="alternate" hreflang="en" href="https://getnoxium.app/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/guides/how-encrypted-photo-vaults-work">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Noxium">
-  <meta property="og:title" content="사진 금고 앱 암호화 원리, 쉽게 정리">
-  <meta property="og:description" content="사진 금고의 암호화란? 키, Argon2id, AES-256-GCM, 암호화된 백업을 전문 용어 없이 설명하고, 숨기기만 하는 앱 구별법까지.">
+  <meta property="og:title" content="사진 금고 앱 원리: 암호화 쉽게 정리">
+  <meta property="og:description" content="사진 금고 앱의 암호화 원리. 키, Argon2id, AES-256-GCM, 암호화된 백업을 쉽게 설명하고 다른 앱 9개의 설명도 비교합니다.">
   <meta property="og:url" content="https://getnoxium.app/ko/guides/how-encrypted-photo-vaults-work">
   <meta property="og:image" content="https://getnoxium.app/assets/og/noxium-og.png">
   <meta property="og:image:width" content="1200">
@@ -31,10 +41,10 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="ko_KR">
   <meta property="article:published_time" content="2026-11-20">
-  <meta property="article:modified_time" content="2026-11-20">
+  <meta property="article:modified_time" content="2026-12-03">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="사진 금고 앱 암호화 원리, 쉽게 정리">
-  <meta name="twitter:description" content="사진 금고의 암호화란? 키, Argon2id, AES-256-GCM, 암호화된 백업을 전문 용어 없이 설명하고, 숨기기만 하는 앱 구별법까지.">
+  <meta name="twitter:title" content="사진 금고 앱 원리: 암호화 쉽게 정리">
+  <meta name="twitter:description" content="사진 금고 앱의 암호화 원리. 키, Argon2id, AES-256-GCM, 암호화된 백업을 쉽게 설명하고 다른 앱 9개의 설명도 비교합니다.">
   <meta name="twitter:image" content="https://getnoxium.app/assets/og/noxium-og.png">
   <meta name="twitter:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta name="apple-itunes-app" content="app-id=6824616093">
@@ -75,12 +85,12 @@
         "@type": "Article",
         "@id": "https://getnoxium.app/ko/guides/how-encrypted-photo-vaults-work#article",
         "headline": "암호화된 사진 금고의 원리, 쉽게 설명합니다",
-        "description": "사진 금고의 암호화란? 키, Argon2id, AES-256-GCM, 암호화된 백업을 전문 용어 없이 설명하고, 숨기기만 하는 앱 구별법까지.",
+        "description": "사진 금고 앱의 암호화 원리. 키, Argon2id, AES-256-GCM, 암호화된 백업을 쉽게 설명하고 다른 앱 9개의 설명도 비교합니다.",
         "url": "https://getnoxium.app/ko/guides/how-encrypted-photo-vaults-work",
         "mainEntityOfPage": "https://getnoxium.app/ko/guides/how-encrypted-photo-vaults-work",
         "image": "https://getnoxium.app/assets/guides/noxium-lock.jpg",
         "datePublished": "2026-11-20",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-03",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -121,26 +131,34 @@
         "mainEntity": [
           {
             "@type": "Question",
+            "name": "금고 앱은 어떻게 작동하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "사진을 앱 안에, 앱 자체 코드 뒤에 보관합니다. 좋은 앱은 여기에 더해 내 코드로만 열리는 키로 사진을 한 장씩 암호화하므로, 저장된 파일은 코드 없이는 읽을 수 없습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "iPhone 암호화 앱은 뭐가 제일 좋나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "모두에게 최고인 앱은 없습니다. 암호 방식(예: AES-256-GCM)을 밝히고, 백업 전에 기기에서 암호화하며, 이메일로 코드를 재설정할 수 없는 금고를 고르세요. 금고 앱 비교 에서 앱들을 비교합니다."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "사진 금고 앱은 암호화되어 있나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "그런 앱도 있고 아닌 앱도 있습니다. 많은 앱이 평범한 파일 앞에 PIN 화면만 띄웁니다. AES-256 같은 암호 방식의 이름과, 백업 전에 기기에서 암호화하는지를 확인하세요."
+              "text": "암호화하는 앱도 있고, 밝히지 않는 앱도 있습니다. 표에 실은 다른 앱 9개의 설명과 도움말 페이지 중 2개는 AES-256-GCM을, 또 다른 2개는 AES를 밝히고, 2개는 암호화를 언급하지 않습니다."
             }
           },
           {
             "@type": "Question",
-            "name": "군사 등급 암호화는 무슨 뜻인가요?",
+            "name": "Argon2id란 무엇인가요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "대개 표준 암호 방식인 AES일 뿐입니다. 키가 어떻게 만들어지고 어디에 보관되는지는 알려 주지 않는데, 그쪽이 더 중요합니다."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Argon2id는 무엇인가요?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "비밀번호나 패턴을 느리게, 많은 메모리를 써서 암호화 키로 바꾸는 키 유도 함수입니다. 코드를 추측하는 데 비용이 많이 들게 합니다."
+              "text": "비밀번호나 패턴을 키로 바꾸는 키 유도 함수입니다. 추측할 때마다 정해진 양의 메모리와 시간을 쓰게 해서 코드를 맞히는 데 비용이 들게 합니다. RFC 9106으로 표준화되어 있습니다."
             }
           },
           {
@@ -148,7 +166,7 @@
             "name": "암호화된 금고도 해킹될 수 있나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "약점은 암호화 자체가 아닙니다. 짧은 코드, 다른 사람이 본 코드, 다른 곳에 남은 암호화되지 않은 사본이 약점입니다. 긴 코드를 쓰고, 가져온 뒤에는 원본을 지우세요."
+              "text": "약점은 암호 방식 자체가 아닙니다. 짧은 코드, 다른 사람이 본 코드, 다른 곳에 남은 암호화되지 않은 사본이 약점입니다. 긴 코드를 쓰고, 가져오기가 끝나면 원본을 지우세요."
             }
           }
         ]
@@ -215,80 +233,105 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>가이드 · 암호화 원리</p>
         <h1>암호화된 사진 금고의 원리, 쉽게 설명합니다</h1>
         <!-- build:byline -->
-        <p class="byline"><span>작성:<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>최종 업데이트:<time datetime="2026-11-20">2026년 11월 20일</time></span></p>
+        <p class="byline"><span>작성:<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>게시일:<time datetime="2026-11-20">2026년 11월 20일</time></span><span aria-hidden="true">·</span><span>최종 업데이트:<time datetime="2026-12-03">2026년 12월 3일</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">짧은 답변</span>
-          <p>암호화된 사진 금고는 사진 한 장 한 장을 비밀 키로 뒤섞어서, 키가 없으면 파일을 읽을 수 없게 합니다. PIN, 비밀번호, 패턴은 폰 안에서 그 키(또는 그 키를 여는 키)로 바뀌는데, 추측하는 데 비용이 들도록 일부러 느리게 처리됩니다. 평범한 파일 앞에 PIN 화면만 띄우는 금고는 사진을 숨길 뿐, 암호화하지는 않습니다.</p>
+          <p>암호화하는 사진 금고 앱은 사진을 한 장씩 비밀 키로 뒤섞어서, 저장된 파일을 키 없이는 읽을 수 없게 만듭니다. PIN, 비밀번호, 패턴은 iPhone 안에서 그 키(또는 그 키를 여는 키)로 바뀌는데, 일부러 느리게 바뀌도록 해서 추측할 때마다 비용이 들게 합니다. 평범한 파일 앞에 PIN 화면만 세워 두는 금고는 사진을 숨길 뿐, 암호화하지는 않습니다.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>금고 앱들은 '암호화'라는 말을 아주 좋아하고, '군사 등급'을 덧붙이는 앱도 있습니다. 둘 다 별다른 정보를 주지 않습니다. 이 가이드는 사진 금고의 진짜 암호화가 무엇인지 수식 없이 설명해, 앱이 내세우는 말을 읽고 그 뜻을 알 수 있게 해 드립니다.</p>
+        <p>사진 금고 앱은 사진을 한 장씩 비밀 키로 암호화하는 방식으로 작동합니다. 그래서 iPhone이나 클라우드에 저장된 파일은 그 키 없이는 읽을 수 없습니다. 키를 여는 것은 내 코드(PIN, 비밀번호, 패턴)이므로, 공격자가 맞혀야 하는 것도 코드입니다. 이 가이드는 '금고 앱 원리'나 '아이폰 암호화 앱 추천'을 검색해 본 분이 금고 앱의 보안 설명을 읽고 무슨 뜻인지 알 수 있도록, 수학 없이 설명합니다.</p>
+        <p>금고 앱은 '암호화'라는 말을 아주 좋아합니다. 하지만 그 말만으로는 알 수 있는 게 거의 없습니다. 아래에서는 진짜 암호화에 무엇이 필요한지, 인기 앱 몇 개가 자기 암호화에 대해 뭐라고 하는지, 그리고 어떤 암호화로도 막을 수 없는 것은 무엇인지 설명합니다.</p>
 
         <h2 id="lock-vs-encrypt">사진을 숨기는 것과 암호화하는 것은 어떻게 다른가요?</h2>
         <p>숨기기는 평범한 사진 앞에 문을 하나 다는 것입니다. 암호화는 사진 자체를 읽을 수 없는 데이터로 바꾸는 것입니다.</p>
-        <p>숨기기만 하는 금고는 사진을 앱 안에 평범한 이미지 파일로 저장하고, 보여 주기 전에 PIN 화면을 띄웁니다. 다른 경로(컴퓨터 백업, 포렌식 도구, 버그)로 그 파일에 접근한 사람에게는 사진이 그대로 보입니다. 암호화하는 금고는 뒤섞인 데이터만 저장합니다. 키가 없으면 파일을 완벽하게 복사해도 쓸모가 없습니다.</p>
+        <p>숨기기만 하는 금고는 사진을 평범한 이미지 파일로 앱 안에 저장하고, 보여 주기 전에 PIN 화면을 띄웁니다. 다른 경로(컴퓨터 백업, 포렌식 도구, 버그)로 그 파일에 닿은 사람에게는 사진이 그대로 보입니다. 암호화하는 금고는 뒤섞인 데이터만 저장합니다. 키가 없으면 파일을 완벽하게 복사해도 쓸모가 없습니다. iPhone 자체의 '가려진 항목' 앨범은 앞의 경우입니다. 이유는 <a href="/ko/guides/is-iphone-hidden-album-private">iPhone '가려진 항목' 앨범은 안전한가요?</a>에서 설명합니다.</p>
 
-        <h2 id="keys">암호화 키란 무엇인가요?</h2>
-        <p>키는 암호화가 데이터를 뒤섞고 되돌리는 데 쓰는 긴 무작위 숫자입니다. 256비트 키는 가능한 값이 약 10<sup>77</sup>개로, 어떤 컴퓨터도 다 시도할 수 없습니다. 그래서 키 자체를 알아맞히는 사람은 없습니다.</p>
-        <p>그래서 공격자는 키가 아니라 키를 여는 것, 즉 여러분의 코드를 노립니다.</p>
-
-        <h2 id="stretching">PIN이나 패턴은 어떻게 키가 되나요?</h2>
-        <p>'키 유도 함수'가 코드를 키로 바꿉니다. 좋은 키 유도 함수는 일부러 느리고 메모리를 많이 써서, 추측할 때마다 실제로 시간이 걸리게 합니다.</p>
-        <p>코드는 짧기 때문에 이 점이 중요합니다. 4자리 PIN은 경우의 수가 10,000개뿐입니다. 한 번 추측에 1마이크로초가 걸린다면 컴퓨터는 100분의 1초 만에 전부 시도합니다. 한 번에 0.5초와 많은 메모리가 든다면, 4자리 PIN이라도 같은 탐색에 1시간이 넘게 걸리고, 글자나 점이 하나 늘 때마다 엄청나게 길어집니다. 길고 무작위한 비밀번호는 사실상 추측할 수 없게 됩니다.</p>
+        <h2 id="stretching">PIN이나 패턴은 어떻게 암호화 키가 되나요?</h2>
+        <p>'키 유도 함수'라는, 코드를 키로 바꾸는 레시피를 거칩니다. 좋은 키 유도 함수는 일부러 느리고, 가장 좋은 것은 메모리도 많이 써서 추측 한 번마다 실제 시간과 하드웨어가 들게 합니다.</p>
+        <p>키는 긴 무작위 숫자입니다. 미국 NIST가 FIPS 197로 표준화한 암호 방식 AES는 128, 192, 256비트 키를 씁니다(<a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST: AES</a>, 영어). 256비트 키는 가능한 값이 2<sup>256</sup>개, 약 10<sup>77</sup>개라서 키 자체를 맞히는 사람은 없습니다. 공격자는 대신 키를 여는 코드를 노립니다.</p>
+        <p>그래서 '늘이기'가 중요합니다. 4자리 PIN은 경우의 수가 10,000개입니다. 한 번 추측에 1마이크로초가 걸린다면 컴퓨터는 100분의 1초 만에 전부 시도합니다. 한 번에 0.5초가 걸리면 같은 탐색에 약 83분이 걸리고, 문자나 볼트가 하나 늘 때마다 그 시간은 몇 배로 늘어납니다.</p>
         <ul>
-          <li><strong>Argon2id</strong>는 현재 권장되는 방식입니다. '메모리 하드' 방식이라 그래픽 카드나 전용 칩으로 속도를 높이기가 비쌉니다.</li>
-          <li><strong>PBKDF2</strong>는 더 오래된 방식으로 지금도 흔히 쓰입니다. 느리긴 하지만 전용 하드웨어로 공격하기가 더 쌉니다.</li>
+          <li><strong>Argon2id</strong>는 '메모리 하드' 함수입니다. 추측할 때마다 시간뿐 아니라 정해진 양의 메모리가 필요해서, 해독 전용 하드웨어의 비용이 올라갑니다. 표준 문서인 RFC 9106은 Argon2id를 모든 구현이 지원해야 하는 방식으로 정하고, 메모리가 적은 기기를 위한 두 번째 권장 설정으로 64 MiB 메모리와 3회 반복을 제시합니다(<a href="https://www.rfc-editor.org/rfc/rfc9106" rel="noopener">RFC 9106</a>, 영어).</li>
+          <li><strong>PBKDF2 계열 함수</strong>는 해시를 아주 여러 번 반복합니다. 느리긴 하지만 메모리는 적게 씁니다. 비밀번호 기반 키 유도에 관한 NIST 지침은 SP 800-132이며, NIST는 2023년에 이를 개정할 계획이라고 밝혔습니다(<a href="https://csrc.nist.gov/pubs/sp/800/132/final" rel="noopener">NIST SP 800-132</a>, 영어).</li>
           <li><strong>단순한 해시를 쓰거나 아무것도 쓰지 않으면</strong> 추측에 거의 비용이 들지 않습니다.</li>
         </ul>
-        <p>저희가 만드는 Noxium은 64 MiB 메모리와 3회 반복으로 Argon2id를 쓰고, 무작위 128비트 솔트를 더해 같은 패턴이라도 같은 키가 두 번 나오지 않게 합니다. 5×5 격자로 패턴을 몇 가지 만들 수 있는지는 <a href="/ko/features/pattern-lock">Noxium 패턴 잠금</a> 페이지에서 볼 수 있습니다.</p>
+        <p>여기에 무작위 '솔트'를 섞기 때문에, 같은 코드라도 두 금고에서 같은 키가 나오지 않습니다. RFC 9106에 따르면 128비트 솔트면 어떤 용도에도 충분합니다. 저희가 만드는 Noxium은 Argon2id로 패턴에서 키를 유도하며, 패턴은 절대 저장하지 않습니다. 5×5 볼트 판으로 패턴을 몇 가지나 만들 수 있는지는 <a href="/ko/features/pattern-lock">패턴 잠금 페이지</a>에서 볼 수 있습니다.</p>
 
-        <h2 id="aes">AES-256-GCM은 무슨 뜻인가요?</h2>
-        <p>사진을 뒤섞는 암호 방식으로, 변조까지 감지하는 모드로 씁니다.</p>
+        <h2 id="aes">AES-256-GCM과 '키 안의 키'는 무슨 뜻인가요?</h2>
+        <p>AES-256-GCM은 사진을 뒤섞는 암호 방식으로, 변조까지 감지하는 모드로 씁니다.</p>
         <ul>
-          <li><strong>AES</strong>는 정부와 은행, 그리고 iPhone 자체가 쓰는 표준 암호 방식입니다.</li>
+          <li><strong>AES</strong>는 표준 암호 방식입니다(<a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST FIPS 197</a>, 영어).</li>
           <li><strong>256</strong>은 키 길이(비트)입니다.</li>
-          <li><strong>GCM</strong>은 인증 태그를 붙입니다. 암호화된 파일이 단 1비트라도 바뀌거나 손상되면, 깨진 사진을 내놓는 대신 복호화가 실패합니다.</li>
+          <li><strong>GCM</strong>은 NIST가 '인증 암호화'라고 부르는 모드입니다(<a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D</a>, 영어). 암호화된 파일이 바뀌거나 손상되면, 깨진 사진을 내놓는 대신 복호화가 실패합니다.</li>
         </ul>
-        <p>'군사 등급 암호화'는 대개 그냥 AES를 뜻합니다. 정말 중요한 질문은 키가 무엇으로 만들어지는지, 어디에 보관되는지, 백업도 암호화되는지입니다.</p>
-
-        <h2 id="wrapping">좋은 금고는 왜 '키 안의 키'를 쓰나요?</h2>
-        <p>사진을 모두 다시 암호화하지 않고도 코드를 바꿀 수 있게 하고, 파일 키 하나가 새어 나가도 나머지는 안전하게 하기 위해서입니다.</p>
+        <p>'군사 등급'이나 '은행 등급' 암호화 같은 광고 문구는 대개 그냥 AES를 뜻합니다. 중요한 질문은 키가 무엇으로 만들어지는지, 어디에 보관되는지, 백업도 암호화되는지입니다.</p>
+        <p>좋은 금고는 '키 안의 키'도 씁니다. Apple이 iPhone 저장 공간에 쓰는 것과 같은 아이디어입니다. iOS의 'Data Protection(데이터 보호)'에서는 파일마다 고유한 키가 있고, 그 키는 클래스 키로 감싸지며, 클래스 키는 기기의 하드웨어 키와, 일부 클래스에서는 내 암호로 보호됩니다(<a href="https://support.apple.com/guide/security/sece8608431d/web" rel="noopener">Apple Platform Security: Data Protection</a>, 영어). 금고도 내 코드로 같은 일을 합니다.</p>
         <ol class="steps">
           <li>코드가 늘여져 <strong>래핑 키</strong>가 됩니다.</li>
           <li>래핑 키가 암호화된 상태로만 저장된 무작위 <strong>금고 키</strong>를 엽니다.</li>
-          <li>금고 키가 사진, 비디오, 메모마다 따로 있는 무작위 <strong>파일 키</strong>를 엽니다.</li>
+          <li>금고 키가 사진, 비디오, 메모를 하나하나 암호화하는 <strong>파일 키</strong>를 엽니다.</li>
         </ol>
-        <p>코드를 바꾸면 금고 키를 다시 감싸기만 하면 됩니다. 복구 문구도 같은 원리로, 같은 금고 키를 한 번 더 감싼 것입니다. 그래서 코드나 문구 중 어느 쪽으로도 금고가 열립니다. 큰 비디오는 보통 블록 단위로 암호화해, 파일 전체를 먼저 복호화하지 않고도 재생할 수 있습니다. Noxium은 1 MiB 블록을 쓰고, 블록마다 인증 태그를 붙입니다. 전체 키 구조는 홈페이지의 <a href="/#security">보안 섹션</a>에, 각 단계의 설명은 <a href="/ko/features/on-device-encryption">기기 내 암호화</a> 페이지에 있습니다.</p>
+        <p>이렇게 하면 코드를 바꿀 때 사진을 전부 다시 암호화하지 않고 금고 키만 다시 감싸면 됩니다. 복구 문구는 같은 금고 키를 한 번 더 감싼 것일 수 있어서, 코드나 문구 중 어느 쪽으로도 금고가 열립니다. Noxium의 각 층은 <a href="/ko/features/on-device-encryption">기기 내 암호화</a> 페이지에서 설명합니다.</p>
 
         <h2 id="backup">암호화된 백업은 어떻게 비공개로 유지되나요?</h2>
-        <p>무엇이든 업로드하기 전에 폰에서 암호화하므로, 클라우드에는 뒤섞인 데이터만 저장됩니다. 이것을 종단간 암호화라고 합니다.</p>
-        <p>확인 방법은 간단합니다. 그 회사가 이메일로 코드를 재설정하고 사진을 돌려줄 수 있나요? 그렇다면 회사가 키에 접근할 수 있고, 회사 시스템이나 내 이메일에 침입한 사람도 마찬가지입니다. 그렇지 않다면 백업을 복호화할 수 있는 사람은 나뿐입니다. 코드와 복구 문구를 둘 다 잃으면 접근할 수 없게 되는 이유도 이것입니다.</p>
-        <p>Noxium은 iPhone에서 사진과 썸네일, 그리고 그 이름·날짜·위치를 암호화한 뒤, 그 암호화된 데이터만 내 비공개 iCloud(CloudKit)에 백업합니다. Apple은 저장하지만 읽을 수는 없습니다.</p>
+        <p>무엇이든 업로드하기 전에 iPhone에서 암호화하기 때문에, 클라우드에는 처음부터 끝까지 뒤섞인 데이터만 저장됩니다. 이것이 종단간 암호화입니다.</p>
+        <p>확인 방법은 간단합니다. 그 회사가 이메일로 코드를 재설정하고 사진을 돌려줄 수 있나요? 그렇다면 회사가 키에 접근할 수 있고, 회사 시스템이나 내 이메일에 침입한 사람도 마찬가지입니다. 그럴 수 없다면 백업을 복호화할 수 있는 사람은 나뿐입니다. 코드와 복구 문구를 둘 다 잃으면 접근도 잃는 이유가 바로 이것입니다. 이미 그런 상황이라면 <a href="/ko/guides/forgot-photo-vault-password">사진 금고 비밀번호를 잊어버렸을 때</a>를 참고하세요.</p>
+        <p>Noxium은 이름, 날짜, 위치까지 모든 것을 기기에서 암호화하고, 암호화된 데이터만 내 비공개 iCloud(CloudKit)로 보냅니다. 패턴은 아무도 재설정할 수 없습니다. 저희도, Apple도 할 수 없습니다.</p>
 
-        <h2 id="limits">암호화로 막을 수 없는 것은?</h2>
+        <h2 id="ios">iPhone이 이미 사진을 암호화하지 않나요?</h2>
+        <p>합니다. 기기와 암호에 묶인 키로 암호화합니다. 하지만 iPhone 잠금이 풀려 있으면 손에 든 사람은 누구나 사진 앱을 열 수 있습니다. 그래서 금고는 자기만의 키로 두 번째 자물쇠를 더합니다.</p>
         <ul>
-          <li><strong>코드를 입력하는 모습을 누가 지켜보는 것,</strong> 또는 입력하라고 강요하는 것.</li>
-          <li><strong>열려 있는 금고.</strong> 화면에서 잠금이 해제된 동안에는 사진이 보입니다. 좋은 앱은 빨리 잠기고 앱 전환기에서도 내용을 가립니다.</li>
+          <li><strong>iPhone에서.</strong> iOS는 'Data Protection(데이터 보호)'으로 파일마다 고유한 키로 암호화하며, 키 관리는 Secure Enclave에 기반합니다(<a href="https://support.apple.com/guide/security/sece3bee0835" rel="noopener">Apple Platform Security: Encryption overview</a>, 영어). 이는 잠긴 상태로 잃어버린 iPhone을 보호합니다. 하지만 내 암호를 아는 사람으로부터 특정 앱의 사진만 따로 지켜 주지는 않습니다.</li>
+          <li><strong>'가려진 항목' 앨범.</strong> 열려면 Face ID나 암호가 필요하지만, 같은 암호이고 다른 기기와도 동기화됩니다. <a href="/ko/guides/lock-photos-iphone-face-id">iPhone에서 사진 잠그는 방법</a>을 참고하세요.</li>
+          <li><strong>iCloud 사진.</strong> 표준 데이터 보호에서는 Apple이 키를 가지고 있습니다. 고급 데이터 보호를 켜면 iCloud 사진이 종단간 암호화됩니다(<a href="https://support.apple.com/en-us/102651" rel="noopener">Apple: iCloud data security overview</a>, 영어).</li>
+        </ul>
+        <p>금고가 자기 코드에서 나온 키로 암호화한다면, iPhone 암호만으로는 금고가 열리지 않습니다.</p>
+
+        <h2 id="spot">금고 앱이 정말 암호화하는지 어떻게 알 수 있나요?</h2>
+        <p>무엇을 구체적으로 밝히는지 읽어 보세요. 모두에게 최고인 iPhone 암호화 앱은 없지만, 믿을 만한 앱은 다음을 알려 줍니다.</p>
+        <ul>
+          <li>'안전'이라는 말만이 아니라 암호 방식과 키 유도 방식(예: AES-256-GCM과 Argon2id).</li>
+          <li>암호화가 백업 전에 기기에서 이루어진다는 것.</li>
+          <li>이메일로 코드를 재설정할 수 있는지. 할 수 있다면 그 앱은 내 키에 접근할 수 있습니다.</li>
+          <li>백업이 단순한 '안전한 클라우드'가 아니라 내 키로 암호화된다는 것.</li>
+          <li>가능하면 공개된 암호화 코드나 독립적인 검토.</li>
+        </ul>
+        <p>인기 금고 앱 몇 개가 하는 말을 아래에 정리했습니다. 저희 테스트 결과가 아니라 각 앱의 주장입니다.</p>
+        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="apps-caption">
+          <table class="data-table">
+            <caption id="apps-caption">각 앱의 미국 App Store 설명(Keepsafe는 고객센터)이 암호화에 대해 하는 말, 2026년 11월 28일 확인</caption>
+            <thead><tr><th scope="col">앱</th><th scope="col">암호화에 대한 설명</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/photo-vault-vaultaire/id6758529311" rel="noopener">Vaultaire</a></th><td>iPhone에서 AES-256-GCM, 패턴으로 여는 무작위 파일 키, 내 iCloud로 가기 전에 암호화되는 백업</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/obscura-encrypted-photo-vault/id6759755376" rel="noopener">Obscura</a></th><td>AES-256-GCM, 키 유도 600,000회, 24단어 복구 키, 암호화 코드는 오픈 소스</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/encamera-encrypted-photo-vault/id1639202616" rel="noopener">Encamera</a></th><td>모든 미디어를 암호화, 코드 공개로 검토 가능, 설명에 암호 방식 이름은 없음</td></tr>
+              <tr><th scope="row"><a href="https://support.getkeepsafe.com/hc/en-us/articles/360035454311-How-does-Keepsafe-protect-my-data" rel="noopener">Keepsafe</a></th><td>256비트 AES, 저장 상태의 파일 암호화, 암호화된 백업(고객센터)</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/secret-photos-kyms/id471303390" rel="noopener">KYMS</a></th><td>AES, 키 길이와 모드는 밝히지 않음</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/privault-private-photo-vault/id1186436980" rel="noopener">Privault</a></th><td>암호로 여는 '암호화된 저장 공간', 암호 방식 이름은 없음</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/private-photo-vault-pic-safe/id417571834" rel="noopener">Private Photo Vault</a></th><td>'암호화된 클라우드 백업', 암호 방식 이름은 없음</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/spv-secret-photo-vault/id1449239240" rel="noopener">SPV - Secret Photo Vault</a></th><td>언급 없음, PIN 보호, 기기에만 저장</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/hide-photos-video-hide-it-pro/id523488488" rel="noopener">Hide it Pro</a></th><td>언급 없음</td></tr>
+              <tr class="is-noxium"><th scope="row">Noxium<small>저희 앱</small></th><td>기기에서 AES-256-GCM, 키는 패턴에서 Argon2id로 유도, 기기 밖으로 나가는 것은 암호화된 데이터뿐</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>'언급 없음'이 그 앱이 암호화하지 않는다는 증거는 아닙니다. 개발사가 공개한 내용만으로는 알 수 없다는 뜻입니다. 코드 공개는 도움이 되지만 감사(audit)는 아닙니다. 암호화 부분만 포함할 수도 있고, App Store에 올라온 빌드가 그 코드와 같은지 확인하기도 쉽지 않습니다. Noxium은 오픈 소스가 아닙니다. 대신 무엇을 쓰는지 <a href="/ko/features/on-device-encryption">기기 내 암호화</a> 페이지에 공개합니다. 앱별 자세한 리뷰는 <a href="/ko/best-photo-vault-apps-iphone">iPhone 사진 금고 앱 추천</a>을 참고하세요.</p>
+
+        <h2 id="limits">암호화로 막을 수 없는 것은 무엇인가요?</h2>
+        <ul>
+          <li><strong>코드를 입력하는 모습을 누가 지켜보는 것,</strong> 또는 입력하라고 강요하는 것. <a href="/ko/guides/what-is-a-decoy-vault">위장 금고</a>는 두 번째 경우에 도움이 되지만, 첫 번째 경우에는 그렇지 않습니다.</li>
+          <li><strong>열려 있는 금고.</strong> 화면에서 잠금이 해제된 동안에는 사진이 보입니다. 좋은 앱은 앱 전환기에서 내용을 가리고, Noxium은 화면 기록 중에도 가립니다. 스크린샷은 어떤 앱도 막을 수 없습니다. <a href="/guides/photo-vault-screenshot-protection">사진 금고 스크린샷 보호</a>를 참고하세요.</li>
           <li><strong>짧은 코드.</strong> 느린 키 유도가 도움이 되지만, 4자리 PIN은 여전히 전부 시도해 볼 수 있습니다.</li>
           <li><strong>금고 밖의 사본.</strong> 사진 앱이나 메시지, '최근 삭제된 항목'에 남은 원본 같은 것들입니다.</li>
         </ul>
-
-        <h2 id="spot">금고가 정말 암호화하는지 어떻게 알 수 있나요?</h2>
-        <ul>
-          <li>'안전'이라고만 하지 않고 암호 방식과 키 유도 방식(예: AES-256-GCM과 Argon2id 또는 PBKDF2)을 밝힌다.</li>
-          <li>백업 전에 기기에서 암호화한다고 말한다.</li>
-          <li>이메일로 코드를 재설정할 수 없거나, 할 수 있다면 솔직하게 밝힌다.</li>
-          <li>백업을 단순한 '안전한 클라우드'가 아니라 내 키로 암호화된다고 설명한다.</li>
-          <li>가장 좋은 것은 암호화 코드가 오픈 소스이거나 독립적으로 검토된 경우다.</li>
-        </ul>
-        <p>2026년 10월 기준, 저희가 비교한 금고 앱 17개 중 App Store 설명에 AES-256-GCM을 밝힌 앱은 2개뿐이었습니다. 전체 목록은 <a href="/ko/best-photo-vault-apps-iphone">비교 페이지</a>에서 볼 수 있습니다.</p>
         <figure class="shot">
-          <img src="/assets/guides/noxium-lock.jpg" alt="Noxium 잠금 화면: 패턴은 Argon2id로 늘여져 금고를 여는 키가 된다" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>Noxium은 패턴을 저장하지 않습니다. 패턴은 Argon2id로 늘여져 금고를 여는 키가 됩니다.</figcaption>
+          <img src="/assets/guides/noxium-lock.jpg" alt="Noxium 잠금 화면: 패턴이 Argon2id로 늘여져 금고를 여는 키가 됩니다" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>Noxium에서 패턴은 절대 저장되지 않습니다. 키는 Argon2id로 패턴에서 만들어집니다.</figcaption>
         </figure>
 
         <div class="cta-card">
@@ -303,23 +346,37 @@
         <h2 id="faq">자주 묻는 질문</h2>
         <div class="faq-list">
           <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>금고 앱은 어떻게 작동하나요?</span></span></summary>
+            <div class="faq-body"><p>사진을 앱 안에, 앱 자체 코드 뒤에 보관합니다. 좋은 앱은 여기에 더해 내 코드로만 열리는 키로 사진을 한 장씩 암호화하므로, 저장된 파일은 코드 없이는 읽을 수 없습니다.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>iPhone 암호화 앱은 뭐가 제일 좋나요?</span></span></summary>
+            <div class="faq-body"><p>모두에게 최고인 앱은 없습니다. 암호 방식(예: AES-256-GCM)을 밝히고, 백업 전에 기기에서 암호화하며, 이메일로 코드를 재설정할 수 없는 금고를 고르세요. <a href="/ko/best-photo-vault-apps-iphone">금고 앱 비교</a>에서 앱들을 비교합니다.</p></div>
+          </details>
+          <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>사진 금고 앱은 암호화되어 있나요?</span></span></summary>
-            <div class="faq-body"><p>그런 앱도 있고 아닌 앱도 있습니다. 많은 앱이 평범한 파일 앞에 PIN 화면만 띄웁니다. AES-256 같은 암호 방식의 이름과, 백업 전에 기기에서 암호화하는지를 확인하세요.</p></div>
+            <div class="faq-body"><p>암호화하는 앱도 있고, 밝히지 않는 앱도 있습니다. 표에 실은 다른 앱 9개의 설명과 도움말 페이지 중 2개는 AES-256-GCM을, 또 다른 2개는 AES를 밝히고, 2개는 암호화를 언급하지 않습니다.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>군사 등급 암호화는 무슨 뜻인가요?</span></span></summary>
-            <div class="faq-body"><p>대개 표준 암호 방식인 AES일 뿐입니다. 키가 어떻게 만들어지고 어디에 보관되는지는 알려 주지 않는데, 그쪽이 더 중요합니다.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Argon2id는 무엇인가요?</span></span></summary>
-            <div class="faq-body"><p>비밀번호나 패턴을 느리게, 많은 메모리를 써서 암호화 키로 바꾸는 키 유도 함수입니다. 코드를 추측하는 데 비용이 많이 들게 합니다.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Argon2id란 무엇인가요?</span></span></summary>
+            <div class="faq-body"><p>비밀번호나 패턴을 키로 바꾸는 키 유도 함수입니다. 추측할 때마다 정해진 양의 메모리와 시간을 쓰게 해서 코드를 맞히는 데 비용이 들게 합니다. RFC 9106으로 표준화되어 있습니다.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>암호화된 금고도 해킹될 수 있나요?</span></span></summary>
-            <div class="faq-body"><p>약점은 암호화 자체가 아닙니다. 짧은 코드, 다른 사람이 본 코드, 다른 곳에 남은 암호화되지 않은 사본이 약점입니다. 긴 코드를 쓰고, 가져온 뒤에는 원본을 지우세요.</p></div>
+            <div class="faq-body"><p>약점은 암호 방식 자체가 아닙니다. 짧은 코드, 다른 사람이 본 코드, 다른 곳에 남은 암호화되지 않은 사본이 약점입니다. 긴 코드를 쓰고, 가져오기가 끝나면 원본을 지우세요.</p></div>
           </details>
         </div>
 
+        <h2 id="sources">출처</h2>
+        <ul>
+          <li><a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST: AES (FIPS 197)</a>. 표준 암호 방식으로서의 AES와 키 길이. 2026년 11월 28일 확인.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D: GCM and GMAC</a>. 인증 암호화로서의 GCM. 2026년 11월 28일 확인.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106" rel="noopener">RFC 9106: Argon2</a>. 주요 방식으로서의 Argon2id, 권장 설정, 솔트 길이. 2026년 11월 28일 확인.</li>
+          <li><a href="https://support.apple.com/guide/security/sece8608431d/web" rel="noopener">Apple Platform Security: Data Protection</a>. iPhone에서 파일별 키를 클래스 키로 감싸는 방식. 2026년 11월 28일 확인.</li>
+          <li><a href="https://support.apple.com/en-us/102651" rel="noopener">Apple Support: iCloud data security overview</a>. iCloud 사진이 종단간 암호화되는 조건. 2026년 11월 28일 확인.</li>
+        </ul>
+
+        <p class="how-made"><em>이 가이드를 만든 방법: AI의 도움으로 초안을 쓰고, Noxium을 만드는 Inertia Projects가 위 출처와 대조해 확인했습니다.</em></p>
         <p><em>틀리거나 오래된 정보를 발견하셨나요? <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>로 알려 주시면 고치겠습니다.</em></p>
       </article>
 
@@ -328,14 +385,14 @@
           <p class="toc-title">이 페이지의 내용</p>
           <ol>
             <li><a href="#lock-vs-encrypt">숨기기와 암호화</a></li>
-            <li><a href="#keys">키란 무엇인가</a></li>
-            <li><a href="#stretching">코드에서 키로</a></li>
-            <li><a href="#aes">AES-256-GCM</a></li>
-            <li><a href="#wrapping">키 안의 키</a></li>
+            <li><a href="#stretching">코드가 키가 되는 과정</a></li>
+            <li><a href="#aes">AES-256-GCM과 키 안의 키</a></li>
             <li><a href="#backup">암호화된 백업</a></li>
-            <li><a href="#limits">암호화의 한계</a></li>
-            <li><a href="#spot">구별하는 법</a></li>
+            <li><a href="#ios">iPhone 자체 암호화</a></li>
+            <li><a href="#spot">진짜 암호화 구별법</a></li>
+            <li><a href="#limits">암호화로 못 하는 것</a></li>
             <li><a href="#faq">자주 묻는 질문</a></li>
+            <li><a href="#sources">출처</a></li>
           </ol>
         </nav>
         <!-- build:related -->

@@ -16,14 +16,24 @@
 
     gtag('config', 'G-WWNMHW99TP');
   </script>
-  <title>Cómo funciona una caja fuerte de fotos cifrada</title>
-  <meta name="description" content="Qué es el cifrado en una caja fuerte de fotos: claves, Argon2id, AES-256-GCM y copias, sin tecnicismos, y cómo detectar una que solo oculta.">
+  <title>Cómo funciona una caja fuerte de fotos cifrada, sin líos</title>
+  <meta name="description" content="Cómo cifra tus fotos una app de caja fuerte: claves, Argon2id, AES-256-GCM y copias cifradas, sin tecnicismos, y qué dicen usar 9 apps rivales.">
   <link rel="canonical" href="https://getnoxium.app/es/guides/how-encrypted-photo-vaults-work">
-  <meta name="robots" content="noindex, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="alternate" hreflang="en" href="https://getnoxium.app/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/guides/how-encrypted-photo-vaults-work">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Noxium">
-  <meta property="og:title" content="Cómo funciona una caja fuerte de fotos cifrada">
-  <meta property="og:description" content="Qué es el cifrado en una caja fuerte de fotos: claves, Argon2id, AES-256-GCM y copias, sin tecnicismos, y cómo detectar una que solo oculta.">
+  <meta property="og:title" content="Cómo funciona una caja fuerte de fotos cifrada, sin líos">
+  <meta property="og:description" content="Cómo cifra tus fotos una app de caja fuerte: claves, Argon2id, AES-256-GCM y copias cifradas, sin tecnicismos, y qué dicen usar 9 apps rivales.">
   <meta property="og:url" content="https://getnoxium.app/es/guides/how-encrypted-photo-vaults-work">
   <meta property="og:image" content="https://getnoxium.app/assets/og/noxium-og.png">
   <meta property="og:image:width" content="1200">
@@ -31,10 +41,10 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="es_ES">
   <meta property="article:published_time" content="2026-11-20">
-  <meta property="article:modified_time" content="2026-11-20">
+  <meta property="article:modified_time" content="2026-12-03">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Cómo funciona una caja fuerte de fotos cifrada">
-  <meta name="twitter:description" content="Qué es el cifrado en una caja fuerte de fotos: claves, Argon2id, AES-256-GCM y copias, sin tecnicismos, y cómo detectar una que solo oculta.">
+  <meta name="twitter:title" content="Cómo funciona una caja fuerte de fotos cifrada, sin líos">
+  <meta name="twitter:description" content="Cómo cifra tus fotos una app de caja fuerte: claves, Argon2id, AES-256-GCM y copias cifradas, sin tecnicismos, y qué dicen usar 9 apps rivales.">
   <meta name="twitter:image" content="https://getnoxium.app/assets/og/noxium-og.png">
   <meta name="twitter:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta name="apple-itunes-app" content="app-id=6824616093">
@@ -75,12 +85,12 @@
         "@type": "Article",
         "@id": "https://getnoxium.app/es/guides/how-encrypted-photo-vaults-work#article",
         "headline": "Cómo funcionan las cajas fuertes de fotos cifradas, explicado fácil",
-        "description": "Qué es el cifrado en una caja fuerte de fotos: claves, Argon2id, AES-256-GCM y copias, sin tecnicismos, y cómo detectar una que solo oculta.",
+        "description": "Cómo cifra tus fotos una app de caja fuerte: claves, Argon2id, AES-256-GCM y copias cifradas, sin tecnicismos, y qué dicen usar 9 apps rivales.",
         "url": "https://getnoxium.app/es/guides/how-encrypted-photo-vaults-work",
         "mainEntityOfPage": "https://getnoxium.app/es/guides/how-encrypted-photo-vaults-work",
         "image": "https://getnoxium.app/assets/guides/noxium-lock.jpg",
         "datePublished": "2026-11-20",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-03",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -121,18 +131,26 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "¿Las apps caja fuerte de fotos están cifradas?",
+            "name": "¿Cómo funciona una app de caja fuerte?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Algunas sí y otras no. Muchas solo muestran una pantalla de PIN delante de archivos normales. Busca un algoritmo con nombre, como AES-256, y cifrado en el dispositivo antes de la copia."
+              "text": "Guarda tus fotos dentro de la app tras su propio código. Una buena, además, cifra cada foto con una clave que solo abre tu código, así que los archivos guardados son ilegibles sin él."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Qué significa cifrado de grado militar?",
+            "name": "¿Cuál es la mejor app de cifrado para iPhone?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Normalmente solo AES, el algoritmo estándar. No dice cómo se crea ni dónde se guarda la clave, que es lo que más importa."
+              "text": "No hay una única mejor. Elige una caja fuerte que nombre su algoritmo (como AES-256-GCM), cifre en el dispositivo antes de la copia y no pueda restablecer tu código por correo. Comparamos apps en nuestra comparativa de apps de caja fuerte ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Las apps de caja fuerte de fotos están cifradas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Algunas sí y otras no lo dicen. De las 9 fichas y páginas de ayuda de apps rivales de nuestra tabla, 2 nombran AES-256-GCM, otras 2 nombran AES y 2 no mencionan el cifrado."
             }
           },
           {
@@ -140,7 +158,7 @@
             "name": "¿Qué es Argon2id?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Una función de derivación de claves que convierte una contraseña o un patrón en una clave de cifrado despacio y con mucha memoria, para que adivinar códigos salga caro."
+              "text": "Una función de derivación de claves que convierte una contraseña o un patrón en una clave usando una cantidad fija de memoria y de tiempo en cada intento, para que adivinar códigos salga caro. Está estandarizada en el RFC 9106."
             }
           },
           {
@@ -148,7 +166,7 @@
             "name": "¿Se puede hackear una caja fuerte cifrada?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "El cifrado en sí no es el punto débil. Sí lo son los códigos cortos, los códigos que ha visto otra persona y las copias sin cifrar que quedan en otros sitios. Usa un código largo y borra los originales después de importarlos."
+              "text": "El algoritmo en sí no es el punto débil. Lo son los códigos cortos, los códigos que ha visto otra persona y las copias sin cifrar que quedan en otros sitios. Usa un código largo y borra los originales después de importarlos."
             }
           }
         ]
@@ -215,80 +233,105 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Guía · El cifrado explicado</p>
         <h1>Cómo funcionan las cajas fuertes de fotos cifradas, explicado fácil</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Por <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Última actualización: <time datetime="2026-11-20">20 de noviembre de 2026</time></span></p>
+        <p class="byline"><span>Por <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publicado el <time datetime="2026-11-20">20 de noviembre de 2026</time></span><span aria-hidden="true">·</span><span>Última actualización: <time datetime="2026-12-03">3 de diciembre de 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Respuesta corta</span>
-          <p>Una caja fuerte de fotos cifrada revuelve cada foto con una clave secreta, así que sin ella el archivo es ilegible. Tu PIN, contraseña o patrón se convierte en esa clave (o en una clave que la abre) en tu teléfono, despacio a propósito, para que adivinar salga caro. Una caja fuerte que solo pone una pantalla de PIN delante de archivos normales oculta las fotos, pero no las cifra.</p>
+          <p>Una app de caja fuerte de fotos cifrada revuelve cada foto con una clave secreta, de modo que el archivo guardado es ilegible sin ella. Tu PIN, contraseña o patrón se convierte en esa clave, o en una clave que la abre, en tu móvil y despacio a propósito, para que adivinarlo salga caro. Una caja fuerte que solo pone una pantalla de PIN delante de archivos normales esconde las fotos, no las cifra.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>A las apps caja fuerte les encanta la palabra «cifrado», y algunas añaden «de grado militar». Ninguna de las dos dice gran cosa. Esta guía explica, sin matemáticas, qué supone un cifrado real en una caja fuerte de fotos, para que puedas leer lo que promete una app y saber qué significa.</p>
+        <p>Una app de caja fuerte de fotos funciona cifrando cada foto con una clave secreta, de modo que el archivo guardado en tu móvil o en la nube es ilegible sin esa clave. Tu código (un PIN, una contraseña o un patrón) es lo que abre la clave, así que el código es lo que un atacante tiene que adivinar. Esta guía es para quien haya buscado «cómo funciona una app de caja fuerte» o «mejor app de cifrado para iPhone» y quiera leer lo que promete una caja fuerte en seguridad y saber qué significa, sin matemáticas.</p>
+        <p>A las apps de caja fuerte les encanta la palabra «cifrado». Por sí sola dice muy poco. Las secciones de abajo explican qué implica un cifrado de verdad, qué dicen del suyo algunas apps populares y qué no puede proteger ningún cifrado.</p>
 
         <h2 id="lock-vs-encrypt">¿Qué diferencia hay entre ocultar y cifrar una foto?</h2>
-        <p>Ocultar es poner una puerta delante de una foto normal. Cifrar es convertir la propia foto en datos ilegibles.</p>
-        <p>Una caja fuerte que solo oculta guarda tus fotos como archivos de imagen normales dentro de la app y muestra una pantalla de PIN antes de enseñarlas. Quien llegue a esos archivos por otro camino (una copia en el ordenador, una herramienta forense, un fallo) ve las fotos. Una caja fuerte que cifra solo guarda datos revueltos. Sin la clave, incluso una copia perfecta de los archivos no sirve de nada.</p>
+        <p>Ocultar pone una puerta delante de una foto normal. Cifrar convierte la propia foto en datos ilegibles.</p>
+        <p>Una caja fuerte que solo oculta guarda tus fotos como archivos de imagen normales dentro de la app y muestra una pantalla de PIN antes de enseñarlas. Quien llegue a esos archivos por otro camino (una copia de seguridad en el ordenador, una herramienta forense, un fallo) ve las fotos. Una caja fuerte que cifra solo guarda datos revueltos. Sin la clave, hasta una copia perfecta de los archivos no sirve de nada. El álbum Oculto del propio iPhone es del primer tipo: <a href="/es/guides/is-iphone-hidden-album-private">¿es privado el álbum Oculto del iPhone?</a> explica por qué.</p>
 
-        <h2 id="keys">¿Qué es una clave de cifrado?</h2>
-        <p>Una clave es un número aleatorio largo que el cifrado usa para revolver y desrevolver los datos. Una clave de 256 bits tiene unos 10<sup>77</sup> valores posibles, muchísimos más de los que cualquier ordenador podría probar, así que nadie adivina la clave en sí.</p>
-        <p>Por eso los atacantes no van a por la clave. Van a por lo que la abre: tu código.</p>
-
-        <h2 id="stretching">¿Cómo se convierte un PIN o un patrón en una clave?</h2>
-        <p>Mediante una «función de derivación de claves», que convierte tu código en una clave. Las buenas son lentas y consumen mucha memoria a propósito, para que cada intento cueste tiempo de verdad.</p>
-        <p>Esto importa porque los códigos son cortos. Un PIN de 4 cifras tiene 10.000 posibilidades. Si cada intento tardara un microsegundo, un ordenador las probaría todas en una centésima de segundo. Si cada intento tarda medio segundo y mucha memoria, la misma búsqueda dura más de una hora para un PIN de 4 cifras, y crece enormemente con cada carácter o punto más. Una contraseña larga y aleatoria se vuelve imposible de adivinar en la práctica.</p>
+        <h2 id="stretching">¿Cómo se convierte un PIN o un patrón en una clave de cifrado?</h2>
+        <p>Mediante una función de derivación de claves: una receta que convierte tu código en una clave. Las buenas son lentas a propósito, y las mejores además consumen mucha memoria, para que cada intento cueste tiempo y hardware de verdad.</p>
+        <p>Una clave es un número aleatorio largo. AES, el algoritmo que el NIST estadounidense estandarizó en FIPS 197, usa claves de 128, 192 o 256 bits (<a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST: AES</a>, en inglés). Una clave de 256 bits tiene 2<sup>256</sup> valores posibles, unos 10<sup>77</sup>, así que nadie adivina la clave en sí. Los atacantes van a por el código que la abre.</p>
+        <p>Por eso importa el estiramiento. Un PIN de 4 cifras tiene 10.000 posibilidades. Si cada intento tardara un microsegundo, un ordenador las probaría todas en una centésima de segundo. Si cada intento tarda medio segundo, la misma búsqueda lleva unos 83 minutos, y cada carácter o perno de más la multiplica.</p>
         <ul>
-          <li><strong>Argon2id</strong> es la opción recomendada hoy. Es «exigente en memoria», lo que encarece acelerarlo con tarjetas gráficas o chips a medida.</li>
-          <li><strong>PBKDF2</strong> es más antiguo y sigue siendo habitual. Es lento, pero más barato de atacar con hardware especializado.</li>
+          <li><strong>Argon2id</strong> es una función «de memoria dura»: cada intento necesita una cantidad fija de memoria además de tiempo, lo que encarece el hardware especializado para romper códigos. Su estándar, el RFC 9106, hace de Argon2id la variante que toda implementación debe admitir, y da 64 MiB de memoria con 3 pasadas como su segunda configuración recomendada para dispositivos con menos memoria (<a href="https://www.rfc-editor.org/rfc/rfc9106" rel="noopener">RFC 9106</a>, en inglés).</li>
+          <li><strong>Las funciones tipo PBKDF2</strong> repiten un hash muchísimas veces. Son lentas, pero necesitan poca memoria. La guía del NIST sobre derivación de claves a partir de contraseñas es la SP 800-132, que el NIST anunció en 2023 que piensa revisar (<a href="https://csrc.nist.gov/pubs/sp/800/132/final" rel="noopener">NIST SP 800-132</a>, en inglés).</li>
           <li><strong>Un hash simple, o nada,</strong> significa que los intentos salen casi gratis.</li>
         </ul>
-        <p>Noxium, la app que hacemos, usa Argon2id con 64 MiB de memoria y 3 pasadas, además de una sal aleatoria de 128 bits para que el mismo patrón nunca dé dos veces la misma clave. Nuestra página sobre el <a href="/es/features/pattern-lock">bloqueo con patrón de Noxium</a> muestra cuántos patrones permite la cuadrícula de 5×5.</p>
+        <p>También se mezcla una «sal» aleatoria, para que el mismo código nunca dé la misma clave en dos cajas. Según el RFC 9106, una sal de 128 bits basta para cualquier aplicación. Noxium, la app que hacemos, deriva sus claves de tu patrón con Argon2id, y el patrón nunca se guarda. Nuestra <a href="/es/features/pattern-lock">página sobre el bloqueo con patrón</a> muestra cuántos patrones permite la placa de 5×5 pernos.</p>
 
-        <h2 id="aes">¿Qué significa AES-256-GCM?</h2>
-        <p>Es el algoritmo que revuelve las fotos, en un modo que además detecta manipulaciones.</p>
+        <h2 id="aes">¿Qué significan AES-256-GCM y las «claves dentro de claves»?</h2>
+        <p>AES-256-GCM es el algoritmo que revuelve las fotos, en un modo que además detecta manipulaciones.</p>
         <ul>
-          <li><strong>AES</strong> es el algoritmo estándar que usan gobiernos, bancos y tu propio iPhone.</li>
+          <li><strong>AES</strong> es el algoritmo de cifrado estándar (<a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST FIPS 197</a>, en inglés).</li>
           <li><strong>256</strong> es el tamaño de la clave en bits.</li>
-          <li><strong>GCM</strong> añade una etiqueta de autenticación: si cambia o se daña un solo bit del archivo cifrado, el descifrado falla en lugar de dar una foto corrupta.</li>
+          <li><strong>GCM</strong> es un modo que el NIST llama «cifrado autenticado» (<a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D</a>, en inglés). Si el archivo cifrado se modifica o se daña, el descifrado falla en lugar de dar una foto corrupta.</li>
         </ul>
-        <p>«Cifrado de grado militar» suele querer decir simplemente AES. Las preguntas interesantes son de dónde sale la clave, dónde se guarda y si la copia de seguridad también está cifrada.</p>
-
-        <h2 id="wrapping">¿Por qué las buenas cajas fuertes usan «claves dentro de claves»?</h2>
-        <p>Para que puedas cambiar tu código sin volver a cifrar cada foto, y para que una clave de archivo filtrada no deje al descubierto las demás.</p>
+        <p>Palabras de marketing como cifrado «de grado militar» o «bancario» suelen significar simplemente AES. Las preguntas que importan son de dónde sale la clave, dónde se guarda y si la copia de seguridad también está cifrada.</p>
+        <p>Las buenas cajas fuertes usan además claves dentro de claves, la misma idea que Apple usa para el almacenamiento del iPhone. Con «Data Protection», el sistema de protección de datos de iOS, cada archivo tiene su propia clave, envuelta por una clave de clase, que a su vez está protegida por la clave de hardware del dispositivo y, en algunas clases, por tu código (<a href="https://support.apple.com/guide/security/sece8608431d/web" rel="noopener">Apple Platform Security: Data Protection</a>, en inglés). Una caja fuerte hace lo mismo con tu código:</p>
         <ol class="steps">
           <li>Tu código se estira hasta convertirse en una <strong>clave de envoltura</strong>.</li>
-          <li>La clave de envoltura abre una <strong>clave de la caja fuerte</strong> aleatoria, que solo se guarda cifrada.</li>
-          <li>La clave de la caja fuerte abre una <strong>clave de archivo</strong> aleatoria distinta para cada foto, vídeo y nota.</li>
+          <li>La clave de envoltura abre una <strong>clave de la caja</strong> aleatoria, guardada solo en forma cifrada.</li>
+          <li>La clave de la caja abre las <strong>claves de archivo</strong> que cifran cada foto, vídeo y nota.</li>
         </ol>
-        <p>Cambiar tu código solo vuelve a envolver la clave de la caja fuerte. Una frase de recuperación funciona igual: es una segunda envoltura de la misma clave, así que tanto el código como la frase abren la caja fuerte. Los vídeos grandes suelen cifrarse por bloques, para poder reproducirse sin descifrar antes todo el archivo. Noxium usa bloques de 1 MiB, cada uno con su propia etiqueta de autenticación. La jerarquía completa de claves está en nuestra <a href="/#security">sección de seguridad</a>, y cada capa se explica en nuestra página de <a href="/es/features/on-device-encryption">cifrado en el dispositivo</a>.</p>
+        <p>Así, cambiar tu código solo vuelve a envolver la clave de la caja, en lugar de volver a cifrar cada foto. Una frase de recuperación puede ser una segunda envoltura de la misma clave de la caja, de modo que la abre tanto el código como la frase. Las capas de Noxium se explican en nuestra página de <a href="/es/features/on-device-encryption">cifrado en el dispositivo</a>.</p>
 
         <h2 id="backup">¿Cómo se mantiene privada una copia de seguridad cifrada?</h2>
-        <p>Cifrando en el teléfono antes de subir nada, de modo que la nube solo guarda datos revueltos. Es lo que se llama cifrado de extremo a extremo.</p>
-        <p>La prueba es sencilla: ¿podría la empresa restablecer tu código por correo y devolverte las fotos? Si es así, puede llegar a la clave, igual que cualquiera que entre en sus sistemas o en tu correo. Si no, solo tú puedes descifrar la copia, y por eso mismo perder a la vez el código y la frase de recuperación significa perder el acceso.</p>
-        <p>Noxium cifra en el iPhone las fotos, las miniaturas y sus nombres, fechas y lugares, y luego solo copia esos datos cifrados en tu propio iCloud privado (CloudKit). Apple los guarda, pero no puede leerlos.</p>
+        <p>Cifrando en el móvil antes de subir nada, para que la nube solo guarde datos revueltos. Esto es el cifrado de extremo a extremo.</p>
+        <p>La prueba es sencilla: ¿podría la empresa restablecer tu código por correo electrónico y devolverte tus fotos? Si es así, puede llegar a la clave, y también podría cualquiera que entre en sus sistemas o en tu correo. Si no, solo tú puedes descifrar la copia, y por eso perder a la vez tu código y tu frase de recuperación significa perder el acceso. Si te ha pasado, consulta <a href="/es/guides/forgot-photo-vault-password">he olvidado la contraseña de mi caja fuerte de fotos</a>.</p>
+        <p>Noxium lo cifra todo en el dispositivo, incluidos nombres, fechas y lugares, y solo envía datos cifrados a tu propio iCloud privado (CloudKit). Nadie puede restablecer tu patrón: ni nosotros, ni Apple.</p>
 
-        <h2 id="limits">¿De qué no te protege el cifrado?</h2>
+        <h2 id="ios">¿No cifra ya el iPhone mis fotos?</h2>
+        <p>Sí, con claves ligadas a tu dispositivo y a tu código. Pero, con el iPhone desbloqueado, cualquiera que lo tenga en la mano puede abrir Fotos, así que una caja fuerte añade un segundo candado con su propia clave.</p>
         <ul>
-          <li><strong>De alguien que te ve introducir el código,</strong> o que te obliga a introducirlo.</li>
-          <li><strong>De una caja fuerte abierta.</strong> Mientras está desbloqueada en pantalla, las fotos se ven. Las buenas apps se bloquean rápido y ocultan el contenido en el selector de apps.</li>
-          <li><strong>De un código corto.</strong> La derivación lenta ayuda, pero un PIN de 4 cifras se puede probar entero igualmente.</li>
-          <li><strong>De las copias fuera de la caja fuerte,</strong> como originales que quedan en Fotos, Mensajes o Eliminado.</li>
+          <li><strong>En el iPhone.</strong> iOS cifra cada archivo con su propia clave mediante «Data Protection», con una gestión de claves que se apoya en el Secure Enclave (<a href="https://support.apple.com/guide/security/sece3bee0835" rel="noopener">Apple Platform Security: Encryption overview</a>, en inglés). Eso protege un móvil perdido y bloqueado. No separa las fotos de una app de alguien que conoce tu código.</li>
+          <li><strong>El álbum Oculto.</strong> Hace falta Face ID o tu código para abrirlo, pero es el mismo código, y se sincroniza con tus otros dispositivos. Consulta <a href="/es/guides/lock-photos-iphone-face-id">cómo bloquear fotos en el iPhone</a>.</li>
+          <li><strong>Fotos de iCloud.</strong> Con la protección de datos estándar, Apple tiene las claves. Con la Protección de datos avanzada activada, Fotos de iCloud tiene cifrado de extremo a extremo (<a href="https://support.apple.com/en-us/102651" rel="noopener">Apple: iCloud data security overview</a>, en inglés).</li>
         </ul>
+        <p>Si una caja fuerte cifra con una clave que sale de su propio código, tu código del iPhone por sí solo no la abre.</p>
 
-        <h2 id="spot">¿Cómo saber si una caja fuerte cifra de verdad?</h2>
+        <h2 id="spot">¿Cómo saber si una app de caja fuerte cifra de verdad?</h2>
+        <p>Lee lo que nombra. No hay una única mejor app de cifrado para iPhone para todo el mundo, pero una de fiar te dice esto:</p>
         <ul>
-          <li>Nombra el algoritmo y la derivación de claves (por ejemplo, AES-256-GCM y Argon2id o PBKDF2), no solo «seguro».</li>
-          <li>Dice que el cifrado ocurre en el dispositivo, antes de la copia de seguridad.</li>
-          <li>No puede restablecer tu código por correo, o dice con honestidad que puede.</li>
-          <li>Describe su copia como cifrada con tu clave, no solo como «nube segura».</li>
-          <li>Lo ideal es que el código de cifrado sea de código abierto o esté revisado de forma independiente.</li>
+          <li>El algoritmo y la derivación de claves (por ejemplo, AES-256-GCM y Argon2id), no solo «seguro».</li>
+          <li>Que el cifrado ocurre en el dispositivo, antes de la copia de seguridad.</li>
+          <li>Si puede restablecer tu código por correo. Si puede, puede llegar a tu clave.</li>
+          <li>Que su copia de seguridad se cifra con tu clave, no solo «nube segura».</li>
+          <li>Idealmente, código de cifrado publicado o una revisión independiente.</li>
         </ul>
-        <p>En octubre de 2026, solo 2 de las 17 apps caja fuerte que comparamos mencionaban AES-256-GCM en su descripción del App Store. Míralas todas en <a href="/es/best-photo-vault-apps-iphone">nuestra comparativa</a>.</p>
+        <p>Esto es lo que dice una muestra de apps de caja fuerte populares. Recogemos lo que afirman, no resultados de pruebas.</p>
+        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="apps-caption">
+          <table class="data-table">
+            <caption id="apps-caption">Lo que dice sobre cifrado la ficha de cada app en el App Store de EE. UU. (y, en Keepsafe, su centro de ayuda), consultado el 28 de noviembre de 2026</caption>
+            <thead><tr><th scope="col">App</th><th scope="col">Lo que dice sobre cifrado</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/photo-vault-vaultaire/id6758529311" rel="noopener">Vaultaire</a></th><td>AES-256-GCM en el iPhone; una clave de archivo aleatoria que abre tu patrón; copia cifrada antes de ir a tu iCloud</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/obscura-encrypted-photo-vault/id6759755376" rel="noopener">Obscura</a></th><td>AES-256-GCM; 600.000 rondas de derivación de claves; una clave de recuperación de 24 palabras; código de cifrado abierto (open source)</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/encamera-encrypted-photo-vault/id1639202616" rel="noopener">Encamera</a></th><td>Cifra todo el contenido; código abierto a revisión; no nombra el algoritmo en la ficha</td></tr>
+              <tr><th scope="row"><a href="https://support.getkeepsafe.com/hc/en-us/articles/360035454311-How-does-Keepsafe-protect-my-data" rel="noopener">Keepsafe</a></th><td>AES de 256 bits, archivos cifrados en reposo, copias cifradas (centro de ayuda)</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/secret-photos-kyms/id471303390" rel="noopener">KYMS</a></th><td>AES; no indica tamaño de clave ni modo</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/privault-private-photo-vault/id1186436980" rel="noopener">Privault</a></th><td>«Almacenamiento cifrado» que se abre con tu código; no nombra el algoritmo</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/private-photo-vault-pic-safe/id417571834" rel="noopener">Private Photo Vault</a></th><td>«Copia de seguridad cifrada en la nube»; no nombra el algoritmo</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/spv-secret-photo-vault/id1449239240" rel="noopener">SPV - Secret Photo Vault</a></th><td>No lo menciona; protección con PIN, guardado solo en el dispositivo</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/hide-photos-video-hide-it-pro/id523488488" rel="noopener">Hide it Pro</a></th><td>No lo menciona</td></tr>
+              <tr class="is-noxium"><th scope="row">Noxium<small>Nuestra app</small></th><td>AES-256-GCM en el dispositivo, claves derivadas de tu patrón con Argon2id; solo salen del dispositivo datos cifrados</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>«No lo menciona» no demuestra que una app no cifre; significa que no puedes saberlo por lo que publica el desarrollador. El código publicado ayuda, pero no es una auditoría: puede cubrir solo la parte del cifrado, y no es fácil comprobar que la versión del App Store coincide con él. Noxium no es de código abierto; en su lugar, publicamos lo que usa en nuestra página de <a href="/es/features/on-device-encryption">cifrado en el dispositivo</a>. Para reseñas completas app por app, consulta <a href="/es/best-photo-vault-apps-iphone">las mejores apps de caja fuerte de fotos para iPhone</a>.</p>
+
+        <h2 id="limits">¿De qué no puede protegerte el cifrado?</h2>
+        <ul>
+          <li><strong>De alguien que te mira mientras introduces tu código,</strong> o que te obliga a introducirlo. Una <a href="/es/guides/what-is-a-decoy-vault">caja señuelo</a> ayuda con lo segundo, no con lo primero.</li>
+          <li><strong>De una caja abierta.</strong> Mientras está desbloqueada en pantalla, las fotos se ven. Las buenas apps ocultan el contenido en el selector de apps; Noxium también lo oculta durante la grabación de pantalla. Ninguna puede bloquear una captura de pantalla: consulta <a href="/guides/photo-vault-screenshot-protection">protección contra capturas de pantalla en cajas fuertes de fotos</a>.</li>
+          <li><strong>De un código corto.</strong> Una derivación lenta ayuda, pero un PIN de 4 cifras se puede probar entero igualmente.</li>
+          <li><strong>De copias fuera de la caja,</strong> como originales que quedan en Fotos, Mensajes o Eliminado.</li>
+        </ul>
         <figure class="shot">
           <img src="/assets/guides/noxium-lock.jpg" alt="Pantalla de bloqueo de Noxium: el patrón se estira con Argon2id hasta la clave que abre la caja fuerte" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>En Noxium, tu patrón nunca se guarda. Se estira con Argon2id hasta la clave que abre tu caja fuerte.</figcaption>
+          <figcaption>En Noxium, tu patrón nunca se guarda. Las claves salen de él mediante Argon2id.</figcaption>
         </figure>
 
         <div class="cta-card">
@@ -303,24 +346,38 @@
         <h2 id="faq">Preguntas frecuentes</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Las apps caja fuerte de fotos están cifradas?</span></span></summary>
-            <div class="faq-body"><p>Algunas sí y otras no. Muchas solo muestran una pantalla de PIN delante de archivos normales. Busca un algoritmo con nombre, como AES-256, y cifrado en el dispositivo antes de la copia.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Cómo funciona una app de caja fuerte?</span></span></summary>
+            <div class="faq-body"><p>Guarda tus fotos dentro de la app tras su propio código. Una buena, además, cifra cada foto con una clave que solo abre tu código, así que los archivos guardados son ilegibles sin él.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Qué significa cifrado de grado militar?</span></span></summary>
-            <div class="faq-body"><p>Normalmente solo AES, el algoritmo estándar. No dice cómo se crea ni dónde se guarda la clave, que es lo que más importa.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Cuál es la mejor app de cifrado para iPhone?</span></span></summary>
+            <div class="faq-body"><p>No hay una única mejor. Elige una caja fuerte que nombre su algoritmo (como AES-256-GCM), cifre en el dispositivo antes de la copia y no pueda restablecer tu código por correo. Comparamos apps en <a href="/es/best-photo-vault-apps-iphone">nuestra comparativa de apps de caja fuerte</a>.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Las apps de caja fuerte de fotos están cifradas?</span></span></summary>
+            <div class="faq-body"><p>Algunas sí y otras no lo dicen. De las 9 fichas y páginas de ayuda de apps rivales de nuestra tabla, 2 nombran AES-256-GCM, otras 2 nombran AES y 2 no mencionan el cifrado.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>¿Qué es Argon2id?</span></span></summary>
-            <div class="faq-body"><p>Una función de derivación de claves que convierte una contraseña o un patrón en una clave de cifrado despacio y con mucha memoria, para que adivinar códigos salga caro.</p></div>
+            <div class="faq-body"><p>Una función de derivación de claves que convierte una contraseña o un patrón en una clave usando una cantidad fija de memoria y de tiempo en cada intento, para que adivinar códigos salga caro. Está estandarizada en el RFC 9106.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>¿Se puede hackear una caja fuerte cifrada?</span></span></summary>
-            <div class="faq-body"><p>El cifrado en sí no es el punto débil. Sí lo son los códigos cortos, los códigos que ha visto otra persona y las copias sin cifrar que quedan en otros sitios. Usa un código largo y borra los originales después de importarlos.</p></div>
+            <div class="faq-body"><p>El algoritmo en sí no es el punto débil. Lo son los códigos cortos, los códigos que ha visto otra persona y las copias sin cifrar que quedan en otros sitios. Usa un código largo y borra los originales después de importarlos.</p></div>
           </details>
         </div>
 
-        <p><em>¿Has visto un error o algo desactualizado? Escribe a <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> y lo corregiremos.</em></p>
+        <h2 id="sources">Fuentes</h2>
+        <ul>
+          <li><a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST: AES (FIPS 197)</a>. AES como algoritmo estándar y sus tamaños de clave. Consultado el 28 de noviembre de 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D: GCM and GMAC</a>. GCM como cifrado autenticado. Consultado el 28 de noviembre de 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106" rel="noopener">RFC 9106: Argon2</a>. Argon2id como variante principal, su configuración recomendada y la longitud de la sal. Consultado el 28 de noviembre de 2026.</li>
+          <li><a href="https://support.apple.com/guide/security/sece8608431d/web" rel="noopener">Apple Platform Security: Data Protection</a>. Claves por archivo envueltas por claves de clase en el iPhone. Consultado el 28 de noviembre de 2026.</li>
+          <li><a href="https://support.apple.com/en-us/102651" rel="noopener">Apple Support: iCloud data security overview</a>. Cuándo Fotos de iCloud tiene cifrado de extremo a extremo. Consultado el 28 de noviembre de 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>Cómo se hizo esta guía: redactada con ayuda de IA y revisada después con las fuentes anteriores por Inertia Projects, que hace Noxium.</em></p>
+        <p><em>¿Algo incorrecto o desactualizado? Escribe a <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> y lo corregiremos.</em></p>
       </article>
 
       <aside class="article-aside" aria-label="En esta página">
@@ -328,14 +385,14 @@
           <p class="toc-title">En esta página</p>
           <ol>
             <li><a href="#lock-vs-encrypt">Ocultar o cifrar</a></li>
-            <li><a href="#keys">Qué es una clave</a></li>
             <li><a href="#stretching">Del código a la clave</a></li>
-            <li><a href="#aes">AES-256-GCM</a></li>
-            <li><a href="#wrapping">Claves dentro de claves</a></li>
-            <li><a href="#backup">Copias cifradas</a></li>
-            <li><a href="#limits">Lo que el cifrado no hace</a></li>
-            <li><a href="#spot">Cómo notar la diferencia</a></li>
+            <li><a href="#aes">AES-256-GCM y claves dentro de claves</a></li>
+            <li><a href="#backup">Copias de seguridad cifradas</a></li>
+            <li><a href="#ios">El cifrado propio del iPhone</a></li>
+            <li><a href="#spot">Cómo saber si una caja cifra</a></li>
+            <li><a href="#limits">Lo que el cifrado no puede hacer</a></li>
             <li><a href="#faq">Preguntas frecuentes</a></li>
+            <li><a href="#sources">Fuentes</a></li>
           </ol>
         </nav>
         <!-- build:related -->

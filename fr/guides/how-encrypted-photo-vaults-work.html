@@ -16,14 +16,24 @@
 
     gtag('config', 'G-WWNMHW99TP');
   </script>
-  <title>Comment fonctionne un coffre photo chiffré</title>
-  <meta name="description" content="Le chiffrement d’un coffre photo, sans jargon : clés, Argon2id, AES-256-GCM et sauvegardes. Et comment repérer un coffre qui ne fait que cacher.">
+  <title>Comment fonctionne un coffre photo chiffré, sans jargon</title>
+  <meta name="description" content="Comment une app de coffre photo chiffre vos photos : clés, Argon2id, AES-256-GCM et sauvegardes chiffrées, sans jargon, et ce que disent 9 apps rivales.">
   <link rel="canonical" href="https://getnoxium.app/fr/guides/how-encrypted-photo-vaults-work">
-  <meta name="robots" content="noindex, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="alternate" hreflang="en" href="https://getnoxium.app/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/guides/how-encrypted-photo-vaults-work">
+  <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/guides/how-encrypted-photo-vaults-work">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Noxium">
-  <meta property="og:title" content="Comment fonctionne un coffre photo chiffré">
-  <meta property="og:description" content="Le chiffrement d’un coffre photo, sans jargon : clés, Argon2id, AES-256-GCM et sauvegardes. Et comment repérer un coffre qui ne fait que cacher.">
+  <meta property="og:title" content="Comment fonctionne un coffre photo chiffré, sans jargon">
+  <meta property="og:description" content="Comment une app de coffre photo chiffre vos photos : clés, Argon2id, AES-256-GCM et sauvegardes chiffrées, sans jargon, et ce que disent 9 apps rivales.">
   <meta property="og:url" content="https://getnoxium.app/fr/guides/how-encrypted-photo-vaults-work">
   <meta property="og:image" content="https://getnoxium.app/assets/og/noxium-og.png">
   <meta property="og:image:width" content="1200">
@@ -31,10 +41,10 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="fr_CA">
   <meta property="article:published_time" content="2026-11-20">
-  <meta property="article:modified_time" content="2026-11-20">
+  <meta property="article:modified_time" content="2026-12-03">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Comment fonctionne un coffre photo chiffré">
-  <meta name="twitter:description" content="Le chiffrement d’un coffre photo, sans jargon : clés, Argon2id, AES-256-GCM et sauvegardes. Et comment repérer un coffre qui ne fait que cacher.">
+  <meta name="twitter:title" content="Comment fonctionne un coffre photo chiffré, sans jargon">
+  <meta name="twitter:description" content="Comment une app de coffre photo chiffre vos photos : clés, Argon2id, AES-256-GCM et sauvegardes chiffrées, sans jargon, et ce que disent 9 apps rivales.">
   <meta name="twitter:image" content="https://getnoxium.app/assets/og/noxium-og.png">
   <meta name="twitter:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta name="apple-itunes-app" content="app-id=6824616093">
@@ -75,12 +85,12 @@
         "@type": "Article",
         "@id": "https://getnoxium.app/fr/guides/how-encrypted-photo-vaults-work#article",
         "headline": "Comment fonctionnent les coffres photo chiffrés, en termes simples",
-        "description": "Le chiffrement d’un coffre photo, sans jargon : clés, Argon2id, AES-256-GCM et sauvegardes. Et comment repérer un coffre qui ne fait que cacher.",
+        "description": "Comment une app de coffre photo chiffre vos photos : clés, Argon2id, AES-256-GCM et sauvegardes chiffrées, sans jargon, et ce que disent 9 apps rivales.",
         "url": "https://getnoxium.app/fr/guides/how-encrypted-photo-vaults-work",
         "mainEntityOfPage": "https://getnoxium.app/fr/guides/how-encrypted-photo-vaults-work",
         "image": "https://getnoxium.app/assets/guides/noxium-lock.jpg",
         "datePublished": "2026-11-20",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-03",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -121,18 +131,26 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Les apps coffre photo sont-elles chiffrées?",
+            "name": "Comment fonctionne une app de coffre?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Certaines oui, d’autres non. Beaucoup affichent seulement un écran de NIP devant des fichiers ordinaires. Cherchez un algorithme nommé, comme AES-256, et un chiffrement sur l’appareil avant la sauvegarde."
+              "text": "Elle stocke vos photos dans l’app derrière son propre code. Une bonne app chiffre aussi chaque photo avec une clé que seul votre code ouvre, si bien que les fichiers stockés sont illisibles sans lui."
             }
           },
           {
             "@type": "Question",
-            "name": "Que veut dire chiffrement de niveau militaire?",
+            "name": "Quelle est la meilleure app de chiffrement pour iPhone?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "En général, juste AES, l’algorithme standard. Ça ne dit rien sur la façon dont la clé est créée ou gardée, ce qui compte davantage."
+              "text": "Il n’y en a pas une seule. Choisissez un coffre qui nomme son algorithme (comme AES-256-GCM), qui chiffre sur l’appareil avant la sauvegarde et qui ne peut pas réinitialiser votre code par courriel. Nous comparons les apps dans notre comparatif des apps de coffre ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Les apps de coffre photo sont-elles chiffrées?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Certaines le sont, d’autres ne le disent pas. Parmi les 9 fiches et pages d’aide d’apps concurrentes de notre tableau, 2 nomment AES-256-GCM, 2 autres nomment AES, et 2 ne mentionnent pas le chiffrement."
             }
           },
           {
@@ -140,7 +158,7 @@
             "name": "Qu’est-ce qu’Argon2id?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Une fonction de dérivation de clé qui transforme un mot de passe ou un schéma en clé de chiffrement, lentement et avec beaucoup de mémoire, pour que deviner les codes coûte cher."
+              "text": "Une fonction de dérivation de clé qui transforme un mot de passe ou un schéma en clé, en demandant une quantité fixe de mémoire et de temps à chaque essai, pour que deviner des codes coûte cher. Elle est normalisée dans la RFC 9106."
             }
           },
           {
@@ -148,7 +166,7 @@
             "name": "Un coffre chiffré peut-il être piraté?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Le chiffrement lui-même n’est pas le point faible. Les codes courts, les codes vus par quelqu’un d’autre et les copies non chiffrées laissées ailleurs, oui. Utilisez un long code et supprimez les originaux après l’importation."
+              "text": "L’algorithme lui-même n’est pas le point faible. Les codes courts, les codes vus par quelqu’un d’autre et les copies non chiffrées laissées ailleurs, oui. Utilisez un code long et supprimez les originaux après l’importation."
             }
           }
         ]
@@ -215,85 +233,110 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Guide · Le chiffrement expliqué</p>
         <h1>Comment fonctionnent les coffres photo chiffrés, en termes simples</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Par <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Mis à jour le <time datetime="2026-11-20">20 novembre 2026</time></span></p>
+        <p class="byline"><span>Par <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publié le <time datetime="2026-11-20">20 novembre 2026</time></span><span aria-hidden="true">·</span><span>Mis à jour le <time datetime="2026-12-03">3 décembre 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">En bref</span>
-          <p>Un coffre photo chiffré brouille chaque photo avec une clé secrète : sans elle, le fichier est illisible. Votre NIP, mot de passe ou schéma est transformé en cette clé (ou en une clé qui l’ouvre) sur votre téléphone, lentement et exprès, pour que deviner coûte cher. Un coffre qui se contente d’afficher un écran de NIP devant des fichiers ordinaires cache vos photos, il ne les chiffre pas.</p>
+          <p>Une app de coffre photo chiffré brouille chaque photo avec une clé secrète, si bien que le fichier stocké est illisible sans elle. Votre NIP, votre mot de passe ou votre schéma est transformé en cette clé, ou en une clé qui l’ouvre, sur votre téléphone et lentement exprès, pour que chaque essai coûte cher. Un coffre qui ne fait qu’afficher un écran de NIP devant des fichiers ordinaires cache les photos, il ne les chiffre pas.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Les apps coffre-fort adorent le mot « chiffré », et certaines ajoutent « de niveau militaire ». Ni l’un ni l’autre ne vous apprend grand-chose. Ce guide explique, sans mathématiques, ce qu’implique un vrai chiffrement dans un coffre photo, pour que vous puissiez lire les promesses d’une app et savoir ce qu’elles veulent dire.</p>
+        <p>Une app de coffre photo fonctionne en chiffrant chaque photo avec une clé secrète, si bien que le fichier stocké sur votre téléphone ou dans le nuage est illisible sans cette clé. Votre code (un NIP, un mot de passe ou un schéma) est ce qui ouvre la clé : c’est donc le code qu’un attaquant doit deviner. Ce guide s’adresse à quiconque a cherché « comment fonctionne une app coffre-fort » ou « meilleure app de chiffrement pour iPhone » et veut lire les promesses de sécurité d’un coffre et savoir ce qu’elles veulent dire, sans les maths.</p>
+        <p>Les apps de coffre adorent le mot « chiffré ». À lui seul, il ne dit pas grand-chose. Les sections ci-dessous expliquent ce que suppose un vrai chiffrement, ce que quelques apps populaires disent du leur, et ce qu’aucun chiffrement ne peut protéger.</p>
 
         <h2 id="lock-vs-encrypt">Quelle est la différence entre cacher et chiffrer une photo?</h2>
         <p>Cacher, c’est mettre une porte devant une photo normale. Chiffrer, c’est transformer la photo elle-même en données illisibles.</p>
-        <p>Un coffre qui ne fait que cacher garde vos photos comme des fichiers image ordinaires dans l’app, et affiche un écran de NIP avant de les montrer. Quiconque atteint ces fichiers autrement (une sauvegarde sur ordinateur, un outil d’analyse judiciaire, un bogue) voit les photos. Un coffre qui chiffre ne stocke que des données brouillées. Sans la clé, même une copie parfaite des fichiers ne sert à rien.</p>
+        <p>Un coffre qui ne fait que cacher stocke vos photos comme des fichiers image ordinaires dans l’app et affiche un écran de NIP avant de les montrer. Quiconque accède à ces fichiers par un autre chemin (une sauvegarde sur ordinateur, un outil d’analyse judiciaire, un bogue) voit les photos. Un coffre qui chiffre ne stocke que des données brouillées. Sans la clé, même une copie parfaite des fichiers ne sert à rien. L’album Masquées de l’iPhone est du premier type : <a href="/fr/guides/is-iphone-hidden-album-private">l’album Masquées de l’iPhone est-il privé?</a> explique pourquoi.</p>
 
-        <h2 id="keys">Qu’est-ce qu’une clé de chiffrement?</h2>
-        <p>Une clé est un long nombre aléatoire dont le chiffrement se sert pour brouiller et débrouiller les données. Une clé de 256 bits a environ 10<sup>77</sup> valeurs possibles, bien au-delà de ce qu’un ordinateur pourrait essayer : personne ne devine la clé elle-même.</p>
-        <p>C’est pourquoi les attaquants ne s’en prennent pas à la clé. Ils visent ce qui l’ouvre : votre code.</p>
-
-        <h2 id="stretching">Comment un NIP ou un schéma devient-il une clé?</h2>
-        <p>Grâce à une « fonction de dérivation de clé », qui transforme votre code en clé. Les bonnes sont lentes et gourmandes en mémoire, exprès, pour que chaque essai coûte du temps réel.</p>
-        <p>C’est important parce que les codes sont courts. Un NIP à 4 chiffres offre 10 000 possibilités. Si chaque essai prenait une microseconde, un ordinateur les testerait toutes en un centième de seconde. Si chaque essai prend une demi-seconde et beaucoup de mémoire, la même recherche dure plus d’une heure pour un NIP à 4 chiffres, et s’allonge énormément à chaque caractère ou point de plus. Un long mot de passe aléatoire devient impossible à deviner en pratique.</p>
+        <h2 id="stretching">Comment un NIP ou un schéma devient-il une clé de chiffrement?</h2>
+        <p>Grâce à une fonction de dérivation de clé : une recette qui transforme votre code en clé. Les bonnes sont lentes exprès, et les meilleures sont aussi gourmandes en mémoire, pour que chaque essai coûte du vrai temps et du vrai matériel.</p>
+        <p>Une clé est un long nombre aléatoire. AES, l’algorithme normalisé par le NIST américain dans FIPS 197, utilise des clés de 128, 192 ou 256 bits (<a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST : AES</a>, en anglais). Une clé de 256 bits a 2<sup>256</sup> valeurs possibles, environ 10<sup>77</sup> : personne ne devine la clé elle-même. Les attaquants s’en prennent plutôt au code qui l’ouvre.</p>
+        <p>C’est pourquoi l’étirement compte. Un NIP à 4 chiffres offre 10 000 possibilités. Si chaque essai prenait une microseconde, un ordinateur les testerait toutes en un centième de seconde. Si chaque essai prend une demi-seconde, la même recherche prend environ 83 minutes, et chaque caractère ou boulon de plus la multiplie.</p>
         <ul>
-          <li><strong>Argon2id</strong> est le choix recommandé aujourd’hui. Il est « exigeant en mémoire », ce qui rend coûteuse toute accélération par cartes graphiques ou puces spécialisées.</li>
-          <li><strong>PBKDF2</strong> est plus ancien et encore courant. Il est lent, mais moins cher à attaquer avec du matériel spécialisé.</li>
+          <li><strong>Argon2id</strong> est une fonction « exigeante en mémoire » : chaque essai demande une quantité fixe de mémoire en plus du temps, ce qui fait grimper le coût du matériel spécialisé dans le cassage. Sa norme, la RFC 9106, fait d’Argon2id la variante que toute mise en œuvre doit prendre en charge, et donne 64 Mio de mémoire avec 3 passes comme deuxième réglage recommandé pour les appareils qui ont moins de mémoire (<a href="https://www.rfc-editor.org/rfc/rfc9106" rel="noopener">RFC 9106</a>, en anglais).</li>
+          <li><strong>Les fonctions de type PBKDF2</strong> répètent un hachage de très nombreuses fois. Elles sont lentes, mais demandent peu de mémoire. La recommandation du NIST sur la dérivation de clé à partir d’un mot de passe est la SP 800-132, que le NIST a annoncé en 2023 vouloir réviser (<a href="https://csrc.nist.gov/pubs/sp/800/132/final" rel="noopener">NIST SP 800-132</a>, en anglais).</li>
           <li><strong>Un simple hachage, ou rien du tout,</strong> veut dire que les essais ne coûtent presque rien.</li>
         </ul>
-        <p>Noxium, notre app, utilise Argon2id avec 64 Mio de mémoire et 3 passes, plus un sel aléatoire de 128 bits pour que le même schéma ne donne jamais deux fois la même clé. Notre page sur le <a href="/fr/features/pattern-lock">verrou par schéma de Noxium</a> montre combien de schémas la grille 5×5 permet.</p>
+        <p>On y mélange aussi un « sel » aléatoire, pour que le même code ne donne jamais la même clé dans deux coffres. Selon la RFC 9106, un sel de 128 bits suffit pour toutes les applications. Noxium, l’app que nous faisons, dérive ses clés de votre schéma avec Argon2id, et le schéma n’est jamais stocké. Notre <a href="/fr/features/pattern-lock">page sur le verrou par schéma</a> montre combien de schémas permet la plaque de 5×5 boulons.</p>
 
-        <h2 id="aes">Que veut dire AES-256-GCM?</h2>
-        <p>C’est l’algorithme qui brouille les photos, dans un mode qui détecte aussi toute modification.</p>
+        <h2 id="aes">Que veulent dire AES-256-GCM et les « clés dans des clés »?</h2>
+        <p>AES-256-GCM est l’algorithme qui brouille les photos, dans un mode qui détecte aussi toute modification.</p>
         <ul>
-          <li><strong>AES</strong> est l’algorithme standard qu’utilisent les gouvernements, les banques et votre iPhone lui-même.</li>
+          <li><strong>AES</strong> est l’algorithme de chiffrement standard (<a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST FIPS 197</a>, en anglais).</li>
           <li><strong>256</strong> est la taille de la clé, en bits.</li>
-          <li><strong>GCM</strong> ajoute une étiquette d’authentification : si un seul bit du fichier chiffré est modifié ou abîmé, le déchiffrement échoue au lieu de produire une photo corrompue.</li>
+          <li><strong>GCM</strong> est un mode que le NIST appelle « chiffrement authentifié » (<a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D</a>, en anglais). Si le fichier chiffré est modifié ou abîmé, le déchiffrement échoue au lieu de produire une photo corrompue.</li>
         </ul>
-        <p>« Chiffrement de niveau militaire » veut généralement dire AES, tout simplement. Les vraies questions : d’où vient la clé, où est-elle gardée, et la sauvegarde est-elle chiffrée aussi?</p>
-
-        <h2 id="wrapping">Pourquoi les bons coffres utilisent-ils des « clés dans des clés »?</h2>
-        <p>Pour que vous puissiez changer de code sans rechiffrer chaque photo, et pour qu’une clé de fichier qui fuit n’expose pas les autres.</p>
+        <p>Les mots de marketing comme chiffrement « de niveau militaire » ou « bancaire » veulent généralement dire AES, tout simplement. Les questions qui comptent : d’où vient la clé, où est-elle gardée, et la sauvegarde est-elle chiffrée aussi?</p>
+        <p>Les bons coffres utilisent aussi des clés dans des clés, la même idée qu’Apple applique au stockage de l’iPhone. Dans le système « Data Protection » d’iOS, chaque fichier a sa propre clé, enveloppée par une clé de classe, elle-même protégée par la clé matérielle de l’appareil et, pour certaines classes, par votre code d’accès (<a href="https://support.apple.com/guide/security/sece8608431d/web" rel="noopener">Apple Platform Security: Data Protection</a>, en anglais). Un coffre fait la même chose avec votre code :</p>
         <ol class="steps">
           <li>Votre code est étiré en une <strong>clé d’enveloppement</strong>.</li>
           <li>La clé d’enveloppement ouvre une <strong>clé du coffre</strong> aléatoire, stockée uniquement sous forme chiffrée.</li>
-          <li>La clé du coffre ouvre une <strong>clé de fichier</strong> aléatoire distincte pour chaque photo, vidéo et note.</li>
+          <li>La clé du coffre ouvre les <strong>clés de fichier</strong> qui chiffrent chaque photo, vidéo et note.</li>
         </ol>
-        <p>Changer de code ne fait que réenvelopper la clé du coffre. Une phrase de récupération fonctionne de la même façon : c’est une deuxième enveloppe autour de la même clé du coffre, donc le code ou la phrase ouvre le coffre. Les grosses vidéos sont souvent chiffrées par blocs, pour pouvoir jouer sans déchiffrer tout le fichier d’abord. Noxium utilise des blocs de 1 Mio, chacun avec sa propre étiquette d’authentification. La hiérarchie complète des clés est dans notre <a href="/#security">section Sécurité</a>, et chaque couche est expliquée sur notre page <a href="/fr/features/on-device-encryption">chiffrement sur l’appareil</a>.</p>
+        <p>Changer de code ne fait alors que réenvelopper la clé du coffre, au lieu de rechiffrer chaque photo. Une phrase de récupération peut être une deuxième enveloppe autour de la même clé du coffre : le code ou la phrase ouvre alors le coffre. Les couches de Noxium sont expliquées sur notre page <a href="/fr/features/on-device-encryption">chiffrement sur l’appareil</a>.</p>
 
         <h2 id="backup">Comment une sauvegarde chiffrée reste-t-elle privée?</h2>
-        <p>En chiffrant sur le téléphone avant tout téléversement, pour que le nuage ne stocke jamais que des données brouillées. C’est ce qu’on appelle le chiffrement de bout en bout.</p>
-        <p>Le test est simple : l’entreprise pourrait-elle réinitialiser votre code par courriel et vous rendre vos photos? Si oui, elle a accès à la clé, comme quiconque entrerait dans ses systèmes ou dans votre courriel. Si non, vous seul pouvez déchiffrer la sauvegarde, et c’est aussi pourquoi perdre à la fois votre code et votre phrase de récupération veut dire perdre l’accès.</p>
-        <p>Noxium chiffre les photos, les vignettes ainsi que leurs noms, dates et lieux sur l’iPhone, puis ne sauvegarde que ces données chiffrées dans votre propre iCloud privé (CloudKit). Apple les stocke, mais ne peut pas les lire.</p>
+        <p>En chiffrant sur le téléphone avant tout téléversement, pour que le nuage ne stocke jamais que des données brouillées. C’est le chiffrement de bout en bout.</p>
+        <p>Le test est simple : l’entreprise pourrait-elle réinitialiser votre code par courriel et vous rendre vos photos? Si oui, elle peut atteindre la clé, tout comme quiconque entrerait dans ses systèmes ou dans votre courriel. Si non, vous seul pouvez déchiffrer la sauvegarde, et c’est aussi pourquoi perdre à la fois votre code et votre phrase de récupération veut dire perdre l’accès. Si cela vous est arrivé, voyez <a href="/fr/guides/forgot-photo-vault-password">mot de passe du coffre photo oublié</a>.</p>
+        <p>Noxium chiffre tout sur l’appareil, y compris les noms, les dates et les lieux, et seules des données chiffrées vont dans votre propre iCloud privé (CloudKit). Personne ne peut réinitialiser votre schéma : ni nous, ni Apple.</p>
+
+        <h2 id="ios">L’iPhone ne chiffre-t-il pas déjà mes photos?</h2>
+        <p>Oui, avec des clés liées à votre appareil et à votre code d’accès. Mais une fois l’iPhone déverrouillé, quiconque le tient peut ouvrir Photos : un coffre ajoute donc un deuxième verrou, avec sa propre clé.</p>
+        <ul>
+          <li><strong>Sur l’iPhone.</strong> iOS chiffre chaque fichier avec sa propre clé grâce à « Data Protection », avec une gestion des clés ancrée dans la Secure Enclave (<a href="https://support.apple.com/guide/security/sece3bee0835" rel="noopener">Apple Platform Security: Encryption overview</a>, en anglais). Cela protège un téléphone perdu et verrouillé. Cela ne sépare pas les photos d’une app de quelqu’un qui connaît votre code d’accès.</li>
+          <li><strong>L’album Masquées.</strong> Il faut Face ID ou votre code d’accès pour l’ouvrir, mais c’est le même code d’accès, et l’album se synchronise avec vos autres appareils. Voyez <a href="/fr/guides/lock-photos-iphone-face-id">comment verrouiller des photos sur iPhone</a>.</li>
+          <li><strong>Photos iCloud.</strong> Avec la protection standard des données, Apple détient les clés. Avec la Protection avancée des données activée, Photos iCloud est chiffré de bout en bout (<a href="https://support.apple.com/en-us/102651" rel="noopener">Apple : iCloud data security overview</a>, en anglais).</li>
+        </ul>
+        <p>Un coffre qui chiffre avec une clé tirée de son propre code ne s’ouvre pas avec le seul code d’accès de votre iPhone.</p>
+
+        <h2 id="spot">Comment savoir si une app de coffre chiffre vraiment?</h2>
+        <p>Lisez ce qu’elle nomme. Il n’existe pas une meilleure app de chiffrement pour iPhone qui convienne à tout le monde, mais une app digne de confiance vous dit ceci :</p>
+        <ul>
+          <li>L’algorithme et la dérivation de clé (par exemple AES-256-GCM et Argon2id), pas seulement « sécurisé ».</li>
+          <li>Que le chiffrement se fait sur l’appareil, avant la sauvegarde.</li>
+          <li>Si elle peut réinitialiser votre code par courriel. Si oui, elle peut atteindre votre clé.</li>
+          <li>Que sa sauvegarde est chiffrée avec votre clé, pas seulement « nuage sécurisé ».</li>
+          <li>Idéalement, un code de chiffrement publié ou un examen indépendant.</li>
+        </ul>
+        <p>Voici ce que disent quelques apps de coffre populaires. Nous rapportons leurs affirmations, pas des résultats de tests.</p>
+        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="apps-caption">
+          <table class="data-table">
+            <caption id="apps-caption">Ce que la fiche de chaque app sur l’App Store américain (et, pour Keepsafe, son centre d’aide) dit du chiffrement, vérifié le 28 novembre 2026</caption>
+            <thead><tr><th scope="col">App</th><th scope="col">Ce qu’elle dit du chiffrement</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/photo-vault-vaultaire/id6758529311" rel="noopener">Vaultaire</a></th><td>AES-256-GCM sur l’iPhone; une clé de fichier aléatoire ouverte par votre schéma; sauvegarde chiffrée avant d’aller dans votre iCloud</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/obscura-encrypted-photo-vault/id6759755376" rel="noopener">Obscura</a></th><td>AES-256-GCM; 600 000 itérations de dérivation de clé; une clé de récupération de 24 mots; code de chiffrement libre (open source)</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/encamera-encrypted-photo-vault/id1639202616" rel="noopener">Encamera</a></th><td>Chiffre tous les médias; code ouvert à l’examen; algorithme non nommé dans la fiche</td></tr>
+              <tr><th scope="row"><a href="https://support.getkeepsafe.com/hc/en-us/articles/360035454311-How-does-Keepsafe-protect-my-data" rel="noopener">Keepsafe</a></th><td>AES 256 bits, fichiers chiffrés au repos, sauvegardes chiffrées (centre d’aide)</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/secret-photos-kyms/id471303390" rel="noopener">KYMS</a></th><td>AES; taille de clé et mode non précisés</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/privault-private-photo-vault/id1186436980" rel="noopener">Privault</a></th><td>« Stockage chiffré » ouvert par votre code; algorithme non nommé</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/private-photo-vault-pic-safe/id417571834" rel="noopener">Private Photo Vault</a></th><td>« Sauvegarde chiffrée dans le nuage »; algorithme non nommé</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/spv-secret-photo-vault/id1449239240" rel="noopener">SPV - Secret Photo Vault</a></th><td>Non mentionné; protection par NIP, stockage sur l’appareil seulement</td></tr>
+              <tr><th scope="row"><a href="https://apps.apple.com/us/app/hide-photos-video-hide-it-pro/id523488488" rel="noopener">Hide it Pro</a></th><td>Non mentionné</td></tr>
+              <tr class="is-noxium"><th scope="row">Noxium<small>Notre app</small></th><td>AES-256-GCM sur l’appareil, clés tirées de votre schéma avec Argon2id; seules des données chiffrées quittent l’appareil</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>« Non mentionné » ne prouve pas qu’une app ne chiffre pas; cela veut dire qu’on ne peut pas le savoir d’après ce que publie le développeur. Un code publié aide, mais ce n’est pas un audit : il peut ne couvrir que la partie chiffrement, et vous ne pouvez pas facilement vérifier que la version de l’App Store y correspond. Noxium n’est pas open source; nous publions plutôt ce qu’il utilise sur notre page <a href="/fr/features/on-device-encryption">chiffrement sur l’appareil</a>. Pour des évaluations complètes, app par app, voyez <a href="/fr/best-photo-vault-apps-iphone">les meilleures apps de coffre photo pour iPhone</a>.</p>
 
         <h2 id="limits">Contre quoi le chiffrement ne protège-t-il pas?</h2>
         <ul>
-          <li><strong>Quelqu’un qui vous regarde entrer votre code,</strong> ou qui vous oblige à l’entrer.</li>
-          <li><strong>Un coffre ouvert.</strong> Tant qu’il est déverrouillé à l’écran, les photos sont visibles. Les bonnes apps se verrouillent vite et masquent le contenu dans le sélecteur d’apps.</li>
+          <li><strong>Quelqu’un qui vous regarde entrer votre code,</strong> ou qui vous oblige à l’entrer. Un <a href="/fr/guides/what-is-a-decoy-vault">coffre leurre</a> aide dans le second cas, pas dans le premier.</li>
+          <li><strong>Un coffre ouvert.</strong> Tant qu’il est déverrouillé à l’écran, les photos sont visibles. Les bonnes apps masquent le contenu dans le sélecteur d’apps; Noxium le masque aussi pendant l’enregistrement de l’écran. Aucune ne peut bloquer une capture d’écran : voyez <a href="/guides/photo-vault-screenshot-protection">coffre photo et captures d’écran</a>.</li>
           <li><strong>Un code court.</strong> Une dérivation lente aide, mais un NIP à 4 chiffres peut quand même être testé au complet.</li>
-          <li><strong>Des copies hors du coffre,</strong> comme des originaux restés dans Photos, Messages ou Suppressions récentes.</li>
+          <li><strong>Des copies hors du coffre,</strong> comme des originaux restés dans Photos, Messages ou Supprimées récemment.</li>
         </ul>
-
-        <h2 id="spot">Comment savoir si un coffre chiffre vraiment?</h2>
-        <ul>
-          <li>Il nomme l’algorithme et la dérivation de clé (par exemple AES-256-GCM et Argon2id ou PBKDF2), pas seulement « sécurisé ».</li>
-          <li>Il précise que le chiffrement se fait sur l’appareil, avant la sauvegarde.</li>
-          <li>Il ne peut pas réinitialiser votre code par courriel, ou il dit honnêtement qu’il le peut.</li>
-          <li>Sa sauvegarde est décrite comme chiffrée avec votre clé, pas seulement comme un « nuage sécurisé ».</li>
-          <li>Idéalement, le code de chiffrement est ouvert (open source) ou examiné de façon indépendante.</li>
-        </ul>
-        <p>En octobre 2026, seulement 2 des 17 apps coffre-fort que nous avons comparées nommaient AES-256-GCM dans leur description App Store. Voyez-les toutes dans <a href="/fr/best-photo-vault-apps-iphone">notre comparatif</a>.</p>
         <figure class="shot">
-          <img src="/assets/guides/noxium-lock.jpg" alt="Écran de verrouillage de Noxium : le schéma est étiré avec Argon2id en la clé qui ouvre le coffre" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>Dans Noxium, votre schéma n’est jamais stocké. Il est étiré avec Argon2id en la clé qui ouvre votre coffre.</figcaption>
+          <img src="/assets/guides/noxium-lock.jpg" alt="L’écran de verrouillage de Noxium : le schéma est étiré avec Argon2id en la clé qui ouvre le coffre" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>Dans Noxium, votre schéma n’est jamais stocké. Les clés en sont tirées avec Argon2id.</figcaption>
         </figure>
 
         <div class="cta-card">
           <p class="cta-card-title">Un chiffrement expliqué noir sur blanc</p>
-          <p>Noxium nomme chaque pièce : Argon2id pour votre schéma, AES-256-GCM pour chaque fichier, et uniquement des données chiffrées dans votre propre iCloud. Gratuit pour 150 photos et 10 vidéos.</p>
+          <p>Noxium nomme chaque élément : Argon2id pour votre schéma, AES-256-GCM pour chaque fichier, et seulement des données chiffrées dans votre propre iCloud. Gratuit pour 150 photos et 10 vidéos.</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="Rejoindre la bêta" data-label-live="Télécharger sur l’App Store">Télécharger sur l’App Store</a>
           <!-- build:status -->
           <span class="release-status">Disponible sur l’App Store pour iPhone et iPad (sauf en France).</span>
@@ -303,23 +346,37 @@
         <h2 id="faq">Questions fréquentes</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Les apps coffre photo sont-elles chiffrées?</span></span></summary>
-            <div class="faq-body"><p>Certaines oui, d’autres non. Beaucoup affichent seulement un écran de NIP devant des fichiers ordinaires. Cherchez un algorithme nommé, comme AES-256, et un chiffrement sur l’appareil avant la sauvegarde.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Comment fonctionne une app de coffre?</span></span></summary>
+            <div class="faq-body"><p>Elle stocke vos photos dans l’app derrière son propre code. Une bonne app chiffre aussi chaque photo avec une clé que seul votre code ouvre, si bien que les fichiers stockés sont illisibles sans lui.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Que veut dire chiffrement de niveau militaire?</span></span></summary>
-            <div class="faq-body"><p>En général, juste AES, l’algorithme standard. Ça ne dit rien sur la façon dont la clé est créée ou gardée, ce qui compte davantage.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Quelle est la meilleure app de chiffrement pour iPhone?</span></span></summary>
+            <div class="faq-body"><p>Il n’y en a pas une seule. Choisissez un coffre qui nomme son algorithme (comme AES-256-GCM), qui chiffre sur l’appareil avant la sauvegarde et qui ne peut pas réinitialiser votre code par courriel. Nous comparons les apps dans <a href="/fr/best-photo-vault-apps-iphone">notre comparatif des apps de coffre</a>.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Les apps de coffre photo sont-elles chiffrées?</span></span></summary>
+            <div class="faq-body"><p>Certaines le sont, d’autres ne le disent pas. Parmi les 9 fiches et pages d’aide d’apps concurrentes de notre tableau, 2 nomment AES-256-GCM, 2 autres nomment AES, et 2 ne mentionnent pas le chiffrement.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Qu’est-ce qu’Argon2id?</span></span></summary>
-            <div class="faq-body"><p>Une fonction de dérivation de clé qui transforme un mot de passe ou un schéma en clé de chiffrement, lentement et avec beaucoup de mémoire, pour que deviner les codes coûte cher.</p></div>
+            <div class="faq-body"><p>Une fonction de dérivation de clé qui transforme un mot de passe ou un schéma en clé, en demandant une quantité fixe de mémoire et de temps à chaque essai, pour que deviner des codes coûte cher. Elle est normalisée dans la RFC 9106.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Un coffre chiffré peut-il être piraté?</span></span></summary>
-            <div class="faq-body"><p>Le chiffrement lui-même n’est pas le point faible. Les codes courts, les codes vus par quelqu’un d’autre et les copies non chiffrées laissées ailleurs, oui. Utilisez un long code et supprimez les originaux après l’importation.</p></div>
+            <div class="faq-body"><p>L’algorithme lui-même n’est pas le point faible. Les codes courts, les codes vus par quelqu’un d’autre et les copies non chiffrées laissées ailleurs, oui. Utilisez un code long et supprimez les originaux après l’importation.</p></div>
           </details>
         </div>
 
+        <h2 id="sources">Sources</h2>
+        <ul>
+          <li><a href="https://csrc.nist.gov/projects/aes" rel="noopener">NIST: AES (FIPS 197)</a>. AES comme algorithme standard et ses tailles de clé. Vérifié le 28 novembre 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D: GCM and GMAC</a>. GCM comme chiffrement authentifié. Vérifié le 28 novembre 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106" rel="noopener">RFC 9106: Argon2</a>. Argon2id comme variante principale, ses réglages recommandés et la longueur du sel. Vérifié le 28 novembre 2026.</li>
+          <li><a href="https://support.apple.com/guide/security/sece8608431d/web" rel="noopener">Apple Platform Security: Data Protection</a>. Clés par fichier enveloppées par des clés de classe sur l’iPhone. Vérifié le 28 novembre 2026.</li>
+          <li><a href="https://support.apple.com/en-us/102651" rel="noopener">Apple Support: iCloud data security overview</a>. Quand Photos iCloud est chiffré de bout en bout. Vérifié le 28 novembre 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>Comment ce guide a été fait : rédigé avec l’aide de l’IA, puis vérifié à partir des sources ci-dessus par Inertia Projects, qui fait Noxium.</em></p>
         <p><em>Une erreur ou une info périmée? Écrivez à <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> et nous corrigerons.</em></p>
       </article>
 
@@ -328,14 +385,14 @@
           <p class="toc-title">Sur cette page</p>
           <ol>
             <li><a href="#lock-vs-encrypt">Cacher ou chiffrer</a></li>
-            <li><a href="#keys">Ce qu’est une clé</a></li>
             <li><a href="#stretching">Du code à la clé</a></li>
-            <li><a href="#aes">AES-256-GCM</a></li>
-            <li><a href="#wrapping">Des clés dans des clés</a></li>
-            <li><a href="#backup">Sauvegardes chiffrées</a></li>
-            <li><a href="#limits">Les limites du chiffrement</a></li>
-            <li><a href="#spot">Faire la différence</a></li>
+            <li><a href="#aes">AES-256-GCM et clés dans des clés</a></li>
+            <li><a href="#backup">Les sauvegardes chiffrées</a></li>
+            <li><a href="#ios">Le chiffrement de l’iPhone</a></li>
+            <li><a href="#spot">Repérer un vrai chiffrement</a></li>
+            <li><a href="#limits">Ce que le chiffrement ne fait pas</a></li>
             <li><a href="#faq">Questions fréquentes</a></li>
+            <li><a href="#sources">Sources</a></li>
           </ol>
         </nav>
         <!-- build:related -->
