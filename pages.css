@@ -430,7 +430,7 @@
   list-style: none;
 }
 
-.guide-group + .guide-group { margin-top: 56px; }
+.guide-group { margin-top: 56px; }
 
 .guide-group-title {
   margin: 0 0 8px;
