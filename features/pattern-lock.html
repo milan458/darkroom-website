@@ -258,19 +258,22 @@
 
         <h2 id="strength">How many patterns are there?</h2>
         <p>More than any 4-digit PIN can offer, in theory. Choosing 6 different bolts in order from 25 gives 25 × 24 × 23 × 22 × 21 × 20 = 127,512,000 sequences. Not every sequence can be drawn as one line, so the real number of 6-bolt patterns is lower than that ceiling. Each extra bolt multiplies the ceiling again:</p>
-        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="count-caption">
-          <table class="data-table">
-            <caption id="count-caption">Possible codes by lock type (simple arithmetic; pattern rows are upper limits)</caption>
-            <thead><tr><th scope="col">Lock</th><th scope="col">Possible codes</th></tr></thead>
+        <!-- build:chart-patterns -->
+        <figure class="chart" id="chart-patterns">
+          <table class="chart-table">
+            <caption>Possible codes by lock type</caption>
+            <thead><tr><th scope="col">Lock</th><th scope="col"><span class="sr-only">Possible codes by lock type</span></th><th scope="col">Possible codes</th></tr></thead>
             <tbody>
-              <tr><th scope="row">4-digit PIN</th><td>10,000 (10<sup>4</sup>)</td></tr>
-              <tr><th scope="row">6-digit PIN</th><td>1,000,000 (10<sup>6</sup>)</td></tr>
-              <tr><th scope="row">6 of 25 bolts, in order</th><td>At most 127,512,000</td></tr>
-              <tr><th scope="row">7 of 25 bolts, in order</th><td>At most 2,422,728,000</td></tr>
-              <tr><th scope="row">8 of 25 bolts, in order</th><td>At most 43,609,104,000</td></tr>
+              <tr><th scope="row">4-digit PIN</th><td class="chart-bar" aria-hidden="true"><span style="width:6.0%"></span></td><td class="chart-num">10,000</td></tr>
+              <tr><th scope="row">6-digit PIN</th><td class="chart-bar" aria-hidden="true"><span style="width:34.3%"></span></td><td class="chart-num">1,000,000</td></tr>
+              <tr class="is-noxium"><th scope="row">6 of 25 bolts, in order</th><td class="chart-bar" aria-hidden="true"><span style="width:64.1%"></span></td><td class="chart-num">At most 127,512,000</td></tr>
+              <tr class="is-noxium"><th scope="row">7 of 25 bolts, in order</th><td class="chart-bar" aria-hidden="true"><span style="width:82.2%"></span></td><td class="chart-num">At most 2,422,728,000</td></tr>
+              <tr class="is-noxium"><th scope="row">8 of 25 bolts, in order</th><td class="chart-bar" aria-hidden="true"><span style="width:100.0%"></span></td><td class="chart-num">At most 43,609,104,000</td></tr>
             </tbody>
           </table>
-        </div>
+          <figcaption>Simple arithmetic; pattern rows are upper limits, because not every sequence can be drawn as one line. Bars use a logarithmic scale: each step to the right is ten times more codes.</figcaption>
+        </figure>
+        <!-- /build:chart-patterns -->
         <p>These are counts of what is possible, not of what people choose. A study of Android's 3×3 pattern lock found that people's real patterns were about as easy to crack as a random 3-digit PIN, for half of the patterns collected, and that the upper-left corner was a common place to start (<a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf" rel="noopener">Aviv, Maguire and Luning Prak, USEC 2016</a>). Noxium's plate is bigger, but people are the same. A predictable shape is guessed long before the big numbers matter.</p>
 
         <h2 id="choose">How do you pick a strong pattern?</h2>

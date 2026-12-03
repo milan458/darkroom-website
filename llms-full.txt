@@ -631,6 +631,26 @@ Second vault with its own password (Pro)
 No cloud of its own; included in iCloud Backup, encrypted; encrypted export file
 None (Data Not Collected)
 $6.99 to $39.99
+How many ratings each vault app has on the US App Store
+App How many ratings each vault app has on the US App Store Ratings
+Private Photo Vault 1,020,914
+Keepsafe 387,171
+Privault 76,566
+SPV 70,209
+Secret Photo Album (SA) 38,917
+PV – Secret Photo Album 30,321
+Calculator# 28,987
+Secret Photo Vault – Lock Photos 27,400
+Safe Lock 24,991
+Hide it Pro 24,849
+KYMS 17,322
+MaxVault 3,482
+HiddenVault 2,109
+Ente Photos 290
+Encamera 149
+Vaultaire 73
+Obscura 30
+Source: each app's US App Store page, checked 11 November 2026 to 1 December 2026. Noxium is new and has no ratings yet, so it isn't in this chart.
 Of the 17 apps from other developers, 2 name AES-256-GCM in their listing (Vaultaire and Obscura), 6 don't mention encryption at all, and 9 list data used to track you. Two have gone a long time without an update: Privault's latest version is dated 28 February 2025 and Secret Photo Vault's 25 April 2025, on their App Store pages.
 ### What is each vault app good and bad at?
 One line per app, strengths first, from what its own listing says. Where we've written a full review, the app's name links to it, and all our reviews are in Noxium compared with other photo vaults .
@@ -3012,6 +3032,14 @@ Vaultaire Up to 3 vaults, 100 photos and 10 videos in total, iCloud backup $19.9
 Obscura Up to 50 photos and documents $29.99 $6.99 a month $39.99
 Encamera No limit stated; unlimited storage and iCloud listed as Premium $17.99 or $19.99 (both listed) $2.99 or $3.99 a month, $1.99 a week $49.99 (Limited Lifetime) or $99.99 (Lifetime)
 Apple Hidden album Free, built into iOS None None None
+What one year of each app's paid plan costs
+App What one year of each app's paid plan costs Price
+Noxium Noxium Pro Yearly $17.99
+Encamera Premium Yearly $17.99
+Vaultaire Vaultaire Pro Annual $19.99
+Keepsafe Keepsafe Yearly Premium $23.99
+Obscura Obscura Pro Yearly $29.99
+Each app's yearly plan on its App Store page; where two are listed, the lower one. Source: each app's US App Store page, checked 20 November 2026 to 1 December 2026.
 Encamera's listing shows two yearly and two lifetime prices without saying how they differ. Check the price on the purchase screen before you pay. More vaults with one-time prices are in vaults without subscriptions or ads .
 ### Is Vaultaire a good Keepsafe alternative?
 Yes, if the account is what you want to leave behind. Vaultaire needs no account and backs up, encrypted, to your own iCloud, including on its free plan. Its privacy label lists no data used to track you, though it does link your email address and support messages to you if you contact the developer ( App Store ).
@@ -3459,6 +3487,17 @@ MaxVault Lifetime Premium $79.99 or $99.99 (both listed) $7.99 a month, $29.99 a
 Encamera Lifetime $99.99; Limited Lifetime $49.99 (updates for one year) Weekly, monthly, yearly None, says the listing
 Calculator Lock - Secure Vault Pro (Lifetime) $29.99 $1.99 a week, $14.99 a year Sells "Remove Ads" for $3.99
 Keepsafe Lifetime plan named in its help center; no price shown there or in the listing $9.99 a month, $23.99 a year Free version is ad supported
+The cheapest one-time purchase in each vault app
+App The cheapest one-time purchase in each vault app Price
+Calculator Lock Calculator Lock Pro (Lifetime) $29.99
+Noxium Noxium Pro Lifetime $39.99
+Vaultaire Vaultaire Pro Lifetime $39.99
+Obscura Obscura Pro $39.99
+PV – Secret Photo Album PV Permenent Membership $41.99
+Privault Permanent Pro $45.99
+Encamera Limited Lifetime $49.99
+MaxVault Lifetime Premium $79.99
+One-time purchases, named as each developer lists them on its App Store page. Source: each app's US App Store page, checked 14 November 2026 to 1 December 2026.
 Two more list a single purchase and no subscription at all: Secret Photo Vault – Lock Photos (Pro Version, $6.99) and KYMS (Premium features and Remove advertising, $4.99 each). Neither listing says whether the purchase is one-time. Calculator Lock's latest version is dated 20 December 2024, so check it is still maintained before you pay.
 Subscriptions only: SPV lists weekly, monthly and yearly plans, and HiddenVault lists only subscriptions after a 30-day trial (see our HiddenVault review ). Hide it Pro sells Password Reset for $4.99 and Cloud Storage for $9.99, and its listing describes more cloud storage as an optional monthly subscription (see our Hide it Pro review ). Private Photo Vault lists an "Upgrade" for $39.99 but describes only an auto-renewing Premium subscription, so we don't count it. Full price ranges for 17 apps are in the best photo vault apps for iPhone, compared .
 ### Which photo vault apps have no ads?
@@ -3888,13 +3927,14 @@ That is the difference from a lock screen that only hides ordinary files: a copy
 The lock screen: draw across at least 6 of the 25 bolts. This screenshot was taken before the app was renamed from Darkroom.
 ### How many patterns are there?
 More than any 4-digit PIN can offer, in theory. Choosing 6 different bolts in order from 25 gives 25 × 24 × 23 × 22 × 21 × 20 = 127,512,000 sequences. Not every sequence can be drawn as one line, so the real number of 6-bolt patterns is lower than that ceiling. Each extra bolt multiplies the ceiling again:
-Possible codes by lock type (simple arithmetic; pattern rows are upper limits)
-Lock Possible codes
-4-digit PIN 10,000 (10 4 )
-6-digit PIN 1,000,000 (10 6 )
+Possible codes by lock type
+Lock Possible codes by lock type Possible codes
+4-digit PIN 10,000
+6-digit PIN 1,000,000
 6 of 25 bolts, in order At most 127,512,000
 7 of 25 bolts, in order At most 2,422,728,000
 8 of 25 bolts, in order At most 43,609,104,000
+Simple arithmetic; pattern rows are upper limits, because not every sequence can be drawn as one line. Bars use a logarithmic scale: each step to the right is ten times more codes.
 These are counts of what is possible, not of what people choose. A study of Android's 3×3 pattern lock found that people's real patterns were about as easy to crack as a random 3-digit PIN, for half of the patterns collected, and that the upper-left corner was a common place to start ( Aviv, Maguire and Luning Prak, USEC 2016 ). Noxium's plate is bigger, but people are the same. A predictable shape is guessed long before the big numbers matter.
 ### How do you pick a strong pattern?
 Use more than 6 bolts, change direction, and avoid anything someone could guess from knowing you.
@@ -4278,6 +4318,13 @@ Price (US) Free; Pro $2.99/week, $17.99/year or $39.99 once Free; Pro $3.49/mont
 Privacy label Data Not Collected Data Used to Track You; Data Linked to You; Data Not Linked to You
 Last update 13 November 2026 (version 1.1) 28 February 2025 (version 10.2)
 Requires iOS 17 or later iOS 11 or later
+What 3 years cost: Noxium and Privault
+App What 3 years cost: Noxium and Privault Price
+Noxium Yearly plan, paid 3 times $53.97
+Noxium One-time purchase $39.99
+Privault Yearly plan, paid 3 times $74.97
+Privault One-time purchase $45.99
+Prices as listed when checked; they can change, and taxes or introductory offers aren't counted. Source: each app's US App Store page, checked 14 November 2026 to 20 November 2026.
 For 17 vault apps side by side, see our photo vault comparison .
 ### What does Privault do well, and where does it fall short?
 Privault does a lot with media and offers three passcodes for different situations. Its weak points are what the listing leaves out: the cipher, a backup, and recovery.
@@ -4375,6 +4422,12 @@ Ads None Free plan is ad supported; Premium is ad free
 Price (US) Free; Pro $2.99 a week, $17.99 a year or $39.99 once Free; Premium $9.99 a month or $23.99 a year; a Lifetime plan exists, price not labelled
 Privacy label Data Not Collected Data Used to Track You: Usage Data. Data Not Linked to You: Usage Data
 Requires iOS 17 or iPadOS 17 iOS 17 or iPadOS 17
+What 3 years cost: Noxium and Keepsafe
+App What 3 years cost: Noxium and Keepsafe Price
+Noxium Yearly plan, paid 3 times $53.97
+Noxium One-time purchase $39.99
+Keepsafe Yearly plan, paid 3 times $71.97
+Prices as listed when checked; they can change, and taxes or introductory offers aren't counted. Source: each app's US App Store page, checked 20 November 2026 to 1 December 2026.
 ### What does Keepsafe do well, and where does it fall short?
 Keepsafe is mature, well designed and works across platforms. Its trade-offs come from the account, the company cloud and the ads.
 #### What Keepsafe does well
@@ -4590,6 +4643,13 @@ Panic option (Pro) Emergency erase: a third pattern opens a harmless vault and e
 Recovery Recovery phrase you write down at setup 9-word sentence, viewable later in the vault's settings
 Price (US) Pro $2.99 a week, $17.99 a year or $39.99 once Pro $1.99 a week, $5.99 a month, $19.99 a year or $39.99 lifetime; Family $49.99 a year or $99.99 lifetime
 Privacy label Data Not Collected Data Linked to You: email address, support messages. Data Not Linked to You: usage and diagnostics. None used to track you
+What 3 years cost: Noxium and Vaultaire
+App What 3 years cost: Noxium and Vaultaire Price
+Noxium Yearly plan, paid 3 times $53.97
+Noxium One-time purchase $39.99
+Vaultaire Yearly plan, paid 3 times $59.97
+Vaultaire One-time purchase $39.99
+Prices as listed when checked; they can change, and taxes or introductory offers aren't counted. Source: each app's US App Store page, checked 20 November 2026 to 1 December 2026.
 ### What does Vaultaire do well, and where does it fall short?
 Vaultaire gets the important things right: real encryption on the device, no account, a free encrypted backup and decoys. Its trade-offs are a smaller free plan, a key derivation that needs little memory, a recovery sentence you can view again, and some data collection.
 #### What Vaultaire does well

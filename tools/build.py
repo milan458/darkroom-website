@@ -260,6 +260,8 @@ REGION = re.compile(r"([ \t]*)<!-- build:([a-z-]+) -->.*?<!-- /build:\2 -->", re
 def fill_regions(text, renderers, page):
     def sub(m):
         indent, name = m.group(1), m.group(2)
+        if name.startswith("chart-") and name not in renderers:
+            renderers[name] = lambda n=name: render_chart(n[len("chart-"):], page)
         if name not in renderers:
             warn(f"{page['file']}: unknown region build:{name}")
             return m.group(0)
@@ -267,6 +269,23 @@ def fill_regions(text, renderers, page):
         body = "\n".join((indent + line) if line.strip() else "" for line in body.split("\n"))
         return f"{indent}<!-- build:{name} -->\n{body}\n{indent}<!-- /build:{name} -->"
     return REGION.sub(sub, text)
+
+
+# ---------- charts ----------
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import charts  # noqa: E402
+
+
+def render_chart(chart_id, page):
+    lang = lang_of(page)
+    try:
+        return charts.render(chart_id, lang, lambda k: t(k, lang), human_date_l, LOCALES, facts_for(lang))
+    except KeyError:
+        warn(f"{page['file']}: unknown chart build:chart-{chart_id}")
+    except ValueError as e:
+        warn(f"{page['file']}: chart-{chart_id}: {e}")
+    return ""
 
 
 # ---------- meta ----------

@@ -485,3 +485,63 @@
 @media (max-width: 760px) {
   .page-body { padding-block: 44px 88px; }
 }
+
+/* ---------- Charts (tools/charts.py, build:chart-<id>) ----------
+   A meter list: name, bar and figure per row, in a real table. Grey bars; Noxium's row
+   gets the ink bar and the panel fill, like in the comparison tables. No colour. */
+.chart { margin: 40px 0; }
+.prose .chart { max-width: none; }
+.chart-table { width: 100%; border-collapse: collapse; font-size: 16px; }
+.chart-table caption {
+  text-align: left;
+  font-size: 19px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  color: var(--text);
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+.chart-table thead th {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  text-align: left;
+  padding: 10px 0 8px;
+  border-bottom: 1px solid var(--line);
+}
+.chart-table thead th:last-child { text-align: right; }
+.chart-table th[scope="row"],
+.chart-table td { padding: 11px 0; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.chart-table th[scope="row"] { text-align: left; font-weight: 500; color: var(--text-2); padding-right: 16px; width: 34%; }
+.chart-table th[scope="row"] small { display: block; font-size: 14px; font-weight: 400; color: var(--muted); }
+.chart-bar { width: 46%; padding-right: 16px !important; }
+.chart-bar span {
+  display: block;
+  height: 10px;
+  min-width: 4px;
+  border-radius: 0 4px 4px 0;
+  background: var(--muted);
+}
+.chart-num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--text-2); }
+.chart-table tr.is-noxium > * { background: var(--panel); }
+.chart-table tr.is-noxium > th[scope="row"] { font-weight: 600; color: var(--text); padding-left: 12px; }
+.chart-table tr.is-noxium > .chart-num { padding-right: 12px; font-weight: 600; color: var(--text); }
+.chart-table tr.is-noxium .chart-bar span { background: var(--text); }
+.chart figcaption { margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+
+/* Phones: the name goes on its own line above the bar and figure. */
+@media (max-width: 560px) {
+  .chart-table, .chart-table tbody { display: block; }
+  .chart-table thead { display: none; }
+  .chart-table caption { display: block; }
+  .chart-table tr { display: grid; grid-template-columns: 1fr auto; column-gap: 14px; border-bottom: 1px solid var(--line); padding: 10px 0; }
+  .chart-table tr.is-noxium { padding-left: 12px; padding-right: 12px; background: var(--panel); }
+  .chart-table tr.is-noxium > * { background: none; padding-left: 0 !important; padding-right: 0 !important; }
+  .chart-table th[scope="row"] { grid-column: 1 / -1; width: auto; padding: 0 0 6px; border: 0; }
+  .chart-table td { border: 0; padding: 0; }
+  .chart-bar { width: auto; padding-right: 0 !important; align-self: center; }
+}
+@media (forced-colors: active) {
+  .chart-bar span { background: CanvasText; }
+}

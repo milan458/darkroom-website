@@ -217,8 +217,28 @@
           "lastUpdate": "2026-11-15",
           "minimumOs": "17.0",
           "url": "https://apps.apple.com/kr/app/%EC%82%AC%EC%A7%84-%EC%88%A8%EA%B8%B0%EA%B8%B0-%EA%B8%88%EA%B3%A0-noxium/id6824616093",
-          "pageError": "HTTP Error 429: Too Many Requests",
-          "checked": "2026-11-18"
+          "privacyLabel": [
+            "Data Not Linked to You"
+          ],
+          "inAppPurchases": [
+            {
+              "name": "Noxium Pro Yearly",
+              "price": "￦29,000"
+            },
+            {
+              "name": "Noxium Pro Weekly",
+              "price": "￦4,400"
+            },
+            {
+              "name": "Noxium Pro Lifetime",
+              "price": "￦66,000"
+            },
+            {
+              "name": "Noxium Pro Monthly",
+              "price": "￦4,400"
+            }
+          ],
+          "checked": "2026-12-03"
         },
         "cn": {
           "checked": "2026-11-12",
