@@ -129,7 +129,7 @@
 .toc a,
 .related a {
   display: block;
-  padding: 5px 0;
+  padding: 8px 0;
   font-size: 15px;
   line-height: 1.4;
   color: var(--muted);
@@ -428,6 +428,16 @@
   gap: 0 48px;
   padding: 0;
   list-style: none;
+}
+
+.guide-group { margin-top: 56px; }
+
+.guide-group-title {
+  margin: 0 0 8px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -.02em;
 }
 
 .guide-card a {

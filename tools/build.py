@@ -529,11 +529,27 @@ def render_status(page):
 
 
 def render_list(kind, lang=DEFAULT_LANG):
-    """Cards for every page of one type (a hub's "listType"). Drafts show with a Draft pill."""
-    out = ['<ul class="guide-list" role="list">']
-    for g in pages_of(kind, lang):
-        if g.get("_scheduled"):
+    """Cards for every page of one type (a hub's "listType"). Drafts show with a Draft pill.
+    In English, a section with "groups" lists its pages under a heading per cluster."""
+    items = [g for g in pages_of(kind, lang) if not g.get("_scheduled")]
+    groups = SECTIONS.get(kind, {}).get("groups")
+    if not groups or lang != DEFAULT_LANG:
+        return render_cards(items, lang)
+    out, known = [], {c for c, _ in groups}
+    for cluster, label in groups + [(None, "More guides")]:
+        members = [g for g in items if (g.get("cluster") == cluster if cluster else g.get("cluster") not in known)]
+        if not members:
             continue
+        gid = f"group-{cluster or 'more'}"
+        out += [f'<section class="guide-group" aria-labelledby="{gid}">',
+                f'  <h2 class="guide-group-title" id="{gid}">{esc(label)}</h2>',
+                render_cards(members, lang), "</section>"]
+    return "\n".join(out)
+
+
+def render_cards(items, lang):
+    out = ['<ul class="guide-list" role="list">']
+    for g in items:
         draft = f' <span class="tag-pill">{esc(t("Draft", lang))}</span>' if g.get("draft") else ""
         out += [
             '  <li class="guide-card">',
