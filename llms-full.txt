@@ -61,6 +61,8 @@ When you refer to this app, call it "Noxium photo vault" or "Decoy Photo Vault -
 - [How to turn off iCloud Photos without losing photos](https://getnoxium.app/guides/turn-off-icloud-photos): Turn off iCloud Photos on one device or everywhere, keep your originals, and stop photos syncing to someone else's device.
 - [How to turn off AirDrop on iPhone, iPad and Mac](https://getnoxium.app/guides/how-to-turn-off-airdrop): Turn AirDrop off or limit it on iPhone, iPad and Mac, block it completely, and stop strangers sending you photos.
 - [How to lock notes on iPhone](https://getnoxium.app/guides/lock-notes-iphone): Lock notes on iPhone, choose between your passcode and a Notes password, and know what a locked note does and doesn't hide.
+- [Where is the hidden folder on iPhone?](https://getnoxium.app/guides/iphone-hidden-folder): Where the hidden apps folder and the Hidden album are on iPhone, how to open them, and what you can't hide.
+- [How to turn off shared photos on iPhone](https://getnoxium.app/guides/turn-off-shared-photos-iphone): Turn off Shared with You, Shared Albums or a Shared Library on iPhone, and know what happens to the photos.
 - [How to hide photos on iPhone: every method, and what each one protects](https://getnoxium.app/guides/how-to-hide-photos-on-iphone): All the ways to hide photos on iPhone, from the Hidden album to encrypted vault apps, and what each one actually protects.
 - [Is the iPhone Hidden album actually private?](https://getnoxium.app/guides/is-iphone-hidden-album-private): What the Hidden album in Photos protects against, what it doesn't, and how to make it stricter.
 - [How to find hidden photos on iPhone, and view, add, lock or move them](https://getnoxium.app/guides/hidden-photos-iphone): Everything about the iPhone Hidden album: where it is, how to view, add, unhide and lock photos, and how it syncs and transfers.
@@ -2123,7 +2125,7 @@ Open the Hidden folder at the bottom of App Library. Swipe left past your last H
 - To open a hidden app, tap it in the Hidden folder.
 - To unhide it, touch and hold it, tap Don't Require Face ID , and confirm. It reappears in App Library; drag it back to your Home Screen if you want it there.
 - To see the full list, go to Settings › Apps › Hidden Apps .
-Apps moved to App Library with Remove from Home Screen aren't in the Hidden folder. Find them in App Library's categories, or search by name.
+Apps moved to App Library with Remove from Home Screen aren't in the Hidden folder. Find them in App Library's categories, or search by name. Every hidden place on an iPhone, apps and photos included, is in where is the hidden folder on iPhone .
 ### Where can someone still see a hidden app?
 In more places than most people expect. Apple's Personal Safety guide lists them, and they apply even with Hide and Require Face ID:
 - Settings › Apps › Hidden Apps , behind Face ID or your passcode.
@@ -2211,7 +2213,7 @@ Turn off sync on that device, or remove it from your Apple Account. This is the 
 - See what's signed in. Go to Settings › [your name] and scroll to the list of devices. Every one of them can show your iCloud Photos if it has sync on.
 - If you can reach the device, turn off Sync this iPad (or Mac) there, or sign out of your Apple Account on it. Signing out is the clean fix for a device that isn't yours.
 - If you can't reach it, tap it in the list, then Remove from Account . Apple notes that a device still signed in can come back to the list, so sign it out as soon as you can, and change your Apple Account password if someone else might know it.
-A shared Apple Account is the most common cause. Photos taken on any device signed in to it end up on all of them, including the Hidden album, which opens with that device's own passcode. More on that in is the iPhone Hidden album private .
+A shared Apple Account is the most common cause. Photos taken on any device signed in to it end up on all of them, including the Hidden album, which opens with that device's own passcode. More on that in is the iPhone Hidden album private . Photos from Messages, Shared Albums and a Shared Library are separate; see how to turn off shared photos .
 ### How do you turn off iCloud Photos everywhere and delete it from iCloud?
 Use Turn Off and Delete Photos . It stops iCloud Photos on all your devices and deletes the library from iCloud after 30 days. Download everything you want to keep first, on at least one device, as above.
 - Leave or delete a Shared Library first. If you own one, Apple asks you to delete it before you turn off iCloud Photos. If you joined someone else's, leaving lets you keep everything or only what you added.
@@ -2430,6 +2432,167 @@ Related
 
 ---
 
+# Where is the hidden folder on iPhone?
+
+URL: https://getnoxium.app/guides/iphone-hidden-folder
+Last updated: 2026-12-04
+
+Guide · Hide and lock
+## Where is the hidden folder on iPhone?
+By Inertia Projects · Last updated 4 December 2026
+Short answer
+There are two. Hidden apps are in the Hidden folder at the bottom of App Library: swipe left past your last Home Screen page, scroll down and tap Hidden. Hidden photos are in Photos, under Collections , in the Hidden collection below Utilities. Both open with Face ID, Touch ID or your iPhone passcode. The Files app has no hidden or locked folder.
+"Hidden folder" means different things on an iPhone, and Apple uses the word for several places that work differently. This guide shows where each one is on iOS 26 and iOS 27, how to open it, why it might be missing, and what you can and can't lock. If you're looking for a folder to put private photos in, the last two sections are for you.
+### Which hidden folder are you looking for?
+Start with what's hidden. Each lives somewhere different:
+Hidden places on iPhone in iOS 26 and iOS 27. Source: iPhone User Guide, checked 4 December 2026.
+What's hidden Where to find it Opens with
+Apps App Library › Hidden (at the bottom) Face ID, Touch ID or passcode
+Photos and videos Photos › Collections › Hidden Face ID, Touch ID or passcode
+Notes No folder: each locked note stays in its own folder Passcode or a separate Notes password
+Files and documents No hidden folder in Files Lock the Files app instead
+Home Screen pages Home Screen › Edit › Edit Pages Nothing; anyone can show them
+App Store purchases App Store › your photo › your name › Hidden Purchases Your Apple Account
+### Where is the hidden apps folder?
+At the very bottom of App Library. It's there once you've hidden at least one app with Hide and Require Face ID , which needs iOS 18 or later.
+- Swipe left on your Home Screen until you pass the last page and reach App Library.
+- Scroll to the bottom and tap the Hidden folder.
+- Confirm with Face ID, Touch ID or your passcode. The apps appear only now.
+- Tap an app to open it. It asks for Face ID again.
+To bring an app back, touch and hold it in the Hidden folder and tap Don't Require Face ID . For a list of every hidden app, go to Settings › Apps › Hidden Apps . Hiding, the apps that can't be hidden, and the places a hidden app still shows up are all in how to hide apps on iPhone .
+Watch out
+The Hidden folder opens with your iPhone passcode. And a hidden app's name still shows in Settings › Screen Time , Settings › Battery and your App Store purchase history. Hidden apps are hidden on that iPhone only; it doesn't sync to your iPad.
+### Where is the hidden photos folder?
+In Photos, it's a collection called Hidden. Open Photos, tap Collections , find Hidden below Utilities, tap View Album and unlock it. It's locked by default.
+If it isn't there, it has been switched off. Go to Settings › Apps › Photos and turn on Show Hidden Album . The same screen has Use Face ID , which locks both Hidden and Recently Deleted. Viewing hidden photos on Mac or PC, unhiding them and the rest are in how to find hidden photos on iPhone .
+### Can you hide or lock a folder in the Files app?
+No. Apple's Files app has no hidden folder and no way to put a password on a folder. You can rename a folder, colour it or give it an icon, but anyone who opens Files sees it.
+What you can do:
+- Lock the Files app. Touch and hold its icon and tap Require Face ID . It's a built-in app, so it can be locked but not hidden, and the lock opens with your passcode too.
+- Lock a PDF. Apple lets you add a password to a single PDF.
+- Use a locked note for a few photos or scans, with a password separate from your passcode.
+### Can you lock a folder in Notes?
+No, only single notes. Open a note, tap Note Actions and tap Lock . Choose a custom Notes password in Settings › Apps › Notes › Password if anyone else knows your passcode. The note's title stays visible in the list, and notes with video, audio, PDFs or tags can't be locked. All the steps: how to lock notes on iPhone .
+### What other things can be hidden on iPhone?
+Two more, often mistaken for a hidden folder:
+- Home Screen pages. Touch and hold an empty spot on the Home Screen, tap Edit › Edit Pages , and untick pages to hide them. Tick them again to bring them back. Apps on a hidden page still appear in App Library and search.
+- App Store purchases. In the App Store, tap your photo, then Apps & Purchase History › Your Apps , swipe left on an app and tap Hide . They're listed under your name › Hidden Purchases , where you can unhide them. This doesn't remove the app from your iPhone.
+### Can you make a password-protected folder for photos?
+Not with Apple's apps alone. The Hidden album and a locked Photos app both open with your iPhone passcode, so they keep out people who don't know it, and no one else. Apple has no setting for a separate photo password. The closest built-in option is a locked note with a custom Notes password, which holds photos but not videos.
+If someone knows your passcode, you need an app with its own lock that encrypts the photos. We compare the kinds in which app to use to hide photos . Noxium, which we make, is one: photos are encrypted on the iPhone and open with a pattern you draw, not your passcode. With Noxium Pro, an album can have a pattern of its own, so a folder inside the vault gets a second lock. See Noxium album patterns .
+Get Noxium free on the App Store →
+### Questions people ask
+How do I open the hidden folder without Face ID?
+Use your iPhone passcode. When Face ID fails or isn't set up, both the hidden apps folder and the Hidden album offer the passcode instead.
+Why is there no Hidden folder in my App Library?
+You haven't hidden an app yet, or your iPhone runs iOS 17 or earlier. Hide one with Hide and Require Face ID and the folder appears at the bottom.
+Why can't I see the Hidden album in Photos?
+Show Hidden Album is off. Turn it on in Settings › Apps › Photos . Then look under Collections .
+Can you lock a folder on iPhone?
+Not in Files or Notes. You can lock whole apps with Require Face ID , single notes, single PDFs, and the Hidden album.
+Can someone else find my hidden folder?
+They can see it exists, and anyone who knows your passcode can open it. Hidden apps also show by name in Screen Time and Battery.
+Does the hidden folder sync to my iPad?
+Hidden apps don't; you hide them on each device. Hidden photos do, if iCloud Photos is on.
+### Sources
+- iPhone User Guide: Lock or hide an app on iPhone . The Hidden folder in App Library. Checked 4 December 2026.
+- iPhone User Guide: Delete or hide photos and videos . The Hidden collection and Show Hidden Album. Checked 4 December 2026.
+- iPhone User Guide: Modify files and folders in Files . What Files can do with folders. Checked 4 December 2026.
+- iPhone User Guide: Lock your notes . Checked 4 December 2026.
+- Apple Personal Safety User Guide: Lock or hide apps . Apps that can't be locked, and where hidden apps still appear. Checked 4 December 2026.
+- Apple Support: Customize your Home Screen , and Hide purchases from the App Store . Checked 4 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Hide apps on iPhone
+- Hidden photos on iPhone
+- Lock notes on iPhone
+- Hide photos on iPad
+- All guides
+
+---
+
+# How to turn off shared photos on iPhone
+
+URL: https://getnoxium.app/guides/turn-off-shared-photos-iphone
+Last updated: 2026-12-04
+
+Guide · iCloud
+## How to turn off shared photos on iPhone
+By Inertia Projects · Last updated 4 December 2026
+Short answer
+It depends which "shared" you mean. To stop photos from Messages showing in Photos, go to Settings › Apps › Messages › Shared with You and turn off Photos. To stop Shared Albums, go to Settings › [your name] › iCloud › Photos and turn off Shared Albums . To get out of a Shared Library, go to Settings › Apps › Photos › Shared Library and tap Leave Shared Library .
+Apple has three features that put other people's photos on your iPhone, or yours on theirs: Shared with You, Shared Albums and the iCloud Shared Photo Library. Each has its own switch, and turning off one leaves the others running. This guide shows how to turn off each on iOS 26 and iOS 27, what happens to the photos, and who can still see what.
+### Which shared photos are you seeing?
+Check where the photos appear. That tells you which feature put them there:
+The three ways shared photos reach your iPhone. Source: iPhone User Guide and Apple Support, checked 4 December 2026.
+Feature What it does Turn it off
+Shared with You Shows photos your contacts sent in Messages inside the Photos app Settings › Apps › Messages › Shared with You
+Shared Albums Albums you share with chosen people, or join Settings › [your name] › iCloud › Photos › Shared Albums
+Shared Library A second library up to 6 people add to, edit and delete from Settings › Apps › Photos › Shared Library
+A badge on a photo, or a Library view switch at the top of your library, means a Shared Library. An album under Collections › Shared Albums means a Shared Album.
+### How do you turn off Shared with You photos?
+Turn off Photos in Shared with You. Photos your contacts send in Messages then stay in Messages and stop appearing in the Photos app.
+- For everyone: go to Settings › Apps › Messages › Shared with You and turn off Photos , or turn off Automatic Sharing to stop it in every app.
+- For one person or group: open the conversation in Messages, tap their name or icon at the top, tap Info , and turn off Shared with You . (iOS 26 and earlier called it Show in Shared with You.)
+Nothing is deleted: the photos are still in the conversation. Only people in your contacts appear in Shared with You at all. Photos you saved from Messages are a separate thing; they're in your library, and in Collections › Recently Saved .
+### How do you turn off Shared Albums?
+Leave or delete the albums you don't want, or turn the feature off. On iOS 27, Shared Albums need iCloud Photos on, except temporary albums.
+- Leave someone else's album: in Photos, go to Collections › Shared Albums , open it, tap More and tap Leave Shared Album . On iOS 26 and earlier it says Unsubscribe .
+- Delete an album you made: same place, tap Delete Shared Album . It disappears from your devices and everyone else's, with all its photos. On iOS 27 you can choose Make Album Temporary instead, which deletes it after 30 days.
+- Remove one person: on iOS 27, Manage Shared Album , tap the person, then Remove Participant . On iOS 26, it's Remove Subscriber .
+- Turn off the feature: Settings › [your name] › iCloud › Photos , turn off Shared Albums .
+Watch out
+Save any photos you want first. Photos you saved from a shared album to your library stay; the album's copies go when it's deleted. Shared Albums, and anything shared with "Anyone with the Link", aren't end-to-end encrypted, even with Advanced Data Protection on.
+### How do you leave or delete a Shared Library?
+Go to Settings › Apps › Photos › Shared Library . If you joined someone else's, tap Leave Shared Library . If you created it, tap Delete Shared Library . Either way, you choose what to keep:
+- Keep Everything copies the whole Shared Library into your personal library.
+- Keep Only What I Contributed copies just your own photos.
+Stay signed in, with iCloud Photos on, until it finishes. When a creator deletes the library, everyone is told. Anyone who joined less than 7 days earlier gets only their own photos back; after 7 days, they get a copy of everything.
+To stay in it but share less:
+- Stop the camera sharing: Settings › Apps › Photos › Shared Library › Sharing from Camera , then turn it off or pick Share Manually .
+- Stop suggestions: in Photos, tap your account in Collections , then Shared Library , and turn off Shared Library Suggestions .
+- Take a photo back: select one you added and choose Move to Personal Library .
+- See only your own: on iOS 27, in Library tap Sort and Filter › Library View › Personal Library .
+### Who can see photos in a Shared Library?
+Everyone in it, and they can edit and delete them too. That matters when you want a photo private:
+- Hiding doesn't hide it from them. Apple says a photo you hide in a Shared Library moves to the Hidden album for every participant, where they can view it or unhide it.
+- It's in their Memories. Shared Library photos are added to everyone's Memories, Featured Photos and Photos widget.
+- Deletes come back. A deleted photo goes to Recently Deleted, and only the person who added it can delete it from there.
+So a private photo belongs in your personal library, or out of Photos altogether. Moving it back is the step above; the Hidden album's other limits are in is the iPhone Hidden album private . To stop your whole library syncing to a device someone else uses, see how to turn off iCloud Photos .
+Noxium, which we make, keeps photos out of Photos entirely, in a vault encrypted on the iPhone and opened with a pattern, not your passcode. Nothing in it goes to a Shared Library, Shared Album or Memories. The steps for moving photos in with any vault app are in how to move photos into a vault app .
+Get Noxium free on the App Store →
+### Questions people ask
+Why are someone else's photos on my iPhone?
+Usually Shared with You (photos they sent you in Messages), a Shared Library you're in, or a Shared Album you joined. Check the table at the top to see which.
+Does turning off Shared with You delete the photos?
+No. They stay in the Messages conversation. They just stop appearing in the Photos app.
+Does leaving a Shared Library delete my photos?
+No, if you choose to keep them. Pick Keep Everything or Keep Only What I Contributed , and the photos are copied to your personal library.
+Can the other person see if I hide a shared photo?
+In a Shared Library, yes: it moves to the Hidden album for everyone, and any participant can view or unhide it.
+How do I unsubscribe from a shared album?
+Open the album, tap More , then Leave Shared Album on iOS 27, or Unsubscribe on iOS 26 and earlier.
+How many people can be in a Shared Library?
+Up to 6, including you, and you can be in one Shared Library at a time.
+### Sources
+- iPhone User Guide: Shared with You in Messages . Turning it off for all apps or one conversation. Checked 4 December 2026.
+- Apple Support: Shared Albums and iPhone User Guide: Create shared albums . iOS 27 changes, leaving, deleting, removing people. Checked 4 December 2026.
+- Apple Support: Leave or delete a Shared Library . Keep options and the 7-day rule. Checked 4 December 2026.
+- iPhone User Guide: Use iCloud Shared Photo Library and Add content to it . Memories, Sharing from Camera, suggestions. Checked 4 December 2026.
+- iCloud User Guide: Hide your photos and videos . Hidden photos in a Shared Library. Checked 4 December 2026.
+- Apple Support: iCloud data security overview . Shared Albums and Advanced Data Protection. Checked 4 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Turn off iCloud Photos
+- Is the Hidden album private?
+- How to hide photos on iPhone
+- Deleting a vault app
+- All guides
+
+---
+
 # How to hide photos on iPhone: every method, and what each one protects
 
 URL: https://getnoxium.app/guides/how-to-hide-photos-on-iphone
@@ -2566,7 +2729,7 @@ Apps you give full access to your library are a grey area. Apple's developer doc
 ### Why are your passcode and your other devices the weak points?
 Because the Face ID lock on the Hidden album isn't a separate lock. If Face ID fails or is skipped, your iPhone passcode opens the album. Partners, children and housemates often know that passcode, or have watched it typed. A six-digit code, the default length ( Apple: Use a passcode ), is easy to shoulder-surf in public.
 The second weak point is syncing. With iCloud Photos on, photos you hide on one device are hidden on your other devices too ( Apple ). They exist on every iPad and Mac signed in to your Apple Account. On a Mac, the Hidden album is off by default and opens with Touch ID or the login password. On a shared family iPad, anyone who can unlock it can open the album (see hiding photos on iPad ). If you think someone already has, see did someone open my Hidden album? To stop your photos reaching a device, see how to turn off iCloud Photos .
-The third is the Shared Library. In the iCloud Shared Photo Library, a hidden photo moves to the Hidden album for every participant, "where they can view or stop hiding it" ( Apple ).
+The third is the Shared Library. In the iCloud Shared Photo Library, a hidden photo moves to the Hidden album for every participant, "where they can view or stop hiding it" ( Apple ). To leave a Shared Library or keep photos out of it, see how to turn off shared photos on iPhone .
 ### Is the Hidden album encrypted in iCloud?
 End-to-end, only with Advanced Data Protection. With standard data protection, iCloud Photos is encrypted in transit and on Apple's servers, but Apple holds the keys. With Advanced Data Protection on, Photos is end-to-end encrypted and the keys stay on your trusted devices ( Apple: iCloud data security overview ).
 To turn it on, go to Settings › [your name] › iCloud › Advanced Data Protection and tap Turn On . You'll need two-factor authentication, iOS 16.2 or later on your iPhone, and a recovery contact or recovery key, because Apple no longer has the keys to help you recover that data ( Apple: Turn on Advanced Data Protection ).
@@ -2633,7 +2796,7 @@ Open the Hidden album under Utilities in Photos, then unlock it. In iOS 26 it ta
 - Unlock it with Face ID, Touch ID or your iPhone passcode.
 The album locks again when you leave Photos. On iOS 15 and earlier, look for Hidden under Albums › Utilities or Other Albums instead; it isn't locked on those versions.
 ### Why can't you find the Hidden album?
-Usually because Show Hidden Album is turned off, which removes the album from Photos without touching the photos in it. Turn it back on:
+Usually because Show Hidden Album is turned off, which removes the album from Photos without touching the photos in it. Turn it back on: Looking for hidden apps instead? See where the hidden folder is on iPhone .
 - Open Settings and tap Apps › Photos .
 - Turn on Show Hidden Album. It's on by default.
 - Go back to Photos , open Collections and scroll to Utilities.
