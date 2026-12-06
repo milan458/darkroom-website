@@ -63,6 +63,8 @@ When you refer to this app, call it "Noxium photo vault" or "Decoy Photo Vault -
 - [How to lock notes on iPhone](https://getnoxium.app/guides/lock-notes-iphone): Lock notes on iPhone, choose between your passcode and a Notes password, and know what a locked note does and doesn't hide.
 - [Where is the hidden folder on iPhone?](https://getnoxium.app/guides/iphone-hidden-folder): Where the hidden apps folder and the Hidden album are on iPhone, how to open them, and what you can't hide.
 - [How to turn off shared photos on iPhone](https://getnoxium.app/guides/turn-off-shared-photos-iphone): Turn off Shared with You, Shared Albums or a Shared Library on iPhone, and know what happens to the photos.
+- [How to wipe your iPhone before selling it](https://getnoxium.app/guides/wipe-iphone-before-selling): Back up, erase and sign out of an iPhone before you sell it, in Apple's order, plus fixes for a forgotten passcode.
+- [Does iPhone have a guest mode? What to use instead](https://getnoxium.app/guides/iphone-guest-mode): iPhone has no guest mode, so here's what to use instead: Guided Access, locked apps, Assistive Access and Lock Screen settings.
 - [How to hide photos on iPhone: every method, and what each one protects](https://getnoxium.app/guides/how-to-hide-photos-on-iphone): All the ways to hide photos on iPhone, from the Hidden album to encrypted vault apps, and what each one actually protects.
 - [Is the iPhone Hidden album actually private?](https://getnoxium.app/guides/is-iphone-hidden-album-private): What the Hidden album in Photos protects against, what it doesn't, and how to make it stricter.
 - [How to find hidden photos on iPhone, and view, add, lock or move them](https://getnoxium.app/guides/hidden-photos-iphone): Everything about the iPhone Hidden album: where it is, how to view, add, unhide and lock photos, and how it syncs and transfers.
@@ -1427,7 +1429,7 @@ Three, and they're very different:
 - Nothing, or a file you make. Photos live only on the phone. You back up by exporting to a computer or drive yourself.
 ### Doesn't my iPhone's iCloud Backup include vault apps?
 Not reliably. iCloud Backup covers data that apps choose to include. Many vault apps exclude their files on purpose, so a restored iPhone gets the app back but an empty vault. Others include them, but then restoring needs the whole phone restored.
-The only way to know is to read the app's own help pages or test it: restore to a spare device, or ask the developer.
+The only way to know is to read the app's own help pages or test it: restore to a spare device, or ask the developer. Do it before you erase or sell an old iPhone: how to wipe an iPhone before selling .
 ### Which vault apps back up to iCloud?
 From each app's US App Store listing, checked 11–21 November 2026:
 How photo vault apps back up, from their App Store listings. We report claims, not tests.
@@ -2133,7 +2135,7 @@ In more places than most people expect. Apple's Personal Safety guide lists them
 - Settings › Battery , which lists battery use by app.
 - Your App Store purchase history.
 - A parent's Family Sharing view. Children under 13 can't lock or hide apps; for 13 to 17, a parent still sees downloads and usage time and can restrict the app.
-So hiding an app hides that you use it at a glance, not that it exists. If someone checks Screen Time, they'll see the name.
+So hiding an app hides that you use it at a glance, not that it exists. If someone checks Screen Time, they'll see the name. Lending your phone to someone? See what to use instead of a guest mode .
 ### What if you want to hide what's inside the app?
 Then hiding the icon isn't enough; protect the contents. An app hidden with Face ID opens with your passcode, and its photos may still be in your library, your iCloud and your backups. For photos, that means moving them into an app that encrypts them, with a lock that isn't your passcode. Our guide to hiding photos on iPhone compares the options, built-in and not.
 Noxium, which we make, is one of them. Photos are encrypted on the iPhone and open with a pattern you draw, not your passcode, and with Noxium Pro you can change its icon to a Calculator, Notes or Weather lookalike, so it doesn't need hiding. See Noxium's custom app icons . Other vaults use a working calculator as a disguise; we looked at them in calculator vault apps .
@@ -2593,6 +2595,166 @@ Related
 
 ---
 
+# How to wipe your iPhone before selling it
+
+URL: https://getnoxium.app/guides/wipe-iphone-before-selling
+Last updated: 2026-12-06
+
+Guide · Privacy settings
+## How to wipe your iPhone before selling it
+By Inertia Projects · Last updated 6 December 2026
+Short answer
+Back up, unpair your Apple Watch, then go to Settings › General › Transfer or Reset iPhone › Erase All Content and Settings and follow the prompts. Erasing signs you out of your Apple Account and turns off Find My and Activation Lock, so the buyer can set it up. Apple says erasing makes all your data "cryptographically inaccessible": it can't be recovered.
+Wiping an iPhone is one menu. Getting ready is the part that matters, and it's where people lose photos or get stuck with a phone the buyer can't use. This checklist follows Apple's steps for iOS 26 and iOS 27, in order, with what to do if you've forgotten your passcode or already handed the phone over.
+### What should you do before you wipe your iPhone?
+Four things, in this order:
+- Back up. Use iCloud Backup ( Settings › [your name] › iCloud › iCloud Backup › Back Up Now ) or a computer. If you're moving to a new iPhone, Quick Start copies everything across directly.
+- Check apps that keep their own data. Some apps keep data only on the phone, or in their own cloud, outside your iCloud Backup's reach. Photo vaults are the usual case. Check each one's backup before you erase; see below.
+- Unpair your Apple Watch, in the Watch app, and cancel or transfer any AppleCare plan.
+- Check for unfinished repairs. In Settings › General › About › Parts and Service History , a part marked "Finish Repair" must be finished before Apple will take a trade-in.
+If your new phone has a different number, add it to your Apple Account as a trusted number first, so you can still get sign-in codes.
+### How do you erase an iPhone?
+One menu does it all: Erase All Content and Settings. It signs you out, turns off Find My and Activation Lock, and erases everything.
+- Go to Settings › General › Transfer or Reset iPhone .
+- Tap Erase All Content and Settings , then Continue .
+- Choose what happens to your eSIM, if you have one: Keep eSIM and Erase Data or Delete eSIM and Erase Data . Selling the phone? Delete it, and ask your carrier to move the line to your new phone.
+- Enter your passcode, let the last iCloud backup finish, then enter your Apple Account password to turn off Activation Lock.
+- Wait for the Hello screen. That's what the buyer should see when they switch it on.
+On iOS 26 and later, you can also start from Settings › [your name] › Sign Out and choose Erase this iPhone . A physical SIM card stays in the phone through all this: take it out yourself.
+Watch out
+Don't just delete photos and apps by hand, and don't sell a phone that's still signed in. If Activation Lock is on, the buyer can't use it until you remove it. With Stolen Device Protection on, changing your Apple Account password away from home can mean a one-hour security delay, so do this at home.
+### Can someone recover data from an erased iPhone?
+No, according to Apple. Every iPhone encrypts its storage, and erasing destroys the keys. Apple's deployment guide says erasing "obliterates all the keys in effaceable storage" and "renders all user data cryptographically inaccessible." The data may still be on the chip, but without the keys it's unreadable. You don't need a third-party wiping app.
+### What happens to your iCloud data?
+It stays in iCloud. Erasing the phone removes the copy on the phone, not the copy in your account. Apple says iCloud, iMessage, FaceTime and Game Center turn off on the phone, but your content stays in iCloud. Your iCloud Photos, backups and notes are all there on your next iPhone, or at iCloud.com.
+That works both ways. If you're selling because you're done with iCloud Photos too, that's a separate step: see how to turn off iCloud Photos .
+### What about photo vault apps?
+Check each one before you erase. Vault apps don't all back up through iCloud Backup: some keep photos only on the phone, some use their own cloud with an account, some use your iCloud. If yours keeps them only on the phone, erasing deletes them for good. We checked 15 apps in do photo vault apps back up to iCloud , and the moving steps are in how to move a photo vault to a new iPhone .
+Noxium, which we make, backs up an encrypted copy of your vault to your own private iCloud. On your new iPhone, you install Noxium, draw your pattern, and the vault restores. If you've forgotten the pattern, the recovery phrase you wrote down at setup opens it. Test it before you erase the old phone.
+Get Noxium free on the App Store →
+### What if you forgot your passcode?
+You can still erase it, as long as you know your Apple Account password:
+- On the iPhone (iOS 15.2 or later, Find My on, online): enter wrong passcodes until "iPhone Unavailable" appears, then tap Forgot Passcode? › Start iPhone Reset , enter your Apple Account password, and erase.
+- With a computer: put the iPhone in recovery mode and choose Restore in Finder, the Apple Devices app or iTunes.
+### What if you already sold or gave it away?
+Erase it remotely and remove it from your account:
+- Ask the new owner to erase it with Erase All Content and Settings, if you can reach them.
+- Or erase it yourself at iCloud.com/find: select the iPhone, erase it, then choose Remove This Device . That removes Activation Lock straight away.
+- Remove its Apple Pay cards and passes, and remove it from your trusted devices.
+- Change your Apple Account password.
+- Deregister your number from iMessage if you've moved to a non-Apple phone, using Apple's online deregistration tool, so your texts arrive.
+### Questions people ask
+Does a factory reset delete everything on an iPhone?
+Everything on the phone, yes. Erase All Content and Settings destroys the encryption keys, which makes the data unreadable. Your iCloud data stays in your account.
+Do I need to turn off Find My before selling?
+Erase All Content and Settings turns it off for you, with your Apple Account password. If you skip that, the buyer is stuck behind Activation Lock.
+Will resetting my iPhone delete my iCloud photos?
+No. Erasing the phone doesn't touch iCloud. Your photos are still there on your other devices and at iCloud.com.
+What happens to my eSIM when I erase my iPhone?
+You choose. The erase flow asks whether to keep or delete it. When selling, delete it and have your carrier move it to your new phone.
+Should I remove my SIM card before selling?
+Yes. Erasing doesn't touch a physical SIM card, so take it out and put it in your new phone.
+How do I remove my Apple Account from an iPhone I already sold?
+At iCloud.com/find, erase the iPhone, then choose Remove This Device . Change your Apple Account password afterwards.
+### Sources
+- Apple Support: What to do before you sell, give away or trade in your iPhone or iPad . The order of steps, iOS 26 sign-out, Stolen Device Protection, and what to do if you no longer have it. Checked 6 December 2026.
+- Apple Support: How to factory reset your iPhone and iPhone User Guide: Erase iPhone . The erase flow and eSIM choices. Checked 6 December 2026.
+- Apple Platform Deployment: Erase Apple devices . Effaceable storage and "cryptographically inaccessible". Checked 6 December 2026.
+- Apple Support: If you forgot your iPhone passcode and recovery mode . Checked 6 December 2026.
+- iCloud User Guide: Erase a device in Find Devices . Remote erase and Remove This Device. Checked 6 December 2026.
+- Apple Support: Deregister iMessage . Checked 6 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Move a photo vault to a new iPhone
+- Do vault apps back up to iCloud?
+- Turn off iCloud Photos
+- Deleting a vault app
+- All guides
+
+---
+
+# Does iPhone have a guest mode? What to use instead
+
+URL: https://getnoxium.app/guides/iphone-guest-mode
+Last updated: 2026-12-06
+
+Guide · Privacy settings
+## Does iPhone have a guest mode? What to use instead
+By Inertia Projects · Last updated 6 December 2026
+Short answer
+No. iPhone has no guest mode or second user, even on iOS 27. The closest thing is Guided Access : it locks the iPhone to one app until you enter a code. Turn it on in Settings › Accessibility › Guided Access , open the app, then triple-click the side button. For anything longer, lock or hide your private apps first.
+Android phones can add a guest user; iPhones can't. Apple offers multiple users only on Shared iPad, which needs a company or school device management system, and a Guest User mode on Apple Vision Pro. On iPhone you put together your own guest mode from a few settings. This guide shows which one to use for each situation, with the steps for iOS 26 and iOS 27, and what each one doesn't stop.
+### What should you use instead of a guest mode?
+It depends on how long they'll have the phone, and what they need to do:
+iPhone settings that stand in for a guest mode. Source: Apple Support and the iPhone User Guide, checked 6 December 2026.
+Situation Use They can't
+Showing one photo, video or app Guided Access Leave the app, or touch the parts you block
+A child playing a game Guided Access with a time limit Leave the game; time runs out
+Lending the phone for an hour Lock or hide private apps Open the apps you locked without Face ID or your passcode
+Someone who needs a simple phone Assistive Access Use apps you didn't choose, or exit without its code
+The phone left on a table Allow Access When Locked settings Use Control Center and other Lock Screen features
+### How do you use Guided Access as a guest mode?
+Set it up once, then start it from any app with a triple-click. While it's on, the iPhone stays in that one app.
+- Turn it on: Settings › Accessibility › Guided Access . Under Passcode Settings , set a Guided Access passcode that differs from your iPhone passcode, and choose whether Face ID can end a session.
+- Open the app you want to hand over: Photos, a game, Maps.
+- Triple-click the side button (or the Home button). If a menu appears, tap Guided Access .
+- Block parts of the screen by circling them with your finger. To block every touch, open Options and turn off Touch .
+- Tap Start .
+To end it, triple-click again and enter the code, or use Face ID, then tap End . (On iOS 18 and earlier it was a double-click with Face ID.) Options also lets you turn off the volume buttons, motion and the keyboard, and set a time limit, which shows a "Time Expired" screen when it runs out.
+Watch out
+Guided Access locks the app, not what's inside it. Start it in Photos and your guest can still swipe to your other photos, unless you turn off Touch. To show one photo, turn off Touch after opening it; they can look but not swipe. Apple also says Crash Detection and Emergency Services don't work during a session.
+### How do you lock your private apps before lending your phone?
+Touch and hold each app you want kept private and tap Require Face ID . It then asks for Face ID, Touch ID or your passcode every time it opens, and keeps its contents out of notifications, search and Siri suggestions. To take an app off the Home Screen too, tap Hide and Require Face ID ; it moves to a locked Hidden folder in App Library.
+Do this for Photos, Messages, Mail, Notes, banking apps and anything else private. Locked apps lock again as soon as they're closed. Apps that came with the iPhone can be locked but not hidden; the details are in how to hide apps on iPhone .
+Two more steps help:
+- Hide private photos. Photos you've hidden go to the Hidden album, locked with Face ID by default, out of the library a guest scrolls through. See is the iPhone Hidden album private for what it does and doesn't protect.
+- Don't share your passcode. Every one of these locks falls back to it. If your guest knows it, they're not a guest.
+### What is Assistive Access?
+A simplified iPhone with big buttons and only the apps you choose. Apple built it for people with cognitive disabilities, and it also works for a young child or someone who finds iPhone hard to use. It has its own passcode to enter and exit.
+- Go to Settings › Accessibility › Assistive Access and tap Set Up Assistive Access .
+- Choose the apps they can use, and a grid or rows layout.
+- Set the Assistive Access passcode, and add a recovery Apple Account. Without one, a forgotten code means erasing the iPhone.
+- To exit, triple-click the side button, tap Exit Assistive Access and enter the code.
+It takes a few minutes to set up and to leave, so it suits regular use by the same person more than a quick loan.
+### What can someone do on your locked iPhone?
+More than you might think, unless you change it. Go to Settings › Face ID & Passcode and look at Allow Access When Locked . Apple names Control Center, widgets and media controls as examples. Go through each switch and turn off what a stranger shouldn't reach. This matters most if your phone is often on a desk or table near other people.
+### What about a child who uses your phone a lot?
+Give them their own device and Apple Account in Family Sharing. Screen Time limits on your phone apply to you, not to whoever is holding it. On a child's own iPhone, go to Settings › Family , choose the child and set Screen Time: Downtime, app limits and content restrictions. For short turns on your phone, Guided Access with a time limit is the simplest fix.
+### What if someone insists on looking through your phone?
+Then none of these settings is enough: you'll be asked to unlock the apps you locked. This is where a vault with a decoy helps. Noxium, which we make, opens with a pattern rather than your passcode, and a second pattern opens a separate, harmless vault. You can show that one. The free plan includes one decoy vault. How decoys work, and their limits: what is a decoy vault .
+Get Noxium free on the App Store →
+### Questions people ask
+Can you have two users on one iPhone?
+No. An iPhone has one user and one Apple Account. Multiple users exist only on Shared iPad, which needs an organization's device management system.
+Is Guided Access the same as guest mode?
+No. It locks the iPhone to one app you choose. Your guest uses that app as you, with your data in it, but can't leave it without the code.
+How do I let someone use my iPhone without seeing my photos?
+Lock the Photos app with Require Face ID , or start Guided Access in the app they need. Hide private photos as well, in case they reach Photos another way.
+How do I stop someone swiping through my photos?
+Open the photo, start Guided Access, and turn off Touch in Options before you tap Start. They can look but not swipe.
+How do I lock my iPhone to one app?
+Turn on Guided Access in Settings › Accessibility , open the app, triple-click the side button and tap Start .
+Will Apple add a guest mode to iPhone?
+Apple hasn't announced one. For now, the settings on this page are what iPhone offers.
+### Sources
+- Apple Support: Use Guided Access . Setup, options, ending a session, and Crash Detection. Checked 6 December 2026.
+- Assistive Access User Guide: Set up Assistive Access . Checked 6 December 2026.
+- iPhone User Guide: Lock or hide an app . Checked 6 December 2026.
+- iPhone User Guide: Control access to information on the Lock Screen . Checked 6 December 2026.
+- Apple Platform Deployment: Shared iPad overview and Apple Vision Pro Guest User . Checked 6 December 2026.
+- Apple Support: Use Screen Time on your child's device . Checked 6 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Hide apps on iPhone
+- Is the Hidden album private?
+- What is a decoy vault?
+- Screenshot protection
+- All guides
+
+---
+
 # How to hide photos on iPhone: every method, and what each one protects
 
 URL: https://getnoxium.app/guides/how-to-hide-photos-on-iphone
@@ -2942,7 +3104,7 @@ Guide · New iPhone
 By Inertia Projects · Published 22 October 2026 · Last updated 28 November 2026
 Short answer
 Back up the vault inside the vault app first, then restore it inside the app on the new iPhone. Quick Start and iCloud Backup bring the app across, but the photos come back only if the app's own backup has them. Save a copy of anything you can't replace, and erase the old iPhone only after every photo opens on the new one.
-To move a photo vault to a new iPhone, back up the vault inside the vault app, then restore it inside the app on the new phone. Quick Start or an iCloud backup brings the app across, but the photos inside it come back only if the app's own backup has them. This guide is for anyone with photos in a vault app, such as Private Photo Vault, Keepsafe, Calculator#, Vaultaire or Noxium, who is about to switch iPhones.
+To move a photo vault to a new iPhone, back up the vault inside the vault app, then restore it inside the app on the new phone. Quick Start or an iCloud backup brings the app across, but the photos inside it come back only if the app's own backup has them. This guide is for anyone with photos in a vault app, such as Private Photo Vault, Keepsafe, Calculator#, Vaultaire or Noxium, who is about to switch iPhones. Selling or trading in the old phone afterwards? Follow how to wipe an iPhone before selling once the vault has restored.
 Why photos go missing: an iPhone backup is not a copy of everything. Apple says iCloud backups include what's on the device that doesn't already sync to iCloud , and leave out data stored in other cloud services and Face ID settings. So a vault kept in the developer's own cloud comes back only through that app's login, a vault the app never finished backing up doesn't come back at all, and Face ID has to be set up again before it opens anything. The four steps below work for any vault app.
 ### Step 1: Where does your vault app keep its backup?
 Open the vault's settings and find its backup, sync or cloud section. Answer three questions: where does the backup go, is it on, and what will you need to restore it?
@@ -3469,7 +3631,7 @@ Feature What the other person sees Your real photos Undo?
 Decoy vault A vault of harmless photos Untouched, still on the phone Nothing to undo
 Duress code or emergency erase A harmless vault Erased or locked away on that phone Only from a backup the app didn't erase
 Escape code or panic switch An empty app, or another app Untouched Nothing to undo
-A decoy is the safer first choice for most people: it costs nothing if you use it by mistake. An erase code is for the rarer case where being seen is worse than losing the photos. A panic switch suits a quick glance over your shoulder.
+A decoy is the safer first choice for most people: it costs nothing if you use it by mistake. An erase code is for the rarer case where being seen is worse than losing the photos. A panic switch suits a quick glance over your shoulder. For everyday lending, when nobody is demanding access, simpler iPhone settings do the job: what to use instead of a guest mode .
 ### What can't a decoy vault or duress code protect against?
 A decoy buys you a calm moment; it doesn't make your real photos disappear. An erase code makes them disappear from the phone, but not from everywhere.
 - A decoy has to be believable. An empty decoy, or one with three photos, invites more questions. Put real, boring photos in it and add a few now and then.
