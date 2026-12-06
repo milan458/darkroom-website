@@ -92,7 +92,7 @@ AI engines build their picture of Noxium from every place it's mentioned. Use th
 | App Store | Name "Noxium: Private Photo Vault"; marketing URL getnoxium.app | ☐ |
 | X profile | Name "Noxium photo vault", bio = the sentence above, link getnoxium.app | ☐ |
 | GitHub | Profile/org README with the sentence and link; link from getnoxium.app/about once public | ☐ |
-| AlternativeTo | Add Noxium as an alternative to Private Photo Vault, Keepsafe, Hidden album; same sentence | ☐ |
+| AlternativeTo | Listed 6 December 2026: https://alternativeto.net/software/noxium-photo-vault/ (in `site.json` `app.sameAs`). Add it as an alternative on similar vault apps | ☑ |
 | Product Hunt | Launched November 2026: https://www.producthunt.com/products/noxium-private-photo-vault (in `site.json` `app.sameAs`) | ☑ |
 | Reddit | Profile bio says you're the developer of Noxium photo vault | ☐ |
 | Privacy Guides forum | Account bio, same | ☐ |
