@@ -256,7 +256,7 @@
           <li><strong>Separate keys.</strong> Each vault's key is made from its own pattern through Argon2id, and its files are sealed with AES-256-GCM. The decoy pattern can't open the main vault, and the main pattern can't open the decoy. See <a href="/features/pattern-lock">pattern lock</a> and <a href="/features/on-device-encryption">on-device encryption</a>.</li>
           <li><strong>No list of vaults.</strong> Noxium never shows how many vaults exist. A wrong pattern opens nothing and doesn't hint at what's there.</li>
           <li><strong>It looks ordinary.</strong> The decoy is called "Noxium", like the real one. Its Settings look the same, and nothing in it says "decoy".</li>
-          <li><strong>Counts stay separate.</strong> Backup status only shows items from the vault that's open, so the decoy never gives away that a bigger vault exists.</li>
+          <li><strong>Counts stay separate, with one exception.</strong> "On this iPhone" and "Items" count only the vault that's open. In version 1.3, the "In iCloud" figure under <span class="path">Settings › This vault</span> shows the total for every backed-up vault, so turn off the decoy's own backup if that number would give it away (see <a href="/features/hidden-vaults">hidden vaults</a>).</li>
         </ol>
 
         <h2 id="setup">How do you set up a decoy vault?</h2>
