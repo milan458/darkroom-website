@@ -422,6 +422,18 @@
       "source": "2026-11-29",
       "published": "2026-12-05",
       "updated": "2026-12-05"
+    },
+    "/features/emergency-erase": {
+      "title": "Cassaforte foto con cancellazione d’emergenza: Noxium",
+      "description": "Disegna la sequenza di cancellazione d’emergenza di Noxium: si apre una cassaforte vuota e le altre vengono cancellate. Cosa cancella, iCloud e limiti.",
+      "headline": "Cancellazione d’emergenza: una sequenza che cancella le tue casseforti",
+      "summary": "Cosa cancella la sequenza di cancellazione d’emergenza di Noxium, come configurarla, cosa succede ai backup iCloud e i suoi limiti.",
+      "crumb": "Cancellazione d’emergenza",
+      "keyword": "cassaforte foto cancellazione d’emergenza",
+      "source": "2026-11-16",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "noindex": true
     }
   },
   "facts": [

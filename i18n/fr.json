@@ -423,6 +423,18 @@
       "source": "2026-11-29",
       "published": "2026-12-05",
       "updated": "2026-12-05"
+    },
+    "/features/emergency-erase": {
+      "title": "Coffre photo et effacement d’urgence : le schéma de Noxium",
+      "description": "Tracez le schéma d’effacement d’urgence de Noxium : un coffre vide s’ouvre, les autres sont effacés. Ce qui est effacé, votre choix iCloud, ses limites.",
+      "headline": "Effacement d’urgence : un schéma qui efface vos coffres",
+      "summary": "Ce qu’efface le schéma d’effacement d’urgence de Noxium, comment le configurer, ce qu’il advient des sauvegardes iCloud et ses limites.",
+      "crumb": "Effacement d’urgence",
+      "keyword": "coffre photo effacement d’urgence",
+      "source": "2026-11-16",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "noindex": true
     }
   },
   "facts": [

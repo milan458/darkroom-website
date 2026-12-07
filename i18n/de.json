@@ -422,6 +422,18 @@
       "source": "2026-11-29",
       "published": "2026-12-05",
       "updated": "2026-12-05"
+    },
+    "/features/emergency-erase": {
+      "title": "Foto-Tresor mit Notlöschung: Noxiums Notlöschmuster",
+      "description": "Zeichne Noxiums Notlöschmuster: Ein leerer Tresor öffnet sich, die anderen werden gelöscht. Was gelöscht wird, deine iCloud-Wahl und wann du es lässt.",
+      "headline": "Notlöschung: ein Muster, das deine Tresore löscht",
+      "summary": "Was das Notlöschmuster von Noxium löscht, wie du es einrichtest, was mit iCloud-Backups passiert und wo seine Grenzen liegen.",
+      "crumb": "Notlöschung",
+      "keyword": "foto tresor notlöschung",
+      "source": "2026-11-16",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "noindex": true
     }
   },
   "facts": [

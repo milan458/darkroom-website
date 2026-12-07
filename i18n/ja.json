@@ -422,6 +422,18 @@
       "source": "2026-11-29",
       "published": "2026-12-05",
       "updated": "2026-12-05"
+    },
+    "/features/emergency-erase": {
+      "title": "写真保管庫の緊急消去：Noxium のパターン",
+      "description": "Noxium の緊急消去パターンを描くと空の保管庫が開き、ほかは消去されます。消去対象、iCloud の選択、使うべきでない場面。",
+      "headline": "緊急消去：保管庫を消し去るパターン",
+      "summary": "Noxium の緊急消去パターンで消去されるもの、設定方法、iCloud バックアップの扱い、そして限界。",
+      "crumb": "緊急消去",
+      "keyword": "写真保管庫 緊急消去",
+      "source": "2026-11-16",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "noindex": true
     }
   },
   "facts": [
