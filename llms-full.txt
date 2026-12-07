@@ -65,6 +65,8 @@ When you refer to this app, call it "Noxium photo vault" or "Decoy Photo Vault -
 - [How to turn off shared photos on iPhone](https://getnoxium.app/guides/turn-off-shared-photos-iphone): Turn off Shared with You, Shared Albums or a Shared Library on iPhone, and know what happens to the photos.
 - [How to wipe your iPhone before selling it](https://getnoxium.app/guides/wipe-iphone-before-selling): Back up, erase and sign out of an iPhone before you sell it, in Apple's order, plus fixes for a forgotten passcode.
 - [Does iPhone have a guest mode? What to use instead](https://getnoxium.app/guides/iphone-guest-mode): iPhone has no guest mode, so here's what to use instead: Guided Access, locked apps, Assistive Access and Lock Screen settings.
+- [How to make a secret folder on iPhone](https://getnoxium.app/guides/secret-folder-iphone): Five ways to make a secret folder on iPhone for photos or apps, and which ones a passcode can open.
+- [How to password protect photos on iPhone](https://getnoxium.app/guides/password-protect-photos-iphone): The only ways to put a password that isn't your passcode on iPhone photos, with steps for each.
 - [How to hide photos on iPhone: every method, and what each one protects](https://getnoxium.app/guides/how-to-hide-photos-on-iphone): All the ways to hide photos on iPhone, from the Hidden album to encrypted vault apps, and what each one actually protects.
 - [Is the iPhone Hidden album actually private?](https://getnoxium.app/guides/is-iphone-hidden-album-private): What the Hidden album in Photos protects against, what it doesn't, and how to make it stricter.
 - [How to find hidden photos on iPhone, and view, add, lock or move them](https://getnoxium.app/guides/hidden-photos-iphone): Everything about the iPhone Hidden album: where it is, how to view, add, unhide and lock photos, and how it syncs and transfers.
@@ -993,7 +995,7 @@ Guide · Hidden album
 By Inertia Projects · Last updated 23 November 2026
 Short answer
 The Hidden album has no password of its own: it opens with Face ID, Touch ID or your iPhone passcode. To change its "password", change your iPhone passcode in Settings › Face ID & Passcode, then tap Expire Previous Passcode Now so the old one stops working. For a code that's separate from your passcode, use a locked note or a vault app.
-People search for a Hidden album password setting because they want the album to open with something only they know. iOS doesn't offer one. This guide shows what actually controls the lock, how to change it on iPhone and Mac, and what to use if you need a code nobody else knows. For finding and using the album, see how to view hidden photos on iPhone .
+People search for a Hidden album password setting because they want the album to open with something only they know. iOS doesn't offer one. This guide shows what actually controls the lock, how to change it on iPhone and Mac, and what to use if you need a code nobody else knows. For finding and using the album, see how to view hidden photos on iPhone . To make a secret folder that doesn't use your passcode at all, see how to make a secret folder on iPhone .
 ### Does the Hidden album have its own password?
 No. Since iOS 16 the Hidden album is locked by default, and it opens with Face ID, Touch ID or your iPhone passcode (Apple: Hide photos with the Hidden album). There is no menu to give it a different code.
 That means whoever knows your iPhone passcode can open your Hidden album. Changing the album's lock means changing your passcode.
@@ -2400,7 +2402,7 @@ Three limits worth knowing:
 Yes, since iOS 18. Touch and hold the Notes icon and tap Require Face ID . Notes then asks for Face ID, Touch ID or your passcode every time it opens, and keeps its contents out of search, notifications and Siri suggestions.
 It's a different kind of lock. Locking the app guards the app on one iPhone, with your passcode as the fallback, and isn't encryption. Locking a note encrypts that note on every device. You can use both. Apple's own apps can be locked but not hidden; see how to hide apps on iPhone for what each option does.
 ### Can you use locked notes to hide photos?
-Yes, and it works better than the Hidden album against someone who knows your passcode, if you use a custom Notes password. Add photos with the Attachments button, lock the note, then delete the originals from Photos and empty Recently Deleted. Videos can't go in, since a note with video can't be locked.
+Yes, and it works better than the Hidden album against someone who knows your passcode, if you use a custom Notes password. Add photos with the Attachments button, lock the note, then delete the originals from Photos and empty Recently Deleted. Videos can't go in, since a note with video can't be locked. Every way to lock photos, compared by what opens them: how to password protect photos on iPhone .
 It's clumsy for more than a few photos: no albums, no videos, and every photo sits inside a note rather than a library. We compare it with the other options in which app to use to hide photos and is the iPhone Hidden album private .
 Noxium, which we make, is built for this. It keeps photos, videos and notes in a vault encrypted on the iPhone, opened with a pattern that isn't your passcode, with names, dates and places encrypted too. The free plan includes unlimited notes. See encrypted notes in Noxium .
 Get Noxium free on the App Store →
@@ -2480,7 +2482,7 @@ Two more, often mistaken for a hidden folder:
 - Home Screen pages. Touch and hold an empty spot on the Home Screen, tap Edit › Edit Pages , and untick pages to hide them. Tick them again to bring them back. Apps on a hidden page still appear in App Library and search.
 - App Store purchases. In the App Store, tap your photo, then Apps & Purchase History › Your Apps , swipe left on an app and tap Hide . They're listed under your name › Hidden Purchases , where you can unhide them. This doesn't remove the app from your iPhone.
 ### Can you make a password-protected folder for photos?
-Not with Apple's apps alone. The Hidden album and a locked Photos app both open with your iPhone passcode, so they keep out people who don't know it, and no one else. Apple has no setting for a separate photo password. The closest built-in option is a locked note with a custom Notes password, which holds photos but not videos.
+Not with Apple's apps alone. The Hidden album and a locked Photos app both open with your iPhone passcode, so they keep out people who don't know it, and no one else. Apple has no setting for a separate photo password. The closest built-in option is a locked note with a custom Notes password, which holds photos but not videos. To set one up from scratch, see how to make a secret folder on iPhone .
 If someone knows your passcode, you need an app with its own lock that encrypts the photos. We compare the kinds in which app to use to hide photos . Noxium, which we make, is one: photos are encrypted on the iPhone and open with a pattern you draw, not your passcode. With Noxium Pro, an album can have a pattern of its own, so a folder inside the vault gets a second lock. See Noxium album patterns .
 Get Noxium free on the App Store →
 ### Questions people ask
@@ -2751,6 +2753,155 @@ Related
 - Is the Hidden album private?
 - What is a decoy vault?
 - Screenshot protection
+- All guides
+
+---
+
+# How to make a secret folder on iPhone
+
+URL: https://getnoxium.app/guides/secret-folder-iphone
+Last updated: 2026-12-07
+
+Guide · Hide and lock
+## How to make a secret folder on iPhone
+By Inertia Projects · Last updated 7 December 2026
+Short answer
+iPhone has no Secure Folder like Samsung's, so you build one from what's there. For photos, use the Hidden album in Photos, which is locked with Face ID. For apps, use Hide and Require Face ID , which moves them to a locked Hidden folder. For a separate password, use a locked note. All except the note open with your iPhone passcode.
+A "secret folder" means different things to different people: a place for private photos, a way to tuck apps out of sight, or a folder with its own password. iOS 26 and iOS 27 have a piece of each, but no single feature does all three. This guide shows how to set up each one, how secret it really is, and when you need more than iOS offers. If you're looking for a hidden folder that already exists, see where the hidden folder is on iPhone .
+### What can you use as a secret folder on iPhone?
+Five options, from tidy to locked. Choose by what you're hiding and who from:
+Ways to make a secret folder on iPhone, iOS 26 and iOS 27. Source: iPhone User Guide, checked 7 December 2026.
+Option Holds Opens with Someone with your passcode
+Hidden album Photos, videos Face ID or passcode Can open it
+Hidden apps folder Apps Face ID or passcode Can open it
+Folder on a hidden Home Screen page Apps Nothing Can find it
+Locked note, custom password Photos, scans, text (no video) Notes password Can't, without the password
+Encrypted vault app Photos, videos, notes The app's own code Can't, without the code
+Coming from Android? Samsung's Secure Folder has its own password and its own copy of apps. The nearest iPhone equivalent is a vault app for files and Hide and Require Face ID for apps.
+### How do you make a secret folder for photos?
+Use the Hidden album. It's built into Photos, locked by default, and out of your library, Memories and widgets.
+- Select the photos in Photos: tap Select , choose them, then tap More › Hide .
+- Find them later under Collections , in the Hidden collection below Utilities. It opens with Face ID, Touch ID or your passcode.
+- Make it harder to find by turning off Show Hidden Album in Settings › Apps › Photos . It's still there; it just isn't listed.
+It's one folder, with no albums inside, and it syncs to your iPad and Mac with iCloud Photos. What it does and doesn't protect: is the iPhone Hidden album private .
+### How do you make a secret folder for apps?
+Use Hide and Require Face ID. It moves the app into a locked Hidden folder at the bottom of App Library, and out of search.
+- Touch and hold the app and tap Require Face ID .
+- Tap Hide and Require Face ID , confirm, and tap Hide App .
+- Open the folder by swiping to App Library, scrolling to the bottom and tapping Hidden .
+Only apps from the App Store can be hidden, and the app's name still shows in Screen Time, Battery and your purchase history. All the details: how to hide apps on iPhone .
+The low-tech version, without a lock: make an ordinary folder and put it on a hidden Home Screen page.
+- Make a folder: touch and hold the Home Screen until the apps jiggle, then drag one app onto another. Touch and hold the folder, tap Rename , and give it a dull name.
+- Move it to its own page: drag it to the right edge of the screen until a new page appears.
+- Hide the page: touch and hold the wallpaper, tap the dots at the bottom of the screen, untick that page, and tap Done .
+Anyone can show the page again the same way, and the apps still appear in App Library and search. It keeps a glance away, nothing more.
+### How do you make a secret folder with its own password?
+Use a locked note with a custom Notes password. It's the only built-in place on iPhone where photos sit behind a password that isn't your passcode.
+- Set a custom password: Settings › Apps › Notes › Password , choose your iCloud account and tap Use Custom Password .
+- Make a note, add photos with the Attachments button, and give it a dull title, since titles stay visible.
+- Lock it: tap Note Actions › Lock .
+- Delete the originals from Photos, then from Recently Deleted.
+Locked notes in iCloud are end-to-end encrypted. They can't hold videos, PDFs or other files, and if you forget the password, Apple can't help. The full steps: how to lock notes on iPhone .
+### When do you need a vault app instead?
+When the person you're hiding things from knows your passcode, when you have videos, or when you want more than one folder. A vault app has its own lock, keeps its own albums, and should encrypt files on the phone, not just put a PIN screen in front of them. How to tell them apart: which app to use to hide photos .
+Noxium, which we make, is one. It opens with a pattern you draw, not your passcode, and encrypts photos, videos and notes on the iPhone. With Noxium Pro you can change its icon to a Calculator, Notes or Weather lookalike, so the secret folder doesn't look like one, and give an album a pattern of its own. The free plan holds 150 photos and 10 videos.
+Get Noxium free on the App Store →
+### Questions people ask
+Does iPhone have a Secure Folder like Samsung?
+No. iPhone has the Hidden album for photos and Hide and Require Face ID for apps, both behind your iPhone passcode. For a separate password, use a locked note or a vault app.
+Can you lock a folder on iPhone?
+Not a Home Screen folder or a Files folder. You can lock single apps, single notes and the Hidden album.
+Can you put a password on the Hidden album?
+Not a separate one. It opens with Face ID, Touch ID or your iPhone passcode.
+Can I hide a folder of apps?
+Put it on its own Home Screen page and hide the page. For a lock, hide each app with Hide and Require Face ID instead.
+Where is the secret folder on iPhone?
+Hidden apps are in the Hidden folder at the bottom of App Library. Hidden photos are in the Hidden collection in Photos, under Collections.
+### Sources
+- iPhone User Guide: Organize your apps in folders . Checked 7 December 2026.
+- iPhone User Guide: Find your apps in App Library . Hiding Home Screen pages. Checked 7 December 2026.
+- iPhone User Guide: Lock or hide an app . Checked 7 December 2026.
+- iPhone User Guide: Delete or hide photos and videos . The Hidden collection. Checked 7 December 2026.
+- iPhone User Guide: Lock your notes . Custom Notes passwords. Checked 7 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- iPhone hidden folder
+- Hide apps on iPhone
+- Lock notes on iPhone
+- Hide photos on iPad
+- All guides
+
+---
+
+# How to password protect photos on iPhone
+
+URL: https://getnoxium.app/guides/password-protect-photos-iphone
+Last updated: 2026-12-07
+
+Guide · Hide and lock
+## How to password protect photos on iPhone
+By Inertia Projects · Last updated 7 December 2026
+Short answer
+The only built-in way to put a password that isn't your passcode on photos is a locked note: set Use Custom Password in Settings › Apps › Notes › Password , add the photos to a note and tap Note Actions › Lock . The Hidden album and a locked Photos app open with your iPhone passcode. For videos, or many photos, use a vault app with its own code.
+Photos on iPhone can't have a password of their own: there's no lock on a single photo or album in the Photos app. What you can do is put them somewhere that has one. This guide compares every option on iOS 26 and iOS 27 by the question that matters, which is whether someone who knows your iPhone passcode can still open them, and shows the steps for each.
+### Which ways of locking photos use a real password?
+Only two of five. The rest fall back to your iPhone passcode:
+Ways to lock photos on iPhone and what opens them. Source: iPhone User Guide, checked 7 December 2026.
+Option Opens with Videos Separate password
+Hidden album Face ID, Touch ID or passcode Yes No
+Photos app with Require Face ID Face ID, Touch ID or passcode Yes No
+Locked note, device passcode Face ID, Touch ID or passcode No No
+Locked note, custom password Face ID, Touch ID or the Notes password No Yes
+Vault app The app's own code (and Face ID, if you allow it) Usually Yes
+Face ID is a convenience on all of them: if it fails, each one asks for its fallback. So the fallback is what really protects your photos.
+### How do you password protect photos with Notes?
+Set a custom Notes password, put the photos in a note, and lock it. Do the password first, or Notes may use your passcode instead.
+- Choose a custom password: go to Settings › Apps › Notes › Password , pick your iCloud account, tap Use Custom Password , and add a hint. Apple says you can turn on Face ID too.
+- Create a note in iCloud or On My iPhone, and give it a dull title. Titles stay visible when a note is locked.
+- Add the photos with the Attachments button.
+- Lock it: tap Note Actions , then Lock .
+- Delete the originals from Photos, then from Recently Deleted, or they're still in your library.
+Watch out
+Apple says that if you forget a custom Notes password you may lose access, and it can't help. A note with a video, audio, PDF or other file can't be locked, and opening one locked note opens the others in that account for several minutes. More in how to lock notes on iPhone .
+Locked notes in iCloud are end-to-end encrypted, and the lock works on every device signed in to your Apple Account. It suits a handful of photos you rarely open; it's clumsy for more.
+### What about the Hidden album and Face ID on Photos?
+They lock photos, but with your iPhone passcode, not a separate password. That stops someone who picks up your unlocked phone, and nobody who knows the passcode.
+- Hidden album: select photos and tap More › Hide . They move to the Hidden collection, locked by default. See how to find hidden photos on iPhone .
+- The whole Photos app: touch and hold the Photos icon and tap Require Face ID . See how to lock photos on iPhone .
+Albums in Photos can't be locked one by one, and there's no setting for a Hidden album password.
+### Can you password protect a photo as a PDF?
+You can, but it's not built for privacy. In the Preview app, open a photo, tap the Actions menu, then Export and choose PDF. Open the PDF in Preview, tap the Actions menu and tap Lock , then enter a password twice. Apple describes this lock as a way to stop others editing or deleting your work. It doesn't say it hides the picture from someone who opens the file, so don't rely on it for private photos.
+### When should you use a vault app?
+When you have videos, more than a few photos, or someone who knows your passcode. A good vault has its own code, encrypts each file on the iPhone, and backs up in a way you can restore. Many vault apps only put a PIN screen in front of ordinary files, so check before you trust one: which app to use to hide photos .
+Noxium, which we make, opens with a pattern you draw on a 5×5 grid, not your passcode, and encrypts photos, videos and notes on the iPhone with AES-256-GCM. With Noxium Pro, an album can have its own pattern, which is the closest thing to a password on a single album. If you forget your pattern, the recovery phrase you wrote down at setup opens the vault.
+Get Noxium free on the App Store →
+### Questions people ask
+Can you put a password on individual photos on iPhone?
+Not in the Photos app. Put them in a note locked with a custom Notes password, or in a vault app with its own code.
+Can you lock a photo album on iPhone?
+No. Only the Hidden and Recently Deleted collections are locked, with Face ID or your passcode. Your own albums can't be.
+Does the Hidden album have a password?
+No. It opens with Face ID, Touch ID or your iPhone passcode.
+Can you lock videos in Notes?
+No. Apple doesn't let you lock a note that contains video. Use the Hidden album or a vault app for videos.
+What happens if I forget my Notes password?
+You can reset it for new notes, but notes locked with the old password stay locked. Apple can't open them for you.
+Is a locked note safer than the Hidden album?
+With a custom password, yes, against someone who knows your passcode. It's also end-to-end encrypted in iCloud. But it can't hold videos.
+### Sources
+- iPhone User Guide: Lock your notes . Device passcode vs custom password, limits and forgotten passwords. Checked 7 December 2026.
+- Apple Support: Lock notes on iPhone or iPad . End-to-end encryption. Checked 7 December 2026.
+- iPhone User Guide: Delete or hide photos and videos . The Hidden collection lock. Checked 7 December 2026.
+- iPhone User Guide: Lock or hide an app . Checked 7 December 2026.
+- iPhone User Guide: Lock PDFs in Preview and Export PDFs and images . Checked 7 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Lock notes on iPhone
+- Lock photos with Face ID
+- App to hide photos
+- Hide photos on iPad
 - All guides
 
 ---
@@ -3035,7 +3186,7 @@ Guide · Hidden album
 By Inertia Projects · Last updated 15 November 2026
 Short answer
 No. iOS has one Hidden album, with no folders or albums inside it, and one lock: your Face ID or passcode. To keep several private groups apart, use separate locked notes (they share one Notes password), or a vault app that lets you make albums and lock each one with its own code.
-The Hidden album works well for one pile of photos. It gets awkward when you have several kinds of private photos: scans of your passport and bank cards, photos of a medical issue, a surprise you're planning, personal photos. They all end up in one grid, behind one lock, and anyone you unlock it for sees all of them. This guide explains what iOS 26 can and can't do, and the ways to get properly separate hidden albums.
+The Hidden album works well for one pile of photos. It gets awkward when you have several kinds of private photos: scans of your passport and bank cards, photos of a medical issue, a surprise you're planning, personal photos. They all end up in one grid, behind one lock, and anyone you unlock it for sees all of them. This guide explains what iOS 26 can and can't do, and the ways to get properly separate hidden albums. For a password that isn't your passcode, see how to password protect photos on iPhone .
 ### Why does iOS only have one Hidden album?
 Because hiding in Photos is a flag on each photo, not a place. When you tap Hide, the photo stays in the same library and is marked "hidden"; the Hidden album simply shows every photo with that flag. There's no way to have two flags, so there's no way to have two Hidden albums. You can't create albums inside it either, and it can't be sorted into folders ( Apple: Hide photos with the Hidden album ).
 The lock works the same way. The Hidden album opens with Face ID, Touch ID or your iPhone passcode, the same as Recently Deleted. There's no setting to give it, or any part of it, a different code. For how to view, add to and lock the album, see the complete guide to hidden photos on iPhone .
