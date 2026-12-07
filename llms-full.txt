@@ -4392,11 +4392,11 @@ Related
 # Pattern lock: how Noxium opens with a shape, not a PIN
 
 URL: https://getnoxium.app/features/pattern-lock
-Last updated: 2026-11-29
+Last updated: 2026-12-07
 
 Feature
 ## Pattern lock: how Noxium opens with a shape, not a PIN
-By Inertia Projects · Published 13 November 2026 · Last updated 29 November 2026
+By Inertia Projects · Published 13 November 2026 · Last updated 7 December 2026
 Short answer
 Noxium opens when you draw a pattern across at least 6 bolts on a 5×5 plate of 25 bolts. The pattern isn't a screen in front of your photos: Argon2id turns it into a key that unwraps your vault key, and the pattern itself is never stored. A wrong pattern opens nothing. Face ID can open the main vault. A pattern is only as strong as it is unpredictable, so use 8 or more bolts and avoid letters and simple shapes.
 A pattern lock photo vault opens when you draw a shape instead of typing a PIN. In Noxium, the photo vault we make, that shape is drawn across at least 6 of 25 bolts, and it doesn't unlock a screen: it becomes the encryption key that opens your vault. This page is for anyone deciding whether a pattern is safe enough for private photos: how it works, how many patterns exist, and what it can't protect.
@@ -4627,11 +4627,11 @@ Related
 # Encrypted iCloud backup: your vault, in your iCloud, unreadable to anyone else
 
 URL: https://getnoxium.app/features/encrypted-icloud-backup
-Last updated: 2026-11-29
+Last updated: 2026-12-07
 
 Feature
 ## Encrypted iCloud backup: your vault, in your iCloud, unreadable to anyone else
-By Inertia Projects · Published 13 November 2026 · Last updated 29 November 2026
+By Inertia Projects · Published 13 November 2026 · Last updated 7 December 2026
 Short answer
 Yes, Noxium backs up to iCloud, and it encrypts everything on the iPhone before upload. Files are sealed with AES-256-GCM, the vault key only travels wrapped by a key made from your pattern, and the copy sits in your own private iCloud database through Apple's CloudKit. On a new iPhone, draw your pattern or type your recovery phrase and the vault restores. Backup and restore are on the free plan. If you lose both your pattern and your recovery phrase, nobody can open the backup.
 Noxium, the photo vault we make, backs up an encrypted copy of your vault to your own private iCloud. Only encrypted data and a short list of plain bookkeeping fields leave your iPhone, and this page lists both. It is for anyone who wants an iCloud backup that stays private and wants to check how: what is uploaded, who could still attack it, and how to restore on a new iPhone.
@@ -4770,11 +4770,11 @@ Related
 # Recovery phrase: the spare key only you hold
 
 URL: https://getnoxium.app/features/recovery-phrase
-Last updated: 2026-11-29
+Last updated: 2026-12-07
 
 Feature
 ## Recovery phrase: the spare key only you hold
-By Inertia Projects · Published 13 November 2026 · Last updated 29 November 2026
+By Inertia Projects · Published 13 November 2026 · Last updated 7 December 2026
 Short answer
 If you forgot your vault pattern in Noxium, the recovery phrase you wrote down at setup opens your vault. There is no password reset: nobody can reset a pattern, not the developer and not Apple, so the phrase is your only spare key. Keep it on paper, away from the phone. In other vault apps, recovery depends on the app, so check its own help pages.
 If you forget the pattern that opens Noxium, the photo vault we make, the recovery phrase you saved at setup opens your vault instead. Nobody can reset a Noxium pattern, not us and not Apple, so that phrase is the only spare key. This page explains how the phrase becomes a key, how strong it is, where to keep it and what it can't do.
@@ -4920,7 +4920,7 @@ Last updated: 2026-11-29
 ## What the Noxium photo vault does
 These pages cover every feature of the Noxium photo vault, which we make, one page each, for anyone deciding whether it fits or setting it up. Each says what the feature does, how it works on your iPhone, and what it doesn’t protect. To see how Noxium sits next to other vaults, start with the full photo vault comparison . For the whole encryption design in one place, read security architecture ; for how Noxium hides how many vaults it holds, read hidden vaults .
 -
-Updated 29 November 2026
+Updated 7 December 2026
 Pattern lock: how Noxium opens with a shape, not a PIN
 How Noxium's 5×5 pattern lock turns a shape into your encryption key, how strong it is, and its limits.
 -
@@ -4928,11 +4928,11 @@ Updated 29 November 2026
 On-device encryption: what Noxium encrypts, and how
 What Noxium encrypts on the iPhone, the key chain from pattern to file, and where encryption stops.
 -
-Updated 29 November 2026
+Updated 7 December 2026
 Encrypted iCloud backup: your vault, in your iCloud, unreadable to anyone else
 How Noxium's encrypted backup to your own iCloud works, how to restore it, and its limits.
 -
-Updated 29 November 2026
+Updated 7 December 2026
 Recovery phrase: the spare key only you hold
 How Noxium's recovery phrase opens your vault if you forget your pattern, and how to keep it safe.
 -
@@ -4940,7 +4940,7 @@ Updated 16 November 2026
 Decoy vault: a second pattern that opens a harmless vault
 How Noxium's decoy vault works, how to set one up in Settings › Vaults, and where a decoy stops helping.
 -
-Updated 16 November 2026
+Updated 7 December 2026
 Emergency erase: a pattern that wipes your vaults
 What Noxium's emergency erase pattern erases, how to set it up, how iCloud backups are handled, and its limits.
 -
@@ -5942,11 +5942,11 @@ Related
 # Emergency erase: a pattern that wipes your vaults
 
 URL: https://getnoxium.app/features/emergency-erase
-Last updated: 2026-11-16
+Last updated: 2026-12-07
 
 Feature
 ## Emergency erase: a pattern that wipes your vaults
-By Inertia Projects · Last updated 16 November 2026
+By Inertia Projects · Published 16 November 2026 · Last updated 7 December 2026
 Short answer
 Emergency erase is a separate pattern you set in Noxium Pro. If someone forces you to open the app, draw it instead of your real pattern: Noxium opens a new, empty vault and quietly erases every other vault on the iPhone. You choose at setup whether your iCloud backups are kept. It can't be undone.
 Most photo vaults guard against a stranger guessing the code. A harder case is a person next to you who demands that you open the app. Noxium, the photo vault we make, has a separate emergency erase pattern for that moment. You draw it on the normal lock screen; Noxium opens a fresh, empty vault and, in the same step, erases every other vault on the iPhone. This page explains the idea, what the app does under the hood, what it removes and leaves behind, and when not to use it.
