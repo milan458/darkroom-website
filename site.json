@@ -1021,7 +1021,7 @@
       "description": "Noxium opens with a pattern across 6+ of 25 bolts. How the pattern becomes your key, how many patterns exist, and how to pick a strong one.",
       "summary": "How Noxium's 5×5 pattern lock turns a shape into your encryption key, how strong it is, and its limits.",
       "published": "2026-11-13",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "priority": "0.7",
       "image": "/assets/guides/noxium-lock.jpg"
     },
@@ -1057,7 +1057,7 @@
       "description": "Noxium backs up an encrypted copy of your vault to your own iCloud. What's uploaded, how to restore on a new iPhone, and what the backup can't do.",
       "summary": "How Noxium's encrypted backup to your own iCloud works, how to restore it, and its limits.",
       "published": "2026-11-13",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "priority": "0.7",
       "image": "/assets/guides/noxium-backup.jpg"
     },
@@ -1075,7 +1075,7 @@
       "description": "Forgot your pattern? Noxium's recovery phrase opens your vault, and nobody can reset it for you. How it works, how to store it, and its limits.",
       "summary": "How Noxium's recovery phrase opens your vault if you forget your pattern, and how to keep it safe.",
       "published": "2026-11-13",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "priority": "0.7",
       "image": "/assets/guides/noxium-recovery.jpg"
     },
@@ -1283,7 +1283,7 @@
       "description": "Draw Noxium's emergency erase pattern and it opens an empty vault while erasing the others. What it erases, your iCloud choice, and when not to use it.",
       "summary": "What Noxium's emergency erase pattern erases, how to set it up, how iCloud backups are handled, and its limits.",
       "published": "2026-11-16",
-      "updated": "2026-11-16"
+      "updated": "2026-12-07"
     },
     {
       "path": "/features/security-architecture",
