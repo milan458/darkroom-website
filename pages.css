@@ -545,3 +545,27 @@
 @media (forced-colors: active) {
   .chart-bar span { background: CanvasText; }
 }
+
+/* Flow: a short chain of steps (pattern → key → files), drawn as text so crawlers read it.
+   Markup: <figure class="flow"><ol><li><strong>Name</strong><span>what happens</span></li>…</ol>
+   <figcaption>…</figcaption></figure>. Stacked on phones, a row of hairline boxes from 720 px. */
+.flow { display: grid; gap: 10px; margin: 28px 0; }
+.flow ol { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.flow li { position: relative; display: grid; gap: 2px; padding: 14px 0 14px 28px; border-bottom: 1px solid var(--line); }
+.flow li::before { content: "↓"; position: absolute; left: 4px; top: 13px; color: var(--muted); }
+.flow li:first-child::before { content: "•"; }
+.flow li strong { font-weight: 600; color: var(--text); }
+.flow li span { font-size: 15px; color: var(--text-2); }
+.flow figcaption { font-size: 14px; color: var(--muted); }
+@media (min-width: 720px) {
+  .flow ol { grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); border-top: 0; border-left: 1px solid var(--line); }
+  .flow li { padding: 14px 14px 14px 16px; border-block: 1px solid var(--line); border-right: 1px solid var(--line); }
+  .flow li::before { content: none; }
+}
+
+/* Stat strip: two to four figures with a label each. Markup: <dl class="stats"><div><dt>label</dt>
+   <dd>figure</dd></div>…</dl>. Only figures that come from the app code or site.json facts. */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0; margin: 28px 0; border-top: 1px solid var(--line); }
+.stats > div { display: flex; flex-direction: column-reverse; gap: 4px; padding: 16px 16px 16px 0; border-bottom: 1px solid var(--line); }
+.stats dd { margin: 0; font-size: 30px; font-weight: 400; letter-spacing: -.02em; line-height: 1.1; color: var(--text); }
+.stats dt { font-size: 14px; color: var(--muted); }

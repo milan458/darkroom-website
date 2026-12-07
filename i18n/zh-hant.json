@@ -487,6 +487,50 @@
       "source": "2026-11-29",
       "published": "2026-12-05",
       "updated": "2026-12-05"
+    },
+    "/compare/kyms": {
+      "title": "KYMS 秘密照片評價（2026）：和 Noxium 比較",
+      "description": "KYMS 有 AES 加密、打開偽裝保險庫的假 PIN 碼和緊急手勢，但沒說明備份，還有廣告和追蹤資料。和 Noxium 比一比。",
+      "headline": "KYMS 評價：2026 年和 Noxium 比一比",
+      "summary": "根據 App Store 頁面公平評價 KYMS 秘密照片，並和 Noxium 比較。",
+      "crumb": "Noxium 和 KYMS",
+      "keyword": "kyms 評價",
+      "source": "2026-11-22",
+      "published": "2026-12-06",
+      "updated": "2026-12-06"
+    },
+    "/compare/spv": {
+      "title": "SPV Secret Photo Vault 評價（2026）",
+      "description": "SPV 評價：美國超過 7 萬則評分，有 PIN 碼鎖和私密瀏覽器，但沒提到加密、偽裝或備份，還有追蹤資料。和 Noxium 比較。",
+      "headline": "SPV Secret Photo Vault 評價：和 Noxium 比一比",
+      "summary": "根據 App Store 頁面公平評價 SPV - Secret Photo Vault，並和 Noxium 比較。",
+      "crumb": "Noxium 和 SPV",
+      "keyword": "spv secret photo vault 評價",
+      "source": "2026-11-20",
+      "published": "2026-12-06",
+      "updated": "2026-12-06"
+    },
+    "/features/emergency-erase": {
+      "title": "照片保險庫緊急清除：Noxium 的緊急清除圖形",
+      "description": "畫出 Noxium 的緊急清除圖形，會打開空保險庫並清除其他保險庫。會清除什麼、iCloud 選項，以及何時不該使用。",
+      "headline": "緊急清除：一個能抹除保險庫的圖形",
+      "summary": "Noxium 緊急清除圖形會清除什麼、如何設定、iCloud 備份如何處理，以及它的限制。",
+      "crumb": "緊急清除",
+      "keyword": "照片保險庫 緊急清除",
+      "source": "2026-11-16",
+      "published": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    "/compare/secret-photo-vault": {
+      "title": "Secret Photo Vault 評價與 Noxium 比較",
+      "description": "Secret Photo Vault 有偽裝帳號、NT$220 買斷的 Pro，不收集資料，但沒有備份，自 2025 年 4 月起未更新。",
+      "headline": "Secret Photo Vault 評價：和 Noxium 比起來如何？",
+      "summary": "根據 App Store 頁面，公平評價 Secret Photo Vault Lock Photos，並和 Noxium 比較。",
+      "crumb": "Noxium 和 Secret Photo Vault",
+      "keyword": "secret photo vault 評價",
+      "source": "2026-11-15",
+      "published": "2026-12-07",
+      "updated": "2026-12-07"
     }
   }
 }

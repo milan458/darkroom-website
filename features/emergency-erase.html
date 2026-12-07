@@ -20,6 +20,16 @@
   <meta name="description" content="Draw Noxium&#x27;s emergency erase pattern and it opens an empty vault while erasing the others. What it erases, your iCloud choice, and when not to use it.">
   <link rel="canonical" href="https://getnoxium.app/features/emergency-erase">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="alternate" hreflang="en" href="https://getnoxium.app/features/emergency-erase">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/features/emergency-erase">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/features/emergency-erase">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/features/emergency-erase">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/features/emergency-erase">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/features/emergency-erase">
+  <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/features/emergency-erase">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/features/emergency-erase">
+  <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/features/emergency-erase">
+  <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/features/emergency-erase">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Noxium">
   <meta property="og:title" content="Photo Vault Panic Erase: Noxium&#x27;s Emergency Pattern">
@@ -127,7 +137,7 @@
             "name": "What is a panic erase in a photo vault?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A code or pattern that deletes the vault's contents instead of opening them. In Noxium it opens an empty vault and erases every other vault on the iPhone."
+              "text": "A duress code or pattern that deletes the vault's contents instead of opening them. In Noxium it opens an empty vault and erases every other vault on the iPhone, with no message."
             }
           },
           {
@@ -135,7 +145,7 @@
             "name": "Does emergency erase delete my iCloud backup?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Only if you chose \"This iPhone and iCloud backups\" at setup. The recommended choice, \"This iPhone only\", keeps your backups so you can restore later."
+              "text": "Only if you chose \"This iPhone and iCloud backups\" at setup. The recommended choice, \"This iPhone only\", keeps your backups so you can restore later with your normal pattern."
             }
           },
           {
@@ -143,7 +153,15 @@
             "name": "Does Noxium show anything when the erase pattern is drawn?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. It opens an ordinary-looking empty vault, with no message, countdown or confirmation."
+              "text": "No. It shows the same \"Unlocking…\" screen as any vault, then an empty vault, with no message, countdown or confirmation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I put photos in the emergency vault first?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Opening the emergency vault is what triggers the erase, so it is always empty the first time it opens. For a vault with harmless photos in it, use a decoy vault."
             }
           },
           {
@@ -237,52 +255,131 @@
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Most photo vaults call this a panic button or duress mode. In Noxium, the photo vault we make, it's a pattern, so using it looks exactly like opening the app. This page explains what it erases, how to set it up safely, and when not to use it. It's a last resort, and it's built to be one: there's no undo, no recycle bin and no confirmation screen.</p>
+        <p>Most photo vaults guard against a stranger guessing the code. A harder case is a person next to you who demands that you open the app. Noxium, the photo vault we make, has a separate emergency erase pattern for that moment. You draw it on the normal lock screen; Noxium opens a fresh, empty vault and, in the same step, erases every other vault on the iPhone. This page explains the idea, what the app does under the hood, what it removes and leaves behind, and when not to use it.</p>
 
-        <h2 id="how">What happens when you draw the emergency erase pattern?</h2>
-        <p>Noxium opens an empty vault that looks ordinary, and erases every other vault on the iPhone at the same moment.</p>
-        <ol class="steps">
-          <li><strong>You draw it on the normal lock screen.</strong> It's a pattern on the same 5×5 plate, so nobody watching sees a special button or a warning.</li>
-          <li><strong>A new, empty vault opens.</strong> It looks like an ordinary Noxium, with nothing to say it was an erase pattern.</li>
-          <li><strong>Every other vault is erased.</strong> Your main vault and every <a href="/features/decoy-vault">decoy vault</a> on the iPhone: their files, their records in Noxium's database, and the Face ID key for the main vault. Noxium's own tests check that no trace of the erased vaults is left in its files.</li>
-          <li><strong>Old patterns stop working.</strong> Afterwards, your main pattern opens nothing.</li>
-          <li><strong>iCloud follows your setup choice.</strong> By default your iCloud backups are kept; if you chose to, they're deleted too.</li>
-        </ol>
-        <p>Because the vaults are encrypted, the files that were erased were also unreadable without your pattern. Erasing removes them altogether. See <a href="/features/on-device-encryption">on-device encryption</a> for how that works.</p>
+        <h2 id="what">What is a duress password?</h2>
+        <p>A duress password is a second secret that looks like a normal unlock to anyone watching but quietly does something else. Security people also call it a duress code or a panic password. It exists for one threat: physical coercion, where someone can make you unlock a device and can watch you do it.</p>
+        <p>The idea is old. Alarm panels have long offered a duress code: it disarms the alarm as usual while silently telling the monitoring company something is wrong. In a vault app, the hidden action is usually to show something harmless instead, or to destroy the real contents.</p>
+        <p>A <a href="/features/decoy-vault">decoy vault</a> shows harmless photos and keeps your real vault intact. A duress erase destroys the real vault so there is nothing left to show. Noxium offers both, as separate patterns; emergency erase is the destructive one.</p>
+        <p>It is also not an "erase after too many wrong tries" setting. Noxium never wipes on wrong guesses; it makes you wait (30 seconds after 5 wrong patterns, five minutes after 10, thirty minutes after 15). Only you can trigger an erase.</p>
 
-        <h2 id="setup">How do you set up emergency erase?</h2>
-        <p>Open your main vault, go to <span class="path">Settings › Vaults › Emergency erase pattern</span>, choose what gets erased, and draw a new pattern.</p>
-        <ol class="steps">
-          <li><strong>Open your main vault</strong> and tap <span class="path">Settings</span>. Under <span class="path">Vaults</span>, tap <span class="path">Emergency erase pattern</span>. It needs Pro.</li>
-          <li><strong>Choose what gets erased:</strong>
-            <ul>
-              <li><span class="path">This iPhone only</span>, marked recommended. Your iCloud backups stay, so you can restore later with your normal pattern.</li>
-              <li><span class="path">This iPhone and iCloud backups</span>. Also deletes the other vaults' iCloud backups. Nothing can bring them back.</li>
-            </ul>
-          </li>
-          <li><strong>Confirm</strong> that you understand the pattern permanently deletes your other vaults, then tap <span class="path">Draw emergency erase pattern</span>.</li>
-          <li><strong>Draw a pattern</strong> across at least 6 bolts that you don't use for any other vault.</li>
-          <li><strong>Don't test it.</strong> Drawing it erases your vaults for real. Practise drawing the shape somewhere else, such as on paper.</li>
-        </ol>
-        <p>Make sure your <a href="/features/encrypted-icloud-backup">iCloud backup</a> is up to date in <span class="path">Settings › iCloud backup</span> if you chose "This iPhone only". That backup is how you get your photos back later.</p>
+        <h2 id="how">How emergency erase works under the hood</h2>
+        <p>The erase rides on the normal unlock path, so drawing it looks like any unlock. Four things happen, in order.</p>
 
-        <h2 id="restore">Can you get your photos back afterwards?</h2>
-        <p>Only if you chose "This iPhone only" and your backup was up to date. Then your vaults are still in your iCloud, and your normal pattern restores them.</p>
-        <p>If you chose "This iPhone and iCloud backups", nothing can bring them back: not us, not Apple. That's the point of that option, and the reason Noxium shows a warning and asks you to confirm before you set it.</p>
+        <h3>Step 1: You draw it on the normal lock screen</h3>
+        <p>There is no special button, gesture or second screen. The emergency erase pattern is an ordinary pattern on the same 5×5 plate of 25 bolts, across at least 6 bolts, like every <a href="/features/pattern-lock">Noxium pattern</a>. Nobody watching can tell it apart from your real one, apart from the shape itself.</p>
 
-        <h2 id="limits">What doesn't emergency erase protect?</h2>
-        <p>It erases what's in Noxium on this iPhone. It can't reach anything else, and it can't change what someone already knows.</p>
+        <h3>Step 2: The unlock finds the emergency vault like any other</h3>
+        <p>Noxium keeps no list of which pattern opens which vault. It runs what you drew through Argon2id (3 passes, 64 MiB of memory, a random 16-byte salt per install) to get a 32-byte key, then tries that key against every vault header on the iPhone, and keeps trying after a match, so timing doesn't reveal which vault opened or how many exist. The emergency vault is found exactly like your main vault or a decoy, with the same Argon2id work (about half a second on an iPhone 12, by the developer's measurement). Every successful unlock shows the same "Unlocking…" screen for at least one full turn of its iris animation, 2.4 seconds in the code. <a href="/features/hidden-vaults">Hidden vaults</a> explains why there is no vault list to find.</p>
+
+        <h3>Step 3: Every other vault is erased</h3>
+        <p>Because the matching vault is the emergency vault, Noxium erases every other vault on the device before showing anything: your main vault, every decoy, and any shared vault copy on this iPhone. It deletes their database rows and folders of encrypted files, then sweeps up stray folders from interrupted imports, the iCloud sync engine's saved state and the temporary folder for decrypted copies. Last, it checkpoints SQLite's write-ahead log, runs VACUUM to rebuild the database file, and checkpoints again. SQLite's secure_delete is on for every connection, so deleted rows are overwritten with zeros, not left in free pages. All of this runs behind the same "Unlocking…" screen; with a very large vault, deleting thousands of files can keep it up a little longer than usual.</p>
+
+        <h3>Step 4: The emergency vault becomes your main vault</h3>
+        <p>The emergency vault is then rewritten as an ordinary main vault. Its erase scope is reset to "This iPhone only" and Face ID is off for it. Noxium also deletes the Face ID key it kept in the iOS Keychain for the erased main vault. From now on, drawing the same pattern again simply opens this vault: it doesn't erase anything, because there is nothing else left. Your old main pattern, your decoy patterns and your old recovery phrase open nothing on this iPhone.</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>Draw</strong><span>The emergency pattern, on the usual lock screen.</span></li>
+            <li><strong>Find</strong><span>Argon2id key tried against every vault header; the emergency vault matches.</span></li>
+            <li><strong>Erase</strong><span>Other vaults' rows, files, folders, sync state and temp files deleted.</span></li>
+            <li><strong>Compact</strong><span>Database checkpointed and VACUUMed with secure_delete on.</span></li>
+            <li><strong>Open</strong><span>The emergency vault opens as the ordinary main vault, Face ID off.</span></li>
+          </ol>
+          <figcaption>What Noxium 1.3 does when the emergency erase pattern is drawn, in the order of its code.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>Confirmation dialogs when drawn</dt><dd>0</dd></div>
+          <div><dt>Erase scopes to choose from</dt><dd>2</dd></div>
+          <div><dt>Bolts in the shortest pattern</dt><dd>6</dd></div>
+          <div><dt>Plan</dt><dd>Pro</dd></div>
+        </dl>
+
+        <h2 id="shows">What the silent interface shows and doesn't show</h2>
+        
+        <h3>No confirmation dialog, no countdown, no message</h3>
+        <p>There is no "Are you sure?", no progress bar and no "Vaults erased" notice. A dialog would tell the person watching what you just did, and give them a chance to stop it. They see the usual "Unlocking…" loader, then a vault.</p>
+
+        <h3>But the vault is empty, and that can look odd</h3>
+        <p>The emergency vault opens empty. You can't fill it beforehand, because opening it is what triggers the erase. Someone who expected to see photos may not believe an empty, apparently new vault. If you think that is likely, a <a href="/features/decoy-vault">decoy vault</a> filled with harmless photos is often the better first answer, and our guide <a href="/guides/what-is-a-decoy-vault">what is a decoy vault</a> explains why.</p>
+
+        <h3>The app's size in iPhone Storage drops</h3>
+        <p>Your encrypted files are deleted, so the space Noxium uses in <span class="path">Settings › General › iPhone Storage</span> falls. Someone who knew roughly how big Noxium was, or who compares before and after, can see that a lot of data just went away. The erase hides what was there. It doesn't hide that something was removed.</p>
+
+        <h2 id="removed">What exactly is removed</h2>
+        <p>Everything that belonged to the other vaults on this iPhone, and, only if you chose it, their iCloud backups.</p>
+
+        <h3>Database rows</h3>
+        <p>Every row of every other vault: items (photos, videos, Live Photos, notes and documents, Recently Deleted included), albums, deletion records, and the vault row holding the wrapped vault key and recovery-phrase wrap. Noxium's test <code>duressErasesEverythingElse</code> fills a main vault and a decoy, draws the emergency pattern, and checks that only the emergency vault's rows and folder remain and that the database files (main file, write-ahead log, shared memory) no longer contain the erased vaults' IDs.</p>
+
+        <h3>Encrypted files, folders and temporary copies</h3>
+        <p>Each vault's folder of encrypted originals and thumbnails goes, with folders left by interrupted imports and the temporary folder for decrypted copies. Their names were already random 32-character strings, never your file names.</p>
+
+        <h3>Sync state and iCloud zones</h3>
+        <p>The sync engine's saved state is cleared on every erase. Noxium backs up each vault to its own zone in your private iCloud database. Those zones are deleted only if you picked "This iPhone and iCloud backups" at setup. The deletion goes to iCloud through Apple's CloudKit, so it needs a network connection. If the iPhone is offline at that moment, the backups stay in iCloud at least until it reconnects.</p>
+
+        <h3>The forensic reality</h3>
+        <p>Deleting a file on flash storage doesn't promise that every old physical copy is overwritten; flash moves data around, and an app can't control that. Noxium's protection doesn't depend on the overwrite. Every file was AES-256-GCM ciphertext under its own random file key, wrapped under the vault key. Each vault key existed on the iPhone only wrapped under that vault's pattern (and, for the main vault, your recovery phrase), plus the main vault's Keychain copy if Face ID was on. The erase deletes those rows and the Keychain copy, so any surviving flash blocks are ciphertext with no key left on the device to open them. NIST SP 800-88 Rev. 1 calls sanitizing by destroying the keys cryptographic erase. Even an old vault header surviving in flash would hold only the wrapped key, which still needs your pattern.</p>
+
+        <h3>What stays: the iCloud copy, if you kept it</h3>
+        <p>With "This iPhone only", your <a href="/features/encrypted-icloud-backup">encrypted iCloud backup</a> is untouched: it still holds each vault's wrapped key, the phrase wrap and the salt, so your normal pattern or <a href="/features/recovery-phrase">recovery phrase</a> restores it. That is the point of the choice, and it also means the data isn't destroyed. Someone in your iCloud account who learns your pattern could restore it too, and the backup's headers show plain counts (items, albums, total size, device name, a date) without opening anything.</p>
+
+        <h2 id="when">When to use it, and when not to</h2>
+        <p>Emergency erase is for one situation. In most others it is the wrong tool.</p>
+
+        <h3>Someone is physically forcing you to open Noxium</h3>
+        <p>This is what it is for: a person with no right to your photos, next to you, who can make you unlock the app and watch. They see an empty vault, and the vaults they wanted no longer exist on the phone.</p>
+
+        <h3>Not for a lost or stolen phone</h3>
+        <p>The pattern only works drawn on the phone itself. A thief still doesn't know your pattern, and Noxium locks as soon as it leaves the screen (the default). Use Apple's own tools to erase a lost iPhone remotely. Selling a phone? See <a href="/guides/wipe-iphone-before-selling">how to wipe an iPhone before selling it</a>.</p>
+
+        <h3>Not at a border or with the police</h3>
+        <p>In many countries, deleting data after police or border officers ask for it can be an offence in itself. Emergency erase is for coercion by people with no legal right to your photos, not for defying a lawful order. Check the rules before you travel, and consider leaving sensitive photos off the phone. This page is general information, not legal advice.</p>
+
+        <h3>When a decoy is the better answer</h3>
+        <p>If the person is likely to come back or to doubt an empty vault, a decoy with believable photos keeps your real vault and gives them something to see. You can set up both: a decoy for everyday pressure, the emergency pattern for the worst case.</p>
+
+        <h2 id="setup">How to set it up</h2>
+        <p>Open your main vault and go to <span class="path">Settings › Vaults › Emergency erase pattern</span>. It needs Noxium Pro. The row reads "Opens a harmless vault and erases the others".</p>
+
+        <h3>Step 1: Read the sheet</h3>
+        <p>The sheet opens with: "If someone forces you to open Noxium, draw this pattern instead. It opens a new, empty vault and quietly erases every vault on this iPhone, including the one you're in now. This can't be undone."</p>
+
+        <h3>Step 2: Choose what gets erased</h3>
+        <p>Under "What gets erased" pick one:</p>
         <ul>
-          <li><strong>Copies outside Noxium.</strong> Photos still in your camera roll, in Recently Deleted, in iCloud Photos, in a computer backup or in a chat app aren't touched.</li>
-          <li><strong>iCloud backups, by default.</strong> With "This iPhone only", encrypted backups stay in your iCloud. They're unreadable without your pattern, but they exist.</li>
-          <li><strong>An empty vault can look odd.</strong> Someone who expected to see photos may not believe an empty Noxium. A <a href="/features/decoy-vault">decoy vault</a> filled with harmless photos is often the better first answer.</li>
-          <li><strong>Someone who knows the feature.</strong> Noxium's emergency erase is public, including on this page.</li>
-          <li><strong>Anything already copied.</strong> If someone copied files or photographed your screen before, erasing now doesn't undo that.</li>
-          <li><strong>The law.</strong> In many countries, deleting data after police or border officers ask for it can be a crime in itself. Emergency erase is for coercion by people with no right to your photos, not for defying a legal order. This page is general information, not legal advice.</li>
+          <li><span class="path">This iPhone only</span>: "Recommended. Your iCloud backups stay, so you can restore later with your normal pattern." This is the default.</li>
+          <li><span class="path">This iPhone and iCloud backups</span>: "Also deletes the other vaults' iCloud backups. Nothing can bring them back." Choosing it shows a warning: "Warning: with this choice, drawing the emergency erase pattern deletes your photos for good, everywhere."</li>
         </ul>
 
+        <h3>Step 3: Confirm and draw</h3>
+        <p>Turn on "I understand the emergency erase pattern permanently deletes my other vaults". Only then does <span class="path">Draw emergency erase pattern</span> become available. Draw a pattern across at least 6 bolts. A pattern that already opens another vault on this iPhone is refused. When it's saved, Noxium shows "Emergency erase pattern set".</p>
+
+        <h3>Step 4: Make the rest of your setup match</h3>
+        <p>If you chose "This iPhone only", check that your backup is current in <span class="path">Settings › iCloud backup</span>, since that backup is how you get your photos back. Then think about Face ID. With Face ID on, Noxium asks for it as soon as the lock screen appears, and Face ID only ever opens the main vault. Someone who holds the phone up to your face can open your real vault before you draw anything. If emergency erase is part of your plan, consider turning off the Face ID switch under <span class="path">Settings › Lock</span>.</p>
+
+        <div class="callout is-warn">
+          <span class="callout-title">There is no undo</span>
+          <p>Don't test it. Drawing the emergency pattern erases your vaults for real, with no confirmation and no recycle bin. Practise the shape on paper instead. If you kept your iCloud backups and they were up to date, you can get your vaults back: in the vault you're left with, go to <span class="path">Settings › iCloud backup › Restore from iCloud</span> and draw the pattern of the vault you want to bring back, or tap "Use recovery phrase". If you chose "This iPhone and iCloud backups", nothing can bring them back: not us, not Apple.</p>
+        </div>
+        <p>After an erase, the vault you're left with has no recovery phrase of its own. If you keep using it, make one in <span class="path">Settings › Recovery phrase</span>.</p>
+
+        <h2 id="limits">What doesn't emergency erase protect?</h2>
+        <p>It erases what's in Noxium on this iPhone, nothing else.</p>
+        <ul>
+          <li><strong>Copies outside Noxium.</strong> Photos in your camera roll, iCloud Photos, a computer backup or a chat app aren't touched.</li>
+          <li><strong>iCloud backups, by default.</strong> With "This iPhone only", encrypted backups stay in your iCloud and can be restored with your pattern or phrase.</li>
+          <li><strong>Face ID.</strong> With Face ID on, a face scan opens the main vault, never the emergency one.</li>
+          <li><strong>Someone who knows the feature.</strong> Emergency erase is public, including on this page. A determined person may ask for "the other pattern".</li>
+          <li><strong>Anything already copied.</strong> If someone imaged the phone, copied files or photographed your screen earlier, erasing now doesn't undo that.</li>
+          <li><strong>That Noxium is installed.</strong> The app stays on the phone and still opens to a vault.</li>
+          <li><strong>The law.</strong> Deleting data that officials have asked for can be a crime. See <a href="#when">when not to use it</a>.</li>
+        </ul>
+        <p>For the full picture of what each layer stores, see Noxium's <a href="/features/security-architecture">security architecture</a>.</p>
+
         <h2 id="plans">Is it free or Pro?</h2>
-        <p>Emergency erase is part of Noxium Pro. The free plan includes 1 decoy vault, which helps in many of the same situations.</p>
+        <p>Emergency erase is part of Noxium Pro: $2.99 a week, $17.99 a year ($1.49 a month) or $39.99 once. The free plan includes 1 decoy vault, which helps in many of the same situations.</p>
         <p>Pro also adds unlimited items, iPhone and iPad sync, custom icons, album patterns and <a href="/features/shared-vaults">shared vaults</a>. See <a href="/#pricing">pricing</a>.</p>
 
         <div class="cta-card">
@@ -298,15 +395,19 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>What is a panic erase in a photo vault?</span></span></summary>
-            <div class="faq-body"><p>A code or pattern that deletes the vault's contents instead of opening them. In Noxium it opens an empty vault and erases every other vault on the iPhone.</p></div>
+            <div class="faq-body"><p>A duress code or pattern that deletes the vault's contents instead of opening them. In Noxium it opens an empty vault and erases every other vault on the iPhone, with no message.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Does emergency erase delete my iCloud backup?</span></span></summary>
-            <div class="faq-body"><p>Only if you chose "This iPhone and iCloud backups" at setup. The recommended choice, "This iPhone only", keeps your backups so you can restore later.</p></div>
+            <div class="faq-body"><p>Only if you chose "This iPhone and iCloud backups" at setup. The recommended choice, "This iPhone only", keeps your backups so you can restore later with your normal pattern.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Does Noxium show anything when the erase pattern is drawn?</span></span></summary>
-            <div class="faq-body"><p>No. It opens an ordinary-looking empty vault, with no message, countdown or confirmation.</p></div>
+            <div class="faq-body"><p>No. It shows the same "Unlocking…" screen as any vault, then an empty vault, with no message, countdown or confirmation.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Can I put photos in the emergency vault first?</span></span></summary>
+            <div class="faq-body"><p>No. Opening the emergency vault is what triggers the erase, so it is always empty the first time it opens. For a vault with harmless photos in it, use a decoy vault.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Can I undo an emergency erase?</span></span></summary>
@@ -318,6 +419,18 @@
           </details>
         </div>
 
+        <h2 id="sources">Sources</h2>
+        <ul>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/88/r1/final">NIST SP 800-88 Rev. 1, Guidelines for Media Sanitization</a>: describes cryptographic erase, sanitizing encrypted media by destroying its keys. Withdrawn on 26 September 2025 and superseded by Rev. 2. Checked 6 December 2026.</li>
+          <li><a href="https://www.sqlite.org/pragma.html#pragma_secure_delete">SQLite, PRAGMA secure_delete</a>: with it on, SQLite overwrites deleted content with zeros; VACUUM is the other way to avoid forensic traces. Checked 6 December 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/fips/197/final">FIPS 197, Advanced Encryption Standard (AES)</a>: the AES cipher Noxium's files are encrypted with. Checked 6 December 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D, Galois/Counter Mode (GCM)</a>: the authenticated mode used for files and key wraps. Checked 6 December 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2</a>: the memory-hard function that turns a pattern into a key. Checked 6 December 2026.</li>
+          <li><a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web">Apple Platform Security, Data Protection classes</a>: what the Complete Protection and Protected Until First User Authentication classes used for Noxium's files and database mean. Checked 6 December 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>How this page was made: drafted with AI help, then checked against the app's code and the sources above by Inertia Projects, which makes Noxium.</em></p>
+
         <p><em>Something wrong or out of date? Email <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> and we'll fix it.</em></p>
       </article>
 
@@ -325,12 +438,16 @@
         <nav class="toc" aria-label="Table of contents">
           <p class="toc-title">On this page</p>
           <ol>
+            <li><a href="#what">What a duress password is</a></li>
             <li><a href="#how">How it works</a></li>
+            <li><a href="#shows">What it shows</a></li>
+            <li><a href="#removed">What is removed</a></li>
+            <li><a href="#when">When to use it</a></li>
             <li><a href="#setup">Set it up</a></li>
-            <li><a href="#restore">Getting photos back</a></li>
             <li><a href="#limits">What it doesn't protect</a></li>
             <li><a href="#plans">Free or Pro</a></li>
             <li><a href="#faq">Questions people ask</a></li>
+            <li><a href="#sources">Sources</a></li>
           </ol>
         </nav>
         <!-- build:related -->
@@ -404,6 +521,7 @@
 
       <div class="footer-bottom">
         <p>&copy; 2026 Noxium. Made by Inertia Projects, an independent developer. App Store privacy label: Data Not Collected.</p>
+        <nav class="lang-list" aria-label="Language"><a href="/features/emergency-erase" hreflang="en" lang="en" aria-current="true">English</a><a href="/de/features/emergency-erase" hreflang="de" lang="de">Deutsch</a><a href="/fr/features/emergency-erase" hreflang="fr" lang="fr">Français</a><a href="/es/features/emergency-erase" hreflang="es" lang="es">Español</a><a href="/pt-br/features/emergency-erase" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/it/features/emergency-erase" hreflang="it" lang="it">Italiano</a><a href="/ja/features/emergency-erase" hreflang="ja" lang="ja">日本語</a><a href="/ko/features/emergency-erase" hreflang="ko" lang="ko">한국어</a><a href="/zh-hant/features/emergency-erase" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
         <p>Apple, the Apple logo, iPhone, iPad and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
       </div>
     </div>
