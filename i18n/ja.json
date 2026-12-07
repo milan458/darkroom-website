@@ -444,6 +444,28 @@
       "source": "2026-11-20",
       "published": "2026-12-06",
       "updated": "2026-12-06"
+    },
+    "/features/emergency-erase": {
+      "title": "写真保管庫の緊急消去：Noxium のパターン",
+      "description": "Noxium の緊急消去パターンを描くと空の保管庫が開き、ほかは消去されます。消去対象、iCloud の選択、使うべきでない場面。",
+      "headline": "緊急消去：保管庫を消し去るパターン",
+      "summary": "Noxium の緊急消去パターンで消去されるもの、設定方法、iCloud バックアップの扱い、そして限界。",
+      "crumb": "緊急消去",
+      "keyword": "写真保管庫 緊急消去",
+      "source": "2026-11-16",
+      "published": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    "/compare/secret-photo-vault": {
+      "title": "Secret Photo Vault の評判 vs Noxium",
+      "description": "Secret Photo Vault はおとりアカウントと買い切り ¥1,100 の Pro が強み。ただしバックアップなし、2025 年 4 月から更新なし。",
+      "headline": "Secret Photo Vault の評判：Noxium との違いは？",
+      "summary": "Secret Photo Vault Lock Photos を App Store のページをもとに公平にレビューし、Noxium と比較します。",
+      "crumb": "Noxium と Secret Photo Vault",
+      "keyword": "secret photo vault 評判",
+      "source": "2026-11-15",
+      "published": "2026-12-07",
+      "updated": "2026-12-07"
     }
   },
   "facts": [

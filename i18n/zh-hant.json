@@ -510,6 +510,28 @@
       "source": "2026-11-20",
       "published": "2026-12-06",
       "updated": "2026-12-06"
+    },
+    "/features/emergency-erase": {
+      "title": "照片保險庫緊急清除：Noxium 的緊急清除圖形",
+      "description": "畫出 Noxium 的緊急清除圖形，會打開空保險庫並清除其他保險庫。會清除什麼、iCloud 選項，以及何時不該使用。",
+      "headline": "緊急清除：一個能抹除保險庫的圖形",
+      "summary": "Noxium 緊急清除圖形會清除什麼、如何設定、iCloud 備份如何處理，以及它的限制。",
+      "crumb": "緊急清除",
+      "keyword": "照片保險庫 緊急清除",
+      "source": "2026-11-16",
+      "published": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    "/compare/secret-photo-vault": {
+      "title": "Secret Photo Vault 評價與 Noxium 比較",
+      "description": "Secret Photo Vault 有偽裝帳號、NT$220 買斷的 Pro，不收集資料，但沒有備份，自 2025 年 4 月起未更新。",
+      "headline": "Secret Photo Vault 評價：和 Noxium 比起來如何？",
+      "summary": "根據 App Store 頁面，公平評價 Secret Photo Vault Lock Photos，並和 Noxium 比較。",
+      "crumb": "Noxium 和 Secret Photo Vault",
+      "keyword": "secret photo vault 評價",
+      "source": "2026-11-15",
+      "published": "2026-12-07",
+      "updated": "2026-12-07"
     }
   }
 }
