@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
+  <!-- build:meta -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWNMHW99TP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-WWNMHW99TP');
+  </script>
+  <title>Photo Vault Encryption Architecture: Noxium&#x27;s Full Stack</title>
+  <meta name="description" content="Argon2id, AES-256-GCM, key wrapping, per-file keys, the database, the Keychain and iCloud: how Noxium&#x27;s encryption fits together, layer by layer.">
+  <link rel="canonical" href="https://getnoxium.app/features/security-architecture">
+  <meta name="robots" content="noindex, follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Noxium">
+  <meta property="og:title" content="Photo Vault Encryption Architecture: Noxium&#x27;s Full Stack">
+  <meta property="og:description" content="Argon2id, AES-256-GCM, key wrapping, per-file keys, the database, the Keychain and iCloud: how Noxium&#x27;s encryption fits together, layer by layer.">
+  <meta property="og:url" content="https://getnoxium.app/features/security-architecture">
+  <meta property="og:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta property="og:locale" content="en_US">
+  <meta property="article:published_time" content="2026-12-06">
+  <meta property="article:modified_time" content="2026-12-06">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Photo Vault Encryption Architecture: Noxium&#x27;s Full Stack">
+  <meta name="twitter:description" content="Argon2id, AES-256-GCM, key wrapping, per-file keys, the database, the Keychain and iCloud: how Noxium&#x27;s encryption fits together, layer by layer.">
+  <meta name="twitter:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta name="twitter:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta name="apple-itunes-app" content="app-id=6824616093">
+  <!-- /build:meta -->
+
+  <link rel="icon" type="image/svg+xml" href="/assets/noxium-logo.svg">
+  <link rel="apple-touch-icon" href="/assets/noxium-icon-180.png">
+
+  <link rel="preload" href="/assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/pages.css">
+
+  <!-- build:jsonld -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://getnoxium.app/#org",
+        "name": "Inertia Projects",
+        "url": "https://getnoxium.app/about",
+        "email": "business@inertiaprojects.info",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://getnoxium.app/assets/noxium-icon-512.png"
+        },
+        "brand": {
+          "@type": "Brand",
+          "name": "Noxium"
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/apple-store/id6824616093"
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://getnoxium.app/features/security-architecture#article",
+        "headline": "Security architecture: every layer between your pattern and your photos",
+        "description": "Argon2id, AES-256-GCM, key wrapping, per-file keys, the database, the Keychain and iCloud: how Noxium's encryption fits together, layer by layer.",
+        "url": "https://getnoxium.app/features/security-architecture",
+        "mainEntityOfPage": "https://getnoxium.app/features/security-architecture",
+        "image": "https://getnoxium.app/assets/og/noxium-og.png",
+        "datePublished": "2026-12-06",
+        "dateModified": "2026-12-06",
+        "author": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "publisher": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "inLanguage": "en-US",
+        "isPartOf": {
+          "@id": "https://getnoxium.app/#website"
+        },
+        "about": {
+          "@id": "https://getnoxium.app/#app"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Noxium",
+            "item": "https://getnoxium.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Features",
+            "item": "https://getnoxium.app/features/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Security architecture",
+            "item": "https://getnoxium.app/features/security-architecture"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://getnoxium.app/features/security-architecture#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What encryption does Noxium use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Argon2id (libsodium) to turn your pattern into a key, and AES-256-GCM (Apple CryptoKit) for keys, files and details. Thumbnail keys are derived with HKDF-SHA256, and the share extension uses X25519."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my pattern stored anywhere?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Not on the iPhone and not in iCloud. Only a wrapped copy of the vault key is stored, and only the right pattern or recovery phrase unwraps it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can the developer or Apple open my vault?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The keys come from your pattern, which neither of us has. That is also why nobody can reset a forgotten pattern for you."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does each photo have its own key?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "So the vault key never encrypts content directly, an album can have its own key, and changing your pattern only re-wraps one key instead of re-encrypting every file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are file names and dates encrypted?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Names, dates, places, album names and notes' text are encrypted. Item kind, size, position and change timestamps stay in plain text so the app can sort and sync."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Face ID weaken the encryption?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It adds a second way in to the main vault. The key it uses stays on this iPhone, never syncs, and stops working if a new face or finger is added. Leave it off if someone could hold the phone to your face."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /build:jsonld -->
+</head>
+<body>
+  <!-- build:header -->
+  <!-- Shared header (homepage and subpages). Edit partials/header.html, then run python3 tools/build.py. -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <nav class="nav glass" aria-label="Primary">
+        <a href="/" class="wordmark" aria-label="Noxium home">Noxium<span aria-hidden="true">.</span></a>
+
+        <div class="nav-links">
+          <a href="/#features">Features</a>
+          <a href="/#security">Security</a>
+          <a href="/#pricing">Pricing</a>
+          <a href="/compare/">Compare</a>
+          <a href="/guides/">Guides</a>
+        </div>
+
+        <div class="nav-actions">
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-ink btn-nav nav-cta" data-cta="nav" data-label-waitlist="Join the beta" data-label-live="Get Noxium">Get Noxium</a>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menu">
+            <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h14"/></svg>
+            <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <div class="mobile-drawer glass" id="mobile-drawer" hidden>
+      <nav class="mobile-drawer-list" aria-label="Mobile">
+        <a href="/#features">Features</a>
+        <a href="/#security">Security</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="/best-photo-vault-apps-iphone">Compare vault apps</a>
+        <a href="/guides/">Guides</a>
+        <a href="/about">About</a>
+        <a href="/support">Support</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /build:header -->
+
+  <main id="main-content" tabindex="-1">
+    <div class="page-hero">
+      <div class="container">
+        <!-- build:breadcrumbs -->
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Noxium</a></li>
+            <li><a href="/features/">Features</a></li>
+            <li aria-current="page">Security architecture</li>
+          </ol>
+        </nav>
+        <!-- /build:breadcrumbs -->
+        <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Feature</p>
+        <h1>Security architecture: every layer between your pattern and your photos</h1>
+        <!-- build:byline -->
+        <p class="byline"><span>By <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Last updated <time datetime="2026-12-06">6 December 2026</time></span></p>
+        <!-- /build:byline -->
+        <div class="answer">
+          <span class="answer-label">Short answer</span>
+          <p>Your pattern goes through Argon2id to make a key, and that key unwraps a random 256-bit vault key. Each photo, video or note has its own random file key, wrapped under the vault key, and is encrypted with AES-256-GCM in 1 MiB chunks. Names, dates and places are encrypted too. Only encrypted data reaches iCloud, and the pattern itself is never stored anywhere.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container article-layout">
+      <article class="prose">
+        <p>"Encrypted" on its own tells you very little. What matters is where the keys come from, where they live, what is left in plain text, and what happens when the app is closed. Noxium, the photo vault we make, is built from a small number of standard parts, and this page walks through every one of them, from the pattern you draw to the last chunk of a video. It is written for people who want to check the design rather than take our word for it: security writers, cautious buyers, and anyone comparing photo vault apps.</p>
+
+        <h2 id="what">What is an encryption architecture?</h2>
+        <p>An encryption architecture is the whole chain of keys, algorithms and storage decisions that protect data, not just the cipher at the end of it. Two apps can both say "AES-256" and protect data very differently: one might keep the key in a file next to the photos, the other might rebuild it from something only you know each time you open the app.</p>
+        <p>A useful way to read any design is to ask four questions. What secret starts the chain? How is that secret stretched into a key? How many keys are there, and what does each one protect? And what is still readable by someone who copies the storage? Noxium's answers are: your pattern, Argon2id, a hierarchy of random keys, and a short, documented list of plaintext fields.</p>
+
+        <h2 id="layers">The stack at a glance</h2>
+        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="stack-caption">
+          <table class="data-table">
+            <caption id="stack-caption">Noxium's layers, from the pattern down</caption>
+            <thead><tr><th scope="col">Layer</th><th scope="col">What it uses</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Your secret</th><td>A pattern of at least 6 of 25 bolts, or a recovery phrase</td></tr>
+              <tr><th scope="row">Key stretching</th><td>Argon2id (libsodium), 3 passes, 64 MiB, 16-byte salt</td></tr>
+              <tr><th scope="row">Vault key</th><td>Random 256-bit key, stored only wrapped with AES-256-GCM</td></tr>
+              <tr><th scope="row">File keys</th><td>A random key per item, wrapped under the vault key</td></tr>
+              <tr><th scope="row">Files</th><td>AES-256-GCM in 1 MiB chunks, each with its own tag</td></tr>
+              <tr><th scope="row">Thumbnails</th><td>A key derived from the file key with HKDF-SHA256</td></tr>
+              <tr><th scope="row">Details</th><td>Names, dates, places and notes sealed with AES-GCM</td></tr>
+              <tr><th scope="row">On disk</th><td>iOS Data Protection, random file names, secure delete</td></tr>
+              <tr><th scope="row">Backup</th><td>Your private iCloud database (CloudKit), encrypted records</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="how">How it works under the hood</h2>
+        <p>Here is the path from the moment you draw a pattern to the moment a photo appears.</p>
+
+        <h3 id="step-1">Step 1: the pattern is encoded</h3>
+        <p>The lock screen is a 5×5 plate of 25 bolts, and a pattern needs at least 6 of them. Drawing straight across an unused bolt adds it to the pattern, as on Android pattern locks. Noxium turns the sequence of bolts into a short versioned string. A recovery phrase is lower-cased, single-spaced and given a different prefix, so a phrase and a pattern can never produce the same input. The <a href="/features/pattern-lock">pattern lock</a> page covers how many patterns are possible.</p>
+
+        <h3 id="step-2">Step 2: Argon2id stretches it into a key</h3>
+        <p>That string goes through Argon2id, the memory-hard function standardised in RFC 9106, using the libsodium library. Noxium uses 3 passes over 64 MiB of memory and a random 16-byte salt, and gets a 32-byte key. The developer's own measurement is about half a second on an iPhone 12. The point of the memory cost is that every guess, by anyone, has to pay it too. The salt is random per install, so the same pattern on two iPhones gives two different keys. The Argon2id settings are saved with each vault, so they can be raised in a later version without breaking older vaults.</p>
+
+        <h3 id="step-3">Step 3: the key unwraps the vault key</h3>
+        <p>The Argon2id output never encrypts a photo directly. Each vault has its own random 256-bit vault key, and what is stored is that key encrypted ("wrapped") with AES-256-GCM under the pattern key. Each wrap carries a purpose label in its associated data, such as "vault key" or "file key", so a wrapped key can't be moved into another role without the check failing. Because of this split, changing your pattern only re-wraps one small key. Nothing else is re-encrypted.</p>
+
+        <h3 id="step-4">Step 4: every vault header is tried</h3>
+        <p>Noxium tries the derived key against every vault header on the iPhone, and keeps going through all of them even after one matches. A wrong pattern opens nothing. This is how <a href="/features/hidden-vaults">hidden vaults</a> work: the app never lists its vaults, and the time an unlock takes doesn't show which one matched.</p>
+
+        <h3 id="step-5">Step 5: each item has its own key</h3>
+        <p>Every photo, video, Live Photo, note or document gets a new random file key. The file key is wrapped under the vault key, or under an album's own key if the item sits in an album with its own pattern, and the wrapped file key is kept inside the item's encrypted details. Thumbnails use a separate key derived from the file key with HKDF-SHA256 (RFC 5869), so a thumbnail key never decrypts the original.</p>
+
+        <h3 id="step-6">Step 6: files are sealed in 1 MiB chunks</h3>
+        <p>Files are encrypted with AES-256-GCM from Apple's CryptoKit, in chunks of 1 MiB. Each chunk has its own nonce and a 16-byte authentication tag. The chunk's position and a "last chunk" flag are bound into its associated data, so chunks can't be reordered, dropped or cut off without the file failing to open. Chunking lets a long video play without decrypting the whole file first. Every new encrypted file is fully checked, tag by tag, before it replaces anything.</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>Pattern</strong><span>Drawn on the 25-bolt plate, never stored</span></li>
+            <li><strong>Argon2id</strong><span>3 passes, 64 MiB, a 32-byte key</span></li>
+            <li><strong>Vault key</strong><span>Random 256 bits, unwrapped with AES-GCM</span></li>
+            <li><strong>File key</strong><span>One per item, unwrapped from its details</span></li>
+            <li><strong>Chunks</strong><span>1 MiB pieces, each checked as it opens</span></li>
+          </ol>
+          <figcaption>The key chain from a drawn pattern to a decrypted photo.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>Argon2id memory per guess</dt><dd>64 MiB</dd></div>
+          <div><dt>Vault and file keys</dt><dd>256-bit</dd></div>
+          <div><dt>Encrypted chunk size</dt><dd>1 MiB</dd></div>
+          <div><dt>Copies of your pattern stored</dt><dd>0</dd></div>
+        </dl>
+
+        <h2 id="device">What protects the data on the iPhone</h2>
+        <p>Noxium's own encryption sits on top of what iOS already does. Each layer covers a different gap.</p>
+
+        <h3 id="data-protection">iOS Data Protection classes</h3>
+        <p>Encrypted files use the Data Protection class "complete", so iOS itself makes them unreadable while the iPhone is locked. The local database uses "complete until first user authentication", which keeps it readable in the background after the first unlock since a restart, so uploads can finish. Inside that database, the sensitive parts are encrypted by Noxium anyway.</p>
+
+        <h3 id="names">Random names on disk</h3>
+        <p>Each vault has a folder, and folders and files are named with random 32-character ids. No real file name, album name or date appears on disk. Encrypted files are excluded from the iPhone's own iCloud and computer backups, because Noxium's encrypted iCloud backup is the supported way to keep a copy.</p>
+
+        <h3 id="database">The database and secure delete</h3>
+        <p>Noxium keeps an SQLite database. Names, dates, places, album names and the text of notes live in encrypted blobs. SQLite's secure_delete setting is on, so deleted rows are overwritten instead of lingering in free pages. After an <a href="/features/emergency-erase">emergency erase</a>, the database is also checkpointed and vacuumed.</p>
+
+        <h3 id="keychain">The Keychain and Face ID</h3>
+        <p>Face ID is optional. If you turn it on, the main vault's key is stored in the iOS Keychain with "when passcode set, this device only" access and the current biometric set required. That item never syncs to iCloud, and adding a new face or fingerprint makes it useless, so Noxium asks for your pattern again. Face ID opens only the main vault, never a decoy.</p>
+
+        <h3 id="temp">Temporary copies and locking</h3>
+        <p>Sharing or exporting sometimes needs a decrypted copy. Those copies go into one temporary folder, and the whole folder is deleted when the vault locks. By default the vault locks as soon as Noxium goes to the background; you can change that in <span class="path">Settings › Lock › Lock after leaving</span>. A privacy cover hides the vault in the app switcher, content is hidden while the screen is recorded or mirrored, and an optional setting locks the vault when the iPhone is put face down.</p>
+
+        <h3 id="share">The share extension</h3>
+        <p>"Send to Noxium" in the share sheet runs as a separate extension, and it never holds a vault key. It only has the app's X25519 public key. For each shared file it makes a new file key, encrypts the file, and seals that key to the public key (X25519, HKDF-SHA256 and AES-GCM). The private key stays in the app's Keychain, and the app opens the envelope at your next unlock.</p>
+
+        <h2 id="stored">What is stored in plain text, and what isn't</h2>
+        <p>No design hides everything. These are the fields a copy of the storage would show, and the ones it wouldn't.</p>
+        <h3 id="plain">Readable without your pattern</h3>
+        <ul>
+          <li>Random ids for vaults, albums and items, and which album an item sits in.</li>
+          <li>Each item's kind: photo, video, Live Photo, note or document.</li>
+          <li>Byte sizes, sort positions and the timestamps of changes.</li>
+          <li>The salt and the Argon2id settings, which are needed to try a pattern at all.</li>
+          <li>In iCloud, each vault's header also shows item and album counts, total bytes and the device name.</li>
+        </ul>
+        <h3 id="sealed">Sealed without your pattern</h3>
+        <ul>
+          <li>Every photo, video, Live Photo, note, document and thumbnail.</li>
+          <li>Names, dates, places, album names and the text of notes.</li>
+          <li>Which vault is the main vault, a decoy or the emergency erase vault.</li>
+          <li>Every vault key and file key.</li>
+        </ul>
+        <p>The <a href="/features/hidden-vaults">hidden vaults</a> page explains what those readable fields could reveal to a forensic examiner.</p>
+
+        <h2 id="icloud">How the iCloud backup fits</h2>
+        <p>The backup uses Apple's CloudKit, in your own private iCloud database, with one zone per vault. Items are uploaded as the same encrypted files and encrypted details that live on the iPhone. A keyring record carries the install's salt, the Argon2id settings, a format version and the device name, so a new iPhone can rebuild the key from your pattern. The vault key travels only in wrapped form. Restoring means drawing your pattern or typing your <a href="/features/recovery-phrase">recovery phrase</a> on the new iPhone; thumbnails arrive first and originals after. The <a href="/features/encrypted-icloud-backup">encrypted iCloud backup</a> page lists every field.</p>
+        <p>One consequence is worth stating plainly. Because the wrapped key and the salt are in iCloud, someone who got into your Apple Account could copy them and guess patterns on their own computer, where the app's back-off doesn't apply. Argon2id makes every guess cost 64 MiB and three passes, so a long, irregular pattern is what really protects you there. The <a href="/free-tools/passcode-crack-time">passcode crack-time calculator</a> shows how the numbers change.</p>
+
+        <h2 id="guessing">How guessing is slowed down</h2>
+        <p>On the iPhone, wrong patterns trigger a back-off: a 30-second wait after 5 wrong attempts, 5 minutes after 10, and 30 minutes after 15. Wrong recovery phrases count toward the same waits. A successful unlock resets the count. The back-off only governs the app's own lock screen. Anyone working from a copy of the data skips it, which is why the cost of each Argon2id guess matters more than the waits.</p>
+
+        <h2 id="when">When the architecture matters</h2>
+        <h3 id="lost">A lost or stolen iPhone</h3>
+        <p>iOS Data Protection already covers a locked phone. Noxium's layer matters when the thief, or anyone else, knows your iPhone passcode, because to iOS they are you, but they still need your pattern.</p>
+        <h3 id="shared-phone">Someone who uses your phone</h3>
+        <p>A family member who knows your passcode can open Photos, but not the vault. If they open Noxium, a <a href="/features/decoy-vault">decoy vault</a> gives them something to see.</p>
+        <h3 id="account">Your Apple Account is broken into</h3>
+        <p>Your photos in Noxium's backup are encrypted with keys Apple never holds. The attacker gets ciphertext, sizes and counts, and has to guess your pattern against Argon2id.</p>
+
+        <h2 id="check">How to check it yourself</h2>
+        <ol class="steps">
+          <li><strong>Read the privacy label.</strong> Noxium's App Store label says Data Not Collected: no ads, no accounts, no analytics.</li>
+          <li><strong>Watch the lock.</strong> Leave Noxium and come back: the vault asks for your pattern again unless you changed <span class="path">Settings › Lock › Lock after leaving</span>.</li>
+          <li><strong>Test Face ID's limit.</strong> With Face ID on, it opens the main vault. Your decoy still needs its own pattern.</li>
+          <li><strong>Keep your recovery phrase offline.</strong> Nobody can reset a pattern, not the developer and not Apple.</li>
+        </ol>
+
+        <div class="callout is-warn">
+          <span class="callout-title">No back door means no reset</span>
+          <p>Because the pattern is never stored and the vault key is only ever wrapped, there is nothing anyone can hand back to you. If you lose both your pattern and your recovery phrase, the vault can't be opened. Write the phrase down at setup.</p>
+        </div>
+
+        <h2 id="limits">What doesn't it protect?</h2>
+        <ul>
+          <li><strong>An unlocked vault.</strong> While a vault is open, its photos are on screen. Anyone holding the phone then sees what you see.</li>
+          <li><strong>Someone who watches you draw.</strong> A pattern seen is a pattern known.</li>
+          <li><strong>A weak pattern against offline guessing.</strong> Argon2id slows guesses; it can't save a short, obvious shape.</li>
+          <li><strong>Metadata in plain text.</strong> Counts, kinds, sizes and timestamps are readable, as listed above.</li>
+          <li><strong>A compromised iPhone.</strong> Malware with control of the device while the vault is open is outside what any app can defend against.</li>
+          <li><strong>Copies outside Noxium.</strong> Photos still in your camera roll, Recently Deleted, iCloud Photos or chat apps aren't protected by Noxium.</li>
+        </ul>
+
+        <h2 id="plans">Is it free or Pro?</h2>
+        <p>The whole architecture on this page applies on every plan. The free plan includes 150 photos, 10 videos, unlimited notes, 1 decoy vault and full iCloud backup and restore. Noxium Pro adds unlimited items, emergency erase, iPhone and iPad sync, custom icons, album patterns and shared vaults, for $2.99 a week, $17.99 a year ($1.49 a month) or $39.99 once. If Pro ends, you keep full access to view, export and back up everything already in your vault. See <a href="/#pricing">pricing</a>.</p>
+
+        <div class="cta-card">
+          <p class="cta-card-title">Encryption you can check, layer by layer</p>
+          <p>Keys come from your pattern through Argon2id, files are sealed with AES-256-GCM, and only encrypted data leaves the device.</p>
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="Join the Early Tester List" data-label-live="Download on the App Store">Download on the App Store</a>
+          <!-- build:status -->
+          <span class="release-status">Available on the App Store for iPhone and iPad.</span>
+          <!-- /build:status -->
+        </div>
+
+        <h2 id="faq">Questions people ask</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>What encryption does Noxium use?</span></span></summary>
+            <div class="faq-body"><p>Argon2id (libsodium) to turn your pattern into a key, and AES-256-GCM (Apple CryptoKit) for keys, files and details. Thumbnail keys are derived with HKDF-SHA256, and the share extension uses X25519.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Is my pattern stored anywhere?</span></span></summary>
+            <div class="faq-body"><p>No. Not on the iPhone and not in iCloud. Only a wrapped copy of the vault key is stored, and only the right pattern or recovery phrase unwraps it.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Can the developer or Apple open my vault?</span></span></summary>
+            <div class="faq-body"><p>No. The keys come from your pattern, which neither of us has. That is also why nobody can reset a forgotten pattern for you.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Why does each photo have its own key?</span></span></summary>
+            <div class="faq-body"><p>So the vault key never encrypts content directly, an album can have its own key, and changing your pattern only re-wraps one key instead of re-encrypting every file.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Are file names and dates encrypted?</span></span></summary>
+            <div class="faq-body"><p>Yes. Names, dates, places, album names and notes' text are encrypted. Item kind, size, position and change timestamps stay in plain text so the app can sort and sync.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Does Face ID weaken the encryption?</span></span></summary>
+            <div class="faq-body"><p>It adds a second way in to the main vault. The key it uses stays on this iPhone, never syncs, and stops working if a new face or finger is added. Leave it off if someone could hold the phone to your face.</p></div>
+          </details>
+        </div>
+
+        <h2 id="sources">Sources</h2>
+        <ul>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106: Argon2 Memory-Hard Function</a>. Argon2id and why memory hardness raises the cost of each guess. Checked 6 December 2026.</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf" rel="noopener">libsodium: password hashing</a>. The Argon2id implementation Noxium uses. Checked 6 December 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/fips/197/final" rel="noopener">NIST FIPS 197</a>. The AES standard. Checked 6 December 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D</a>. GCM, the authenticated mode used for files and keys. Checked 6 December 2026.</li>
+          <li><a href="https://developer.apple.com/documentation/cryptokit/aes/gcm" rel="noopener">Apple CryptoKit: AES.GCM</a>. The AES-GCM implementation Noxium uses. Checked 6 December 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc5869.html" rel="noopener">RFC 5869: HKDF</a>. Deriving the thumbnail key from the file key. Checked 6 December 2026.</li>
+          <li><a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web" rel="noopener">Apple Platform Security: Data Protection classes</a>. The "complete" and "complete until first user authentication" classes. Checked 6 December 2026.</li>
+          <li><a href="https://support.apple.com/guide/security/keychain-data-protection-secb0694df1a/web" rel="noopener">Apple Platform Security: Keychain data protection</a>. Keychain items that stay on one device. Checked 6 December 2026.</li>
+          <li><a href="https://www.sqlite.org/pragma.html#pragma_secure_delete" rel="noopener">SQLite: secure_delete</a>. Overwriting deleted content. Checked 6 December 2026.</li>
+          <li><a href="https://developer.apple.com/documentation/cloudkit" rel="noopener">Apple CloudKit documentation</a>. Private databases and record zones. Checked 6 December 2026.</li>
+          <li><a href="https://support.apple.com/en-us/102651" rel="noopener">Apple Support: iCloud data security overview</a>. Who holds the keys for standard iCloud data. Checked 6 December 2026.</li>
+          <li>Noxium 1.3 (build 28) source code: key derivation, key wrapping, file format, database, Keychain, share extension and backup records. Checked 6 December 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>How this page was made: drafted with AI help, then checked against the app's code and the sources above by Inertia Projects, which makes Noxium.</em></p>
+        <p><em>Something wrong or out of date? Email <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> and we'll fix it.</em></p>
+      </article>
+
+      <aside class="article-aside" aria-label="On this page">
+        <nav class="toc" aria-label="Table of contents">
+          <p class="toc-title">On this page</p>
+          <ol>
+            <li><a href="#what">Encryption architecture</a></li>
+            <li><a href="#layers">The stack at a glance</a></li>
+            <li><a href="#how">How it works</a></li>
+            <li><a href="#device">On the iPhone</a></li>
+            <li><a href="#stored">Plain text and sealed</a></li>
+            <li><a href="#icloud">The iCloud backup</a></li>
+            <li><a href="#guessing">Slowing down guesses</a></li>
+            <li><a href="#when">When it matters</a></li>
+            <li><a href="#check">Check it yourself</a></li>
+            <li><a href="#limits">What it doesn't protect</a></li>
+            <li><a href="#plans">Free or Pro</a></li>
+            <li><a href="#faq">Questions people ask</a></li>
+            <li><a href="#sources">Sources</a></li>
+          </ol>
+        </nav>
+        <!-- build:related -->
+        <div class="related">
+          <p class="toc-title">Related</p>
+          <ul role="list">
+            <li><a href="/features/on-device-encryption">On-device encryption</a></li>
+            <li><a href="/features/pattern-lock">Pattern lock</a></li>
+            <li><a href="/guides/how-encrypted-photo-vaults-work">How encrypted vaults work</a></li>
+            <li><a href="/features/encrypted-icloud-backup">Encrypted iCloud backup</a></li>
+            <li><a href="/features/">All features</a></li>
+          </ul>
+        </div>
+        <!-- /build:related -->
+      </aside>
+    </div>
+  </main>
+
+  <!-- build:footer -->
+  <!-- Shared footer for subpages (the homepage has its own copy with build:status). Edit partials/footer.html, then run python3 tools/build.py. -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" class="wordmark" aria-label="Noxium home">Noxium<span aria-hidden="true">.</span></a>
+          <p>A private vault for photos, videos and notes.</p>
+          <p class="listed-on"><a href="https://alternativeto.net/software/noxium-photo-vault/about/?utm_source=badge&amp;utm_medium=referral" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Noxium photo vault on AlternativeTo" width="183" height="59" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></p>
+        </div>
+
+        <nav class="footer-groups" aria-label="Footer">
+          <div>
+            <h2 class="footer-heading">Product</h2>
+            <ul role="list">
+              <li><a href="/#features">Features</a></li>
+              <li><a href="/#security">How the encryption works</a></li>
+              <li><a href="/#pricing">Free vs Pro</a></li>
+              <li><a href="/best-photo-vault-apps-iphone">Photo vault apps compared</a></li>
+              <li><a href="/#faq">FAQ</a></li>
+              <li><a href="/free-tools/">Free tools</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Guides</h2>
+            <ul role="list">
+              <li><a href="/guides/how-to-hide-photos-on-iphone">How to hide photos on iPhone</a></li>
+  <li><a href="/guides/is-iphone-hidden-album-private">Is the Hidden album private?</a></li>
+  <li><a href="/guides/hidden-photos-iphone">Hidden photos on iPhone</a></li>
+  <li><a href="/guides/move-photo-vault-to-new-iphone">Move a photo vault to a new iPhone</a></li>
+  <li><a href="/guides/photo-vault-lost-photos">Photo vault lost your photos</a></li>
+  <li><a href="/guides/keepsafe-alternatives">Keepsafe alternatives</a></li>
+  <li><a href="/guides/vaultaire-vs-keepsafe">Vaultaire vs Keepsafe</a></li>
+              <li><a href="/guides/">All guides</a></li>
+              <li><a href="/features/">Features</a></li>
+  <li><a href="/compare/">Comparisons</a></li>
+  <li><a href="/free-tools/">Free tools</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Company</h2>
+            <ul role="list">
+              <li><a href="/about">About</a></li>
+              <li><a href="/support">Support</a></li>
+              <li><a href="/privacy">Privacy policy</a></li>
+              <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Terms of use</a></li>
+              <li><a href="https://www.producthunt.com/products/noxium-private-photo-vault" rel="noopener">Product Hunt</a></li>
+              <li><a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Noxium. Made by Inertia Projects, an independent developer. App Store privacy label: Data Not Collected.</p>
+        <p>Apple, the Apple logo, iPhone, iPad and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- /build:footer -->
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
