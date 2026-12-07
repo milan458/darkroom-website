@@ -137,7 +137,7 @@
             "name": "Do photo vault apps back up to iCloud?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Some do, some use their own cloud, and some keep photos only on the phone. Check the app's settings and help pages before you rely on it. Noxium backs up to your own iCloud, encrypted on the iPhone first."
+              "text": "Some do, some use their own cloud, and some keep photos only on the phone. Check before you rely on it. Noxium backs up to your own iCloud, encrypted on the iPhone first."
             }
           },
           {
@@ -153,7 +153,7 @@
             "name": "Does the backup use my iCloud storage?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Apple's CloudKit documentation says data in an app's private database counts toward your iCloud storage quota."
+              "text": "Yes. Apple's CloudKit documentation says data in an app's private database counts toward your iCloud storage quota. Settings › iCloud backup shows how much Noxium uses."
             }
           },
           {
@@ -170,6 +170,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Not for Noxium's backup, which is encrypted before upload either way. It is still worth turning on for the rest of your iCloud, such as Photos and device backups."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can someone with my Apple Account password see my vault?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not directly. They would find encrypted records and a wrapped key. They could try patterns against that key offline, and Argon2id makes each try slow, so a long, irregular pattern is what keeps them out. Protect the account with two-factor authentication."
             }
           }
         ]
@@ -240,76 +248,140 @@
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Short answer</span>
-          <p>Yes, Noxium backs up to iCloud: an encrypted copy of your vault goes to your own private iCloud (CloudKit), and only encrypted data leaves the iPhone. On a new iPhone, you draw your pattern and the vault restores. Backup and restore are part of the free plan. If you forget your pattern and lose your recovery phrase, nobody can open the backup.</p>
+          <p>Yes, Noxium backs up to iCloud, and it encrypts everything on the iPhone before upload. Files are sealed with AES-256-GCM, the vault key only travels wrapped by a key made from your pattern, and the copy sits in your own private iCloud database through Apple's CloudKit. On a new iPhone, draw your pattern or type your recovery phrase and the vault restores. Backup and restore are on the free plan. If you lose both your pattern and your recovery phrase, nobody can open the backup.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Noxium, the photo vault we make, backs up an encrypted copy of your vault to your own private iCloud, and only encrypted data ever leaves your iPhone. This page is for anyone who wants a photo vault with an iCloud backup that stays private: what is uploaded, how it differs from Apple's own iCloud Backup, how to restore on a new iPhone, and what the backup can't do.</p>
+        <p>Noxium, the photo vault we make, backs up an encrypted copy of your vault to your own private iCloud. Only encrypted data and a short list of plain bookkeeping fields leave your iPhone, and this page lists both. It is for anyone who wants an iCloud backup that stays private and wants to check how: what is uploaded, who could still attack it, and how to restore on a new iPhone.</p>
 
-        <h2 id="how">How does Noxium's encrypted backup work?</h2>
-        <p>Noxium encrypts everything on the iPhone first, then puts that encrypted data in your own iCloud through Apple's CloudKit. There is no Noxium account and no Noxium server in between.</p>
-        <ol class="steps">
-          <li><strong>Encrypt first.</strong> Photos, videos and notes, and their names, dates and places, are encrypted on the device with AES-256-GCM, using keys that come from your pattern (see <a href="/features/on-device-encryption">on-device encryption</a>).</li>
-          <li><strong>Upload to your private iCloud.</strong> The encrypted data goes to CloudKit. Apple's documentation says an app's private database belongs to one iCloud account, and only that user can access it by default; the app's developer can't see that data in Apple's developer tools (<a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase" rel="noopener">CloudKit privateCloudDatabase</a>).</li>
-          <li><strong>Restore with your pattern.</strong> On a new iPhone, you draw your pattern and the vault restores. Your pattern is never stored, so it never goes to iCloud either.</li>
-        </ol>
-        <p>So the backup has two layers of protection: Apple's own protection of your iCloud account, and Noxium's encryption, which Apple has no key for. The second layer is the one that keeps your photos private even from Apple.</p>
-        <figure class="shot">
-          <img src="/assets/guides/noxium-backup.jpg" alt="Noxium's setup screen for iCloud backup: photos, videos, notes and albums marked as backed up, with the line Encrypted on your iPhone, then backed up privately to your own iCloud" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>Only encrypted data leaves the iPhone. It goes to your own private iCloud.</figcaption>
+        <h2 id="what-is">What does "encrypted before iCloud" mean?</h2>
+        <p>It means the app encrypts your data on the device, with a key the cloud provider never receives, before anything is uploaded. "Encrypted in iCloud" is a different and weaker promise: the data is encrypted, but the provider may hold the key.</p>
+        <p>Apple's iCloud data security overview describes three levels (<a href="https://support.apple.com/en-us/102651" rel="noopener">Apple Support 102651</a>):</p>
+        <h3>Standard data protection</h3>
+        <p>The default. Data is encrypted in transit and on Apple's servers, and for iCloud Backup and Photos the keys are kept in Apple's data centers, so Apple can help you recover data and could also decrypt it. Third-party app data is always encrypted in transit and on the server.</p>
+        <h3>Advanced Data Protection</h3>
+        <p>When you turn on Advanced Data Protection, end-to-end encryption covers 25 data categories, including iCloud Backup and Photos, and the keys live only on your trusted devices. Apple says that with it on, CloudKit encrypted fields and assets of third-party apps are end-to-end encrypted too.</p>
+        <h3>Encrypted before upload</h3>
+        <p>An app can also encrypt data itself, before CloudKit sees it. Then the protection does not depend on which iCloud setting you chose. Noxium does this: your photos are sealed on the iPhone with keys that come from your pattern, so Apple receives data it has no key for, with or without Advanced Data Protection.</p>
+        <p>That is the difference from iCloud Backup and iCloud Photos: under standard data protection Apple holds their keys, but no key to Noxium's backup. Advanced Data Protection is still worth turning on for the rest of your iCloud. How other vault apps compare: <a href="/guides/do-photo-vault-apps-back-up-to-icloud">do photo vault apps back up to iCloud?</a></p>
+
+        <h2 id="how">How it works under the hood</h2>
+        <p>Four pieces make the backup: encrypted files, a private CloudKit database, a wrapped vault key, and a keyring record. The whole stack is on the <a href="/features/security-architecture">security architecture</a> page.</p>
+
+        <h3>Step 1: Each file is encrypted on the iPhone</h3>
+        <p>Every photo, video, Live Photo, note and document gets its own random file key. The file is encrypted with AES-256-GCM using Apple's CryptoKit, in 1 MiB chunks. Each chunk has its own nonce and 16-byte tag, with its position and a last-chunk flag bound in, so chunks can't be reordered, dropped or cut off unnoticed. Thumbnails use a key derived from the file key with HKDF-SHA256. The file key is wrapped under the vault key inside the item's encrypted details, next to its name, date and place. More: <a href="/features/on-device-encryption">on-device encryption</a>.</p>
+
+        <h3>Step 2: Encrypted records go to your private CloudKit database</h3>
+        <p>Noxium uploads through Apple's CloudKit into the private database of your iCloud account. Apple's documentation says only the user can access their private database by default, that its data isn't visible in the developer portal, and that it counts toward your iCloud storage (<a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase" rel="noopener">Apple CloudKit documentation</a>). Each vault gets its own CloudKit zone holding a header record, one record per album and one per item, with the encrypted file and thumbnail attached as assets. There is no Noxium account or server in between, and since the backup only handles ciphertext, queued uploads keep going after the vault locks.</p>
+
+        <h3>Step 3: The vault key travels only in wrapped form</h3>
+        <p>Each vault has a random 256-bit vault key. Your pattern is run through Argon2id (libsodium) with 3 passes, 64 MiB of memory and a 16-byte random salt, which gives a 32-byte pattern key. That pattern key wraps the vault key with AES-256-GCM, and only this wrapped copy goes into the vault's header record. The main vault's header also holds a second wrap of the same key, made from your <a href="/features/recovery-phrase">recovery phrase</a> with the same Argon2id settings. Each wrap is bound to its purpose, so a wrapped key can't be swapped into another role. Your pattern and your phrase are never stored, on the iPhone or in iCloud.</p>
+
+        <h3>Step 4: The keyring lets a new iPhone rebuild the key</h3>
+        <p>Argon2id needs the same salt and settings to give the same key. So Noxium stores a small keyring record in iCloud with this install's salt, the Argon2id settings and a format version, and each vault header carries its salt and settings as well. On a new iPhone, Noxium reads them, runs your pattern through Argon2id again, and tries the result against every header in your iCloud. The header whose wrap opens is the vault that restores.</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>Encrypt on iPhone</strong><span>AES-256-GCM in 1 MiB chunks, one random key per item</span></li>
+            <li><strong>Wrap the vault key</strong><span>Argon2id key from your pattern; a second wrap from your recovery phrase</span></li>
+            <li><strong>Upload to CloudKit</strong><span>Your private iCloud database, one zone per vault</span></li>
+            <li><strong>Restore</strong><span>Keyring salt plus your pattern rebuilds the key and opens the header</span></li>
+          </ol>
+          <figcaption>What happens between your photo and your iCloud. Only ciphertext, wrapped keys and the bookkeeping fields below are uploaded.</figcaption>
         </figure>
 
-        <h2 id="what">What goes to iCloud, and what doesn't?</h2>
-        <p>Only encrypted data goes up. Here is what that means item by item:</p>
+        <dl class="stats">
+          <div><dt>File encryption</dt><dd>AES-256-GCM</dd></div>
+          <div><dt>Chunk size</dt><dd>1 MiB</dd></div>
+          <div><dt>Argon2id memory per guess</dt><dd>64 MiB</dd></div>
+          <div><dt>Keys uploaded unwrapped</dt><dd>0</dd></div>
+        </dl>
+
+        <figure class="shot">
+          <img src="/assets/guides/noxium-backup.jpg" alt="Noxium's setup screen for iCloud backup: photos, videos, notes and albums marked as backed up, with the line Encrypted on your iPhone, then backed up privately to your own iCloud" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>Backup is offered during setup and is on unless you turn it off.</figcaption>
+        </figure>
+
+        <h2 id="uploaded">What goes to iCloud, and what doesn't?</h2>
+        <p>Your content and everything that describes it is encrypted. A few plain fields are not, because the app needs them to sort, size and sync records without your key.</p>
         <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="up-caption">
           <table class="data-table">
             <caption id="up-caption">What Noxium's backup puts in your private iCloud</caption>
             <thead><tr><th scope="col">Data</th><th scope="col">In iCloud?</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Photos, videos and notes</th><td>Yes, encrypted on the iPhone first</td></tr>
-              <tr><th scope="row">Names, dates and places</th><td>Yes, encrypted on the iPhone first</td></tr>
-              <tr><th scope="row">Anything unencrypted</th><td>No. Only encrypted data leaves the device</td></tr>
-              <tr><th scope="row">Your pattern</th><td>No. It is never stored anywhere</td></tr>
-              <tr><th scope="row">Your face data (Face ID)</th><td>No. Apple says it never leaves the device</td></tr>
+              <tr><th scope="row">Photos, videos, Live Photos, documents, thumbnails</th><td>Yes, encrypted on the iPhone first</td></tr>
+              <tr><th scope="row">Names, dates, places, album names, note text</th><td>Yes, encrypted</td></tr>
+              <tr><th scope="row">Whether a vault is your main vault or a decoy</th><td>Yes, encrypted inside the vault's details</td></tr>
+              <tr><th scope="row">Vault key</th><td>Yes, only wrapped by your pattern's key (and by your recovery phrase's key)</td></tr>
+              <tr><th scope="row">Salt and Argon2id settings</th><td>Yes, in plain form (needed to restore)</td></tr>
+              <tr><th scope="row">Item kind, byte size, position, change and deletion times</th><td>Yes, in plain form</td></tr>
+              <tr><th scope="row">Per vault: number of items, albums and total bytes</th><td>Yes, in plain form</td></tr>
+              <tr><th scope="row">Device name</th><td>Yes, in plain form</td></tr>
+              <tr><th scope="row">Your pattern and recovery phrase</th><td>No. Never stored anywhere</td></tr>
+              <tr><th scope="row">Face ID key and face data</th><td>No</td></tr>
             </tbody>
           </table>
         </div>
-        <p>The Face ID row is Apple's rule, not ours: Apple says Face ID data doesn't leave your device and is never backed up to iCloud or anywhere else (<a href="https://support.apple.com/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>).</p>
+        <h3>The plain fields, in detail</h3>
+        <p>Each item record carries its kind (photo, video, Live Photo, note or document), its byte size, its sort position, a random id for the album it sits in, and timestamps for its last change and, if it is in Recently Deleted, its deletion. Album records carry a random parent id and a position. Each vault header carries the count of items (notes not included), the count of albums, the total bytes, a timestamp, and the device name. The device name is the generic one iOS gives apps since iOS 16, such as "iPhone", because Noxium doesn't have Apple's entitlement to read the name you gave your phone (<a href="https://developer.apple.com/documentation/uikit/uidevice/name" rel="noopener">Apple UIDevice name</a>).</p>
+        <h3>What the plain fields can reveal</h3>
+        <p>Someone reading the raw records could learn roughly how much you store, how many videos versus photos, and when you added things. Because each vault has its own zone, they could count the backed-up vaults, but not tell which is a decoy, read any name or date, or see a single pixel. Noxium's own restore screen shows only combined totals, so it doesn't reveal the count. If hiding that a second vault exists matters to you, read <a href="/features/hidden-vaults">hidden vaults</a> first.</p>
+        <h3>What stays on the iPhone</h3>
+        <p>With Face ID on, the main vault's key sits in the iOS Keychain marked this-device-only, so it never syncs to iCloud. Face ID data itself never leaves the device (<a href="https://support.apple.com/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>).</p>
 
-        <h2 id="icloud">How is this different from iCloud Backup and iCloud Photos?</h2>
-        <p>Apple holds the keys to standard iCloud Backup and iCloud Photos. It doesn't hold a key to Noxium's backup.</p>
-        <p>Apple's iCloud data security overview says that with standard data protection, iCloud Backup and Photos are encrypted in transit and on Apple's servers, but with keys Apple keeps. They become end-to-end encrypted only when you turn on Advanced Data Protection. The same page says third-party app data in CloudKit is encrypted in transit and on the server, and that with Advanced Data Protection, CloudKit's encrypted fields and assets are end-to-end encrypted (<a href="https://support.apple.com/en-us/102651" rel="noopener">Apple Support: iCloud data security overview</a>).</p>
-        <p>Noxium doesn't depend on either setting. Because the data is encrypted on your iPhone before it is uploaded, Apple only ever receives data it can't read, with or without Advanced Data Protection. Advanced Data Protection is still worth turning on for the rest of your iCloud.</p>
+        <h2 id="apple">Why can't Apple decrypt it, and who could try?</h2>
+        <p>Because the keys never reach Apple in usable form. Every file key is wrapped by the vault key, and the vault key is only uploaded wrapped by a key that exists only while you draw your pattern.</p>
+        <h3>The honest counterpart: offline guessing</h3>
+        <p>The wrapped vault key, the salt and the Argon2id settings are all in iCloud, because a new iPhone needs them. So anyone who obtains those raw records, for example by getting into your Apple Account, could try patterns against the wrapped key on their own computer. The in-app back-off (30 seconds after 5 wrong patterns, 5 minutes after 10, 30 minutes after 15) does not apply there. What still applies is Argon2id: every single guess costs 3 passes over 64 MiB of memory, which the Argon2 standard describes as a memory-hard function (<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>).</p>
+        <h3>Why pattern length matters</h3>
+        <p>Argon2id slows each guess; it doesn't make a guessable pattern safe. An L, a Z or your initial is tried early. Use more than the minimum 6 bolts and change direction. <a href="/features/pattern-lock">Pattern lock</a> explains how patterns are counted, and the <a href="/free-tools/passcode-crack-time">passcode crack-time calculator</a> shows how fast short codes fall. And protect your Apple Account with two-factor authentication: it is the door to the records.</p>
+
+        <h2 id="when">When it matters</h2>
+        <h3>Your iPhone is lost, stolen or broken</h3>
+        <p>A vault that lives on one iPhone dies with it. With backup on, a replacement iPhone restores everything that finished uploading. <span class="path">Settings › iCloud backup</span> shows when the last backup completed.</p>
+        <h3>Your iPhone is short on space</h3>
+        <p><span class="path">Settings › iCloud backup › Free up space</span> removes full-size copies of items already backed up from the iPhone. Previews stay, and each original downloads again when you open it. After this, the iCloud copy is the only full-size copy, so keep backup on.</p>
 
         <h2 id="restore">How do you restore your vault on a new iPhone?</h2>
-        <p>Sign in to the same Apple Account, install Noxium, and draw your pattern. The vault restores from your iCloud.</p>
-        <ol class="steps">
-          <li><strong>Use the same Apple Account.</strong> A private CloudKit database belongs to one iCloud account, so the new iPhone has to be signed in to the account that made the backup.</li>
-          <li><strong>Install Noxium.</strong> It needs iOS 17 or later.</li>
-          <li><strong>Draw your pattern.</strong> The same one you used on the old iPhone. The vault restores.</li>
-          <li><strong>Forgot the pattern?</strong> The <a href="/features/recovery-phrase">recovery phrase</a> you wrote down at setup opens your vault. Nobody can reset a pattern: not us, not Apple.</li>
-        </ol>
-        <p>The full checklist, including what to do before you erase the old phone, is in <a href="/guides/move-photo-vault-to-new-iphone">how to move a photo vault to a new iPhone</a>.</p>
+        <p>Install Noxium on an iPhone signed in to the same Apple Account, then draw your pattern. A private CloudKit database belongs to one iCloud account, so another account won't find the backup. Noxium needs iOS 17 or later. The full moving checklist is in <a href="/guides/move-photo-vault-to-new-iphone">how to move a photo vault to a new iPhone</a>.</p>
+        <h3>Step 1: Open Noxium and let it find the backup</h3>
+        <p>On first launch Noxium looks for a keyring in your iCloud and shows "Backup found" with the device name, the last backup time and the combined albums, items and size. No thumbnails show: they stay encrypted until you draw your pattern.</p>
+        <h3>Step 2: Draw your pattern, or type your recovery phrase</h3>
+        <p>Draw the pattern from your old iPhone, or tap "Use recovery phrase" and type it. Noxium tries the rebuilt key against every vault header and restores the one it opens. Other vaults stay in iCloud until you draw their patterns in <span class="path">Settings › iCloud backup › Restore from iCloud</span>.</p>
+        <h3>Step 3: Thumbnails first, originals after</h3>
+        <p>Albums, encrypted details and thumbnails download first, so your library appears quickly. Under "Download full-size photos", "Now" (the default) fetches every original in the background; "When I open them" fetches each on demand. "Start a new Noxium instead" leaves the backup untouched for later.</p>
 
-        <h2 id="check">How do you check your backup before you switch phones?</h2>
-        <p>Prove the restore works before you erase anything.</p>
+        <h2 id="setup">How to set up and check the backup</h2>
+        <p>Backup is on by default: setup shows "Back up to iCloud" already switched on.</p>
         <ol class="steps">
-          <li><strong>Make sure iCloud has room.</strong> Apple's documentation says data in an app's private CloudKit database counts toward your iCloud storage quota. To see your storage, open <span class="path">Settings › [your name] › iCloud</span> (<a href="https://support.apple.com/108922" rel="noopener">Apple Support: Manage your iCloud storage</a>). If it's tight, see <a href="/guides/photo-vault-storage-space">why a photo vault takes up storage</a>.</li>
-          <li><strong>Keep the old iPhone as it is</strong> until the new one has your vault.</li>
-          <li><strong>Restore on the new iPhone</strong> and open a few photos, a video and a note.</li>
-          <li><strong>Then erase the old iPhone,</strong> once you've seen your items open on the new one.</li>
+          <li><strong>Open <span class="path">Settings › iCloud backup</span>.</strong> The row sits under "Backup". The page shows the last backup, how many items are waiting, and how much more storage is needed if iCloud is full.</li>
+          <li><strong>Choose what backs up.</strong> "Back up this vault" is a switch for the vault that is open, so each vault, decoys included, has its own.</li>
+          <li><strong>Decide on mobile data.</strong> "Wi-Fi only for videos" is on by default: videos larger than 50 MiB wait for Wi-Fi while the iPhone is on mobile data. Turn it off to send them right away.</li>
+          <li><strong>Back up before a switch.</strong> Tap "Back up now", and wait until nothing is waiting.</li>
+          <li><strong>Check your iCloud storage.</strong> "Used in iCloud" shows Noxium's share; the total is in <span class="path">Settings › [your name] › iCloud</span> (<a href="https://support.apple.com/108922" rel="noopener">Apple Support</a>).</li>
+          <li><strong>Prove it before you erase anything.</strong> Restore on the new iPhone, open a few photos, a video and a note, then erase the old iPhone.</li>
         </ol>
+
+        <div class="callout is-warn">
+          <span class="callout-title">Keep your recovery phrase somewhere safe</span>
+          <p>The backup opens with your pattern or your recovery phrase, and nothing else. Nobody can reset a pattern: not us, not Apple. If you forget the pattern and lose the phrase, the backup is permanently unreadable. You can make a new phrase in <span class="path">Settings › Recovery phrase</span>; it replaces the old one.</p>
+        </div>
+
+        <h2 id="sync">Is it a backup or a sync?</h2>
+        <p>A backup: an encrypted copy you restore from. Keeping an iPhone and an iPad in step is a separate Pro feature, <a href="/features/iphone-ipad-sync">iPhone and iPad sync</a>. If the backup is deleted in iCloud, or you sign out of iCloud, the items on your iPhone stay.</p>
 
         <h2 id="limits">What doesn't the backup protect?</h2>
         <ul>
-          <li><strong>Forgetting both keys.</strong> If you lose your pattern and your recovery phrase, nobody can open the backup: not us, not Apple.</li>
-          <li><strong>Someone in your Apple Account with time to guess.</strong> The backup is encrypted with keys from your pattern, so it is only as strong as your pattern against guessing. Argon2id makes each guess slow, but a short or obvious pattern can still fall. Protect your Apple Account with a strong password and two-factor authentication.</li>
-          <li><strong>Losing the Apple Account.</strong> The backup lives in your iCloud. If you lose the account, or the data there is deleted, the backup goes with it.</li>
+          <li><strong>Forgetting both keys.</strong> No pattern and no recovery phrase means no backup, for anyone.</li>
+          <li><strong>A weak pattern against offline guessing.</strong> Someone with your iCloud records can guess without the in-app back-off. Argon2id slows them; only a less obvious pattern stops them.</li>
+          <li><strong>The plain fields.</strong> Counts, sizes, kinds, timestamps and the number of backed-up vaults are readable to anyone who reads the raw records.</li>
+          <li><strong>Losing the Apple Account.</strong> If you lose the account, or delete Noxium's data in iCloud, the backup goes with it.</li>
           <li><strong>Copies outside the vault.</strong> Originals left in iCloud Photos, screenshots and exports are covered by Apple's settings, not by Noxium.</li>
-          <li><strong>Live sync.</strong> The backup restores a vault. Keeping an iPhone and an iPad in step is a separate Pro feature, iPhone and iPad sync.</li>
+          <li><strong>An erase that includes iCloud.</strong> If your <a href="/features/emergency-erase">emergency erase</a> pattern is set to "This iPhone and iCloud backups", drawing it deletes the other vaults' iCloud backups too.</li>
+          <li><strong>Unfinished uploads.</strong> Items still waiting, such as videos held for Wi-Fi, aren't in iCloud yet.</li>
         </ul>
 
         <h2 id="plans">Is the iCloud backup free or Pro?</h2>
@@ -328,7 +400,7 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Do photo vault apps back up to iCloud?</span></span></summary>
-            <div class="faq-body"><p>Some do, some use their own cloud, and some keep photos only on the phone. Check the app's settings and help pages before you rely on it. Noxium backs up to your own iCloud, encrypted on the iPhone first.</p></div>
+            <div class="faq-body"><p>Some do, some use their own cloud, and some keep photos only on the phone. Check before you rely on it. Noxium backs up to your own iCloud, encrypted on the iPhone first.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Will my vault photos show up in iCloud Photos?</span></span></summary>
@@ -336,7 +408,7 @@
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Does the backup use my iCloud storage?</span></span></summary>
-            <div class="faq-body"><p>Yes. Apple's CloudKit documentation says data in an app's private database counts toward your iCloud storage quota.</p></div>
+            <div class="faq-body"><p>Yes. Apple's CloudKit documentation says data in an app's private database counts toward your iCloud storage quota. <span class="path">Settings › iCloud backup</span> shows how much Noxium uses.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Can I restore with a different Apple Account?</span></span></summary>
@@ -346,17 +418,25 @@
             <summary class="faq-summary"><span class="faq-summary-left"><span>Do I need Advanced Data Protection?</span></span></summary>
             <div class="faq-body"><p>Not for Noxium's backup, which is encrypted before upload either way. It is still worth turning on for the rest of your iCloud, such as Photos and device backups.</p></div>
           </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Can someone with my Apple Account password see my vault?</span></span></summary>
+            <div class="faq-body"><p>Not directly. They would find encrypted records and a wrapped key. They could try patterns against that key offline, and Argon2id makes each try slow, so a long, irregular pattern is what keeps them out. Protect the account with two-factor authentication.</p></div>
+          </details>
         </div>
 
         <h2 id="sources">Sources</h2>
         <ul>
-          <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple Developer: CloudKit privateCloudDatabase</a>: only the user can access their private database by default, it isn't visible in the developer portal, and it counts toward the user's iCloud storage quota. Checked 29 November 2026.</li>
-          <li><a href="https://support.apple.com/en-us/102651">Apple Support: iCloud data security overview</a>: who holds the keys for iCloud Backup, Photos and third-party CloudKit data, with and without Advanced Data Protection. Checked 29 November 2026.</li>
-          <li><a href="https://support.apple.com/102381">Apple Support: About Face ID advanced technology</a>: Face ID data never leaves the device or goes to iCloud. Checked 29 November 2026.</li>
-          <li><a href="https://support.apple.com/108922">Apple Support: Manage your iCloud storage</a>: where to see your iCloud storage on iPhone. Checked 29 November 2026.</li>
+          <li><a href="https://support.apple.com/en-us/102651">Apple Support: iCloud data security overview</a>: who holds the keys with standard data protection and with Advanced Data Protection, including for third-party CloudKit data. Checked 6 December 2026.</li>
+          <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple CloudKit documentation: privateCloudDatabase</a>: private by default, not visible to developers, counts toward iCloud storage. Checked 6 December 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/fips/197/final">NIST FIPS 197</a>: the AES cipher with 256-bit keys. Checked 6 December 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D</a>: Galois/Counter Mode (GCM), the authenticated mode used for every chunk and key wrap. Checked 6 December 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>: Argon2 and its Argon2id variant. Checked 6 December 2026.</li>
+          <li><a href="https://developer.apple.com/documentation/uikit/uidevice/name">Apple UIKit documentation: UIDevice name</a>: the generic device name apps get since iOS 16. Checked 6 December 2026.</li>
+          <li><a href="https://support.apple.com/102381">Apple Support: About Face ID advanced technology</a>: Face ID data never leaves the device. Checked 6 December 2026.</li>
+          <li><a href="https://support.apple.com/108922">Apple Support: Manage your iCloud storage</a>: where to see your iCloud storage on iPhone. Checked 6 December 2026.</li>
         </ul>
 
-        <p class="how-made"><em>How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.</em></p>
+        <p class="how-made"><em>How this page was made: drafted with AI help, then checked against the app's code and the sources above by Inertia Projects, which makes Noxium.</em></p>
         <p><em>Something wrong or out of date? Email <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> and we'll fix it.</em></p>
       </article>
 
@@ -364,12 +444,16 @@
         <nav class="toc" aria-label="Table of contents">
           <p class="toc-title">On this page</p>
           <ol>
-            <li><a href="#how">How it works</a></li>
-            <li><a href="#what">What goes to iCloud</a></li>
-            <li><a href="#icloud">Compared with iCloud Backup</a></li>
+            <li><a href="#what-is">Encrypted before iCloud</a></li>
+            <li><a href="#how">Under the hood</a></li>
+            <li><a href="#uploaded">What goes to iCloud</a></li>
+            <li><a href="#apple">Who could try to open it</a></li>
+            <li><a href="#when">When it matters</a></li>
             <li><a href="#restore">Restore on a new iPhone</a></li>
-            <li><a href="#check">Check before you switch</a></li>
+            <li><a href="#setup">Set up and check</a></li>
+            <li><a href="#sync">Backup, not sync</a></li>
             <li><a href="#limits">What it doesn't protect</a></li>
+            <li><a href="#plans">Free or Pro</a></li>
             <li><a href="#faq">Questions people ask</a></li>
             <li><a href="#sources">Sources</a></li>
           </ol>
