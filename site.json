@@ -202,7 +202,6 @@
     },
     {
       "path": "/guides/view-hidden-photos-on-windows-pc",
-      "noindex": true,
       "file": "guides/view-hidden-photos-on-windows-pc.html",
       "type": "guide",
       "ct": "g-hidden-windows",
@@ -222,7 +221,6 @@
     },
     {
       "path": "/guides/can-someone-bypass-hidden-album-face-id",
-      "noindex": true,
       "file": "guides/can-someone-bypass-hidden-album-face-id.html",
       "type": "guide",
       "ct": "g-hidden-bypass",
@@ -242,7 +240,6 @@
     },
     {
       "path": "/guides/did-someone-open-my-hidden-album",
-      "noindex": true,
       "file": "guides/did-someone-open-my-hidden-album.html",
       "type": "guide",
       "ct": "g-hidden-opened",
@@ -262,7 +259,6 @@
     },
     {
       "path": "/guides/change-hidden-album-password",
-      "noindex": true,
       "file": "guides/change-hidden-album-password.html",
       "type": "guide",
       "ct": "g-hidden-password",
@@ -282,7 +278,6 @@
     },
     {
       "path": "/guides/hidden-photos-disappeared-iphone",
-      "noindex": true,
       "file": "guides/hidden-photos-disappeared-iphone.html",
       "type": "guide",
       "ct": "g-hidden-missing",
@@ -321,7 +316,6 @@
     },
     {
       "path": "/guides/hide-photos-from-spotlight-search",
-      "noindex": true,
       "file": "guides/hide-photos-from-spotlight-search.html",
       "type": "guide",
       "ct": "g-hide-spotlight",
@@ -360,7 +354,6 @@
     },
     {
       "path": "/guides/export-photos-from-vault-app",
-      "noindex": true,
       "file": "guides/export-photos-from-vault-app.html",
       "type": "guide",
       "ct": "g-export-vault",
@@ -405,7 +398,7 @@
       "crumb": "Full resolution in a vault",
       "keyword": "photo vault full resolution",
       "cluster": "backup-recovery",
-      "related": ["/features/import-export", "/guides/export-photos-from-vault-app", "/guides/does-deleting-vault-app-delete-photos"],
+      "related": ["/features/import-export", "/guides/export-photos-from-vault-app", "/guides/does-deleting-vault-app-delete-photos", "/free-tools/image-compressor"],
       "title": "Photo Vault Full Resolution: Does It Keep Your Originals?",
       "headline": "Does a photo vault keep full resolution on iPhone?",
       "description": "Some photo vaults compress photos, drop Live Photos or strip dates. How to test yours in two minutes, and what full resolution means on iPhone.",
@@ -740,7 +733,7 @@
       "crumb": "How to hide photos on iPhone",
       "keyword": "how to hide photos on iphone",
       "cluster": "hide-lock",
-      "related": ["/guides/is-iphone-hidden-album-private", "/guides/move-photo-vault-to-new-iphone", "/best-photo-vault-apps-iphone", "/guides/how-to-hide-videos-on-iphone", "/guides/lock-photos-iphone-face-id"],
+      "related": ["/guides/is-iphone-hidden-album-private", "/guides/move-photo-vault-to-new-iphone", "/best-photo-vault-apps-iphone", "/guides/how-to-hide-videos-on-iphone", "/guides/lock-photos-iphone-face-id", "/free-tools/blur-faces-in-photos"],
       "footer": true,
       "draft": false,
       "title": "How to Hide Photos on iPhone: Every Method, Step by Step",
@@ -794,7 +787,6 @@
     },
     {
       "path": "/guides/multiple-hidden-albums-iphone",
-      "noindex": true,
       "file": "guides/multiple-hidden-albums-iphone.html",
       "type": "guide",
       "ct": "g-multi-hidden",
@@ -897,7 +889,7 @@
       "crumb": "Lock photos with Face ID",
       "keyword": "how to lock photos on iphone",
       "cluster": "hide-lock",
-      "related": ["/guides/how-to-hide-photos-on-iphone", "/guides/is-iphone-hidden-album-private", "/guides/how-encrypted-photo-vaults-work", "/guides/how-to-hide-videos-on-iphone", "/guides/what-is-a-decoy-vault"],
+      "related": ["/guides/how-to-hide-photos-on-iphone", "/guides/is-iphone-hidden-album-private", "/guides/how-encrypted-photo-vaults-work", "/guides/how-to-hide-videos-on-iphone", "/guides/what-is-a-decoy-vault", "/free-tools/passcode-crack-time"],
       "title": "How to Lock Photos on iPhone: Face ID, Passcode or Pattern",
       "headline": "How to lock photos on iPhone with Face ID, step by step",
       "description": "Put Face ID on your iPhone photos: hide them and the Hidden album locks. Plus how to lock the whole Photos app, a note, or an album with its own code.",
@@ -915,7 +907,7 @@
       "crumb": "What is a decoy vault?",
       "keyword": "decoy vault",
       "cluster": "security",
-      "related": ["/guides/lock-photos-iphone-face-id", "/guides/how-encrypted-photo-vaults-work", "/best-photo-vault-apps-iphone", "/guides/are-photo-vault-apps-safe"],
+      "related": ["/guides/lock-photos-iphone-face-id", "/guides/how-encrypted-photo-vaults-work", "/best-photo-vault-apps-iphone", "/guides/are-photo-vault-apps-safe", "/free-tools/hide-message-in-image"],
       "title": "What Is a Decoy Vault? Decoys, Duress Codes, Erase",
       "headline": "What is a decoy vault, and how is it different from a duress code?",
       "description": "A decoy vault opens harmless photos with a second code. How it differs from duress codes and emergency erase, which apps have each, and their limits.",
@@ -987,7 +979,7 @@
       "crumb": "How encrypted vaults work",
       "keyword": "how do photo vault apps work",
       "cluster": "security",
-      "related": ["/guides/are-photo-vault-apps-safe", "/guides/forgot-photo-vault-password", "/best-photo-vault-apps-iphone", "/guides/what-is-a-decoy-vault"],
+      "related": ["/guides/are-photo-vault-apps-safe", "/guides/forgot-photo-vault-password", "/best-photo-vault-apps-iphone", "/guides/what-is-a-decoy-vault", "/free-tools/file-checksum"],
       "title": "How Photo Vault Apps Work: Encryption in Plain English",
       "headline": "How encrypted photo vaults work, in plain English",
       "description": "How a photo vault app encrypts photos: keys, Argon2id, AES-256-GCM and encrypted backups, without jargon, and what 9 rival apps say they use.",
@@ -1023,7 +1015,7 @@
       "crumb": "Pattern lock",
       "keyword": "pattern lock photo vault",
       "cluster": "features",
-      "related": ["/features/on-device-encryption", "/features/recovery-phrase", "/guides/lock-photos-iphone-face-id"],
+      "related": ["/features/on-device-encryption", "/features/recovery-phrase", "/guides/lock-photos-iphone-face-id", "/features/custom-app-icons", "/free-tools/passcode-crack-time"],
       "title": "Pattern Lock Photo Vault: How Noxium's 5×5 Lock Works",
       "headline": "Pattern lock: how Noxium opens with a shape, not a PIN",
       "description": "Noxium opens with a pattern across 6+ of 25 bolts. How the pattern becomes your key, how many patterns exist, and how to pick a strong one.",
@@ -1041,7 +1033,7 @@
       "crumb": "On-device encryption",
       "keyword": "encrypted photo vault app iphone",
       "cluster": "features",
-      "related": ["/features/pattern-lock", "/features/encrypted-icloud-backup", "/guides/how-encrypted-photo-vaults-work"],
+      "related": ["/features/pattern-lock", "/features/encrypted-icloud-backup", "/guides/how-encrypted-photo-vaults-work", "/free-tools/blur-faces-in-photos"],
       "title": "Encrypted Photo Vault App for iPhone: What Noxium Encrypts",
       "headline": "On-device encryption: what Noxium encrypts, and how",
       "description": "Noxium encrypts every photo, video and note on your iPhone with AES-256-GCM, keyed by your pattern through Argon2id. What's covered, and what isn't.",
@@ -1059,7 +1051,7 @@
       "crumb": "Encrypted iCloud backup",
       "keyword": "photo vault icloud backup",
       "cluster": "features",
-      "related": ["/guides/move-photo-vault-to-new-iphone", "/features/recovery-phrase", "/features/on-device-encryption"],
+      "related": ["/guides/move-photo-vault-to-new-iphone", "/features/recovery-phrase", "/features/on-device-encryption", "/free-tools/file-checksum"],
       "title": "Photo Vault iCloud Backup, Encrypted: How Noxium Does It",
       "headline": "Encrypted iCloud backup: your vault, in your iCloud, unreadable to anyone else",
       "description": "Noxium backs up an encrypted copy of your vault to your own iCloud. What's uploaded, how to restore on a new iPhone, and what the backup can't do.",
@@ -1102,7 +1094,6 @@
     },
     {
       "path": "/compare/privault",
-      "noindex": true,
       "file": "compare/privault.html",
       "type": "compare",
       "ct": "c-privault",
@@ -1229,7 +1220,6 @@
     },
     {
       "path": "/compare/secret-photo-vault",
-      "noindex": true,
       "file": "compare/secret-photo-vault.html",
       "type": "compare",
       "ct": "c-secret-photo-vault",
@@ -1271,7 +1261,7 @@
       "crumb": "Decoy vault",
       "keyword": "decoy vault app iphone",
       "cluster": "features",
-      "related": ["/guides/what-is-a-decoy-vault", "/features/emergency-erase", "/features/pattern-lock"],
+      "related": ["/guides/what-is-a-decoy-vault", "/features/emergency-erase", "/features/pattern-lock", "/features/custom-app-icons", "/free-tools/hide-message-in-image"],
       "title": "Decoy Vault App for iPhone: Noxium's Second Pattern",
       "headline": "Decoy vault: a second pattern that opens a harmless vault",
       "description": "A second pattern opens a separate, harmless Noxium vault, and nothing shows that others exist. How to set it up, and what a decoy can't do.",
@@ -1281,7 +1271,6 @@
     },
     {
       "path": "/features/emergency-erase",
-      "noindex": true,
       "file": "features/emergency-erase.html",
       "type": "feature",
       "ct": "f-erase",
@@ -1348,7 +1337,6 @@
     },
     {
       "path": "/features/album-patterns",
-      "noindex": true,
       "file": "features/album-patterns.html",
       "type": "feature",
       "ct": "f-album-patterns",
@@ -1365,7 +1353,6 @@
     },
     {
       "path": "/features/iphone-ipad-sync",
-      "noindex": true,
       "file": "features/iphone-ipad-sync.html",
       "type": "feature",
       "ct": "f-sync",
@@ -1382,7 +1369,6 @@
     },
     {
       "path": "/features/shared-vaults",
-      "noindex": true,
       "file": "features/shared-vaults.html",
       "type": "feature",
       "ct": "f-shared",
@@ -1399,14 +1385,13 @@
     },
     {
       "path": "/features/import-export",
-      "noindex": true,
       "file": "features/import-export.html",
       "type": "feature",
       "ct": "f-import-export",
       "crumb": "Import and export",
       "keyword": "export photos from vault full quality",
       "cluster": "features",
-      "related": ["/guides/move-photo-vault-to-new-iphone", "/guides/photo-vault-lost-photos", "/features/encrypted-icloud-backup"],
+      "related": ["/guides/move-photo-vault-to-new-iphone", "/guides/photo-vault-lost-photos", "/features/encrypted-icloud-backup", "/free-tools/image-compressor"],
       "title": "Export Photos From a Vault in Full Quality: Noxium",
       "headline": "Import and export: full quality in, full quality out",
       "description": "Noxium imports HEIC, ProRAW and Live Photos and exports them in full quality with the original date. How to move photos in and out without leaving copies.",
@@ -1416,7 +1401,6 @@
     },
     {
       "path": "/features/encrypted-notes",
-      "noindex": true,
       "file": "features/encrypted-notes.html",
       "type": "feature",
       "ct": "f-notes",
@@ -1452,7 +1436,6 @@
     },
     {
       "path": "/compare/pv-secret-photo-album",
-      "noindex": true,
       "file": "compare/pv-secret-photo-album.html",
       "type": "compare",
       "ct": "c-pv",
@@ -1472,7 +1455,6 @@
     },
     {
       "path": "/compare/encamera",
-      "noindex": true,
       "file": "compare/encamera.html",
       "type": "compare",
       "ct": "c-encamera",
@@ -1492,7 +1474,6 @@
     },
     {
       "path": "/compare/obscura",
-      "noindex": true,
       "file": "compare/obscura.html",
       "type": "compare",
       "ct": "c-obscura",
@@ -1512,7 +1493,6 @@
     },
     {
       "path": "/compare/hiddenvault",
-      "noindex": true,
       "file": "compare/hiddenvault.html",
       "type": "compare",
       "ct": "c-hiddenvault",
@@ -1532,7 +1512,6 @@
     },
     {
       "path": "/compare/safe-lock",
-      "noindex": true,
       "file": "compare/safe-lock.html",
       "type": "compare",
       "ct": "c-safe-lock",
@@ -1552,7 +1531,6 @@
     },
     {
       "path": "/compare/maxvault",
-      "noindex": true,
       "file": "compare/maxvault.html",
       "type": "compare",
       "ct": "c-maxvault",
