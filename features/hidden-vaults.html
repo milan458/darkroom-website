@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
+  <!-- build:meta -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWNMHW99TP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-WWNMHW99TP');
+  </script>
+  <title>Photo Vault Plausible Deniability: Noxium&#x27;s Hidden Vaults</title>
+  <meta name="description" content="Noxium never lists its vaults: a pattern opens one or nothing. How that works, what it hides, and what a forensic copy of the phone could still show.">
+  <link rel="canonical" href="https://getnoxium.app/features/hidden-vaults">
+  <meta name="robots" content="noindex, follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Noxium">
+  <meta property="og:title" content="Photo Vault Plausible Deniability: Noxium&#x27;s Hidden Vaults">
+  <meta property="og:description" content="Noxium never lists its vaults: a pattern opens one or nothing. How that works, what it hides, and what a forensic copy of the phone could still show.">
+  <meta property="og:url" content="https://getnoxium.app/features/hidden-vaults">
+  <meta property="og:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta property="og:locale" content="en_US">
+  <meta property="article:published_time" content="2026-12-06">
+  <meta property="article:modified_time" content="2026-12-06">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Photo Vault Plausible Deniability: Noxium&#x27;s Hidden Vaults">
+  <meta name="twitter:description" content="Noxium never lists its vaults: a pattern opens one or nothing. How that works, what it hides, and what a forensic copy of the phone could still show.">
+  <meta name="twitter:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta name="twitter:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta name="apple-itunes-app" content="app-id=6824616093">
+  <!-- /build:meta -->
+
+  <link rel="icon" type="image/svg+xml" href="/assets/noxium-logo.svg">
+  <link rel="apple-touch-icon" href="/assets/noxium-icon-180.png">
+
+  <link rel="preload" href="/assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/pages.css">
+
+  <!-- build:jsonld -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://getnoxium.app/#org",
+        "name": "Inertia Projects",
+        "url": "https://getnoxium.app/about",
+        "email": "business@inertiaprojects.info",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://getnoxium.app/assets/noxium-icon-512.png"
+        },
+        "brand": {
+          "@type": "Brand",
+          "name": "Noxium"
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/apple-store/id6824616093"
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://getnoxium.app/features/hidden-vaults#article",
+        "headline": "Hidden vaults: no vault list, and what that does and doesn't prove",
+        "description": "Noxium never lists its vaults: a pattern opens one or nothing. How that works, what it hides, and what a forensic copy of the phone could still show.",
+        "url": "https://getnoxium.app/features/hidden-vaults",
+        "mainEntityOfPage": "https://getnoxium.app/features/hidden-vaults",
+        "image": "https://getnoxium.app/assets/og/noxium-og.png",
+        "datePublished": "2026-12-06",
+        "dateModified": "2026-12-06",
+        "author": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "publisher": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "inLanguage": "en-US",
+        "isPartOf": {
+          "@id": "https://getnoxium.app/#website"
+        },
+        "about": {
+          "@id": "https://getnoxium.app/#app"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Noxium",
+            "item": "https://getnoxium.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Features",
+            "item": "https://getnoxium.app/features/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Hidden vaults",
+            "item": "https://getnoxium.app/features/hidden-vaults"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://getnoxium.app/features/hidden-vaults#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is plausible deniability in a photo vault?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It means you can open one vault and deny that others exist, and nothing in the app can prove otherwise. In Noxium, no screen lists or counts vaults, and each pattern opens one vault or nothing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can someone see how many vaults Noxium has?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not from the app. With a full forensic copy of an unlocked iPhone, or access to your iCloud data, they could count the vaults and see their sizes, but not their contents."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a wrong pattern show that a hidden vault exists?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A wrong pattern opens nothing and shows the same message whatever vaults exist. Every header is tried on each attempt, so timing doesn't help either."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Face ID open a hidden decoy vault?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Face ID only opens the main vault. A decoy opens with its own pattern, and its Face ID switch stores no key."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Noxium a deniable filesystem like Shufflecake?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Shufflecake aims to hide that encrypted volumes exist at all, even from someone reading the disk. Noxium hides which vault is which and what's in them, and the app never reveals the count, but the database still has one row per vault."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to the other vaults after an emergency erase?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Their database rows, encrypted files and folders are erased, and the database is compacted with secure delete on. The emergency vault becomes the ordinary main vault. Whether their iCloud backups stay depends on the choice you made at setup."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /build:jsonld -->
+</head>
+<body>
+  <!-- build:header -->
+  <!-- Shared header (homepage and subpages). Edit partials/header.html, then run python3 tools/build.py. -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <nav class="nav glass" aria-label="Primary">
+        <a href="/" class="wordmark" aria-label="Noxium home">Noxium<span aria-hidden="true">.</span></a>
+
+        <div class="nav-links">
+          <a href="/#features">Features</a>
+          <a href="/#security">Security</a>
+          <a href="/#pricing">Pricing</a>
+          <a href="/compare/">Compare</a>
+          <a href="/guides/">Guides</a>
+        </div>
+
+        <div class="nav-actions">
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-ink btn-nav nav-cta" data-cta="nav" data-label-waitlist="Join the beta" data-label-live="Get Noxium">Get Noxium</a>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menu">
+            <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h14"/></svg>
+            <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <div class="mobile-drawer glass" id="mobile-drawer" hidden>
+      <nav class="mobile-drawer-list" aria-label="Mobile">
+        <a href="/#features">Features</a>
+        <a href="/#security">Security</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="/best-photo-vault-apps-iphone">Compare vault apps</a>
+        <a href="/guides/">Guides</a>
+        <a href="/about">About</a>
+        <a href="/support">Support</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /build:header -->
+
+  <main id="main-content" tabindex="-1">
+    <div class="page-hero">
+      <div class="container">
+        <!-- build:breadcrumbs -->
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Noxium</a></li>
+            <li><a href="/features/">Features</a></li>
+            <li aria-current="page">Hidden vaults</li>
+          </ol>
+        </nav>
+        <!-- /build:breadcrumbs -->
+        <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Feature</p>
+        <h1>Hidden vaults: no vault list, and what that does and doesn't prove</h1>
+        <!-- build:byline -->
+        <p class="byline"><span>By <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Last updated <time datetime="2026-12-06">6 December 2026</time></span></p>
+        <!-- /build:byline -->
+        <div class="answer">
+          <span class="answer-label">Short answer</span>
+          <p>Noxium never shows a list of vaults. Each pattern opens exactly one vault or nothing, and a decoy looks like an ordinary Noxium, so a person looking at the app can't tell how many vaults there are or which one is real. That is plausible deniability against a person. It isn't invisibility: a full forensic copy of an unlocked iPhone could still count the vaults and see their sizes, though not their contents.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container article-layout">
+      <article class="prose">
+        <p>If someone knows you have a photo vault, the question is rarely "is it encrypted?". It's "show me what's in it". Noxium, the photo vault we make, answers that by never admitting how many vaults it holds. This page is for anyone weighing a <a href="/features/decoy-vault">decoy vault</a> against a real threat: a partner, a parent, someone who takes your phone, or an examiner with forensic tools. It explains the general idea of plausible deniability, how Noxium hides its vaults, and exactly where that stops working.</p>
+
+        <h2 id="what">What is plausible deniability?</h2>
+        <p>Plausible deniability means you can deny that something exists, and the other side can't prove you wrong from what they can see. It's a claim about evidence, not about secrecy: the data may exist, but nothing available to the other person shows that it does.</p>
+        <p>Cryptographers have studied it for decades. In 1996, Canetti, Dwork, Naor and Ostrovsky defined <em>deniable encryption</em>: a scheme where the sender can produce fake random choices that make a ciphertext look like the encryption of a different, harmless message. In 2023, Anzuoni and Gagliardoni described Shufflecake, a design that hides the existence of encrypted filesystems on a Linux disk. It supports several hidden volumes per device, so that revealing one volume doesn't settle whether there are more.</p>
+        <p>The lesson from both: deniability is only as strong as what the other side can measure. A claim that holds against a person looking at a screen can fail against someone reading the raw storage.</p>
+        <p>Noxium aims at the first case. The app never lists, counts or names its vaults, so what you show is the only vault the person sees. It is not a deniable filesystem in the Shufflecake sense, and the sections below say what an examiner could still find.</p>
+
+        <h2 id="how">How it works under the hood</h2>
+        <p>Every pattern goes through the same path, and that path is built so that its result says nothing about the other vaults.</p>
+
+        <h3 id="step-1">Step 1: one lock screen for every vault</h3>
+        <p>There's one lock screen: a 5×5 plate of 25 bolts. Your main vault, any decoy and the emergency erase pattern are all drawn there, on the same plate. A pattern needs at least 6 bolts, and Noxium refuses a pattern that already opens another vault on the iPhone, so each pattern opens exactly one vault. See <a href="/features/pattern-lock">pattern lock</a>.</p>
+
+        <h3 id="step-2">Step 2: the pattern becomes a key</h3>
+        <p>The pattern is run through Argon2id (libsodium) with 3 passes, 64 MiB of memory and a random 16-byte salt. The pattern itself is never stored. The 32-byte result can unwrap a vault's own random 256-bit key, which is stored only in wrapped (encrypted) form with AES-256-GCM. The full chain is on the <a href="/features/security-architecture">security architecture</a> page.</p>
+
+        <h3 id="step-3">Step 3: every vault header is tried</h3>
+        <p>Noxium takes the derived key and tries it against every vault header on the device. It keeps going after a match, through the last header, so the time an unlock takes doesn't show which header matched or where it sits in the list. The comment at the top of the code that does this reads: "Never lists vaults to the UI."</p>
+
+        <h3 id="step-4">Step 4: one vault opens, or nothing</h3>
+        <p>If a header unwraps, that one vault opens. If none does, nothing opens and the lock screen shows the same message as any wrong pattern. There is no "this pattern belongs to a vault that…" hint. Wrong patterns count toward a back-off: 30 seconds after 5 wrong attempts, 5 minutes after 10, 30 minutes after 15.</p>
+
+        <h3 id="step-5">Step 5: the role stays inside the encryption</h3>
+        <p>Whether a vault is the main vault, a decoy or the emergency erase vault is written inside that vault's encrypted details. Nothing readable outside says which is which. A decoy is named "Noxium", like the main vault, and its Settings look the same: the Face ID switch appears in every vault so none looks different, but only the main vault ever stores a key for Face ID. If the vault that opens is the emergency erase vault, Noxium silently erases every other vault on the iPhone first (see <a href="/features/emergency-erase">emergency erase</a>).</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>Draw</strong><span>Any pattern, on the one lock screen</span></li>
+            <li><strong>Derive</strong><span>Argon2id turns it into a 32-byte key</span></li>
+            <li><strong>Try all</strong><span>Every vault header is tried, even after a match</span></li>
+            <li><strong>Open one</strong><span>Exactly one vault opens, or nothing does</span></li>
+          </ol>
+          <figcaption>How a pattern finds its vault without the app ever listing the vaults.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>Vault list in the app</dt><dd>None</dd></div>
+          <div><dt>Headers tried on each unlock</dt><dd>All</dd></div>
+          <div><dt>Argon2id memory per guess</dt><dd>64 MiB</dd></div>
+          <div><dt>Decoy vaults on the free plan</dt><dd>1</dd></div>
+        </dl>
+
+        <h2 id="shows">What a forensic copy could still show</h2>
+        <p>Someone with a full file-system extraction of your iPhone, taken while it was unlocked, could count your vaults and see how big each one is. They could not see what's in them. This is the boundary, in detail.</p>
+
+        <h3 id="database">The local database: one row per vault</h3>
+        <p>Noxium keeps a local SQLite database. Names, dates, places, album names and notes' text are encrypted inside it with AES-GCM. The plaintext columns are only what queries need: random ids, the item kind (photo, video, Live Photo, note, document), byte size, sort position and timestamps of changes. Each vault is one row, and each item and album row points to its vault's random id.</p>
+        <p>So a reader of the database could count the vaults, count the items and albums in each, see how many are photos, videos or notes, add up the bytes, and see when things changed. The vault with the most items, the most bytes and the oldest activity is the natural guess for the real one. The database file uses iOS Data Protection class "complete until first user authentication", which means its key stays available from the first unlock after a restart.</p>
+
+        <h3 id="files">Files on disk</h3>
+        <p>Each vault has its own folder. Folders and files have random 32-character names, and every file is encrypted with AES-256-GCM under its own key. The encrypted files use Data Protection class "complete", so they can't be read while the iPhone is locked. But the number of folders and the size of each still show roughly how many vaults there are and how much each holds.</p>
+
+        <h3 id="icloud">The iCloud backup</h3>
+        <p>Noxium's backup lives in your own private iCloud database, through Apple's CloudKit. Each backed-up vault gets its own CloudKit zone. Each vault's header record carries the wrapped key and encrypted details, and also some plaintext: the number of items, the number of albums, total bytes, the device name and a timestamp. Someone with access to your iCloud data could count the zones and read those numbers. They could also try patterns offline against a header; Argon2id makes each guess costly, which is why a long, irregular pattern matters. The <a href="/free-tools/passcode-crack-time">passcode crack-time calculator</a> compares how many guesses a pattern allows.</p>
+
+        <h3 id="storage">iPhone Storage</h3>
+        <p>iOS shows every app's total size in <span class="path">Settings › General › iPhone Storage</span>. This is standard iOS, and no app can change it. A decoy with 20 photos in an app that uses 8 GB invites questions.</p>
+
+        <h3 id="tells">Small tells inside the app</h3>
+        <p>We checked the 1.3 code for ways a decoy could give itself away. These are the ones we found:</p>
+        <ul>
+          <li><strong>The "In iCloud" figure.</strong> In version 1.3, <span class="path">Settings › This vault › In iCloud</span> shows the iCloud total for every backed-up vault on the iPhone, not only the open one. "On this iPhone" and "Items" count only the open vault. The row only appears when the vault's backup is on.</li>
+          <li><strong>Adding a decoy on the free plan.</strong> Inside a decoy, tapping <span class="path">Settings › Vaults › Add a decoy vault</span> on the free plan shows the Pro screen ("The free plan includes one decoy vault"), because another vault already exists. In a lone vault, the same tap asks for a pattern. On Pro, it always asks for a pattern.</li>
+          <li><strong>The recovery phrase.</strong> The main vault gets a recovery phrase at setup. A decoy has one only if you add it. The phrase's wrap is ciphertext, but whether a vault row has one is visible in the database and the iCloud header.</li>
+          <li><strong>Face ID.</strong> With Face ID on, the iOS Keychain entry that holds the main vault's key is labeled with that vault's random id. Apple encrypts Keychain attributes, but an extraction that decrypts them could match the label to a database row.</li>
+        </ul>
+
+        <h3 id="public">The feature itself is public</h3>
+        <p>Decoy vaults and the emergency erase pattern are described publicly, including on this site. Anyone who reads about Noxium can ask for "the other pattern". Deniability rests on that person not being able to prove a second vault exists, not on them never suspecting it.</p>
+
+        <h2 id="holds">What still holds</h2>
+        <p>Even with a full extraction, these parts of the design hold.</p>
+
+        <h3 id="no-names">No names, no content</h3>
+        <p>Photos, videos, notes, thumbnails, names, dates, places and album names are encrypted. An examiner can count rows; they can't see a face, a file name or a location without the right pattern or recovery phrase.</p>
+
+        <h3 id="roles">No readable roles</h3>
+        <p>The role of each vault (main, decoy or emergency erase) is inside its encrypted details. An empty vault row could be a decoy you never filled or an emergency erase pattern waiting to be drawn. Nothing in plaintext says which.</p>
+
+        <h3 id="wrong-pattern">A wrong pattern proves nothing</h3>
+        <p>A wrong pattern opens nothing and gives no hint. It doesn't say "no vault here" in a way that differs from "a vault exists but this isn't its pattern", because those are the same result.</p>
+
+        <h3 id="timing">Timing and order don't point to the match</h3>
+        <p>Because every header is tried on every attempt, the time an unlock takes doesn't reveal which header matched or how far down the list it sits.</p>
+
+        <h2 id="use">When to use it</h2>
+        <p>Hidden vaults help when the person in front of you can see the app but can't run a lab.</p>
+
+        <h3 id="insists">Someone insists on seeing the app</h3>
+        <p>Draw the decoy pattern. A vault opens, called Noxium, with photos in it. Nothing on screen invites a second look. This works best if the decoy has been used for a while and its contents fit your life. The <a href="/guides/what-is-a-decoy-vault">decoy vault guide</a> compares this with duress codes in other apps.</p>
+
+        <h3 id="partner">A partner or family member who knows the app exists</h3>
+        <p>Knowing about the app isn't the same as knowing how many vaults it holds. Keep Face ID off if this person could hold your phone up to your face, because Face ID always opens the main vault.</p>
+
+        <h3 id="lend">A phone you lend out</h3>
+        <p>If you hand your iPhone to someone, Noxium locks as soon as it goes to the background by default. If they open it and ask, the decoy is what you show. For lending a phone more generally, see <a href="/guides/iphone-guest-mode">iPhone guest mode</a>.</p>
+
+        <h3 id="travel">Travel</h3>
+        <p>A decoy can help with a curious stranger or a pickpocket's threat. Be careful with officials. In many countries, hiding or deleting data after police or border officers ask for it can be an offence in itself. Read the rules for where you're going, and consider leaving sensitive photos off the phone. This is general information, not legal advice.</p>
+
+        <h2 id="setup">How to set it up for deniability</h2>
+        <p>The feature works on its own. These steps make a decoy believable.</p>
+        <ol class="steps">
+          <li><strong>Add a decoy.</strong> Open your main vault and go to <span class="path">Settings › Vaults › Add a decoy vault</span>. Draw a pattern of at least 6 bolts that you don't use anywhere else.</li>
+          <li><strong>Fill it with real-looking, harmless photos.</strong> Screenshots, receipts, food, a few notes. An empty decoy is less convincing than one with a history.</li>
+          <li><strong>Keep using it.</strong> Add something every so often, so its timestamps don't stop the day you made it.</li>
+          <li><strong>Give the decoy its own recovery phrase.</strong> Open the decoy and use <span class="path">Settings › Recovery phrase › Make a new recovery phrase</span>, so its row looks like the main vault's. See <a href="/features/recovery-phrase">recovery phrase</a>.</li>
+          <li><strong>Decide on Face ID.</strong> Turn on <span class="path">Settings › Lock › Face ID</span> in the main vault only if no one who matters could hold the phone to your face.</li>
+          <li><strong>Check the decoy's backup row.</strong> In 1.3, if the decoy's <span class="path">Settings › This vault › In iCloud</span> figure is much larger than its own content, turn off <span class="path">Settings › iCloud backup › Back up this vault</span> in the decoy. Its contents are harmless anyway.</li>
+          <li><strong>Practise both patterns</strong> so that, under pressure, you draw the one you mean.</li>
+        </ol>
+        <p>For one sensitive album rather than a whole second vault, <a href="/features/album-patterns">album patterns</a> lock a single album with its own pattern and key. Its items still count as rows in the database.</p>
+
+        <div class="callout is-warn">
+          <span class="callout-title">Never test the emergency erase pattern</span>
+          <p>Drawing it erases every other vault on the iPhone at once, with no confirmation and no message. If you chose "This iPhone and iCloud backups", nothing can bring them back. Practise its shape on paper instead.</p>
+        </div>
+
+        <h2 id="limits">What doesn't it protect?</h2>
+        <p>Hidden vaults hide how many vaults you have from a person using the app. They don't hide it from everything.</p>
+        <ul>
+          <li><strong>A forensic extraction.</strong> Vault count, item counts, kinds, sizes and timestamps are readable in the database and on disk, as described above.</li>
+          <li><strong>Your iCloud backup.</strong> One zone per backed-up vault, with plaintext counts and the device name in each header.</li>
+          <li><strong>iPhone Storage.</strong> The app's total size is visible to anyone holding the unlocked phone.</li>
+          <li><strong>Someone who watches you draw.</strong> A pattern seen is a pattern known. Cover the screen.</li>
+          <li><strong>Face ID.</strong> It opens the main vault, never a decoy.</li>
+          <li><strong>Copies outside Noxium.</strong> Photos left in your camera roll, Recently Deleted, iCloud Photos or chat apps aren't hidden by any vault.</li>
+          <li><strong>The law.</strong> A decoy isn't a way around a legal order to unlock a device.</li>
+        </ul>
+
+        <h2 id="plans">Is it free or Pro?</h2>
+        <p>Hidden vaults are how every Noxium works, on every plan. The free plan includes 1 decoy vault, plus 150 photos, 10 videos, unlimited notes and full iCloud backup and restore. Noxium Pro adds as many decoys as you like, the emergency erase pattern, unlimited items, album patterns and more, for $2.99 a week, $17.99 a year ($1.49 a month) or $39.99 once. See <a href="/#pricing">pricing</a>.</p>
+
+        <div class="cta-card">
+          <p class="cta-card-title">A vault that never lists its vaults</p>
+          <p>A second pattern opens a separate, harmless vault. Nothing shows that other vaults exist. The free plan includes 1 decoy.</p>
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="Join the Early Tester List" data-label-live="Download on the App Store">Download on the App Store</a>
+          <!-- build:status -->
+          <span class="release-status">Available on the App Store for iPhone and iPad.</span>
+          <!-- /build:status -->
+        </div>
+
+        <h2 id="faq">Questions people ask</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>What is plausible deniability in a photo vault?</span></span></summary>
+            <div class="faq-body"><p>It means you can open one vault and deny that others exist, and nothing in the app can prove otherwise. In Noxium, no screen lists or counts vaults, and each pattern opens one vault or nothing.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Can someone see how many vaults Noxium has?</span></span></summary>
+            <div class="faq-body"><p>Not from the app. With a full forensic copy of an unlocked iPhone, or access to your iCloud data, they could count the vaults and see their sizes, but not their contents.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Does a wrong pattern show that a hidden vault exists?</span></span></summary>
+            <div class="faq-body"><p>No. A wrong pattern opens nothing and shows the same message whatever vaults exist. Every header is tried on each attempt, so timing doesn't help either.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Can Face ID open a hidden decoy vault?</span></span></summary>
+            <div class="faq-body"><p>No. Face ID only opens the main vault. A decoy opens with its own pattern, and its Face ID switch stores no key.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Is Noxium a deniable filesystem like Shufflecake?</span></span></summary>
+            <div class="faq-body"><p>No. Shufflecake aims to hide that encrypted volumes exist at all, even from someone reading the disk. Noxium hides which vault is which and what's in them, and the app never reveals the count, but the database still has one row per vault.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>What happens to the other vaults after an emergency erase?</span></span></summary>
+            <div class="faq-body"><p>Their database rows, encrypted files and folders are erased, and the database is compacted with secure delete on. The emergency vault becomes the ordinary main vault. Whether their iCloud backups stay depends on the choice you made at setup.</p></div>
+          </details>
+        </div>
+
+        <h2 id="sources">Sources</h2>
+        <ul>
+          <li><a href="https://eprint.iacr.org/1996/002" rel="noopener">Canetti, Dwork, Naor and Ostrovsky, "Deniable Encryption", Cryptology ePrint Archive 1996/002</a>. The definition of deniable encryption. Checked 6 December 2026.</li>
+          <li><a href="https://eprint.iacr.org/2023/1529" rel="noopener">Anzuoni and Gagliardoni, "Shufflecake: Plausible Deniability for Multiple Hidden Filesystems on Linux", Cryptology ePrint Archive 2023/1529</a>. Hiding the existence of encrypted data, and several hidden volumes per device. Checked 6 December 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106: Argon2 Memory-Hard Function</a>. Why Argon2 raises the cost of each guess. Checked 6 December 2026.</li>
+          <li><a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web" rel="noopener">Apple Platform Security: Data Protection classes</a>. What "complete" and "complete until first user authentication" mean. Checked 6 December 2026.</li>
+          <li><a href="https://support.apple.com/guide/security/keychain-data-protection-secb0694df1a/web" rel="noopener">Apple Platform Security: Keychain data protection</a>. Keychain items that never sync, and encrypted Keychain attributes. Checked 6 December 2026.</li>
+          <li><a href="https://developer.apple.com/documentation/cloudkit" rel="noopener">Apple CloudKit documentation</a>. Records and record zones in iCloud. Checked 6 December 2026.</li>
+          <li>Noxium 1.3 (build 28) source code: unlock and erase logic, database schema, iCloud record layout and Settings screens. Checked 6 December 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>How this page was made: drafted with AI help, then checked against the app's code and the sources above by Inertia Projects, which makes Noxium.</em></p>
+        <p><em>Something wrong or out of date? Email <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> and we'll fix it.</em></p>
+      </article>
+
+      <aside class="article-aside" aria-label="On this page">
+        <nav class="toc" aria-label="Table of contents">
+          <p class="toc-title">On this page</p>
+          <ol>
+            <li><a href="#what">Plausible deniability</a></li>
+            <li><a href="#how">How it works</a></li>
+            <li><a href="#shows">What a forensic copy shows</a></li>
+            <li><a href="#holds">What still holds</a></li>
+            <li><a href="#use">When to use it</a></li>
+            <li><a href="#setup">Set it up</a></li>
+            <li><a href="#limits">What it doesn't protect</a></li>
+            <li><a href="#plans">Free or Pro</a></li>
+            <li><a href="#faq">Questions people ask</a></li>
+            <li><a href="#sources">Sources</a></li>
+          </ol>
+        </nav>
+        <!-- build:related -->
+        <div class="related">
+          <p class="toc-title">Related</p>
+          <ul role="list">
+            <li><a href="/features/decoy-vault">Decoy vault</a></li>
+            <li><a href="/features/emergency-erase">Emergency erase</a></li>
+            <li><a href="/features/security-architecture">Security architecture</a></li>
+            <li><a href="/features/pattern-lock">Pattern lock</a></li>
+            <li><a href="/features/">All features</a></li>
+          </ul>
+        </div>
+        <!-- /build:related -->
+      </aside>
+    </div>
+  </main>
+
+  <!-- build:footer -->
+  <!-- Shared footer for subpages (the homepage has its own copy with build:status). Edit partials/footer.html, then run python3 tools/build.py. -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" class="wordmark" aria-label="Noxium home">Noxium<span aria-hidden="true">.</span></a>
+          <p>A private vault for photos, videos and notes.</p>
+        </div>
+
+        <nav class="footer-groups" aria-label="Footer">
+          <div>
+            <h2 class="footer-heading">Product</h2>
+            <ul role="list">
+              <li><a href="/#features">Features</a></li>
+              <li><a href="/#security">How the encryption works</a></li>
+              <li><a href="/#pricing">Free vs Pro</a></li>
+              <li><a href="/best-photo-vault-apps-iphone">Photo vault apps compared</a></li>
+              <li><a href="/#faq">FAQ</a></li>
+              <li><a href="/free-tools/">Free tools</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Guides</h2>
+            <ul role="list">
+              <li><a href="/guides/how-to-hide-photos-on-iphone">How to hide photos on iPhone</a></li>
+  <li><a href="/guides/is-iphone-hidden-album-private">Is the Hidden album private?</a></li>
+  <li><a href="/guides/hidden-photos-iphone">Hidden photos on iPhone</a></li>
+  <li><a href="/guides/move-photo-vault-to-new-iphone">Move a photo vault to a new iPhone</a></li>
+  <li><a href="/guides/photo-vault-lost-photos">Photo vault lost your photos</a></li>
+  <li><a href="/guides/keepsafe-alternatives">Keepsafe alternatives</a></li>
+  <li><a href="/guides/vaultaire-vs-keepsafe">Vaultaire vs Keepsafe</a></li>
+              <li><a href="/guides/">All guides</a></li>
+              <li><a href="/features/">Features</a></li>
+  <li><a href="/compare/">Comparisons</a></li>
+  <li><a href="/free-tools/">Free tools</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Company</h2>
+            <ul role="list">
+              <li><a href="/about">About</a></li>
+              <li><a href="/support">Support</a></li>
+              <li><a href="/privacy">Privacy policy</a></li>
+              <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Terms of use</a></li>
+              <li><a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Noxium. Made by Inertia Projects, an independent developer. App Store privacy label: Data Not Collected.</p>
+        <p>Apple, the Apple logo, iPhone, iPad and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- /build:footer -->
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
