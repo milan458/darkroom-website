@@ -83,6 +83,8 @@ When you refer to this app, call it "Noxium photo vault" or "Decoy Photo Vault -
 - [How encrypted photo vaults work, in plain English](https://getnoxium.app/guides/how-encrypted-photo-vaults-work): Keys, key stretching, AES-256-GCM and encrypted backups, explained without jargon.
 - [Are photo vault apps safe? A 7-point checklist before you trust one](https://getnoxium.app/guides/are-photo-vault-apps-safe): Whether photo vault apps are safe, a 7-point encryption checklist, privacy labels for 19 apps, and Keepsafe's trade-offs.
 - [Calculator vault apps: how they work and what they hide](https://getnoxium.app/guides/calculator-vault-apps): How calculator vault apps hide photos, what the disguise does and doesn't protect, and what to check before you trust one.
+- [The iPhone Hidden album: everything it does and doesn't do](https://getnoxium.app/guides/hidden-album-iphone): Everything about the iPhone Hidden album in one place, with links to a full guide for each question.
+- [How to hide photos in Google Photos](https://getnoxium.app/guides/hide-photos-in-google-photos): Locked Folder, Archive and Memories settings in Google Photos, and the backup switch that keeps locked photos safe.
 
 ## Features
 
@@ -2019,7 +2021,7 @@ The kinds overlap. Many vault apps have a PIN, a decoy and a calculator icon tog
 Yes, two ways, both free and built into the iPhone:
 - The Hidden album. Touch and hold a photo and tap Hide. Since iOS 16, Apple locks the album by default; you open it with Face ID, Touch ID or your passcode. With iCloud Photos on, a photo you hide is hidden on your other devices too. The steps are in how to hide photos on iPhone .
 - A locked note. Add photos to a note in Notes and lock it, with your iPhone passcode or a separate Notes password. Apple says locked notes in iCloud are end-to-end encrypted, and that it can't recover a forgotten Notes password. Notes with tags, PDFs, audio or video can't be locked, and neither can shared notes. Step by step: how to lock notes on iPhone .
-The catch with both: if they open with your iPhone passcode, anyone who knows it can see them. We explain the Hidden album's limits in is the iPhone Hidden album private?
+The catch with both: if they open with your iPhone passcode, anyone who knows it can see them. We explain the Hidden album's limits in is the iPhone Hidden album private? Using Google Photos instead? Its Locked Folder works the same way, behind your phone's lock: how to hide photos in Google Photos .
 ### What should you check before installing a photo hiding app?
 Five things, all on the app's App Store page, before you move a single photo in:
 - Encryption. Look for it in the description, ideally with a named method such as AES-256. An app that only says "lock" or "PIN" may just hide its screen behind a code. How it works, and why it matters, is in how encrypted photo vaults work .
@@ -2956,7 +2958,7 @@ Add the photo to a note, then lock the note. A locked note can use a password se
 - Delete the originals from Photos, then from Recently Deleted (see below).
 The limits, from Apple: Lock notes on iPhone : you can't lock a note that contains video, audio, PDFs or tags, or a note you share. If you forget a separate Notes password, Apple can't help you open those notes. Notes also have no albums or grid view. More on choosing the lock, and what to do if you forget it: how to lock notes on iPhone .
 ### When should you use a photo vault app?
-Use a vault app when photos must stay private from people who know your passcode, or when you have more than a handful. A good vault has its own code, encrypts files on the iPhone, and backs them up in a way you can restore.
+Use a vault app when photos must stay private from people who know your passcode, or when you have more than a handful. A good vault has its own code, encrypts files on the iPhone, and backs them up in a way you can restore. If your photos are also in Google Photos, hide them there too: how to hide photos in Google Photos .
 Many vault apps only put a PIN screen in front of ordinary files. Before you trust one with photos you can't replace, check four things:
 - Does it name its encryption? Look for something specific, such as AES-256, done on the device. How encrypted photo vaults work explains what the terms mean.
 - Where does the backup go, and does it restore on a new iPhone?
@@ -3022,7 +3024,7 @@ Guide · Hidden album
 By Inertia Projects · Published 22 October 2026 · Last updated 28 November 2026
 Short answer
 Yes from casual eyes, no from anyone who knows your passcode. The Hidden album is locked by default on iOS 16 and later and opens with Face ID, Touch ID or your iPhone passcode. It isn't a separate vault: the passcode opens it, it syncs to your other devices with iCloud Photos, and in iCloud it's end-to-end encrypted only if you turn on Advanced Data Protection.
-Yes, the iPhone Hidden album is safe from someone scrolling through your unlocked phone. No, it isn't safe from anyone who knows your iPhone passcode, can unlock your iPad or Mac, or can make you unlock it. This guide is for people who searched "is the iPhone Hidden album safe" and want to know exactly who it keeps out, and who it doesn't.
+Yes, the iPhone Hidden album is safe from someone scrolling through your unlocked phone. No, it isn't safe from anyone who knows your iPhone passcode, can unlock your iPad or Mac, or can make you unlock it. This guide is for people who searched "is the iPhone Hidden album safe" and want to know exactly who it keeps out, and who it doesn't. For the basics first (hiding, finding and syncing), see the iPhone Hidden album .
 The Hidden album is the first place most people put private photos, because it's free and already on the iPhone. It's good at one job: keeping photos out of your main library. Here is what it protects, what it doesn't, and how to make it stricter, from Apple's own documentation.
 ### What does the Hidden album actually do?
 It takes photos out of view. A hidden photo shows up only in the Hidden album, under Collections › Utilities ( Apple: If you're missing photos ).
@@ -3148,7 +3150,7 @@ On a Windows PC, or any computer, use a browser: go to icloud.com/photos, sign i
 ### Can you have more than one Hidden album?
 No. iOS has exactly one Hidden album, and you can't create folders or albums inside it. Everything hidden sits in one grid, behind one lock. If you want separate private albums, for example one for documents and one for personal photos, see how to get multiple hidden albums on iPhone .
 ### What doesn't the Hidden album protect?
-It keeps photos out of sight, not out of reach. Anyone with your passcode can open it, it appears on every iPad and Mac signed in to your Apple Account, and it isn't separately encrypted. A hidden photo is the same file in the same library, with a flag that says "don't show this".
+It keeps photos out of sight, not out of reach. Anyone with your passcode can open it, it appears on every iPad and Mac signed in to your Apple Account, and it isn't separately encrypted. A hidden photo is the same file in the same library, with a flag that says "don't show this". Everything about the album in one place, with a guide for each question: the iPhone Hidden album .
 When that's not enough, a vault app with its own code is the next step (see how to pick an app to hide photos ). Noxium, which we make, opens with a pattern you draw on a 5×5 plate of bolts, separate from your iPhone passcode, and encrypts every photo on the device. You can make albums inside the vault, and a second pattern opens a separate decoy vault.
 Get Noxium free on the App Store →
 A hidden album with its own key
@@ -8546,5 +8548,168 @@ Make space in iCloud. Noxium's encrypted backup goes to your own private iCloud,
 Email business@inertiaprojects.info . Please include your app version and your iPhone or iPad model. Never send us your pattern or recovery phrase. We will never ask for them.
 ### Does Noxium collect my data?
 No. The Noxium app has no accounts, no ads and no analytics, and its App Store privacy label says Data Not Collected. This website uses Google Analytics to count visits. Read the privacy policy .
+
+---
+
+# The iPhone Hidden album: everything it does and doesn't do
+
+URL: https://getnoxium.app/guides/hidden-album-iphone
+Last updated: 2026-12-05
+
+Guide · Hidden album
+## The iPhone Hidden album: everything it does and doesn't do
+By Inertia Projects · Last updated 5 December 2026
+Short answer
+The Hidden album is a folder in Photos that keeps photos and videos out of your library, Memories and widgets. Hide a photo by touching and holding it and tapping Hide ; find it in Photos › Collections › Hidden . Since iOS 16 it's locked with Face ID, Touch ID or your iPhone passcode. It syncs with iCloud Photos, and anyone who knows your passcode can open it.
+This is our complete guide to the Hidden album on iPhone, for iOS 26 and iOS 27: what it is, how to use it, where it syncs, and who can still see what's in it. Each section answers the question in short and links to a full guide when there's more to say. Together they cover everything from finding the album to what to do when hidden photos vanish.
+### What is the Hidden album on iPhone?
+It's a built-in collection in the Photos app for photos and videos you don't want in your main library. A hidden photo leaves the Library view, albums, Memories, Featured Photos and the Photos widget, and goes to Hidden. It isn't deleted, moved to another app or encrypted separately: it's the same photo with a flag on it.
+The Hidden album at a glance, iOS 26 and iOS 27. Sources: Apple Support and the iPhone User Guide, checked 5 December 2026.
+Where Photos › Collections › Hidden
+Lock Face ID, Touch ID or your iPhone passcode, on by default since iOS 16
+Its own password No. It uses your iPhone passcode
+How many One per photo library, with no albums inside it
+Syncs to Your iPad, Mac and iCloud.com, if iCloud Photos is on
+End-to-end encrypted in iCloud Only with Advanced Data Protection on
+Cost Free, built in
+### How do you hide and unhide photos?
+Touch and hold a photo and tap Hide , or select several and tap More › Hide . To unhide one, open it in the Hidden album, tap More and tap Unhide ; it goes back to its place in your library.
+- Find it: open Collections , scroll to Hidden , tap View Album and unlock. Full steps, and viewing it without Face ID: how to find hidden photos on iPhone .
+- Videos too: the same steps work for videos. See how to hide videos on iPhone .
+- On iPad: the same, with a few differences in layout. See how to hide photos on iPad .
+- All the ways to hide a photo, built in and not: how to hide photos on iPhone .
+### Why can't you find the Hidden album?
+Because it's switched off. Go to Settings › Apps › Photos and turn on Show Hidden Album . If the album is there but empty, check Recently Deleted (items stay 30 days), that iCloud Photos is on with the right Apple Account, and your other devices. Seven fixes in order: hidden photos disappeared on iPhone .
+Looking for hidden apps rather than photos? They're in a different Hidden folder, at the bottom of App Library. See where the hidden folder is on iPhone .
+### How is the Hidden album locked?
+With the same Face ID, Touch ID or passcode that unlocks your iPhone. The switch is Use Face ID in Settings › Apps › Photos , and it locks Recently Deleted too. There's no separate Hidden album password, so "changing" it means changing your iPhone passcode: how to change the Hidden album password .
+To lock the whole Photos app as well, touch and hold the Photos icon and tap Require Face ID . Both locks, and the difference: how to lock photos on iPhone .
+### Where else do hidden photos show up?
+On every device that shares your iCloud Photos library. Hide a photo on your iPhone and it's hidden, but there, on your iPad and Mac too:
+- Mac: in Photos, choose View › Show Hidden Photo Album ; it opens with Touch ID or your login password. See how to see hidden photos on Mac .
+- Windows PC: through iCloud.com in a browser. See how to view hidden photos on a Windows PC .
+- A Shared Library: a photo you hide there moves to the Hidden album for every participant, who can view or unhide it. See how to turn off shared photos .
+- Search: hidden photos don't appear in Photos search, but to keep Photos out of iPhone search entirely, see how to hide photos from Spotlight .
+- Memories: hidden photos are left out. To keep out photos you haven't hidden, see how to hide photos from Memories .
+### Is the Hidden album private?
+From someone scrolling through your photos, yes. From someone who knows your passcode, no. That's the main limit, and the one most people hit:
+- Your passcode opens it. Face ID always falls back to the passcode, and partners, children and housemates often know it or have seen it typed. See can someone get past the Hidden album's Face ID .
+- Your other devices open it. Anyone who can unlock your iPad or Mac, or sign in to iCloud.com as you, can see it.
+- There's no log. iOS doesn't record who opened it. The signs to look for: did someone open my Hidden album .
+- Apple can read it in iCloud unless you turn on Advanced Data Protection.
+Who it keeps out and who it doesn't, threat by threat: is the iPhone Hidden album private .
+### Can you have more than one Hidden album?
+No. There's one per library, with no folders or albums inside it, and one lock. To keep groups of photos apart, or under different codes, you need locked notes or a vault app. See can you have multiple Hidden albums .
+### When should you use something else?
+When the person you're hiding photos from knows your passcode, or might pick up your iPad. Then you need a lock that isn't your passcode, and photos that are encrypted rather than flagged. A locked note with a separate password works for a few photos (not videos): how to lock notes on iPhone . For more, a vault app; we compare the two side by side in Hidden album vs a photo vault app .
+Noxium, which we make, is one such vault. It encrypts photos and videos on the iPhone and opens with a pattern you draw on a 5×5 grid, not your passcode. A second pattern opens a harmless decoy vault, and the free plan holds 150 photos and 10 videos.
+Get Noxium free on the App Store →
+### Questions people ask
+Where is the Hidden album on iPhone?
+In Photos, under Collections . If it's missing, turn on Show Hidden Album in Settings › Apps › Photos .
+Can someone see my Hidden album?
+Anyone who knows your iPhone passcode can, and so can anyone who can unlock another device on your iCloud Photos library.
+Does the Hidden album have a password?
+Not its own. It uses Face ID, Touch ID or your iPhone passcode.
+Do hidden photos go to iCloud?
+Yes, with iCloud Photos on. They stay hidden on your other devices, and they're end-to-end encrypted in iCloud only with Advanced Data Protection.
+Do hidden photos take up storage?
+Yes. They're still in your library, on your iPhone and in iCloud. Hiding doesn't move or shrink them.
+Does deleting a hidden photo delete it everywhere?
+With iCloud Photos on, yes. It goes to Recently Deleted on every device for 30 days, then it's gone. See how to recover deleted photos .
+### Sources
+- Apple Support: Hide photos and videos on iPhone . Hiding, the lock since iOS 16, and syncing with iCloud Photos. Checked 5 December 2026.
+- iPhone User Guide: Delete or hide photos and videos . The Hidden collection and Show Hidden Album. Checked 5 December 2026.
+- iCloud User Guide: Hide your photos and videos . Hidden photos in a Shared Library. Checked 5 December 2026.
+- Apple Support: iCloud data security overview . Photos and Advanced Data Protection. Checked 5 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Hidden photos on iPhone
+- Is the Hidden album private?
+- Noxium vs the Hidden album
+- Hidden photos on Mac
+- All guides
+
+---
+
+# How to hide photos in Google Photos
+
+URL: https://getnoxium.app/guides/hide-photos-in-google-photos
+Last updated: 2026-12-05
+
+Guide · Hide and lock
+## How to hide photos in Google Photos
+By Inertia Projects · Last updated 5 December 2026
+Short answer
+Move them to the Locked Folder : in Google Photos, tap Collections › Locked to set it up, then move photos in. They leave your grid, albums, search and memories, and open only with your phone's Face ID, fingerprint or screen lock. Locked Folder isn't backed up unless you turn that on, so items in it can be lost with the phone. To tidy your grid without locking, use Archive instead.
+Google Photos has three ways to hide photos: Locked Folder, Archive, and hiding people or dates from Memories. They hide from different things, and one of them can lose your photos if you set it up carelessly. This guide covers all three on iPhone and Android, the backup setting that matters, and how Google Photos fits alongside the iPhone's own Hidden album.
+### What are the ways to hide photos in Google Photos?
+Pick by what you want hidden, and from whom:
+Three ways to hide photos in Google Photos. Source: Google Photos Help, checked 5 December 2026.
+Method Hidden from Still shows in Locked
+Locked Folder Grid, albums, search, memories, other apps Only the Locked Folder Yes, with your phone's screen lock
+Archive The main Photos view, highlight videos Albums, search, Archive No
+Hide from Memories Memories and creations Everywhere else No
+### How do you use Locked Folder on iPhone?
+Set it up once in Collections, then move photos in. It needs iOS 15 or later and Face ID, Touch ID or a passcode on the iPhone.
+- Open Google Photos and tap Collections at the bottom.
+- Tap Locked and follow the prompts to set it up.
+- Move photos in: select them, open the menu and choose to move them to Locked Folder.
+- Open it later from Collections › Locked , with Face ID, Touch ID or your iPhone passcode.
+On Android, it's the same place: Collections › Locked . To move photos in, select them and tap Add › Move to Locked Folder . It opens with your screen lock, and needs Android 6 or later.
+Watch out: the backup
+Locked Folder isn't backed up by default. Without backup, its photos exist only on that phone: uninstalling Google Photos, clearing its data, resetting the phone or losing it deletes them. Google also warns that copies already backed up are deleted from the cloud when you move them in with Locked Folder backup off.
+To turn backup on, tap your profile picture, then Photos settings › Backup › Back up Locked Folder , unlock, and turn it on. It only works while normal backup is on.
+### What doesn't Locked Folder protect?
+Anyone who knows your phone's passcode or screen lock. Google says you can't give Locked Folder a password of its own: it uses the same lock as your phone. Also:
+- It's not end-to-end encrypted. Google says it uses its standard encryption, not that only you can read it.
+- Copies elsewhere stay. Copies you made or edited before, including ones in the bin, aren't moved.
+- Locked photos can't be shared, edited or added to albums until you move them out.
+- On iPhone, check the Photos app too. Google Photos backs up from your iPhone's library. If the photo is still in Apple's Photos app, hide it there or delete it, and empty Recently Deleted.
+### How do you archive photos in Google Photos?
+Select the photo, tap More at the top right and tap Archive . It leaves the main Photos view and highlight videos, but stays in albums and search and still counts toward your storage. Find it under Collections › Archive ; to bring it back, select it, tap More and tap Unarchive .
+Archive is for clutter, like screenshots and receipts. It doesn't hide anything from someone who searches or opens your albums.
+### How do you hide people or dates from Memories?
+In Google Photos, tap your profile picture, then Photos settings › Preferences › Memories . Choose Hide faces or Hide dates . Inside a memory, you can also tap More to hide that face or date.
+"Show less" may still show a person in group photos; blocking them leaves out group photos too. Google says face hiding isn't perfect, and suggests hiding the date when it matters. If you share photos with a partner, also check Photos settings › Sharing › Partner sharing : what you share there, and what your partner already saved, stays in their account.
+### Should you use Google Photos or the iPhone's Hidden album?
+Use whichever app actually holds your photos, and hide in both if both do. On iPhone, a photo can be in Apple's Photos library, in iCloud Photos and in Google Photos at once, and hiding it in one doesn't hide it in the others.
+Google Photos Locked Folder vs the iPhone Hidden album. Sources: Google Photos Help and Apple Support, checked 5 December 2026.
+Locked Folder iPhone Hidden album
+Opens with The phone's lock The phone's lock
+Backed up Only if you turn it on With iCloud Photos
+On your other devices Only with backup on Yes, with iCloud Photos
+End-to-end encrypted Not stated Only with Advanced Data Protection
+Both have the same weak point: anyone with your passcode opens them. More on the Apple side in the iPhone Hidden album guide , and every iPhone option in how to hide photos on iPhone .
+If someone knows your passcode, you need a lock that isn't it. Noxium, which we make, is a vault for iPhone that encrypts photos on the device and opens with a pattern you draw, with an encrypted backup to your own iCloud. Moving photos in from either app: how to move photos into a vault app .
+Get Noxium free on the App Store →
+### Questions people ask
+How do I hide photos in Google Photos without deleting them?
+Use Archive to take them out of your main view, or Locked Folder to lock them away. Turn on Locked Folder backup first, so they're not only on one phone.
+Where is Locked Folder on iPhone?
+In the Google Photos app, under Collections › Locked . It needs iOS 15 or later.
+What happens to Locked Folder if I delete Google Photos?
+Without Locked Folder backup, its photos are deleted with the app. With backup on, they come back when you sign in again.
+Do archived photos show up in search?
+Yes. Archive only removes them from the main Photos view; they still show in albums and search.
+Can I set a separate password for Locked Folder?
+No. On a phone, it uses your phone's Face ID, fingerprint, passcode or screen lock.
+Is Locked Folder encrypted?
+Google says it uses its standard encryption practices. It doesn't say Locked Folder is end-to-end encrypted.
+### Sources
+- Google Photos Help: Locked Folder (iPhone) and (Android) . Setup, backup, limits and encryption. Checked 5 December 2026.
+- Google Photos Help: Archive photos . Checked 5 December 2026.
+- Google Photos Help: Hide people, pets or dates from Memories . Checked 5 December 2026.
+- Google Photos Help: Partner sharing . Checked 5 December 2026.
+- Apple Support: Hide photos and videos on iPhone . Checked 5 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Hidden album on iPhone
+- How to hide photos on iPhone
+- Move photos into a vault
+- Hide photos on iPad
+- All guides
 
 ---
