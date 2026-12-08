@@ -305,9 +305,22 @@ def render_meta(page):
         f"  gtag('config', '{ga}');",
         "</script>",
     ] if ga else []
+    # X (Twitter) conversion tracking base code, from site.json "xPixelId". Ad Manager's snippet,
+    # unchanged apart from the pixel ID. The privacy page's "This website" section describes it.
+    xp = SITE.get("xPixelId")
+    x_tag = [
+        "<!-- X conversion tracking base code -->",
+        "<script>",
+        "!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);",
+        "},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',",
+        "a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');",
+        f"twq('config','{xp}');",
+        "</script>",
+        "<!-- End X conversion tracking base code -->",
+    ] if xp else []
     image = absolute(page.get("ogImage", SITE["defaultOgImage"]))
     is_article = page["type"] == "guide" or "published" in page
-    lines = ga_tag + [
+    lines = ga_tag + x_tag + [
         f"<title>{esc(title)}</title>",
         f'<meta name="description" content="{esc(desc)}">',
         f'<link rel="canonical" href="{url}">',

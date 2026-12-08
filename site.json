@@ -4,6 +4,7 @@
   "appStoreId": "6824616093",
   "providerToken": "",
   "gaMeasurementId": "G-WWNMHW99TP",
+  "xPixelId": "rm6yc",
   "indexNowKey": "7d2d95383a4c423d99b6b0cb4c75ca88",
   "origin": "https://getnoxium.app",
   "siteName": "Noxium",
@@ -1868,8 +1869,8 @@
       "ct": "privacy",
       "crumb": "Privacy policy",
       "title": "Privacy Policy: What Noxium and This Site Collect",
-      "description": "The Noxium app collects no data: no accounts, ads or analytics. Photos stay encrypted on your device and in your iCloud. This site uses Google Analytics.",
-      "updated": "2026-12-06",
+      "description": "The Noxium app collects no data: no accounts, ads or analytics. Photos stay encrypted on your device. This site uses Google Analytics and the X pixel.",
+      "updated": "2026-12-08",
       "priority": "0.4"
     },
     {
