@@ -170,6 +170,8 @@
 
     function unlock() {
       state = "unlocked";
+      setStatus("Unlocked · demo", "dot-ok");
+      prompt.innerHTML = '<p class="prompt-title">That’s the feeling.</p>';
       loadWall();
       lock.style.willChange = vault.style.willChange = "transform, opacity";
       lock.classList.add("lifted");
@@ -228,6 +230,9 @@
       drawing = true;
       state = "drawing";
       path = [];
+      // The plate starts with an example pattern drawn on it: the first touch clears it.
+      bolts.forEach((b) => b.classList.remove("on"));
+      trail.setAttribute("points", "");
       const p = toPercent(e);
       const h = hit(p);
       if (h >= 0) {

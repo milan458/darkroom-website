@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="color-scheme" content="dark light">
+  <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
   <!-- build:meta -->
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWNMHW99TP"></script>
@@ -41,9 +41,9 @@
   <link rel="icon" type="image/svg+xml" href="/assets/noxium-logo.svg">
   <link rel="apple-touch-icon" href="/assets/noxium-icon-180.png">
 
-  <link rel="preload" href="/assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts/fonts.css">
   <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/home.css">
 
   <!-- build:jsonld -->
   <script type="application/ld+json">
@@ -261,7 +261,7 @@
   <header class="site-header">
     <div class="nav-wrap">
       <nav class="nav glass" aria-label="Primary">
-        <a href="/" class="wordmark" aria-label="Noxium home">Noxium<span aria-hidden="true">.</span></a>
+        <a href="/" class="wordmark" aria-label="Noxium home"><img src="/assets/noxium-icon-96.png" alt="" width="30" height="30" decoding="async">Noxium</a>
 
         <div class="nav-links">
           <a href="/#features">Features</a>
@@ -297,127 +297,35 @@
 
   <main id="main-content" tabindex="-1">
 
-    <!-- HERO: "Photos only [phone] you can see." The phone is a working demo: draw on its lock screen and it opens. -->
+    <!-- HERO: the plate is a working demo. Draw on it and the tile fills with photos. -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="spectrum" gradientUnits="userSpaceOnUse" x1="10" y1="90" x2="90" y2="10"><stop offset="0" stop-color="#FF3B30"/><stop offset=".2" stop-color="#FF9500"/><stop offset=".4" stop-color="#FFCC00"/><stop offset=".6" stop-color="#34C759"/><stop offset=".8" stop-color="#007AFF"/><stop offset="1" stop-color="#AF52DE"/></linearGradient></defs></svg>
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-grid">
-        <h1 class="hero-title" id="hero-title"><span class="hero-l">Photos only</span> <span class="hero-r">you can see.</span> <span class="hero-kicker">Private photo vault for iPhone</span></h1>
+      <div class="container">
+        <h1 class="hero-title" id="hero-title"><span><span class="hero-l">Photos only</span> <span class="hero-r">you can see.</span></span> <span class="hero-kicker">Private photo vault for iPhone</span></h1>
+        <p class="hero-lede">Noxium is a private photo vault app for iPhone and iPad. It hides your photos, videos and notes in encrypted vaults that you open by drawing a pattern.</p>
 
-        <div class="hero-device">
-          <div class="device">
-            <div class="device-screen">
-              <div class="vault" id="vault" inert aria-hidden="true">
-                <div class="vault-head">
-                  <div>
-                    <p class="vault-title">Library</p>
-                    <p class="vault-count">1,284 items</p>
-                  </div>
-                  <span class="chip-capsule" aria-hidden="true">Select</span>
-                </div>
-                <div class="wall" id="vault-wall">
-          <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/cat-240.avif 240w, /assets/home/cat-480.avif 480w" sizes="96px"><img data-src="/assets/home/cat-240.jpg" data-srcset="/assets/home/cat-240.jpg 240w, /assets/home/cat-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
-          <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/dog-beach-240.avif 240w, /assets/home/dog-beach-480.avif 480w" sizes="96px"><img data-src="/assets/home/dog-beach-240.jpg" data-srcset="/assets/home/dog-beach-240.jpg 240w, /assets/home/dog-beach-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></div>
-          <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/puppy-240.avif 240w, /assets/home/puppy-480.avif 480w" sizes="96px"><img data-src="/assets/home/puppy-240.jpg" data-srcset="/assets/home/puppy-240.jpg 240w, /assets/home/puppy-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
-          <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/aurora-240.avif 240w, /assets/home/aurora-480.avif 480w" sizes="96px"><img data-src="/assets/home/aurora-240.jpg" data-srcset="/assets/home/aurora-240.jpg 240w, /assets/home/aurora-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture><span class="tile-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>0:42</span></div>
-          <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/tram-240.avif 240w, /assets/home/tram-480.avif 480w" sizes="96px"><img data-src="/assets/home/tram-240.jpg" data-srcset="/assets/home/tram-240.jpg 240w, /assets/home/tram-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
-          <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/flower-240.avif 240w, /assets/home/flower-480.avif 480w" sizes="96px"><img data-src="/assets/home/flower-240.jpg" data-srcset="/assets/home/flower-240.jpg 240w, /assets/home/flower-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture><span class="tile-badge">LIVE</span></div>
-          <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/lake-240.avif 240w, /assets/home/lake-480.avif 480w" sizes="96px"><img data-src="/assets/home/lake-240.jpg" data-srcset="/assets/home/lake-240.jpg 240w, /assets/home/lake-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
-          <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/forest-240.avif 240w, /assets/home/forest-480.avif 480w" sizes="96px"><img data-src="/assets/home/forest-240.jpg" data-srcset="/assets/home/forest-240.jpg 240w, /assets/home/forest-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
-          <div class="tile note-tile"><p class="note-title">Letters I never sent</p><p class="note-kind">Note</p></div>
-          <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/dunes-240.avif 240w, /assets/home/dunes-480.avif 480w" sizes="96px"><img data-src="/assets/home/dunes-240.jpg" data-srcset="/assets/home/dunes-240.jpg 240w, /assets/home/dunes-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
-          <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/sea-240.avif 240w, /assets/home/sea-480.avif 480w" sizes="96px"><img data-src="/assets/home/sea-240.jpg" data-srcset="/assets/home/sea-240.jpg 240w, /assets/home/sea-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></div>
-          <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/coffee-240.avif 240w, /assets/home/coffee-480.avif 480w" sizes="96px"><img data-src="/assets/home/coffee-240.jpg" data-srcset="/assets/home/coffee-240.jpg 240w, /assets/home/coffee-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
-          <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/snow-240.avif 240w, /assets/home/snow-480.avif 480w" sizes="96px"><img data-src="/assets/home/snow-240.jpg" data-srcset="/assets/home/snow-240.jpg 240w, /assets/home/snow-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
-          <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/leaves-240.avif 240w, /assets/home/leaves-480.avif 480w" sizes="96px"><img data-src="/assets/home/leaves-240.jpg" data-srcset="/assets/home/leaves-240.jpg 240w, /assets/home/leaves-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
-          <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/city-night-240.avif 240w, /assets/home/city-night-480.avif 480w" sizes="96px"><img data-src="/assets/home/city-night-240.jpg" data-srcset="/assets/home/city-night-240.jpg 240w, /assets/home/city-night-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
-          <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/candle-240.avif 240w, /assets/home/candle-480.avif 480w" sizes="96px"><img data-src="/assets/home/candle-240.jpg" data-srcset="/assets/home/candle-240.jpg 240w, /assets/home/candle-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
-                </div>
-                <div class="vault-card glass">
-                  <p class="status"><span class="dot dot-ok" aria-hidden="true"></span>Unlocked · demo</p>
-                  <h2 class="vault-card-title" id="vault-title" tabindex="-1">That&rsquo;s the feeling.</h2>
-                  <p>The real one opens only for you, and only with your pattern.</p>
-                  <div class="vault-card-actions">
-                    <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-screen" data-cta="vault" data-label-waitlist="Get the beta" data-label-live="Get Noxium for iPhone">Get Noxium for iPhone</a>
-                    <button type="button" class="btn btn-screen-ghost" data-relock>
-                      <svg class="icon icon-16" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Lock again
-                    </button>
-                  </div>
-                </div>
-                <div class="vault-bar">
-                  <div class="tabbar glass">
-                    <span>Albums</span>
-                    <span>Settings</span>
-                    <button type="button" data-relock><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Lock</button>
-                  </div>
-                  <span class="fab" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
-                </div>
+        <div class="hero-stage">
+          <div class="hero-side hero-side-l">
+            <div class="hero-card glass-flat">
+              <p class="status" id="hero-status"><span class="dot dot-locked" aria-hidden="true"></span><span>Locked</span></p>
+              <div class="prompt" id="pad-prompt">
+                <p class="prompt-title">Try it. Draw any shape.</p>
+                <p class="prompt-sub">Through six or more bolts</p>
               </div>
-
-              <div class="lock" id="lock">
-                <p class="status" id="hero-status"><span class="dot dot-locked" aria-hidden="true"></span><span>Locked</span></p>
-                <p class="app-title" aria-hidden="true">Noxium</p>
-                <div class="plate">
-                  <div class="pad" id="hero-pad" aria-hidden="true">
-                    <svg viewBox="0 0 100 100" preserveAspectRatio="none"><polyline class="trail" id="pad-trail" points=""/><line class="live" id="pad-live" x1="50" y1="50" x2="50" y2="50"/></svg>
-                    <div class="pad-grid">
-                    <div class="cell"><span class="b" style="--d1:0.66s;--d2:1.30s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.60s;--d2:1.72s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.57s;--d2:1.48s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.60s;--d2:1.90s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.66s;--d2:1.66s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.60s;--d2:1.42s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.51s;--d2:1.84s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.46s;--d2:1.60s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.51s;--d2:1.36s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.60s;--d2:1.78s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.57s;--d2:1.54s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.46s;--d2:1.30s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.35s;--d2:1.72s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.46s;--d2:1.48s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.57s;--d2:1.90s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.60s;--d2:1.66s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.51s;--d2:1.42s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.46s;--d2:1.84s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.51s;--d2:1.60s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.60s;--d2:1.36s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.66s;--d2:1.78s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.60s;--d2:1.54s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.57s;--d2:1.30s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.60s;--d2:1.72s"></span></div>
-                    <div class="cell"><span class="b" style="--d1:0.66s;--d2:1.48s"></span></div>
-                    </div>
-                  </div>
-                </div>
-                <div class="prompt" id="pad-prompt">
-                  <p class="prompt-title">Try it. Draw any shape.</p>
-                  <p class="prompt-sub">Through six or more bolts</p>
-                </div>
-                <button type="button" class="btn btn-screen-ghost btn-sm demo-btn" id="demo-btn" hidden>
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>Watch it unlock
-                </button>
-                <a class="forgot-link" href="/features/recovery-phrase">Forgot your pattern?</a>
-              </div>
+              <button type="button" class="btn demo-btn" id="demo-btn" hidden>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>Watch it unlock
+              </button>
+              <a class="forgot-link" href="/features/recovery-phrase">Forgot your pattern?</a>
             </div>
-          </div>
-        </div>
 
-        <ul class="hero-facts" role="list">
-          <li>Encrypted on your iPhone</li>
-          <li>Backed up to your own iCloud</li>
-          <li>Nobody can reset your pattern</li>
-          <li>No account, no ads, no analytics</li>
-          <li>Free to start, Pro from $17.99 a year</li>
-        </ul>
-
-        <div class="hero-copy">
-          <p class="hero-lede">Noxium is a private photo vault app for iPhone and iPad. It hides your photos, videos and notes in encrypted vaults that you open by drawing a pattern.</p>
-
+            <div class="hero-copy">
             <!-- Beta sign-up (site.json "release": "waitlist") -->
             <div class="waitlist" id="waitlist" data-release-only="waitlist" hidden>
               <p class="beta-line">Private beta on TestFlight · 1 month of Pro free for testers</p>
 
               <form id="waitlist-form" class="waitlist-form" novalidate>
                 <div class="waitlist-row">
-                  <div class="field glass">
+                  <div class="field">
                     <label for="waitlist-email" class="sr-only">Email address</label>
                     <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>
                     <input type="email" id="waitlist-email" name="email" placeholder="Your email address" autocomplete="email" required aria-describedby="waitlist-hint waitlist-error">
@@ -428,7 +336,7 @@
                 <p id="waitlist-hint" class="waitlist-hint">Opens in Apple TestFlight · No spam, ever · <a href="/privacy">Privacy policy</a></p>
               </form>
 
-              <div id="waitlist-success" class="waitlist-success glass" hidden>
+              <div id="waitlist-success" class="waitlist-success" hidden>
                 <p class="status"><span class="dot dot-ok" aria-hidden="true"></span>You&rsquo;re on the list</p>
                 <p class="waitlist-success-title">Thanks! You&rsquo;re in.</p>
                 <p class="waitlist-success-desc">Tap below to install the Noxium beta with Apple&rsquo;s TestFlight app. We&rsquo;ll send beta news to <code id="registered-email-pill" class="email-pill">you@example.com</code>.</p>
@@ -444,15 +352,69 @@
 
             <!-- App Store (site.json "release": "live") -->
             <div class="store-row" data-release-only="live">
-              <!-- Placeholder: swap in Apple's official "Download on the App Store" badge artwork (black on Light, white on Dark). -->
+              <!-- Placeholder: swap in Apple's official "Download on the App Store" badge artwork. -->
               <a href="https://apps.apple.com/app/apple-store/id6824616093" class="store-badge" data-cta="hero-badge" aria-label="Download on the App Store"><span class="store-badge-small">Download on the</span><span class="store-badge-big">App Store</span></a>
-              <div class="qr-block">
-                <div class="qr-tile"><svg role="img" aria-label="QR code for Noxium on the App Store" viewBox="0 0 33 33" shape-rendering="crispEdges"><rect width="33" height="33" fill="#FFFFFF"/><path fill="#111111" d="M2,2h7v1h-7zM11,2h3v1h-3zM16,2h1v1h-1zM19,2h3v1h-3zM24,2h7v1h-7zM2,3h1v1h-1zM8,3h1v1h-1zM14,3h1v1h-1zM17,3h1v1h-1zM19,3h1v1h-1zM22,3h1v1h-1zM24,3h1v1h-1zM30,3h1v1h-1zM2,4h1v1h-1zM4,4h3v1h-3zM8,4h1v1h-1zM10,4h1v1h-1zM12,4h3v1h-3zM18,4h1v1h-1zM22,4h1v1h-1zM24,4h1v1h-1zM26,4h3v1h-3zM30,4h1v1h-1zM2,5h1v1h-1zM4,5h3v1h-3zM8,5h1v1h-1zM10,5h2v1h-2zM15,5h1v1h-1zM17,5h3v1h-3zM21,5h1v1h-1zM24,5h1v1h-1zM26,5h3v1h-3zM30,5h1v1h-1zM2,6h1v1h-1zM4,6h3v1h-3zM8,6h1v1h-1zM10,6h2v1h-2zM14,6h3v1h-3zM20,6h3v1h-3zM24,6h1v1h-1zM26,6h3v1h-3zM30,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM10,7h1v1h-1zM17,7h2v1h-2zM20,7h1v1h-1zM22,7h1v1h-1zM24,7h1v1h-1zM30,7h1v1h-1zM2,8h7v1h-7zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM24,8h7v1h-7zM10,9h3v1h-3zM14,9h1v1h-1zM16,9h2v1h-2zM21,9h2v1h-2zM2,10h1v1h-1zM4,10h5v1h-5zM11,10h5v1h-5zM17,10h3v1h-3zM21,10h1v1h-1zM24,10h5v1h-5zM2,11h1v1h-1zM4,11h1v1h-1zM6,11h2v1h-2zM9,11h2v1h-2zM13,11h2v1h-2zM16,11h1v1h-1zM21,11h4v1h-4zM26,11h1v1h-1zM30,11h1v1h-1zM4,12h2v1h-2zM8,12h1v1h-1zM10,12h4v1h-4zM15,12h1v1h-1zM17,12h1v1h-1zM20,12h1v1h-1zM22,12h1v1h-1zM24,12h2v1h-2zM2,13h1v1h-1zM4,13h4v1h-4zM11,13h1v1h-1zM16,13h1v1h-1zM18,13h1v1h-1zM20,13h2v1h-2zM23,13h2v1h-2zM26,13h2v1h-2zM29,13h1v1h-1zM2,14h5v1h-5zM8,14h1v1h-1zM10,14h1v1h-1zM17,14h3v1h-3zM25,14h1v1h-1zM27,14h2v1h-2zM2,15h3v1h-3zM6,15h1v1h-1zM10,15h1v1h-1zM15,15h1v1h-1zM21,15h6v1h-6zM30,15h1v1h-1zM3,16h1v1h-1zM5,16h2v1h-2zM8,16h2v1h-2zM13,16h1v1h-1zM15,16h3v1h-3zM20,16h1v1h-1zM23,16h1v1h-1zM26,16h3v1h-3zM3,17h1v1h-1zM5,17h2v1h-2zM11,17h2v1h-2zM15,17h1v1h-1zM17,17h2v1h-2zM20,17h3v1h-3zM26,17h1v1h-1zM29,17h1v1h-1zM4,18h3v1h-3zM8,18h2v1h-2zM14,18h1v1h-1zM16,18h6v1h-6zM25,18h1v1h-1zM27,18h2v1h-2zM2,19h4v1h-4zM9,19h1v1h-1zM12,19h1v1h-1zM19,19h3v1h-3zM24,19h3v1h-3zM28,19h1v1h-1zM30,19h1v1h-1zM2,20h1v1h-1zM4,20h1v1h-1zM7,20h5v1h-5zM13,20h1v1h-1zM17,20h1v1h-1zM19,20h1v1h-1zM22,20h2v1h-2zM26,20h1v1h-1zM28,20h1v1h-1zM2,21h1v1h-1zM5,21h2v1h-2zM9,21h2v1h-2zM12,21h2v1h-2zM16,21h1v1h-1zM22,21h2v1h-2zM26,21h1v1h-1zM29,21h1v1h-1zM2,22h1v1h-1zM5,22h2v1h-2zM8,22h1v1h-1zM12,22h3v1h-3zM17,22h3v1h-3zM22,22h5v1h-5zM28,22h3v1h-3zM10,23h1v1h-1zM13,23h1v1h-1zM15,23h2v1h-2zM19,23h2v1h-2zM22,23h1v1h-1zM26,23h5v1h-5zM2,24h7v1h-7zM12,24h1v1h-1zM14,24h4v1h-4zM20,24h3v1h-3zM24,24h1v1h-1zM26,24h3v1h-3zM2,25h1v1h-1zM8,25h1v1h-1zM10,25h3v1h-3zM15,25h1v1h-1zM17,25h1v1h-1zM21,25h2v1h-2zM26,25h1v1h-1zM30,25h1v1h-1zM2,26h1v1h-1zM4,26h3v1h-3zM8,26h1v1h-1zM10,26h5v1h-5zM16,26h1v1h-1zM18,26h2v1h-2zM22,26h5v1h-5zM28,26h1v1h-1zM2,27h1v1h-1zM4,27h3v1h-3zM8,27h1v1h-1zM10,27h2v1h-2zM13,27h3v1h-3zM20,27h1v1h-1zM25,27h1v1h-1zM27,27h4v1h-4zM2,28h1v1h-1zM4,28h3v1h-3zM8,28h1v1h-1zM10,28h1v1h-1zM12,28h1v1h-1zM14,28h1v1h-1zM17,28h1v1h-1zM21,28h2v1h-2zM24,28h6v1h-6zM2,29h1v1h-1zM8,29h1v1h-1zM13,29h1v1h-1zM16,29h1v1h-1zM18,29h1v1h-1zM20,29h1v1h-1zM22,29h2v1h-2zM25,29h3v1h-3zM29,29h1v1h-1zM2,30h7v1h-7zM10,30h2v1h-2zM13,30h1v1h-1zM17,30h5v1h-5zM23,30h1v1h-1zM26,30h1v1h-1zM28,30h1v1h-1z"/></svg></div>
-                <div><p class="qr-title">Scan with your iPhone camera</p><p class="qr-sub">Opens Noxium on the App Store</p></div>
-              </div>
+              <p class="hero-price">Free to start, Pro from $17.99 a year</p>
             </div>
 
             <p class="small-print" data-release-only="waitlist" hidden><span>Beta open now</span><span>iOS 17 or later</span><span>No payment details needed</span></p>
+            </div>
+          </div>
+
+          <div class="hero-plate">
+            <span class="disc" aria-hidden="true" style="--x:19%;--y:-22.8%;--s:62%;--c:var(--red)"></span><span class="disc" aria-hidden="true" style="--x:58.8%;--y:6.1%;--s:62%;--c:var(--orange)"></span><span class="disc" aria-hidden="true" style="--x:43.6%;--y:52.8%;--s:62%;--c:var(--green)"></span><span class="disc" aria-hidden="true" style="--x:-5.6%;--y:52.8%;--s:62%;--c:var(--blue)"></span><span class="disc" aria-hidden="true" style="--x:-20.8%;--y:6.1%;--s:62%;--c:var(--purple)"></span>
+            <div class="pad-tile glass">
+              <div class="vault" id="vault" inert aria-hidden="true">
+                <div class="wall" id="vault-wall">
+                  <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/cat-240.avif 240w, /assets/home/cat-480.avif 480w" sizes="96px"><img data-src="/assets/home/cat-240.jpg" data-srcset="/assets/home/cat-240.jpg 240w, /assets/home/cat-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
+                  <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/dog-beach-240.avif 240w, /assets/home/dog-beach-480.avif 480w" sizes="96px"><img data-src="/assets/home/dog-beach-240.jpg" data-srcset="/assets/home/dog-beach-240.jpg 240w, /assets/home/dog-beach-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
+                  <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/puppy-240.avif 240w, /assets/home/puppy-480.avif 480w" sizes="96px"><img data-src="/assets/home/puppy-240.jpg" data-srcset="/assets/home/puppy-240.jpg 240w, /assets/home/puppy-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
+                  <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/aurora-240.avif 240w, /assets/home/aurora-480.avif 480w" sizes="96px"><img data-src="/assets/home/aurora-240.jpg" data-srcset="/assets/home/aurora-240.jpg 240w, /assets/home/aurora-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
+                  <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/tram-240.avif 240w, /assets/home/tram-480.avif 480w" sizes="96px"><img data-src="/assets/home/tram-240.jpg" data-srcset="/assets/home/tram-240.jpg 240w, /assets/home/tram-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
+                  <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/flower-240.avif 240w, /assets/home/flower-480.avif 480w" sizes="96px"><img data-src="/assets/home/flower-240.jpg" data-srcset="/assets/home/flower-240.jpg 240w, /assets/home/flower-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
+                  <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/lake-240.avif 240w, /assets/home/lake-480.avif 480w" sizes="96px"><img data-src="/assets/home/lake-240.jpg" data-srcset="/assets/home/lake-240.jpg 240w, /assets/home/lake-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
+                  <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/forest-240.avif 240w, /assets/home/forest-480.avif 480w" sizes="96px"><img data-src="/assets/home/forest-240.jpg" data-srcset="/assets/home/forest-240.jpg 240w, /assets/home/forest-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
+                  <div class="tile note-tile"><p class="note-title">Letters I never sent</p><p class="note-kind">Note</p></div>
+                  <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/dunes-240.avif 240w, /assets/home/dunes-480.avif 480w" sizes="96px"><img data-src="/assets/home/dunes-240.jpg" data-srcset="/assets/home/dunes-240.jpg 240w, /assets/home/dunes-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
+                  <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/sea-240.avif 240w, /assets/home/sea-480.avif 480w" sizes="96px"><img data-src="/assets/home/sea-240.jpg" data-srcset="/assets/home/sea-240.jpg 240w, /assets/home/sea-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
+                  <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/coffee-240.avif 240w, /assets/home/coffee-480.avif 480w" sizes="96px"><img data-src="/assets/home/coffee-240.jpg" data-srcset="/assets/home/coffee-240.jpg 240w, /assets/home/coffee-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
+                  <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/snow-240.avif 240w, /assets/home/snow-480.avif 480w" sizes="96px"><img data-src="/assets/home/snow-240.jpg" data-srcset="/assets/home/snow-240.jpg 240w, /assets/home/snow-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
+                  <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/leaves-240.avif 240w, /assets/home/leaves-480.avif 480w" sizes="96px"><img data-src="/assets/home/leaves-240.jpg" data-srcset="/assets/home/leaves-240.jpg 240w, /assets/home/leaves-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
+                  <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/city-night-240.avif 240w, /assets/home/city-night-480.avif 480w" sizes="96px"><img data-src="/assets/home/city-night-240.jpg" data-srcset="/assets/home/city-night-240.jpg 240w, /assets/home/city-night-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
+                  <div class="tile"><picture><source type="image/avif" data-srcset="/assets/home/candle-240.avif 240w, /assets/home/candle-480.avif 480w" sizes="96px"><img data-src="/assets/home/candle-240.jpg" data-srcset="/assets/home/candle-240.jpg 240w, /assets/home/candle-480.jpg 480w" sizes="96px" alt="" width="240" height="240" decoding="async"></picture></div>
+                </div>
+                <div class="vault-card">
+                  <p class="status"><span class="dot dot-ok" aria-hidden="true"></span>Unlocked · demo</p>
+                  <h2 class="vault-card-title" id="vault-title" tabindex="-1">That&rsquo;s the feeling.</h2>
+                  <p>The real one opens only for you, and only with your pattern.</p>
+                  <div class="vault-card-actions">
+                    <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-screen" data-cta="vault" data-label-waitlist="Get the beta" data-label-live="Get Noxium for iPhone">Get Noxium for iPhone</a>
+                    <button type="button" class="btn btn-screen-ghost" data-relock>
+                      <svg class="icon icon-16" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Lock again
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lock" id="lock">
+                <div class="pad" id="hero-pad" aria-hidden="true">
+                  <svg viewBox="0 0 100 100" preserveAspectRatio="none"><polyline class="trail" id="pad-trail" points="10,90 30,70 30,50 50,30 70,30 90,10"/><line class="live" id="pad-live" x1="50" y1="50" x2="50" y2="50"/></svg>
+                  <div class="pad-grid"><span class="b" style="--c:#9ACA2C"></span><span class="b" style="--c:#2EBD6E"></span><span class="b" style="--c:#0D8DD6"></span><span class="b" style="--c:#426BF3"></span><span class="b on" style="--c:#AF52DE"></span><span class="b" style="--c:#FFC500"></span><span class="b" style="--c:#9ACA2C"></span><span class="b on" style="--c:#2EBD6E"></span><span class="b on" style="--c:#0D8DD6"></span><span class="b" style="--c:#426BF3"></span><span class="b" style="--c:#FFA300"></span><span class="b on" style="--c:#FFC500"></span><span class="b" style="--c:#9ACA2C"></span><span class="b" style="--c:#2EBD6E"></span><span class="b" style="--c:#0D8DD6"></span><span class="b" style="--c:#FF7312"></span><span class="b on" style="--c:#FFA300"></span><span class="b" style="--c:#FFC500"></span><span class="b" style="--c:#9ACA2C"></span><span class="b" style="--c:#2EBD6E"></span><span class="b on" style="--c:#FF3B30"></span><span class="b" style="--c:#FF7312"></span><span class="b" style="--c:#FFA300"></span><span class="b" style="--c:#FFC500"></span><span class="b" style="--c:#9ACA2C"></span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-side hero-side-r">
+            <div class="hero-card glass-flat">
+              <p class="hero-card-title">Nobody can reset your pattern</p>
+              <p>Encrypted on your iPhone. Backed up to your own iCloud. No account, no ads, no analytics.</p>
+            </div>
+            <div class="qr-block qr-card glass-flat" data-release-only="live">
+              <div class="qr-tile"><svg role="img" aria-label="QR code for Noxium on the App Store" viewBox="0 0 33 33" shape-rendering="crispEdges"><rect width="33" height="33" fill="#FFFFFF"/><path fill="#111111" d="M2,2h7v1h-7zM11,2h3v1h-3zM16,2h1v1h-1zM19,2h3v1h-3zM24,2h7v1h-7zM2,3h1v1h-1zM8,3h1v1h-1zM14,3h1v1h-1zM17,3h1v1h-1zM19,3h1v1h-1zM22,3h1v1h-1zM24,3h1v1h-1zM30,3h1v1h-1zM2,4h1v1h-1zM4,4h3v1h-3zM8,4h1v1h-1zM10,4h1v1h-1zM12,4h3v1h-3zM18,4h1v1h-1zM22,4h1v1h-1zM24,4h1v1h-1zM26,4h3v1h-3zM30,4h1v1h-1zM2,5h1v1h-1zM4,5h3v1h-3zM8,5h1v1h-1zM10,5h2v1h-2zM15,5h1v1h-1zM17,5h3v1h-3zM21,5h1v1h-1zM24,5h1v1h-1zM26,5h3v1h-3zM30,5h1v1h-1zM2,6h1v1h-1zM4,6h3v1h-3zM8,6h1v1h-1zM10,6h2v1h-2zM14,6h3v1h-3zM20,6h3v1h-3zM24,6h1v1h-1zM26,6h3v1h-3zM30,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM10,7h1v1h-1zM17,7h2v1h-2zM20,7h1v1h-1zM22,7h1v1h-1zM24,7h1v1h-1zM30,7h1v1h-1zM2,8h7v1h-7zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM24,8h7v1h-7zM10,9h3v1h-3zM14,9h1v1h-1zM16,9h2v1h-2zM21,9h2v1h-2zM2,10h1v1h-1zM4,10h5v1h-5zM11,10h5v1h-5zM17,10h3v1h-3zM21,10h1v1h-1zM24,10h5v1h-5zM2,11h1v1h-1zM4,11h1v1h-1zM6,11h2v1h-2zM9,11h2v1h-2zM13,11h2v1h-2zM16,11h1v1h-1zM21,11h4v1h-4zM26,11h1v1h-1zM30,11h1v1h-1zM4,12h2v1h-2zM8,12h1v1h-1zM10,12h4v1h-4zM15,12h1v1h-1zM17,12h1v1h-1zM20,12h1v1h-1zM22,12h1v1h-1zM24,12h2v1h-2zM2,13h1v1h-1zM4,13h4v1h-4zM11,13h1v1h-1zM16,13h1v1h-1zM18,13h1v1h-1zM20,13h2v1h-2zM23,13h2v1h-2zM26,13h2v1h-2zM29,13h1v1h-1zM2,14h5v1h-5zM8,14h1v1h-1zM10,14h1v1h-1zM17,14h3v1h-3zM25,14h1v1h-1zM27,14h2v1h-2zM2,15h3v1h-3zM6,15h1v1h-1zM10,15h1v1h-1zM15,15h1v1h-1zM21,15h6v1h-6zM30,15h1v1h-1zM3,16h1v1h-1zM5,16h2v1h-2zM8,16h2v1h-2zM13,16h1v1h-1zM15,16h3v1h-3zM20,16h1v1h-1zM23,16h1v1h-1zM26,16h3v1h-3zM3,17h1v1h-1zM5,17h2v1h-2zM11,17h2v1h-2zM15,17h1v1h-1zM17,17h2v1h-2zM20,17h3v1h-3zM26,17h1v1h-1zM29,17h1v1h-1zM4,18h3v1h-3zM8,18h2v1h-2zM14,18h1v1h-1zM16,18h6v1h-6zM25,18h1v1h-1zM27,18h2v1h-2zM2,19h4v1h-4zM9,19h1v1h-1zM12,19h1v1h-1zM19,19h3v1h-3zM24,19h3v1h-3zM28,19h1v1h-1zM30,19h1v1h-1zM2,20h1v1h-1zM4,20h1v1h-1zM7,20h5v1h-5zM13,20h1v1h-1zM17,20h1v1h-1zM19,20h1v1h-1zM22,20h2v1h-2zM26,20h1v1h-1zM28,20h1v1h-1zM2,21h1v1h-1zM5,21h2v1h-2zM9,21h2v1h-2zM12,21h2v1h-2zM16,21h1v1h-1zM22,21h2v1h-2zM26,21h1v1h-1zM29,21h1v1h-1zM2,22h1v1h-1zM5,22h2v1h-2zM8,22h1v1h-1zM12,22h3v1h-3zM17,22h3v1h-3zM22,22h5v1h-5zM28,22h3v1h-3zM10,23h1v1h-1zM13,23h1v1h-1zM15,23h2v1h-2zM19,23h2v1h-2zM22,23h1v1h-1zM26,23h5v1h-5zM2,24h7v1h-7zM12,24h1v1h-1zM14,24h4v1h-4zM20,24h3v1h-3zM24,24h1v1h-1zM26,24h3v1h-3zM2,25h1v1h-1zM8,25h1v1h-1zM10,25h3v1h-3zM15,25h1v1h-1zM17,25h1v1h-1zM21,25h2v1h-2zM26,25h1v1h-1zM30,25h1v1h-1zM2,26h1v1h-1zM4,26h3v1h-3zM8,26h1v1h-1zM10,26h5v1h-5zM16,26h1v1h-1zM18,26h2v1h-2zM22,26h5v1h-5zM28,26h1v1h-1zM2,27h1v1h-1zM4,27h3v1h-3zM8,27h1v1h-1zM10,27h2v1h-2zM13,27h3v1h-3zM20,27h1v1h-1zM25,27h1v1h-1zM27,27h4v1h-4zM2,28h1v1h-1zM4,28h3v1h-3zM8,28h1v1h-1zM10,28h1v1h-1zM12,28h1v1h-1zM14,28h1v1h-1zM17,28h1v1h-1zM21,28h2v1h-2zM24,28h6v1h-6zM2,29h1v1h-1zM8,29h1v1h-1zM13,29h1v1h-1zM16,29h1v1h-1zM18,29h1v1h-1zM20,29h1v1h-1zM22,29h2v1h-2zM25,29h3v1h-3zM29,29h1v1h-1zM2,30h7v1h-7zM10,30h2v1h-2zM13,30h1v1h-1zM17,30h5v1h-5zM23,30h1v1h-1zM26,30h1v1h-1zM28,30h1v1h-1z"/></svg></div>
+              <div><p class="qr-title">Scan with your iPhone camera</p><p class="qr-sub">Opens Noxium on the App Store</p></div>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -462,56 +424,45 @@
     <p class="sr-only">Noxium is a private photo vault app for iPhone and iPad, made by Inertia Projects. Photos, videos and notes are encrypted on your device, and you open the vault by drawing a pattern. It is free to start on the App Store.</p>
 
 
-    <!-- THE DIFFERENCE -->
-    <section class="section" id="difference">
-      <div class="container">
-        <div class="section-head rv">
-          <div>
-            <h2 class="h2">Hidden is not the same as <em>private.</em></h2>
+    <!-- THE DIFFERENCE: a row of photos, the right half under a glass slab -->
+    <section class="section sec-hidden" id="difference">
+            <div class="container">
+        <h2 class="h2 rv">Hidden is not the same as <em>private.</em></h2>
+
+        <div class="shelf rv">
+          <span class="disc disc-a" aria-hidden="true" style="--c:var(--blue)"></span><span class="disc disc-b" aria-hidden="true" style="--c:var(--purple)"></span>
+          <div class="shelf-photos">
+            <div class="shelf-tile"><picture><source type="image/avif" srcset="/assets/home/cat-240.avif 240w, /assets/home/cat-480.avif 480w" sizes="(max-width: 760px) 33vw, 200px"><img src="/assets/home/cat-240.jpg" srcset="/assets/home/cat-240.jpg 240w, /assets/home/cat-480.jpg 480w" sizes="(max-width: 760px) 33vw, 200px" alt="Placeholder for a photo of a cat under a blanket" width="240" height="240" loading="lazy" decoding="async"></picture></div><div class="shelf-tile"><picture><source type="image/avif" srcset="/assets/home/dog-beach-240.avif 240w, /assets/home/dog-beach-480.avif 480w" sizes="(max-width: 760px) 33vw, 200px"><img src="/assets/home/dog-beach-240.jpg" srcset="/assets/home/dog-beach-240.jpg 240w, /assets/home/dog-beach-480.jpg 480w" sizes="(max-width: 760px) 33vw, 200px" alt="Placeholder for a photo of a dog on a beach" width="240" height="240" loading="lazy" decoding="async"></picture></div><div class="shelf-tile"><picture><source type="image/avif" srcset="/assets/home/puppy-240.avif 240w, /assets/home/puppy-480.avif 480w" sizes="(max-width: 760px) 33vw, 200px"><img src="/assets/home/puppy-240.jpg" srcset="/assets/home/puppy-240.jpg 240w, /assets/home/puppy-480.jpg 480w" sizes="(max-width: 760px) 33vw, 200px" alt="Placeholder for a photo of a puppy" width="240" height="240" loading="lazy" decoding="async"></picture></div><div class="shelf-tile"><picture><source type="image/avif" srcset="/assets/home/aurora-240.avif 240w, /assets/home/aurora-480.avif 480w" sizes="(max-width: 760px) 33vw, 200px"><img src="/assets/home/aurora-240.jpg" srcset="/assets/home/aurora-240.jpg 240w, /assets/home/aurora-480.jpg 480w" sizes="(max-width: 760px) 33vw, 200px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture></div><div class="shelf-tile"><picture><source type="image/avif" srcset="/assets/home/tram-240.avif 240w, /assets/home/tram-480.avif 480w" sizes="(max-width: 760px) 33vw, 200px"><img src="/assets/home/tram-240.jpg" srcset="/assets/home/tram-240.jpg 240w, /assets/home/tram-480.jpg 480w" sizes="(max-width: 760px) 33vw, 200px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture></div><div class="shelf-tile"><picture><source type="image/avif" srcset="/assets/home/flower-240.avif 240w, /assets/home/flower-480.avif 480w" sizes="(max-width: 760px) 33vw, 200px"><img src="/assets/home/flower-240.jpg" srcset="/assets/home/flower-240.jpg 240w, /assets/home/flower-480.jpg 480w" sizes="(max-width: 760px) 33vw, 200px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture></div>
           </div>
-          <p class="lede">Your iPhone can tuck photos into a Hidden album. Noxium seals them: every photo, video and note is encrypted on your device and opens with your pattern.<br><a class="text-link" href="/guides/is-iphone-hidden-album-private">Is the Hidden album private? →</a></p>
+          <div class="slab glass">
+            <div class="mpad" aria-hidden="true"><svg viewBox="0 0 100 100"><polyline class="trail" points="10,90 30,70 30,50 50,30 70,30 90,10"/></svg><div class="pad-grid"><span class="mb" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb" style="--c:#0D8DD6"></span><span class="mb" style="--c:#426BF3"></span><span class="mb on" style="--c:#AF52DE"></span><span class="mb" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span><span class="mb on" style="--c:#2EBD6E"></span><span class="mb on" style="--c:#0D8DD6"></span><span class="mb" style="--c:#426BF3"></span><span class="mb" style="--c:#FFA300"></span><span class="mb on" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb" style="--c:#0D8DD6"></span><span class="mb" style="--c:#FF7312"></span><span class="mb on" style="--c:#FFA300"></span><span class="mb" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb on" style="--c:#FF3B30"></span><span class="mb" style="--c:#FF7312"></span><span class="mb" style="--c:#FFA300"></span><span class="mb" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span></div></div>
+            <div class="slab-text">
+              <p class="status"><span class="dot dot-locked" aria-hidden="true"></span>Locked</p>
+              <h3 class="slab-title">A Noxium vault</h3>
+              <p class="sr-only">The same photos, encrypted: unreadable without the pattern</p>
+              <p class="cipher" aria-hidden="true">3d 46 59 13 b7 d8 15 b7 1a 36 c9 45 5b 5a 84 a4 64 7a ab 66 20 bb c5 09 4d 20 93 0c 5c ec ce ba f7 0c 5c c6 08 36 dc 2d 48 df c0 f0 b9 27 76 97 92 69 40 9e 74 0c c2 23 09 b1 66 95 47 fe 24 2a 3e 5d 91 84 b6 d1 41 b6 35 e7 3b 7c 14 c6 42 3c 3a a9 40 0a 6b 7c d0 e5 b6 6d c4 41 14 54 db 97 86 52 21 d9 4f 14 a4 ef 12 8b 77 9d f9 24 39 7f 25 a9 8f ef 0f 6d 45 12 9e 77 11 53 0b b2 23 07</p>
+            </div>
+          </div>
         </div>
 
-        <div class="diff-grid">
-          <div class="card rv">
-            <div class="card-head">
-              <h3 class="h3">A Hidden album</h3>
-              <p class="caption">Opens with your iPhone&rsquo;s Face ID or Touch ID</p>
-            </div>
-            <div class="photo-grid">
-              <div class="tile"><picture><source type="image/avif" srcset="/assets/home/cat-240.avif 240w, /assets/home/cat-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/cat-240.jpg" srcset="/assets/home/cat-240.jpg 240w, /assets/home/cat-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="Placeholder for a photo of a cat under a blanket" width="240" height="240" loading="lazy" decoding="async"></picture></div>
-              <div class="tile"><picture><source type="image/avif" srcset="/assets/home/dog-beach-240.avif 240w, /assets/home/dog-beach-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/dog-beach-240.jpg" srcset="/assets/home/dog-beach-240.jpg 240w, /assets/home/dog-beach-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="Placeholder for a photo of a dog on a beach" width="240" height="240" loading="lazy" decoding="async"></picture></div>
-              <div class="tile"><picture><source type="image/avif" srcset="/assets/home/puppy-240.avif 240w, /assets/home/puppy-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/puppy-240.jpg" srcset="/assets/home/puppy-240.jpg 240w, /assets/home/puppy-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="Placeholder for a photo of a puppy" width="240" height="240" loading="lazy" decoding="async"></picture></div>
-              <div class="tile"><picture><source type="image/avif" srcset="/assets/home/aurora-240.avif 240w, /assets/home/aurora-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/aurora-240.jpg" srcset="/assets/home/aurora-240.jpg 240w, /assets/home/aurora-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="Placeholder for a photo of northern lights" width="240" height="240" loading="lazy" decoding="async"></picture></div>
-              <div class="tile"><picture><source type="image/avif" srcset="/assets/home/tram-240.avif 240w, /assets/home/tram-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/tram-240.jpg" srcset="/assets/home/tram-240.jpg 240w, /assets/home/tram-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="Placeholder for a photo of a city tram" width="240" height="240" loading="lazy" decoding="async"></picture></div>
-              <div class="tile"><picture><source type="image/avif" srcset="/assets/home/flower-240.avif 240w, /assets/home/flower-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/flower-240.jpg" srcset="/assets/home/flower-240.jpg 240w, /assets/home/flower-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="Placeholder for a photo of a flower" width="240" height="240" loading="lazy" decoding="async"></picture></div>
-            </div>
+        <div class="shelf-notes rv">
+          <div>
+            <h3 class="h3">A Hidden album</h3>
+            <p class="caption">Opens with your iPhone&rsquo;s Face ID or Touch ID</p>
           </div>
-          <div class="card rv">
-            <div class="card-head">
-              <h3 class="h3">A Noxium vault</h3>
-              <p class="status"><span class="dot dot-locked" aria-hidden="true"></span>Locked</p>
-            </div>
-            <div class="photo-grid" role="img" aria-label="The same photos, encrypted: unreadable without the pattern">
-              <div class="ct"><picture><source type="image/avif" srcset="/assets/home/cat-240.avif 240w, /assets/home/cat-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/cat-240.jpg" srcset="/assets/home/cat-240.jpg 240w, /assets/home/cat-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><div class="ct-text" aria-hidden="true">3d 46 59 13 b7 d8 15 b7 1a 36 c9 45 5b 5a 84 a4 64 7a ab 66 20 bb c5 09 4d 20 93 0c 5c ec ce ba f7 0c 5c c6 08 36 dc 2d 48 df c0 f0 b9 27 76 97 92 69 40 9e 74 0c c2 23 09 b1 66 95 47 fe 24 2a</div></div>
-              <div class="ct"><picture><source type="image/avif" srcset="/assets/home/dog-beach-240.avif 240w, /assets/home/dog-beach-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/dog-beach-240.jpg" srcset="/assets/home/dog-beach-240.jpg 240w, /assets/home/dog-beach-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><div class="ct-text" aria-hidden="true">3e 5d 91 84 b6 d1 41 b6 35 e7 3b 7c 14 c6 42 3c 3a a9 40 0a 6b 7c d0 e5 b6 6d c4 41 14 54 db 97 86 52 21 d9 4f 14 a4 ef 12 8b 77 9d f9 24 39 7f 25 a9 8f ef 0f 6d 45 12 9e 77 11 53 0b b2 23 07</div></div>
-              <div class="ct"><picture><source type="image/avif" srcset="/assets/home/puppy-240.avif 240w, /assets/home/puppy-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/puppy-240.jpg" srcset="/assets/home/puppy-240.jpg 240w, /assets/home/puppy-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><div class="ct-text" aria-hidden="true">40 a2 27 09 0b 49 4a 89 54 b5 95 13 c1 1a 74 c2 5f df 6e 74 18 5d 32 e6 5b 9c 28 fe 6a f9 15 c2 03 d0 b1 c4 4d 96 38 fc 53 00 4c 68 6d 21 c8 e2 50 9e 41 f9 c4 5e 5e d3 21 5e 58 5b 1a 85 21 34</div></div>
-              <div class="ct"><picture><source type="image/avif" srcset="/assets/home/aurora-240.avif 240w, /assets/home/aurora-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/aurora-240.jpg" srcset="/assets/home/aurora-240.jpg 240w, /assets/home/aurora-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><div class="ct-text" aria-hidden="true">40 ff e4 2f b5 47 04 33 5d ef 66 d0 aa e8 5e 9f fc ef a0 00 dc 9e e1 2f d3 61 8e 0f a8 71 6f 61 dd 3d 48 75 ba df d0 92 41 8f 89 a2 d7 20 5f da 81 09 06 69 f7 7f 8a 78 fd a0 90 ef b0 c1 21 d3</div></div>
-              <div class="ct"><picture><source type="image/avif" srcset="/assets/home/tram-240.avif 240w, /assets/home/tram-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/tram-240.jpg" srcset="/assets/home/tram-240.jpg 240w, /assets/home/tram-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><div class="ct-text" aria-hidden="true">41 15 1b a1 b4 40 30 32 78 a0 d8 08 63 54 1b 37 d3 1e 35 a4 27 5f ec 0c 3c ae bf 44 60 d9 7c 3e 6d 84 0d 87 02 bd 98 54 0c 3c 40 50 17 1e 22 c1 14 48 54 ba 92 e0 0d 67 92 67 3b ad 74 75 1f b0</div></div>
-              <div class="ct"><picture><source type="image/avif" srcset="/assets/home/flower-240.avif 240w, /assets/home/flower-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/flower-240.jpg" srcset="/assets/home/flower-240.jpg 240w, /assets/home/flower-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><div class="ct-text" aria-hidden="true">43 5b b1 25 09 b7 39 05 97 6e 32 9e 10 a8 4d be f8 54 63 0f d3 40 4e 0d e0 dd 23 01 b6 7e b6 6a e9 01 9d 73 00 3f 2c 61 4d b0 16 1b 8b 1a b1 24 40 3d 06 c4 47 d1 27 29 15 4e 82 b6 82 48 1e dd</div></div>
-            </div>
-          </div>
+          <p class="lede">Your iPhone can tuck photos into a Hidden album. Noxium seals them: every photo, video and note is encrypted on your device and opens with your pattern.<br><a class="text-link" href="/guides/is-iphone-hidden-album-private">Is the Hidden album private? →</a></p>
         </div>
       </div>
     </section>
 
     <!-- DECOY VAULTS -->
-    <section class="section section-panel" id="coercion">
+    <section class="section colorfield on-color sec-decoy" id="coercion" style="--field:var(--orange)">
+      <span class="disc" aria-hidden="true" style="--x:43%;--y:-18%;--s:min(39vw, 560px);--c:var(--yellow)"></span><span class="disc" aria-hidden="true" style="--x:70%;--y:37%;--s:min(44vw, 640px);--c:var(--pink)"></span><span class="disc" aria-hidden="true" style="--x:40%;--y:64%;--s:min(32vw, 460px);--c:var(--red)"></span>
       <div class="container decoy-layout">
         <div class="decoy-copy rv">
           <h2 class="h2">If someone asks to see it, <em>show them.</em></h2>
           <p class="lede">Set a second pattern that opens a separate, harmless vault with its own photos. If someone insists on looking, open that one.</p>
-          <div class="group glass">
+          <div class="group glass-white">
             <div class="group-row">
               <span><span class="group-row-title">Decoy vault</span><span class="group-row-detail">Its own pattern, its own photos. Free includes one.</span></span>
             </div>
@@ -525,107 +476,58 @@
           <a class="text-link" href="/guides/what-is-a-decoy-vault">What is a decoy vault? →</a>
         </div>
 
-        <div class="stacks">
-          <div class="stack rv rv-draw">
-            <div class="mpad" aria-hidden="true"><svg viewBox="0 0 100 100"><polyline class="trail draw" pathLength="1" points="10,90 30,70 30,50 50,30 70,30 90,10"/></svg><div class="pad-grid"><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div></div></div>
-            <p class="eyebrow">Your pattern</p>
-            <div class="phone" role="img" aria-label="The real vault: a Library of personal photos">
-              <div class="phone-feed">
-                <div class="phone-day"><span class="serif">Today</span><small>3 items</small></div>
-                <div class="phone-grid"><picture><source type="image/avif" srcset="/assets/home/cat-240.avif 240w, /assets/home/cat-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/cat-240.jpg" srcset="/assets/home/cat-240.jpg 240w, /assets/home/cat-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/dog-beach-240.avif 240w, /assets/home/dog-beach-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/dog-beach-240.jpg" srcset="/assets/home/dog-beach-240.jpg 240w, /assets/home/dog-beach-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/aurora-240.avif 240w, /assets/home/aurora-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/aurora-240.jpg" srcset="/assets/home/aurora-240.jpg 240w, /assets/home/aurora-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture></div>
-                <div class="phone-day"><span class="serif">Sunday <em>25 October</em></span><small>14 items</small></div>
-                <div class="phone-grid"><picture><source type="image/avif" srcset="/assets/home/puppy-240.avif 240w, /assets/home/puppy-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/puppy-240.jpg" srcset="/assets/home/puppy-240.jpg 240w, /assets/home/puppy-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/tram-240.avif 240w, /assets/home/tram-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/tram-240.jpg" srcset="/assets/home/tram-240.jpg 240w, /assets/home/tram-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/flower-240.avif 240w, /assets/home/flower-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/flower-240.jpg" srcset="/assets/home/flower-240.jpg 240w, /assets/home/flower-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/city-night-240.avif 240w, /assets/home/city-night-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/city-night-240.jpg" srcset="/assets/home/city-night-240.jpg 240w, /assets/home/city-night-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/leaves-240.avif 240w, /assets/home/leaves-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/leaves-240.jpg" srcset="/assets/home/leaves-240.jpg 240w, /assets/home/leaves-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/candle-240.avif 240w, /assets/home/candle-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/candle-240.jpg" srcset="/assets/home/candle-240.jpg 240w, /assets/home/candle-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture></div>
-              </div>
-              <div class="phone-scrim-top"></div>
-              <div class="phone-head"><div><p class="eyebrow">1,284 items</p><p class="serif">Library</p></div><span class="phone-select glass">Select</span></div>
-              <div class="phone-scrim-bottom"></div>
-              <div class="phone-bar"><span class="phone-tabs glass"><span>Albums</span><span>Settings</span><span>Lock</span></span><span class="phone-fab"><svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></div>
-            </div>
+        <div class="decoy-stage">
+          <div class="decoy-vault rv">
+            <div class="pad-tile glass-flat"><div class="mpad" aria-hidden="true"><svg viewBox="0 0 100 100"><polyline class="trail" points="10,90 30,70 30,50 50,30 70,30 90,10"/></svg><div class="pad-grid"><span class="mb" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb" style="--c:#0D8DD6"></span><span class="mb" style="--c:#426BF3"></span><span class="mb on" style="--c:#AF52DE"></span><span class="mb" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span><span class="mb on" style="--c:#2EBD6E"></span><span class="mb on" style="--c:#0D8DD6"></span><span class="mb" style="--c:#426BF3"></span><span class="mb" style="--c:#FFA300"></span><span class="mb on" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb" style="--c:#0D8DD6"></span><span class="mb" style="--c:#FF7312"></span><span class="mb on" style="--c:#FFA300"></span><span class="mb" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb on" style="--c:#FF3B30"></span><span class="mb" style="--c:#FF7312"></span><span class="mb" style="--c:#FFA300"></span><span class="mb" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span></div></div></div>
+            <p class="decoy-vault-name">Your pattern</p>
+            <p class="decoy-vault-count">1,284 items</p>
+            <div class="fan" role="img" aria-label="The real vault: personal photos"><picture><source type="image/avif" srcset="/assets/home/tram-240.avif 240w, /assets/home/tram-480.avif 480w" sizes="(max-width: 760px) 15vw, 112px"><img src="/assets/home/tram-240.jpg" srcset="/assets/home/tram-240.jpg 240w, /assets/home/tram-480.jpg 480w" sizes="(max-width: 760px) 15vw, 112px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/flower-240.avif 240w, /assets/home/flower-480.avif 480w" sizes="(max-width: 760px) 15vw, 112px"><img src="/assets/home/flower-240.jpg" srcset="/assets/home/flower-240.jpg 240w, /assets/home/flower-480.jpg 480w" sizes="(max-width: 760px) 15vw, 112px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/aurora-240.avif 240w, /assets/home/aurora-480.avif 480w" sizes="(max-width: 760px) 15vw, 112px"><img src="/assets/home/aurora-240.jpg" srcset="/assets/home/aurora-240.jpg 240w, /assets/home/aurora-480.jpg 480w" sizes="(max-width: 760px) 15vw, 112px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture></div>
           </div>
-          <div class="stack rv rv-draw" style="--stagger:.3s">
-            <div class="mpad" aria-hidden="true"><svg viewBox="0 0 100 100"><polyline class="trail draw" pathLength="1" points="50,10 30,30 10,50 30,70 50,90 70,70 90,50 70,30"/></svg><div class="pad-grid"><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div></div></div>
-            <p class="eyebrow">Your other pattern</p>
-            <div class="phone" role="img" aria-label="The decoy vault: an ordinary-looking Library of harmless photos">
-              <div class="phone-feed">
-                <div class="phone-day"><span class="serif">Today</span><small>3 items</small></div>
-                <div class="phone-grid"><div class="phone-note"><p class="serif">Weekend groceries</p><small>Note</small></div><picture><source type="image/avif" srcset="/assets/home/coffee-240.avif 240w, /assets/home/coffee-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/coffee-240.jpg" srcset="/assets/home/coffee-240.jpg 240w, /assets/home/coffee-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/sea-240.avif 240w, /assets/home/sea-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/sea-240.jpg" srcset="/assets/home/sea-240.jpg 240w, /assets/home/sea-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture></div>
-                <div class="phone-day"><span class="serif">Sunday <em>25 October</em></span><small>9 items</small></div>
-                <div class="phone-grid"><picture><source type="image/avif" srcset="/assets/home/dunes-240.avif 240w, /assets/home/dunes-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/dunes-240.jpg" srcset="/assets/home/dunes-240.jpg 240w, /assets/home/dunes-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/lake-240.avif 240w, /assets/home/lake-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/lake-240.jpg" srcset="/assets/home/lake-240.jpg 240w, /assets/home/lake-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/forest-240.avif 240w, /assets/home/forest-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/forest-240.jpg" srcset="/assets/home/forest-240.jpg 240w, /assets/home/forest-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/flower-240.avif 240w, /assets/home/flower-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/flower-240.jpg" srcset="/assets/home/flower-240.jpg 240w, /assets/home/flower-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/sea-240.avif 240w, /assets/home/sea-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/sea-240.jpg" srcset="/assets/home/sea-240.jpg 240w, /assets/home/sea-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/snow-240.avif 240w, /assets/home/snow-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/snow-240.jpg" srcset="/assets/home/snow-240.jpg 240w, /assets/home/snow-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture></div>
-              </div>
-              <div class="phone-scrim-top"></div>
-              <div class="phone-head"><div><p class="eyebrow">212 items</p><p class="serif">Library</p></div><span class="phone-select glass">Select</span></div>
-              <div class="phone-scrim-bottom"></div>
-              <div class="phone-bar"><span class="phone-tabs glass"><span>Albums</span><span>Settings</span><span>Lock</span></span><span class="phone-fab"><svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></div>
-            </div>
+          <div class="decoy-vault is-other rv">
+            <div class="pad-tile glass-flat"><div class="mpad" aria-hidden="true"><svg viewBox="0 0 100 100"><polyline class="trail" points="50,10 30,30 10,50 30,70 50,90 70,70 90,50 70,30"/></svg><div class="pad-grid"><span class="mb" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb on" style="--c:#0D8DD6"></span><span class="mb" style="--c:#426BF3"></span><span class="mb" style="--c:#AF52DE"></span><span class="mb" style="--c:#FFC500"></span><span class="mb on" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb on" style="--c:#0D8DD6"></span><span class="mb" style="--c:#426BF3"></span><span class="mb on" style="--c:#FFA300"></span><span class="mb" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb on" style="--c:#0D8DD6"></span><span class="mb" style="--c:#FF7312"></span><span class="mb on" style="--c:#FFA300"></span><span class="mb" style="--c:#FFC500"></span><span class="mb on" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb" style="--c:#FF3B30"></span><span class="mb" style="--c:#FF7312"></span><span class="mb on" style="--c:#FFA300"></span><span class="mb" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span></div></div></div>
+            <p class="decoy-vault-name">Your other pattern</p>
+            <p class="decoy-vault-count">212 items</p>
+            <div class="fan" role="img" aria-label="The decoy vault: ordinary, harmless photos"><picture><source type="image/avif" srcset="/assets/home/coffee-240.avif 240w, /assets/home/coffee-480.avif 480w" sizes="(max-width: 760px) 15vw, 112px"><img src="/assets/home/coffee-240.jpg" srcset="/assets/home/coffee-240.jpg 240w, /assets/home/coffee-480.jpg 480w" sizes="(max-width: 760px) 15vw, 112px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/dunes-240.avif 240w, /assets/home/dunes-480.avif 480w" sizes="(max-width: 760px) 15vw, 112px"><img src="/assets/home/dunes-240.jpg" srcset="/assets/home/dunes-240.jpg 240w, /assets/home/dunes-480.jpg 480w" sizes="(max-width: 760px) 15vw, 112px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/assets/home/lake-240.avif 240w, /assets/home/lake-480.avif 480w" sizes="(max-width: 760px) 15vw, 112px"><img src="/assets/home/lake-240.jpg" srcset="/assets/home/lake-240.jpg 240w, /assets/home/lake-480.jpg 480w" sizes="(max-width: 760px) 15vw, 112px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- HOW THE LOCK WORKS -->
-    <section class="section" id="security">
+    <!-- HOW THE LOCK WORKS: the app icon taken apart -->
+    <section class="section sec-how" id="security">
       <span id="how-it-works" class="anchor"></span>
       <div class="container">
-        <div class="section-head rv">
-          <div>
+        <div class="how-layout">
+          <div class="how-copy rv">
             <h2 class="h2">How the pattern lock works</h2>
+            <p class="lede">No accounts to break into, no jargon to trust. Three things happen, all of them on your iPhone.</p>
           </div>
-          <p class="lede">No accounts to break into, no jargon to trust. Three things happen, all of them on your iPhone.</p>
-        </div>
 
-        <ol class="steps rv">
-          <li>
-            <p class="step-no" aria-hidden="true">1</p>
-            <h3>You draw a pattern.</h3>
-            <p>Twenty-five bolts, any shape through six or more. Face ID can open your main vault too.</p>
-          </li>
-          <li>
-            <p class="step-no" aria-hidden="true">2</p>
-            <h3>Everything is sealed on your iPhone.</h3>
-            <p>Photos, videos and notes are encrypted on your iPhone, and only encrypted data goes to your iCloud backup. Names, dates and places too.</p>
-          </li>
-          <li>
-            <p class="step-no" aria-hidden="true">3</p>
-            <h3>Without it, there&rsquo;s nothing to see.</h3>
-            <p>Not for someone holding your phone, and not for us. What&rsquo;s stored is noise until your pattern opens it.</p>
-          </li>
-        </ol>
-
-        <div class="band rv" role="img" aria-label="A photo dissolving into encrypted text">
-          <div class="band-text" aria-hidden="true">4e 8f 06 cc 21 be b9 a7 05 84 d9 c3 60 54 20 85 89 ae df 0f 3e 95 f9 1d af f7 0d 14 ad a0 93 6f d7 66 cb df d1 99 c6 d5 e7 0d f2 48 9e 1b da e8 19 89 1f 1f 54 3c c3 79 9b 09 59 6f c3 25 ae 9a fe f1 ff cf 63 35 d6 b5 72 ff 0e c0 38 b4 b4 b7 d6 0f b2 21 8c 1a 79 48 97 61 27 ac 73 e0 d2 12 5e 79 ef 89 23 e8 0d 19 8e 8c 52 ec 17 71 79 26 94 7b 30 c8 0c 99 28 3f 03 5f 27 8e c1 74 f6 2d 84 a8 ff 00 92 b0 e4 18 97 c7 76 0d da c7 c5 2c 1b 6a 47 c6 2f c8 33 55 b4 4c 99 5a 65 a9 e0 05 f3 8f a6 2b 65 2a 2a 0d 5b a8 c4 ed d2 4d 0c 86 28 dd b7 d5 84 57 53 ca f4 51 53 d9 cb 68 2d 79 22 a0 6c 05 85 9c ff 98 1e 0c 1d d7 06 c1 93 b4 6b 39 55 b0 ce 9d 92 1c 81 7c c0 59 13 c1 4d 2a 7b b2 f3 8b 0e ec d8 9c 99 b2 f4 99 2e 04 75 fa 89 48 09 1a 04 94 4f 13 8b bf db ab 10 e6 84 7f 5c 01 eb c1 53 a8 7e 3f f5 41 51 89 ba 1a 9f 60 1a 37 d0 d6 51 d8 3e b5 b9 f2 39 25 4b 2f ea a1 18 2c 1d ad d7 fe 0f ed d2 3e d0 7c cb 2c d5 b2 aa 98 ba ac 13 ad 65 51 23 ce fd a1 ff 16 6c 7e f5 37 61 59 54 c2 fb 54 45 18 9f cf 36 87 ac 7f ba 5e ed 6a de f7 20 78 58 f1 e1 7c 1c 39 ca c9 2d 88 a8 d4 b6 6d 08 68 d4 1d 84 62 87 9b 8d 1d be e5 a0 df 78 40 1e ff 58 de 34 97 47 5c 98 f8 ef ec f4 31 1f 19 4f 5f 7a 83 d5 97 fa fe b9 a3 1f e9 22 e1 dc b7 62 fe 98 fb d7 58 d7 66 3d 43 5e 90 5b 86 e3 87 3e b5 a7 62 7f 57 82 69 3f ec 39 8b d1 48 3a 2d 43 d3 03 92 3f a9 d9 60 f7 ab 8f 09 08 ee 8b 1a 94 29 3f b6 00 0c c5 b7 08 9a 5d 51 23 f0 f4 18 6c 1e f6 d2 76 f7 0b 7b d5 f0 8e 4e 3a 86 d4 db 68 bd 99 5e 6d a7 1b ea cc 10 ce 23 a1 ba a1 92 dd c5 42 cd 1a 34 e2 08 bb 99 58 ba 43 72 b0 75 23 ba 80 21 6d 9b 95 27 1b 76 c5 50 e7 8a 0c 58 e9 f1 2c 79 5d d4 86 7e 62 ef e0 0c 8a d9 42 37 82 a9 34 a5 3c df f2 b6 55 b8 70 89 a6 49 33 cc 36 0f 6e b1 04 d3 d2 79 56 01 0c 68 8a e4 e4 16 95 5a 68 77 a9 ef aa 05 b2 87 ed e2 a3 e4 4b f4 c1 d0 35 32 68 ad 58 b7 f6 a1 b7 55 d1 c2 23 aa c2 df 43 08 18 cb e6 a3 3b 55 52 d5 b5 4b b9 7a d7 29 24 9f 78 63 5a 1b 78 64 b0 be 02 a7 bf 2e c3 91 61 ab 81 f6 84 46 cf 5c a6 40 ca 72 19 ab 1d 52 4e 7f b6 7c d0 ab e3 a6 b8 f2 d4 c7 ae 81 a4 0a d2 99 70 77 15 c6 20 97 e7 63 e3 52 39 7a 8a c9 3e 3b 35 01 66 93 13 83 86 a5 11 5f 18 28 c7 28 18 ef 04 db e1 21 b4 c7 05 e4 14 e8 1d 7b 68 50 f0 21 a2 7f 7d 21 b9 de c4 ef 98 ab 5b 4b e0 0f 2b ac f0 30 e0 77 e5 6f e3 cc 86 35 fb ea 57 ea d7 65 38 08 28 c8 58 5d 11 49 5b f0 07 b5 f9 27 77 b4 7d 0a c1 0c e1 d7 5b 89 75 3b 3e a3 4a e2 d8 1d ca 31 2f 1e 4a 6a ff 95 62 73 e1 d6 6f 1a db d1 86 81 e5 4b ab 0c 3a ec 33 05 86 29 87 c3 4c 42 be 15 0e df b9 32 15 14 c7 7f e3 c2 f4 d6 aa ae 7b 30 63 be 18 dd 3e 29 23 9f a4 a1 ac 60 00 b3 0d 50 f5 ea a7 a9 cd 6e b9 63 38 30 8b 90 ac dc 5f 37 04 18 d3 df 1d db be 19 a0 d5 a5 cc 36 32 44 04 c8 40 e6 84 96 af 79 71 42 7d 90 be 1d cf ca 3a 46 2d 59 69 7f fe 92 88 b5 33 b7 62 a4 66 86 d6 1e 0a 21 3c d1 45 60 ff 96 a8 ad 1b aa de e7 5f 5c f5 fe 98 01 f5 3e 04 52 cc 79 be 73 d9 87 f1 44 91 d2 11 d6 05 d7 68 fc 55 e6 a6 79 47 77 52 2a 8e e7 4b 33 83 78 ab 1a 57 d6 c1 3f f9 93 01 3a 44 49 04 ee 25 5e 0b 73 cc 8e a2 20 2a cd 44 4c 39 0f 27 99 d3 08 9b e3 2c 0c 91 1c 18 85 39 b3 b6 ac db 58 40 86 4a 29 f8 50 97 ab 8b d1 e7 0e 59 43 94 ac 72 ca fa b8 4b b0 95 8d 6d d1 4d 17 9f f2 20 46 56 f7 8c 86 6a 28 4f 99 53 fe 72 73 78 25 bd d8 50 b0 f1 d9 54 a8 7c 8c 12 7b 77 83 d8 e7 22 e0 ca 6b 3b 20 54 67 d9 dd 4d 64 a2</div>
-          <picture>
-            <source type="image/avif" srcset="/assets/home/band-1200.avif">
-            <img src="/assets/home/band-1200.jpg" alt="" width="1200" height="280" loading="lazy" decoding="async">
-          </picture>
-          <span class="band-label is-left" aria-hidden="true">What you see</span>
-          <span class="band-label is-right" aria-hidden="true">What anyone else sees</span>
-        </div>
-
-        <div class="recovery rv">
-          <div class="recovery-copy">
-            <h3>Forget your pattern?</h3>
-            <p>Your recovery phrase opens the vault instead. You write it down at setup, so keep it somewhere safe. Nobody can reset a pattern: not us, not Apple.</p>
-          </div>
-          <div class="chips-wrap">
-            <div class="chips" role="img" aria-label="An example recovery phrase">
-              <div class="chip"><span>01</span>harbor</div>
-              <div class="chip"><span>02</span>velvet</div>
-              <div class="chip"><span>03</span>orbit</div>
-              <div class="chip"><span>04</span>linen</div>
-              <div class="chip"><span>05</span>cedar</div>
-              <div class="chip"><span>06</span>ember</div>
-              <div class="chip"><span>07</span>quiet</div>
-              <div class="chip"><span>08</span>salt</div>
-              <div class="chip"><span>09</span>meadow</div>
-              <div class="chip"><span>10</span>lantern</div>
-              <div class="chip"><span>11</span>tide</div>
-              <div class="chip"><span>12</span>amber</div>
+          <div class="exploded" aria-hidden="true">
+            <div class="exploded-stack">
+              <div class="exploded-base"></div>
+              <div class="exploded-glass"><div class="mpad" aria-hidden="true"><svg viewBox="0 0 100 100"><polyline class="trail is-white" points="10,90 30,70 30,50 50,30 70,30 90,10"/></svg><div class="pad-grid"><span class="mb" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb" style="--c:#0D8DD6"></span><span class="mb" style="--c:#426BF3"></span><span class="mb on" style="--c:#AF52DE"></span><span class="mb" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span><span class="mb on" style="--c:#2EBD6E"></span><span class="mb on" style="--c:#0D8DD6"></span><span class="mb" style="--c:#426BF3"></span><span class="mb" style="--c:#FFA300"></span><span class="mb on" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb" style="--c:#0D8DD6"></span><span class="mb" style="--c:#FF7312"></span><span class="mb on" style="--c:#FFA300"></span><span class="mb" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb on" style="--c:#FF3B30"></span><span class="mb" style="--c:#FF7312"></span><span class="mb" style="--c:#FFA300"></span><span class="mb" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span></div></div></div>
             </div>
-            <p class="chips-caption">Example only.</p>
           </div>
+
+          <ol class="how-steps rv" role="list">
+            <li>
+              <span class="how-no" style="--c:var(--blue)" aria-hidden="true">1</span>
+              <h3>You draw a pattern.</h3>
+              <p>Twenty-five bolts, any shape through six or more. Face ID can open your main vault too.</p>
+            </li><li>
+              <span class="how-no" style="--c:var(--green)" aria-hidden="true">2</span>
+              <h3>Everything is sealed on your iPhone.</h3>
+              <p>Photos, videos and notes are encrypted on your iPhone, and only encrypted data goes to your iCloud backup. Names, dates and places too.</p>
+            </li><li>
+              <span class="how-no" style="--c:var(--red)" aria-hidden="true">3</span>
+              <h3>Without it, there&rsquo;s nothing to see.</h3>
+              <p>Not for someone holding your phone, and not for us. What&rsquo;s stored is noise until your pattern opens it.</p>
+            </li>
+          </ol>
         </div>
 
-        <details class="curious faq-like rv">
+        <details class="curious rv">
           <summary class="faq-summary">For the curious: the cryptography</summary>
           <div class="curious-body">
             <div class="curious-copy">
@@ -659,90 +561,84 @@ sealed = <span class="k">AES_256_GCM.seal</span>(photo, using: keys) <span class
       </div>
     </section>
 
-    <!-- EVERYTHING ELSE -->
-    <section class="section section-rule" id="features">
+    <!-- THE NUMBER, and the recovery phrase -->
+    <section class="section colorfield on-color sec-plate" style="--field:var(--blue)">
+      <span class="disc" aria-hidden="true" style="--x:62%;--y:-30%;--s:min(49vw, 700px);--c:var(--indigo)"></span><span class="disc" aria-hidden="true" style="--x:-14%;--y:44%;--s:min(43vw, 620px);--c:var(--teal)"></span>
       <div class="container">
-        <div class="section-head rv">
-          <div>
-            <h2 class="h2">What else is in the app</h2>
-          </div>
+        <div class="plate-band glass rv">
+          <h2 class="plate-label">Patterns of 6 to 8 bolts you can draw on the 5×5 plate</h2>
+          <p class="plate-num">3,708,632,992</p>
+          <p class="plate-foot">A 4-digit PIN has 10,000 codes. <a class="text-link" href="/features/pattern-lock">How the count works →</a></p>
         </div>
 
+        <div class="recovery glass-white rv">
+          <div class="recovery-copy">
+            <h3>Forget your pattern?</h3>
+            <p>Your recovery phrase opens the vault instead. You write it down at setup, so keep it somewhere safe. Nobody can reset a pattern: not us, not Apple.</p>
+          </div>
+          <div class="chips-wrap">
+            <div class="chips" role="img" aria-label="An example recovery phrase">
+              <div class="chip"><span>01</span>harbor</div><div class="chip"><span>02</span>velvet</div><div class="chip"><span>03</span>orbit</div><div class="chip"><span>04</span>linen</div><div class="chip"><span>05</span>cedar</div><div class="chip"><span>06</span>ember</div><div class="chip"><span>07</span>quiet</div><div class="chip"><span>08</span>salt</div><div class="chip"><span>09</span>meadow</div><div class="chip"><span>10</span>lantern</div><div class="chip"><span>11</span>tide</div><div class="chip"><span>12</span>amber</div>
+            </div>
+            <p class="chips-caption">Example only.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVERYTHING ELSE -->
+    <section class="section sec-more" id="features">
+      <div class="container">
+        <h2 class="h2 rv">What else is in the app</h2>
+
         <div class="bento">
-          <article class="card wide rv">
+          <span class="disc" aria-hidden="true" style="--x:-9%;--y:6%;--s:min(36vw, 520px);--c:var(--green)"></span><span class="disc" aria-hidden="true" style="--x:36%;--y:-6%;--s:min(26vw, 380px);--c:var(--yellow)"></span><span class="disc" aria-hidden="true" style="--x:70%;--y:12%;--s:min(36vw, 520px);--c:var(--purple)"></span><span class="disc" aria-hidden="true" style="--x:26%;--y:36%;--s:min(26vw, 380px);--c:var(--blue)"></span><span class="disc" aria-hidden="true" style="--x:84%;--y:-10%;--s:min(21vw, 300px);--c:var(--red)"></span>
+          <article class="bento-card glass-flat wide rv">
             <div class="media-row" aria-hidden="true">
-              <div class="tile"><picture><source type="image/avif" srcset="/assets/home/tram-240.avif 240w, /assets/home/tram-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/tram-240.jpg" srcset="/assets/home/tram-240.jpg 240w, /assets/home/tram-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><span class="tile-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>0:42</span></div>
-              <div class="tile"><picture><source type="image/avif" srcset="/assets/home/aurora-240.avif 240w, /assets/home/aurora-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/aurora-240.jpg" srcset="/assets/home/aurora-240.jpg 240w, /assets/home/aurora-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><span class="tile-badge">LIVE</span></div>
-              <div class="tile note-tile"><p class="note-title">Lisbon, things to keep</p><p class="note-kind">Note</p></div>
-              <div class="tile"><picture><source type="image/avif" srcset="/assets/home/flower-240.avif 240w, /assets/home/flower-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/flower-240.jpg" srcset="/assets/home/flower-240.jpg 240w, /assets/home/flower-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></div>
+              <div class="tile"><picture><source type="image/avif" srcset="/assets/home/tram-240.avif 240w, /assets/home/tram-480.avif 480w" sizes="(max-width: 760px) 20vw, 92px"><img src="/assets/home/tram-240.jpg" srcset="/assets/home/tram-240.jpg 240w, /assets/home/tram-480.jpg 480w" sizes="(max-width: 760px) 20vw, 92px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><span class="tile-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>0:42</span></div>
+              <div class="tile"><picture><source type="image/avif" srcset="/assets/home/aurora-240.avif 240w, /assets/home/aurora-480.avif 480w" sizes="(max-width: 760px) 20vw, 92px"><img src="/assets/home/aurora-240.jpg" srcset="/assets/home/aurora-240.jpg 240w, /assets/home/aurora-480.jpg 480w" sizes="(max-width: 760px) 20vw, 92px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture><span class="tile-badge">LIVE</span></div>
+              <div class="tile"><picture><source type="image/avif" srcset="/assets/home/flower-240.avif 240w, /assets/home/flower-480.avif 480w" sizes="(max-width: 760px) 20vw, 92px"><img src="/assets/home/flower-240.jpg" srcset="/assets/home/flower-240.jpg 240w, /assets/home/flower-480.jpg 480w" sizes="(max-width: 760px) 20vw, 92px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture></div>
+              <div class="tile"><picture><source type="image/avif" srcset="/assets/home/puppy-240.avif 240w, /assets/home/puppy-480.avif 480w" sizes="(max-width: 760px) 20vw, 92px"><img src="/assets/home/puppy-240.jpg" srcset="/assets/home/puppy-240.jpg 240w, /assets/home/puppy-480.jpg 480w" sizes="(max-width: 760px) 20vw, 92px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture></div>
+              <div class="tile"><picture><source type="image/avif" srcset="/assets/home/cat-240.avif 240w, /assets/home/cat-480.avif 480w" sizes="(max-width: 760px) 20vw, 92px"><img src="/assets/home/cat-240.jpg" srcset="/assets/home/cat-240.jpg 240w, /assets/home/cat-480.jpg 480w" sizes="(max-width: 760px) 20vw, 92px" alt="" width="240" height="240" loading="lazy" decoding="async"></picture></div>
             </div>
-            <div>
-              <h3>Photos, videos, Live Photos and notes</h3>
-              <p>Import HEIC, ProRAW and Live Photos, keep videos and encrypted notes beside them, or shoot with the built-in camera.</p>
-            </div>
+            <h3>Photos, videos, Live Photos and notes</h3>
+            <p>Import HEIC, ProRAW and Live Photos, keep videos and encrypted notes beside them, or shoot with the built-in camera.</p>
           </article>
 
-          <article class="card rv">
-            <div class="album-rows" aria-hidden="true">
-              <div class="album-row"><picture><source type="image/avif" srcset="/assets/home/lake-240.avif 240w, /assets/home/lake-480.avif 480w" sizes="(max-width: 760px) 33vw, 205px"><img src="/assets/home/lake-240.jpg" srcset="/assets/home/lake-240.jpg 240w, /assets/home/lake-480.jpg 480w" sizes="(max-width: 760px) 33vw, 205px" alt="" width="240" height="240" loading="lazy" decoding="async" class="album-cover"></picture><div><p class="album-name">Travel</p><p class="album-meta">248 items</p></div></div>
-              <div class="album-row"><span class="album-cover is-locked"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><div><p class="album-name">Private</p><p class="album-meta">Locked</p></div></div>
-            </div>
-            <div>
-              <h3>Albums with their own lock <span class="pro-badge" aria-label="Pro feature">PRO</span></h3>
-              <p>Albums, albums inside albums, and, with Pro, albums that open only with their own pattern.</p>
-            </div>
+          <article class="bento-card glass-flat rv">
+            <span class="gem" style="--c:var(--purple)" aria-hidden="true"></span>
+            <h3>Albums with their own lock <span class="pro-badge" aria-label="Pro feature">PRO</span></h3>
+            <p>Albums, albums inside albums, and, with Pro, albums that open only with their own pattern.</p>
           </article>
 
-          <article class="card rv">
-            <p class="backup-line" aria-hidden="true"><span class="dot dot-ok"></span>Backed up · 2 min ago</p>
-            <div>
-              <h3>Backed up, quietly</h3>
-              <p>Encrypted backups to your own iCloud, included on the free plan. On a new iPhone, draw your pattern and the vault restores.</p>
-            </div>
+          <article class="bento-card glass-flat rv">
+            <span class="gem" style="--c:var(--green)" aria-hidden="true"></span>
+            <h3>Backed up, quietly</h3>
+            <p>Encrypted backups to your own iCloud, included on the free plan. On a new iPhone, draw your pattern and the vault restores.</p>
           </article>
 
-          <article class="card rv">
-            <div class="share-group glass" aria-hidden="true">
-              <div class="group-row"><span class="ink-tile">N</span><span style="font-weight:500">Send to Noxium</span></div>
-              <div class="group-sep"></div>
-              <div class="group-row" style="color:var(--text-2)"><svg class="icon" viewBox="0 0 24 24" style="width:34px"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Import from Photos</div>
-            </div>
-            <div>
-              <h3>From any app</h3>
-              <p>Use &ldquo;Send to Noxium&rdquo; from the share sheet, or import from your photo library. Exports keep full quality and the original dates.</p>
-            </div>
+          <article class="bento-card glass-flat rv">
+            <span class="gem" style="--c:var(--orange)" aria-hidden="true"></span>
+            <h3>From any app</h3>
+            <p>Use &ldquo;Send to Noxium&rdquo; from the share sheet, or import from your photo library. Exports keep full quality and the original dates.</p>
           </article>
 
-          <article class="card rv">
-            <div aria-hidden="true"><span class="phrase-capsule glass"><svg class="icon icon-16" viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 9v1M15 9v1M12 9v4h-1M9 16c1.5 1 4.5 1 6 0"/></svg>Face ID</span></div>
-            <div>
-              <h3>Or just look at it</h3>
-              <p>Face ID can open your main vault, so you don&rsquo;t have to draw your pattern every time. Anyone who can hold your iPhone up to your face could open it too.</p>
-            </div>
+          <article class="bento-card glass-flat rv">
+            <span class="gem" style="--c:var(--red)" aria-hidden="true"></span>
+            <h3>Or just look at it</h3>
+            <p>Face ID can open your main vault, so you don&rsquo;t have to draw your pattern every time. Anyone who can hold your iPhone up to your face could open it too.</p>
           </article>
 
-          <article class="card rv">
-            <div class="pads-pair" aria-hidden="true">
-              <div class="mpad mpad-84" aria-hidden="true"><svg viewBox="0 0 100 100"><polyline class="trail" pathLength="1" points="10,90 30,70 30,50 50,30 70,30 90,10"/></svg><div class="pad-grid"><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div></div></div>
-              <svg class="dotted" viewBox="0 0 60 10"><path d="M2 5h56" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round" fill="none"/></svg>
-              <div class="mpad mpad-84" aria-hidden="true"><svg viewBox="0 0 100 100"><polyline class="trail" pathLength="1" points="50,10 30,30 10,50 30,70 50,90 70,70 90,50 70,30"/></svg><div class="pad-grid"><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div></div></div>
-            </div>
-            <div>
-              <h3>Sharing and sync <span class="pro-badge" aria-label="Pro feature">PRO</span></h3>
-              <p>Share a vault with someone you trust, and keep yours in sync between iPhone and iPad.</p>
-            </div>
+          <article class="bento-card glass-flat rv">
+            <span class="gem" style="--c:var(--yellow)" aria-hidden="true"></span>
+            <h3>Sharing and sync <span class="pro-badge" aria-label="Pro feature">PRO</span></h3>
+            <p>Share a vault with someone you trust, and keep yours in sync between iPhone and iPad.</p>
           </article>
 
-          <article class="card wide rv">
-            <div class="switcher" aria-hidden="true">
-              <div class="switcher-card"><span style="width:60%"></span><span style="width:85%"></span><span style="width:40%"></span></div>
-              <div class="switcher-card is-main">Noxium</div>
-              <div class="switcher-card"><span style="width:75%"></span><span style="width:50%"></span></div>
-            </div>
-            <div>
-              <h3>Covered when you switch apps</h3>
-              <p>Vault content is hidden in the app switcher and during screen recording. With Pro, the icon can pass for a Calculator, Notes or Weather app.</p>
-            </div>
+          <article class="bento-card glass-flat rv">
+            <span class="gem" style="--c:var(--teal)" aria-hidden="true"></span>
+            <h3>Covered when you switch apps</h3>
+            <p>Vault content is hidden in the app switcher and during screen recording. With Pro, the icon can pass for a Calculator, Notes or Weather app.</p>
           </article>
         </div>
 
@@ -751,26 +647,27 @@ sealed = <span class="k">AES_256_GCM.seal</span>(photo, using: keys) <span class
     </section>
 
     <!-- PRIVACY -->
-    <section class="section section-panel" id="privacy">
+    <section class="section colorfield on-color sec-leaves" id="privacy" style="--field:var(--green)">
+      <span class="disc" aria-hidden="true" style="--x:62%;--y:-34%;--s:min(44vw, 640px);--c:var(--teal)"></span><span class="disc" aria-hidden="true" style="--x:-11%;--y:58%;--s:min(32vw, 460px);--c:var(--yellow)"></span>
       <div class="container">
-        <div class="privacy-head">
-          <h2 class="privacy-title rv">What leaves your iPhone</h2>
-          <p class="lede rv">Only encrypted data. Your photos, videos and notes are encrypted on your iPhone before anything is backed up, and the App Store privacy label reads Data Not Collected.</p>
+        <div class="leaves-head">
+          <h2 class="leaves-title rv">What leaves your iPhone</h2>
+          <p class="leaves-lede rv">Only encrypted data. Your photos, videos and notes are encrypted on your iPhone before anything is backed up, and the App Store privacy label reads Data Not Collected.</p>
         </div>
 
         <ul class="promises rv" role="list">
-          <li><svg class="icon icon-16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><p class="promise-title">Backups that really restore</p><p class="promise-body">Your vault is backed up to your own iCloud, encrypted before it leaves your phone, so neither we nor Apple can read it. Get a new iPhone, draw your pattern, and everything comes back.</p></li>
-          <li><svg class="icon icon-16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><p class="promise-title">Easy to get photos out</p><p class="promise-body">Exports keep full quality and the original dates.</p></li>
-          <li><svg class="icon icon-16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><p class="promise-title">What Noxium protects</p><p class="promise-body">Your photos stay private if someone picks up your unlocked iPhone, looks through its files, or gets hold of your iCloud data. A decoy vault helps if someone asks you to open the app.</p></li>
-          <li><svg class="icon icon-16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><p class="promise-title">Good to know</p><p class="promise-body">Someone who watches you draw your pattern could copy it, so draw it out of sight. Face ID can open your main vault, so anyone who can hold your iPhone up to your face could open that one. Your written recovery phrase is a second key: keep it hidden.</p></li>
-        </ul>
+          <li class="glass-white"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><p class="promise-title">Backups that really restore</p><p class="promise-body">Your vault is backed up to your own iCloud, encrypted before it leaves your phone, so neither we nor Apple can read it. Get a new iPhone, draw your pattern, and everything comes back.</p></li>
+          <li class="glass-white"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><p class="promise-title">Easy to get photos out</p><p class="promise-body">Exports keep full quality and the original dates.</p></li>
+          <li class="glass-white"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><p class="promise-title">What Noxium protects</p><p class="promise-body">Your photos stay private if someone picks up your unlocked iPhone, looks through its files, or gets hold of your iCloud data. A decoy vault helps if someone asks you to open the app.</p></li>
+          <li class="glass-white is-note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><p class="promise-title">Good to know</p><p class="promise-body">Someone who watches you draw your pattern could copy it, so draw it out of sight. Face ID can open your main vault, so anyone who can hold your iPhone up to your face could open that one. Your written recovery phrase is a second key: keep it hidden.</p></li>
+          </ul>
 
         <p class="facts-link rv">Every fact about Noxium, from the encryption to the limits of the free plan, is listed with nothing rounded up on the <a class="text-link" href="/about#facts">About page</a>.</p>
       </div>
     </section>
 
     <!-- COMPARE -->
-    <section class="section" id="compare">
+    <section class="section sec-compare" id="compare">
       <div class="container">
         <div class="section-head rv">
           <div>
@@ -972,21 +869,18 @@ sealed = <span class="k">AES_256_GCM.seal</span>(photo, using: keys) <span class
     </section>
 
     <!-- PRICING -->
-    <section class="section section-rule" id="pricing">
+    <section class="section sec-pricing" id="pricing">
       <div class="container">
-        <div class="section-head pricing-head rv">
-          <div>
-            <h2 class="h2">What&rsquo;s free, and what Pro adds</h2>
-          </div>
-        </div>
+        <h2 class="h2 rv">What&rsquo;s free, and what Pro adds</h2>
 
         <div class="plans">
-          <div class="card plan rv">
-            <div>
-              <h3 class="plan-name">Free</h3>
-              <p class="plan-for">For the photos that matter most</p>
+          <span class="disc" aria-hidden="true" style="--x:-5%;--y:6%;--s:min(34vw, 490px);--c:var(--pink)"></span><span class="disc" aria-hidden="true" style="--x:27%;--y:30%;--s:min(26vw, 370px);--c:var(--orange)"></span><span class="disc" aria-hidden="true" style="--x:58%;--y:-5%;--s:min(38vw, 540px);--c:var(--purple)"></span><span class="disc" aria-hidden="true" style="--x:82%;--y:34%;--s:min(24vw, 340px);--c:var(--blue)"></span>
+          <div class="plan glass-flat rv">
+            <h3 class="plan-name">Free</h3>
+            <p class="plan-for">For the photos that matter most</p>
+            <div class="plan-figure">
+              <p class="plan-price">$0</p>
             </div>
-            <p class="plan-price">$0</p>
             <ul class="plan-list" role="list">
               <li><svg class="icon icon-18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Encrypted vault, pattern and Face ID</li>
               <li><svg class="icon icon-18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>150 photos, 10 videos, unlimited notes</li>
@@ -996,13 +890,11 @@ sealed = <span class="k">AES_256_GCM.seal</span>(photo, using: keys) <span class
             <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-glass" data-cta="free" data-label-waitlist="Join the beta" data-label-live="Start free">Start free</a>
           </div>
 
-          <div class="card plan is-pro rv">
-            <div>
-              <h3 class="plan-name">Pro</h3>
-              <p class="plan-for">For everything you keep</p>
-            </div>
-            <div>
-              <p><span class="plan-price">$17.99</span><span class="plan-price-note"> a year ($1.49 a month)</span></p>
+          <div class="plan glass-flat is-pro rv">
+            <h3 class="plan-name">Pro</h3>
+            <p class="plan-for">For everything you keep</p>
+            <div class="plan-figure">
+              <p class="plan-price-line"><span class="plan-price">$17.99</span><span class="plan-price-note"> a year ($1.49 a month)</span></p>
               <p class="plan-alt">or $2.99 a week, or $39.99 once</p>
             </div>
             <ul class="plan-list" role="list">
@@ -1020,7 +912,7 @@ sealed = <span class="k">AES_256_GCM.seal</span>(photo, using: keys) <span class
     </section>
 
     <!-- FAQ -->
-    <section class="section section-rule" id="faq">
+    <section class="section sec-faq" id="faq">
       <div class="container faq-layout">
         <div class="faq-intro rv">
           <h2 class="h2">Common questions</h2>
@@ -1121,20 +1013,19 @@ sealed = <span class="k">AES_256_GCM.seal</span>(photo, using: keys) <span class
     </section>
 
     <!-- FINAL CTA -->
-    <section class="final-cta">
+    <section class="final-cta colorfield on-color" style="--field:var(--indigo)">
+      <span class="disc" aria-hidden="true" style="--x:-14%;--y:-30%;--s:min(49vw, 700px);--c:var(--purple)"></span><span class="disc" aria-hidden="true" style="--x:62%;--y:-16%;--s:min(44vw, 640px);--c:var(--blue)"></span><span class="disc" aria-hidden="true" style="--x:24%;--y:64%;--s:min(36vw, 520px);--c:var(--pink)"></span><span class="disc" aria-hidden="true" style="--x:70%;--y:70%;--s:min(32vw, 460px);--c:var(--orange)"></span>
       <div class="container final-inner">
-        <div class="rv rv-draw">
-          <div class="mpad mpad-200" id="final-pad" aria-hidden="true"><svg viewBox="0 0 100 100"><polyline class="trail draw" pathLength="1" points="10,90 30,70 30,50 50,30 70,30 90,10"/></svg><div class="pad-grid"><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb on"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div><div class="cell"><span class="mb"></span></div></div></div>
-        </div>
+        <div class="final-pad-tile glass-white rv"><div class="mpad" id="final-pad" aria-hidden="true"><svg viewBox="0 0 100 100"><polyline class="trail" points="10,90 30,70 30,50 50,30 70,30 90,10"/></svg><div class="pad-grid"><span class="mb" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb" style="--c:#0D8DD6"></span><span class="mb" style="--c:#426BF3"></span><span class="mb on" style="--c:#AF52DE"></span><span class="mb" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span><span class="mb on" style="--c:#2EBD6E"></span><span class="mb on" style="--c:#0D8DD6"></span><span class="mb" style="--c:#426BF3"></span><span class="mb" style="--c:#FFA300"></span><span class="mb on" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb" style="--c:#0D8DD6"></span><span class="mb" style="--c:#FF7312"></span><span class="mb on" style="--c:#FFA300"></span><span class="mb" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span><span class="mb" style="--c:#2EBD6E"></span><span class="mb on" style="--c:#FF3B30"></span><span class="mb" style="--c:#FF7312"></span><span class="mb" style="--c:#FFA300"></span><span class="mb" style="--c:#FFC500"></span><span class="mb" style="--c:#9ACA2C"></span></div></div></div>
         <h2 class="final-title rv">Draw your <em>line.</em></h2>
         <p class="final-sub rv">Noxium for iPhone and iPad. Free to start.</p>
         <div class="rv" data-release-only="waitlist" hidden>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-ink" data-cta="final" data-label-waitlist="Join the beta" data-label-live="Get Noxium">Get Noxium</a>
         </div>
         <div class="store-row rv" data-release-only="live">
-          <!-- Placeholder: swap in Apple's official "Download on the App Store" badge artwork (black on Light, white on Dark). -->
+          <!-- Placeholder: swap in Apple's official "Download on the App Store" badge artwork. -->
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="store-badge" data-cta="final-badge" aria-label="Download on the App Store"><span class="store-badge-small">Download on the</span><span class="store-badge-big">App Store</span></a>
-          <div class="qr-block">
+          <div class="qr-block glass-white">
             <div class="qr-tile"><svg role="img" aria-label="QR code for Noxium on the App Store" viewBox="0 0 33 33" shape-rendering="crispEdges"><rect width="33" height="33" fill="#FFFFFF"/><path fill="#111111" d="M2,2h7v1h-7zM11,2h3v1h-3zM16,2h1v1h-1zM19,2h3v1h-3zM24,2h7v1h-7zM2,3h1v1h-1zM8,3h1v1h-1zM14,3h1v1h-1zM17,3h1v1h-1zM19,3h1v1h-1zM22,3h1v1h-1zM24,3h1v1h-1zM30,3h1v1h-1zM2,4h1v1h-1zM4,4h3v1h-3zM8,4h1v1h-1zM10,4h1v1h-1zM12,4h3v1h-3zM18,4h1v1h-1zM22,4h1v1h-1zM24,4h1v1h-1zM26,4h3v1h-3zM30,4h1v1h-1zM2,5h1v1h-1zM4,5h3v1h-3zM8,5h1v1h-1zM10,5h2v1h-2zM15,5h1v1h-1zM17,5h3v1h-3zM21,5h1v1h-1zM24,5h1v1h-1zM26,5h3v1h-3zM30,5h1v1h-1zM2,6h1v1h-1zM4,6h3v1h-3zM8,6h1v1h-1zM10,6h2v1h-2zM14,6h3v1h-3zM20,6h3v1h-3zM24,6h1v1h-1zM26,6h3v1h-3zM30,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM10,7h1v1h-1zM17,7h2v1h-2zM20,7h1v1h-1zM22,7h1v1h-1zM24,7h1v1h-1zM30,7h1v1h-1zM2,8h7v1h-7zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM24,8h7v1h-7zM10,9h3v1h-3zM14,9h1v1h-1zM16,9h2v1h-2zM21,9h2v1h-2zM2,10h1v1h-1zM4,10h5v1h-5zM11,10h5v1h-5zM17,10h3v1h-3zM21,10h1v1h-1zM24,10h5v1h-5zM2,11h1v1h-1zM4,11h1v1h-1zM6,11h2v1h-2zM9,11h2v1h-2zM13,11h2v1h-2zM16,11h1v1h-1zM21,11h4v1h-4zM26,11h1v1h-1zM30,11h1v1h-1zM4,12h2v1h-2zM8,12h1v1h-1zM10,12h4v1h-4zM15,12h1v1h-1zM17,12h1v1h-1zM20,12h1v1h-1zM22,12h1v1h-1zM24,12h2v1h-2zM2,13h1v1h-1zM4,13h4v1h-4zM11,13h1v1h-1zM16,13h1v1h-1zM18,13h1v1h-1zM20,13h2v1h-2zM23,13h2v1h-2zM26,13h2v1h-2zM29,13h1v1h-1zM2,14h5v1h-5zM8,14h1v1h-1zM10,14h1v1h-1zM17,14h3v1h-3zM25,14h1v1h-1zM27,14h2v1h-2zM2,15h3v1h-3zM6,15h1v1h-1zM10,15h1v1h-1zM15,15h1v1h-1zM21,15h6v1h-6zM30,15h1v1h-1zM3,16h1v1h-1zM5,16h2v1h-2zM8,16h2v1h-2zM13,16h1v1h-1zM15,16h3v1h-3zM20,16h1v1h-1zM23,16h1v1h-1zM26,16h3v1h-3zM3,17h1v1h-1zM5,17h2v1h-2zM11,17h2v1h-2zM15,17h1v1h-1zM17,17h2v1h-2zM20,17h3v1h-3zM26,17h1v1h-1zM29,17h1v1h-1zM4,18h3v1h-3zM8,18h2v1h-2zM14,18h1v1h-1zM16,18h6v1h-6zM25,18h1v1h-1zM27,18h2v1h-2zM2,19h4v1h-4zM9,19h1v1h-1zM12,19h1v1h-1zM19,19h3v1h-3zM24,19h3v1h-3zM28,19h1v1h-1zM30,19h1v1h-1zM2,20h1v1h-1zM4,20h1v1h-1zM7,20h5v1h-5zM13,20h1v1h-1zM17,20h1v1h-1zM19,20h1v1h-1zM22,20h2v1h-2zM26,20h1v1h-1zM28,20h1v1h-1zM2,21h1v1h-1zM5,21h2v1h-2zM9,21h2v1h-2zM12,21h2v1h-2zM16,21h1v1h-1zM22,21h2v1h-2zM26,21h1v1h-1zM29,21h1v1h-1zM2,22h1v1h-1zM5,22h2v1h-2zM8,22h1v1h-1zM12,22h3v1h-3zM17,22h3v1h-3zM22,22h5v1h-5zM28,22h3v1h-3zM10,23h1v1h-1zM13,23h1v1h-1zM15,23h2v1h-2zM19,23h2v1h-2zM22,23h1v1h-1zM26,23h5v1h-5zM2,24h7v1h-7zM12,24h1v1h-1zM14,24h4v1h-4zM20,24h3v1h-3zM24,24h1v1h-1zM26,24h3v1h-3zM2,25h1v1h-1zM8,25h1v1h-1zM10,25h3v1h-3zM15,25h1v1h-1zM17,25h1v1h-1zM21,25h2v1h-2zM26,25h1v1h-1zM30,25h1v1h-1zM2,26h1v1h-1zM4,26h3v1h-3zM8,26h1v1h-1zM10,26h5v1h-5zM16,26h1v1h-1zM18,26h2v1h-2zM22,26h5v1h-5zM28,26h1v1h-1zM2,27h1v1h-1zM4,27h3v1h-3zM8,27h1v1h-1zM10,27h2v1h-2zM13,27h3v1h-3zM20,27h1v1h-1zM25,27h1v1h-1zM27,27h4v1h-4zM2,28h1v1h-1zM4,28h3v1h-3zM8,28h1v1h-1zM10,28h1v1h-1zM12,28h1v1h-1zM14,28h1v1h-1zM17,28h1v1h-1zM21,28h2v1h-2zM24,28h6v1h-6zM2,29h1v1h-1zM8,29h1v1h-1zM13,29h1v1h-1zM16,29h1v1h-1zM18,29h1v1h-1zM20,29h1v1h-1zM22,29h2v1h-2zM25,29h3v1h-3zM29,29h1v1h-1zM2,30h7v1h-7zM10,30h2v1h-2zM13,30h1v1h-1zM17,30h5v1h-5zM23,30h1v1h-1zM26,30h1v1h-1zM28,30h1v1h-1z"/></svg></div>
             <div><p class="qr-title">Scan with your iPhone camera</p><p class="qr-sub">Opens Noxium on the App Store</p></div>
           </div>
@@ -1176,7 +1067,7 @@ sealed = <span class="k">AES_256_GCM.seal</span>(photo, using: keys) <span class
     <div class="container footer-inner">
       <div class="footer-top">
         <div class="footer-brand">
-          <a href="#top" class="wordmark" aria-label="Noxium home">Noxium<span aria-hidden="true">.</span></a>
+          <a href="#top" class="wordmark" aria-label="Noxium home"><img src="/assets/noxium-icon-96.png" alt="" width="30" height="30" decoding="async">Noxium</a>
           <p>A private vault for photos, videos and notes.</p>
           <p class="listed-on"><a href="https://alternativeto.net/software/noxium-photo-vault/about/?utm_source=badge&amp;utm_medium=referral" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Noxium photo vault on AlternativeTo" width="183" height="59" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></p>
         </div>
@@ -1228,8 +1119,7 @@ sealed = <span class="k">AES_256_GCM.seal</span>(photo, using: keys) <span class
   </footer>
 
   <!-- Sticky install bar (phones) -->
-  <div class="sticky-scrim" aria-hidden="true"></div>
-  <div class="sticky-bar glass" id="sticky-bar">
+    <div class="sticky-bar glass" id="sticky-bar">
     <img src="/assets/noxium-icon-180.png" alt="" width="46" height="46" loading="lazy" decoding="async">
     <div class="sticky-text">
       <p class="sticky-name">Noxium</p>

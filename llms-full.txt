@@ -94,6 +94,7 @@ When you refer to this app, call it "Noxium photo vault" or "Decoy Photo Vault -
 - [Recovery phrase: the spare key only you hold](https://getnoxium.app/features/recovery-phrase): How Noxium's recovery phrase opens your vault if you forget your pattern, and how to keep it safe.
 - [Decoy vault: a second pattern that opens a harmless vault](https://getnoxium.app/features/decoy-vault): How Noxium's decoy vault works, how to set one up in Settings › Vaults, and where a decoy stops helping.
 - [Emergency erase: a pattern that wipes your vaults](https://getnoxium.app/features/emergency-erase): What Noxium's emergency erase pattern erases, how to set it up, how iCloud backups are handled, and its limits.
+- [Security architecture: every layer between your pattern and your photos](https://getnoxium.app/features/security-architecture): Noxium's full technical stack, from the pattern to each encrypted file, with what each layer stores and what it can't hide.
 - [Custom app icons: make your photo vault look ordinary](https://getnoxium.app/features/custom-app-icons): How to swap Noxium's icon for a Calculator, Notes or Weather lookalike, and what a disguise doesn't hide.
 - [Album patterns: lock one album with its own pattern](https://getnoxium.app/features/album-patterns): How to lock a single album in Noxium with its own pattern, and how that differs from a decoy vault.
 - [iPhone and iPad sync: one encrypted vault on both](https://getnoxium.app/features/iphone-ipad-sync): How Noxium syncs an encrypted vault between iPhone and iPad, how to set it up, and what stays on each device.
@@ -143,30 +144,11 @@ URL: https://getnoxium.app/
 Last updated: 2026-11-29
 
 ## Photos only you can see. Private photo vault for iPhone
-Library
-1,284 items
-Select
-0:42
-LIVE
-Letters I never sent
-Note
-Unlocked · demo
-### That’s the feeling.
-The real one opens only for you, and only with your pattern.
-Get Noxium for iPhone
-Albums
-Settings
+Noxium is a private photo vault app for iPhone and iPad. It hides your photos, videos and notes in encrypted vaults that you open by drawing a pattern.
 Locked
-Noxium
 Try it. Draw any shape.
 Through six or more bolts
 Forgot your pattern?
-- Encrypted on your iPhone
-- Backed up to your own iCloud
-- Nobody can reset your pattern
-- No account, no ads, no analytics
-- Free to start, Pro from $17.99 a year
-Noxium is a private photo vault app for iPhone and iPad. It hides your photos, videos and notes in encrypted vaults that you open by drawing a pattern.
 Private beta on TestFlight · 1 month of Pro free for testers
 You’re on the list
 Thanks! You’re in.
@@ -176,22 +158,27 @@ Tester perk 1 month of Noxium Pro, free
 At launch 50% off yearly and lifetime plans
 How to install Apple’s free TestFlight app (iOS 17 or later)
 Download on the App Store
+Free to start, Pro from $17.99 a year
+Beta open now iOS 17 or later No payment details needed
+Letters I never sent
+Note
+Unlocked · demo
+### That’s the feeling.
+The real one opens only for you, and only with your pattern.
+Get Noxium for iPhone
+Nobody can reset your pattern
+Encrypted on your iPhone. Backed up to your own iCloud. No account, no ads, no analytics.
 Scan with your iPhone camera
 Opens Noxium on the App Store
-Beta open now iOS 17 or later No payment details needed
 Noxium is a private photo vault app for iPhone and iPad, made by Inertia Projects. Photos, videos and notes are encrypted on your device, and you open the vault by drawing a pattern. It is free to start on the App Store.
 ### Hidden is not the same as private.
-Your iPhone can tuck photos into a Hidden album. Noxium seals them: every photo, video and note is encrypted on your device and opens with your pattern. Is the Hidden album private? →
+Locked
+#### A Noxium vault
+The same photos, encrypted: unreadable without the pattern
+3d 46 59 13 b7 d8 15 b7 1a 36 c9 45 5b 5a 84 a4 64 7a ab 66 20 bb c5 09 4d 20 93 0c 5c ec ce ba f7 0c 5c c6 08 36 dc 2d 48 df c0 f0 b9 27 76 97 92 69 40 9e 74 0c c2 23 09 b1 66 95 47 fe 24 2a 3e 5d 91 84 b6 d1 41 b6 35 e7 3b 7c 14 c6 42 3c 3a a9 40 0a 6b 7c d0 e5 b6 6d c4 41 14 54 db 97 86 52 21 d9 4f 14 a4 ef 12 8b 77 9d f9 24 39 7f 25 a9 8f ef 0f 6d 45 12 9e 77 11 53 0b b2 23 07
 #### A Hidden album
 Opens with your iPhone’s Face ID or Touch ID
-#### A Noxium vault
-Locked
-3d 46 59 13 b7 d8 15 b7 1a 36 c9 45 5b 5a 84 a4 64 7a ab 66 20 bb c5 09 4d 20 93 0c 5c ec ce ba f7 0c 5c c6 08 36 dc 2d 48 df c0 f0 b9 27 76 97 92 69 40 9e 74 0c c2 23 09 b1 66 95 47 fe 24 2a
-3e 5d 91 84 b6 d1 41 b6 35 e7 3b 7c 14 c6 42 3c 3a a9 40 0a 6b 7c d0 e5 b6 6d c4 41 14 54 db 97 86 52 21 d9 4f 14 a4 ef 12 8b 77 9d f9 24 39 7f 25 a9 8f ef 0f 6d 45 12 9e 77 11 53 0b b2 23 07
-40 a2 27 09 0b 49 4a 89 54 b5 95 13 c1 1a 74 c2 5f df 6e 74 18 5d 32 e6 5b 9c 28 fe 6a f9 15 c2 03 d0 b1 c4 4d 96 38 fc 53 00 4c 68 6d 21 c8 e2 50 9e 41 f9 c4 5e 5e d3 21 5e 58 5b 1a 85 21 34
-40 ff e4 2f b5 47 04 33 5d ef 66 d0 aa e8 5e 9f fc ef a0 00 dc 9e e1 2f d3 61 8e 0f a8 71 6f 61 dd 3d 48 75 ba df d0 92 41 8f 89 a2 d7 20 5f da 81 09 06 69 f7 7f 8a 78 fd a0 90 ef b0 c1 21 d3
-41 15 1b a1 b4 40 30 32 78 a0 d8 08 63 54 1b 37 d3 1e 35 a4 27 5f ec 0c 3c ae bf 44 60 d9 7c 3e 6d 84 0d 87 02 bd 98 54 0c 3c 40 50 17 1e 22 c1 14 48 54 ba 92 e0 0d 67 92 67 3b ad 74 75 1f b0
-43 5b b1 25 09 b7 39 05 97 6e 32 9e 10 a8 4d be f8 54 63 0f d3 40 4e 0d e0 dd 23 01 b6 7e b6 6a e9 01 9d 73 00 3f 2c 61 4d b0 16 1b 8b 1a b1 24 40 3d 06 c4 47 d1 27 29 15 4e 82 b6 82 48 1e dd
+Your iPhone can tuck photos into a Hidden album. Noxium seals them: every photo, video and note is encrypted on your device and opens with your pattern. Is the Hidden album private? →
 ### If someone asks to see it, show them.
 Set a second pattern that opens a separate, harmless vault with its own photos. If someone insists on looking, open that one.
 Decoy vault Its own pattern, its own photos. Free includes one.
@@ -200,21 +187,9 @@ PRO
 Face ID can open your main vault; a decoy opens with its own pattern. Emergency erase (Pro) is a third pattern that opens a harmless vault and erases the others. A decoy can’t help if someone already knows the pattern to your real vault.
 What is a decoy vault? →
 Your pattern
-Today 3 items
-Sunday 25 October 14 items
 1,284 items
-Library
-Select
-Albums Settings Lock
 Your other pattern
-Today 3 items
-Weekend groceries
-Note
-Sunday 25 October 9 items
 212 items
-Library
-Select
-Albums Settings Lock
 ### How the pattern lock works
 No accounts to break into, no jargon to trust. Three things happen, all of them on your iPhone.
 -
@@ -229,24 +204,6 @@ Photos, videos and notes are encrypted on your iPhone, and only encrypted data g
 3
 #### Without it, there’s nothing to see.
 Not for someone holding your phone, and not for us. What’s stored is noise until your pattern opens it.
-4e 8f 06 cc 21 be b9 a7 05 84 d9 c3 60 54 20 85 89 ae df 0f 3e 95 f9 1d af f7 0d 14 ad a0 93 6f d7 66 cb df d1 99 c6 d5 e7 0d f2 48 9e 1b da e8 19 89 1f 1f 54 3c c3 79 9b 09 59 6f c3 25 ae 9a fe f1 ff cf 63 35 d6 b5 72 ff 0e c0 38 b4 b4 b7 d6 0f b2 21 8c 1a 79 48 97 61 27 ac 73 e0 d2 12 5e 79 ef 89 23 e8 0d 19 8e 8c 52 ec 17 71 79 26 94 7b 30 c8 0c 99 28 3f 03 5f 27 8e c1 74 f6 2d 84 a8 ff 00 92 b0 e4 18 97 c7 76 0d da c7 c5 2c 1b 6a 47 c6 2f c8 33 55 b4 4c 99 5a 65 a9 e0 05 f3 8f a6 2b 65 2a 2a 0d 5b a8 c4 ed d2 4d 0c 86 28 dd b7 d5 84 57 53 ca f4 51 53 d9 cb 68 2d 79 22 a0 6c 05 85 9c ff 98 1e 0c 1d d7 06 c1 93 b4 6b 39 55 b0 ce 9d 92 1c 81 7c c0 59 13 c1 4d 2a 7b b2 f3 8b 0e ec d8 9c 99 b2 f4 99 2e 04 75 fa 89 48 09 1a 04 94 4f 13 8b bf db ab 10 e6 84 7f 5c 01 eb c1 53 a8 7e 3f f5 41 51 89 ba 1a 9f 60 1a 37 d0 d6 51 d8 3e b5 b9 f2 39 25 4b 2f ea a1 18 2c 1d ad d7 fe 0f ed d2 3e d0 7c cb 2c d5 b2 aa 98 ba ac 13 ad 65 51 23 ce fd a1 ff 16 6c 7e f5 37 61 59 54 c2 fb 54 45 18 9f cf 36 87 ac 7f ba 5e ed 6a de f7 20 78 58 f1 e1 7c 1c 39 ca c9 2d 88 a8 d4 b6 6d 08 68 d4 1d 84 62 87 9b 8d 1d be e5 a0 df 78 40 1e ff 58 de 34 97 47 5c 98 f8 ef ec f4 31 1f 19 4f 5f 7a 83 d5 97 fa fe b9 a3 1f e9 22 e1 dc b7 62 fe 98 fb d7 58 d7 66 3d 43 5e 90 5b 86 e3 87 3e b5 a7 62 7f 57 82 69 3f ec 39 8b d1 48 3a 2d 43 d3 03 92 3f a9 d9 60 f7 ab 8f 09 08 ee 8b 1a 94 29 3f b6 00 0c c5 b7 08 9a 5d 51 23 f0 f4 18 6c 1e f6 d2 76 f7 0b 7b d5 f0 8e 4e 3a 86 d4 db 68 bd 99 5e 6d a7 1b ea cc 10 ce 23 a1 ba a1 92 dd c5 42 cd 1a 34 e2 08 bb 99 58 ba 43 72 b0 75 23 ba 80 21 6d 9b 95 27 1b 76 c5 50 e7 8a 0c 58 e9 f1 2c 79 5d d4 86 7e 62 ef e0 0c 8a d9 42 37 82 a9 34 a5 3c df f2 b6 55 b8 70 89 a6 49 33 cc 36 0f 6e b1 04 d3 d2 79 56 01 0c 68 8a e4 e4 16 95 5a 68 77 a9 ef aa 05 b2 87 ed e2 a3 e4 4b f4 c1 d0 35 32 68 ad 58 b7 f6 a1 b7 55 d1 c2 23 aa c2 df 43 08 18 cb e6 a3 3b 55 52 d5 b5 4b b9 7a d7 29 24 9f 78 63 5a 1b 78 64 b0 be 02 a7 bf 2e c3 91 61 ab 81 f6 84 46 cf 5c a6 40 ca 72 19 ab 1d 52 4e 7f b6 7c d0 ab e3 a6 b8 f2 d4 c7 ae 81 a4 0a d2 99 70 77 15 c6 20 97 e7 63 e3 52 39 7a 8a c9 3e 3b 35 01 66 93 13 83 86 a5 11 5f 18 28 c7 28 18 ef 04 db e1 21 b4 c7 05 e4 14 e8 1d 7b 68 50 f0 21 a2 7f 7d 21 b9 de c4 ef 98 ab 5b 4b e0 0f 2b ac f0 30 e0 77 e5 6f e3 cc 86 35 fb ea 57 ea d7 65 38 08 28 c8 58 5d 11 49 5b f0 07 b5 f9 27 77 b4 7d 0a c1 0c e1 d7 5b 89 75 3b 3e a3 4a e2 d8 1d ca 31 2f 1e 4a 6a ff 95 62 73 e1 d6 6f 1a db d1 86 81 e5 4b ab 0c 3a ec 33 05 86 29 87 c3 4c 42 be 15 0e df b9 32 15 14 c7 7f e3 c2 f4 d6 aa ae 7b 30 63 be 18 dd 3e 29 23 9f a4 a1 ac 60 00 b3 0d 50 f5 ea a7 a9 cd 6e b9 63 38 30 8b 90 ac dc 5f 37 04 18 d3 df 1d db be 19 a0 d5 a5 cc 36 32 44 04 c8 40 e6 84 96 af 79 71 42 7d 90 be 1d cf ca 3a 46 2d 59 69 7f fe 92 88 b5 33 b7 62 a4 66 86 d6 1e 0a 21 3c d1 45 60 ff 96 a8 ad 1b aa de e7 5f 5c f5 fe 98 01 f5 3e 04 52 cc 79 be 73 d9 87 f1 44 91 d2 11 d6 05 d7 68 fc 55 e6 a6 79 47 77 52 2a 8e e7 4b 33 83 78 ab 1a 57 d6 c1 3f f9 93 01 3a 44 49 04 ee 25 5e 0b 73 cc 8e a2 20 2a cd 44 4c 39 0f 27 99 d3 08 9b e3 2c 0c 91 1c 18 85 39 b3 b6 ac db 58 40 86 4a 29 f8 50 97 ab 8b d1 e7 0e 59 43 94 ac 72 ca fa b8 4b b0 95 8d 6d d1 4d 17 9f f2 20 46 56 f7 8c 86 6a 28 4f 99 53 fe 72 73 78 25 bd d8 50 b0 f1 d9 54 a8 7c 8c 12 7b 77 83 d8 e7 22 e0 ca 6b 3b 20 54 67 d9 dd 4d 64 a2
-What you see
-What anyone else sees
-#### Forget your pattern?
-Your recovery phrase opens the vault instead. You write it down at setup, so keep it somewhere safe. Nobody can reset a pattern: not us, not Apple.
-01 harbor
-02 velvet
-03 orbit
-04 linen
-05 cedar
-06 ember
-07 quiet
-08 salt
-09 meadow
-10 lantern
-11 tide
-12 amber
-Example only.
 For the curious: the cryptography
 #### Your pattern makes the key. It is never stored.
 Noxium runs your pattern through Argon2id (libsodium) to make the keys that open your vault. Every photo, video and note is sealed with AES-256-GCM (Apple CryptoKit), and names, dates and places are encrypted too. The pattern itself is never saved.
@@ -265,32 +222,39 @@ sealed = AES_256_GCM.seal (photo, using: keys) // Apple CryptoKit
 // 3. Only sealed data goes to your own iCloud
 CloudKit.save (sealed)
 // Wrong pattern? The vault stays sealed.
+### Patterns of 6 to 8 bolts you can draw on the 5×5 plate
+3,708,632,992
+A 4-digit PIN has 10,000 codes. How the count works →
+#### Forget your pattern?
+Your recovery phrase opens the vault instead. You write it down at setup, so keep it somewhere safe. Nobody can reset a pattern: not us, not Apple.
+01 harbor
+02 velvet
+03 orbit
+04 linen
+05 cedar
+06 ember
+07 quiet
+08 salt
+09 meadow
+10 lantern
+11 tide
+12 amber
+Example only.
 ### What else is in the app
 0:42
 LIVE
-Lisbon, things to keep
-Note
 #### Photos, videos, Live Photos and notes
 Import HEIC, ProRAW and Live Photos, keep videos and encrypted notes beside them, or shoot with the built-in camera.
-Travel
-248 items
-Private
-Locked
 #### Albums with their own lock PRO
 Albums, albums inside albums, and, with Pro, albums that open only with their own pattern.
-Backed up · 2 min ago
 #### Backed up, quietly
 Encrypted backups to your own iCloud, included on the free plan. On a new iPhone, draw your pattern and the vault restores.
-N Send to Noxium
-Import from Photos
 #### From any app
 Use “Send to Noxium” from the share sheet, or import from your photo library. Exports keep full quality and the original dates.
-Face ID
 #### Or just look at it
 Face ID can open your main vault, so you don’t have to draw your pattern every time. Anyone who can hold your iPhone up to your face could open it too.
 #### Sharing and sync PRO
 Share a vault with someone you trust, and keep yours in sync between iPhone and iPad.
-Noxium
 #### Covered when you switch apps
 Vault content is hidden in the app switcher and during screen recording. With Pro, the icon can pass for a Calculator, Notes or Weather app.
 Plus Recently Deleted, which keeps items for 30 days, so mistakes are easy to undo.
@@ -4944,6 +4908,10 @@ Updated 7 December 2026
 Emergency erase: a pattern that wipes your vaults
 What Noxium's emergency erase pattern erases, how to set it up, how iCloud backups are handled, and its limits.
 -
+Updated 6 December 2026
+Security architecture: every layer between your pattern and your photos
+Noxium's full technical stack, from the pattern to each encrypted file, with what each layer stores and what it can't hide.
+-
 Updated 29 November 2026
 Custom app icons: make your photo vault look ordinary
 How to swap Noxium's icon for a Calculator, Notes or Weather lookalike, and what a disguise doesn't hide.
@@ -6067,6 +6035,157 @@ Related
 - Encrypted iCloud backup
 - What is a decoy vault?
 - Pattern lock
+- All features
+
+---
+
+# Security architecture: every layer between your pattern and your photos
+
+URL: https://getnoxium.app/features/security-architecture
+Last updated: 2026-12-06
+
+Feature
+## Security architecture: every layer between your pattern and your photos
+By Inertia Projects · Last updated 6 December 2026
+Short answer
+Your pattern goes through Argon2id to make a key, and that key unwraps a random 256-bit vault key. Each photo, video or note has its own random file key, wrapped under the vault key, and is encrypted with AES-256-GCM in 1 MiB chunks. Names, dates and places are encrypted too. Only encrypted data reaches iCloud, and the pattern itself is never stored anywhere.
+"Encrypted" on its own tells you very little. What matters is where the keys come from, where they live, what is left in plain text, and what happens when the app is closed. Noxium, the photo vault we make, is built from a small number of standard parts, and this page walks through every one of them, from the pattern you draw to the last chunk of a video. It is written for people who want to check the design rather than take our word for it: security writers, cautious buyers, and anyone comparing photo vault apps.
+### What is an encryption architecture?
+An encryption architecture is the whole chain of keys, algorithms and storage decisions that protect data, not just the cipher at the end of it. Two apps can both say "AES-256" and protect data very differently: one might keep the key in a file next to the photos, the other might rebuild it from something only you know each time you open the app.
+A useful way to read any design is to ask four questions. What secret starts the chain? How is that secret stretched into a key? How many keys are there, and what does each one protect? And what is still readable by someone who copies the storage? Noxium's answers are: your pattern, Argon2id, a hierarchy of random keys, and a short, documented list of plaintext fields.
+### The stack at a glance
+Noxium's layers, from the pattern down
+Layer What it uses
+Your secret A pattern of at least 6 of 25 bolts, or a recovery phrase
+Key stretching Argon2id (libsodium), 3 passes, 64 MiB, 16-byte salt
+Vault key Random 256-bit key, stored only wrapped with AES-256-GCM
+File keys A random key per item, wrapped under the vault key
+Files AES-256-GCM in 1 MiB chunks, each with its own tag
+Thumbnails A key derived from the file key with HKDF-SHA256
+Details Names, dates, places and notes sealed with AES-GCM
+On disk iOS Data Protection, random file names, secure delete
+Backup Your private iCloud database (CloudKit), encrypted records
+### How it works under the hood
+Here is the path from the moment you draw a pattern to the moment a photo appears.
+#### Step 1: the pattern is encoded
+The lock screen is a 5×5 plate of 25 bolts, and a pattern needs at least 6 of them. Drawing straight across an unused bolt adds it to the pattern, as on Android pattern locks. Noxium turns the sequence of bolts into a short versioned string. A recovery phrase is lower-cased, single-spaced and given a different prefix, so a phrase and a pattern can never produce the same input. The pattern lock page covers how many patterns are possible.
+#### Step 2: Argon2id stretches it into a key
+That string goes through Argon2id, the memory-hard function standardised in RFC 9106, using the libsodium library. Noxium uses 3 passes over 64 MiB of memory and a random 16-byte salt, and gets a 32-byte key. The developer's own measurement is about half a second on an iPhone 12. The point of the memory cost is that every guess, by anyone, has to pay it too. The salt is random per install, so the same pattern on two iPhones gives two different keys. The Argon2id settings are saved with each vault, so they can be raised in a later version without breaking older vaults.
+#### Step 3: the key unwraps the vault key
+The Argon2id output never encrypts a photo directly. Each vault has its own random 256-bit vault key, and what is stored is that key encrypted ("wrapped") with AES-256-GCM under the pattern key. Each wrap carries a purpose label in its associated data, such as "vault key" or "file key", so a wrapped key can't be moved into another role without the check failing. Because of this split, changing your pattern only re-wraps one small key. Nothing else is re-encrypted.
+#### Step 4: every vault header is tried
+Noxium tries the derived key against every vault header on the iPhone, and keeps going through all of them even after one matches. A wrong pattern opens nothing. This is how hidden vaults work: the app never lists its vaults, and the time an unlock takes doesn't show which one matched.
+#### Step 5: each item has its own key
+Every photo, video, Live Photo, note or document gets a new random file key. The file key is wrapped under the vault key, or under an album's own key if the item sits in an album with its own pattern, and the wrapped file key is kept inside the item's encrypted details. Thumbnails use a separate key derived from the file key with HKDF-SHA256 (RFC 5869), so a thumbnail key never decrypts the original.
+#### Step 6: files are sealed in 1 MiB chunks
+Files are encrypted with AES-256-GCM from Apple's CryptoKit, in chunks of 1 MiB. Each chunk has its own nonce and a 16-byte authentication tag. The chunk's position and a "last chunk" flag are bound into its associated data, so chunks can't be reordered, dropped or cut off without the file failing to open. Chunking lets a long video play without decrypting the whole file first. Every new encrypted file is fully checked, tag by tag, before it replaces anything.
+- Pattern Drawn on the 25-bolt plate, never stored
+- Argon2id 3 passes, 64 MiB, a 32-byte key
+- Vault key Random 256 bits, unwrapped with AES-GCM
+- File key One per item, unwrapped from its details
+- Chunks 1 MiB pieces, each checked as it opens
+The key chain from a drawn pattern to a decrypted photo.
+Argon2id memory per guess
+64 MiB
+Vault and file keys
+256-bit
+Encrypted chunk size
+1 MiB
+Copies of your pattern stored
+0
+### What protects the data on the iPhone
+Noxium's own encryption sits on top of what iOS already does. Each layer covers a different gap.
+#### iOS Data Protection classes
+Encrypted files use the Data Protection class "complete", so iOS itself makes them unreadable while the iPhone is locked. The local database uses "complete until first user authentication", which keeps it readable in the background after the first unlock since a restart, so uploads can finish. Inside that database, the sensitive parts are encrypted by Noxium anyway.
+#### Random names on disk
+Each vault has a folder, and folders and files are named with random 32-character ids. No real file name, album name or date appears on disk. Encrypted files are excluded from the iPhone's own iCloud and computer backups, because Noxium's encrypted iCloud backup is the supported way to keep a copy.
+#### The database and secure delete
+Noxium keeps an SQLite database. Names, dates, places, album names and the text of notes live in encrypted blobs. SQLite's secure_delete setting is on, so deleted rows are overwritten instead of lingering in free pages. After an emergency erase , the database is also checkpointed and vacuumed.
+#### The Keychain and Face ID
+Face ID is optional. If you turn it on, the main vault's key is stored in the iOS Keychain with "when passcode set, this device only" access and the current biometric set required. That item never syncs to iCloud, and adding a new face or fingerprint makes it useless, so Noxium asks for your pattern again. Face ID opens only the main vault, never a decoy.
+#### Temporary copies and locking
+Sharing or exporting sometimes needs a decrypted copy. Those copies go into one temporary folder, and the whole folder is deleted when the vault locks. By default the vault locks as soon as Noxium goes to the background; you can change that in Settings › Lock › Lock after leaving . A privacy cover hides the vault in the app switcher, content is hidden while the screen is recorded or mirrored, and an optional setting locks the vault when the iPhone is put face down.
+#### The share extension
+"Send to Noxium" in the share sheet runs as a separate extension, and it never holds a vault key. It only has the app's X25519 public key. For each shared file it makes a new file key, encrypts the file, and seals that key to the public key (X25519, HKDF-SHA256 and AES-GCM). The private key stays in the app's Keychain, and the app opens the envelope at your next unlock.
+### What is stored in plain text, and what isn't
+No design hides everything. These are the fields a copy of the storage would show, and the ones it wouldn't.
+#### Readable without your pattern
+- Random ids for vaults, albums and items, and which album an item sits in.
+- Each item's kind: photo, video, Live Photo, note or document.
+- Byte sizes, sort positions and the timestamps of changes.
+- The salt and the Argon2id settings, which are needed to try a pattern at all.
+- In iCloud, each vault's header also shows item and album counts, total bytes and the device name.
+#### Sealed without your pattern
+- Every photo, video, Live Photo, note, document and thumbnail.
+- Names, dates, places, album names and the text of notes.
+- Which vault is the main vault, a decoy or the emergency erase vault.
+- Every vault key and file key.
+The hidden vaults page explains what those readable fields could reveal to a forensic examiner.
+### How the iCloud backup fits
+The backup uses Apple's CloudKit, in your own private iCloud database, with one zone per vault. Items are uploaded as the same encrypted files and encrypted details that live on the iPhone. A keyring record carries the install's salt, the Argon2id settings, a format version and the device name, so a new iPhone can rebuild the key from your pattern. The vault key travels only in wrapped form. Restoring means drawing your pattern or typing your recovery phrase on the new iPhone; thumbnails arrive first and originals after. The encrypted iCloud backup page lists every field.
+One consequence is worth stating plainly. Because the wrapped key and the salt are in iCloud, someone who got into your Apple Account could copy them and guess patterns on their own computer, where the app's back-off doesn't apply. Argon2id makes every guess cost 64 MiB and three passes, so a long, irregular pattern is what really protects you there. The passcode crack-time calculator shows how the numbers change.
+### How guessing is slowed down
+On the iPhone, wrong patterns trigger a back-off: a 30-second wait after 5 wrong attempts, 5 minutes after 10, and 30 minutes after 15. Wrong recovery phrases count toward the same waits. A successful unlock resets the count. The back-off only governs the app's own lock screen. Anyone working from a copy of the data skips it, which is why the cost of each Argon2id guess matters more than the waits.
+### When the architecture matters
+#### A lost or stolen iPhone
+iOS Data Protection already covers a locked phone. Noxium's layer matters when the thief, or anyone else, knows your iPhone passcode, because to iOS they are you, but they still need your pattern.
+#### Someone who uses your phone
+A family member who knows your passcode can open Photos, but not the vault. If they open Noxium, a decoy vault gives them something to see.
+#### Your Apple Account is broken into
+Your photos in Noxium's backup are encrypted with keys Apple never holds. The attacker gets ciphertext, sizes and counts, and has to guess your pattern against Argon2id.
+### How to check it yourself
+- Read the privacy label. Noxium's App Store label says Data Not Collected: no ads, no accounts, no analytics.
+- Watch the lock. Leave Noxium and come back: the vault asks for your pattern again unless you changed Settings › Lock › Lock after leaving .
+- Test Face ID's limit. With Face ID on, it opens the main vault. Your decoy still needs its own pattern.
+- Keep your recovery phrase offline. Nobody can reset a pattern, not the developer and not Apple.
+No back door means no reset
+Because the pattern is never stored and the vault key is only ever wrapped, there is nothing anyone can hand back to you. If you lose both your pattern and your recovery phrase, the vault can't be opened. Write the phrase down at setup.
+### What doesn't it protect?
+- An unlocked vault. While a vault is open, its photos are on screen. Anyone holding the phone then sees what you see.
+- Someone who watches you draw. A pattern seen is a pattern known.
+- A weak pattern against offline guessing. Argon2id slows guesses; it can't save a short, obvious shape.
+- Metadata in plain text. Counts, kinds, sizes and timestamps are readable, as listed above.
+- A compromised iPhone. Malware with control of the device while the vault is open is outside what any app can defend against.
+- Copies outside Noxium. Photos still in your camera roll, Recently Deleted, iCloud Photos or chat apps aren't protected by Noxium.
+### Is it free or Pro?
+The whole architecture on this page applies on every plan. The free plan includes 150 photos, 10 videos, unlimited notes, 1 decoy vault and full iCloud backup and restore. Noxium Pro adds unlimited items, emergency erase, iPhone and iPad sync, custom icons, album patterns and shared vaults, for $2.99 a week, $17.99 a year ($1.49 a month) or $39.99 once. If Pro ends, you keep full access to view, export and back up everything already in your vault. See pricing .
+Encryption you can check, layer by layer
+Keys come from your pattern through Argon2id, files are sealed with AES-256-GCM, and only encrypted data leaves the device.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+### Questions people ask
+What encryption does Noxium use?
+Argon2id (libsodium) to turn your pattern into a key, and AES-256-GCM (Apple CryptoKit) for keys, files and details. Thumbnail keys are derived with HKDF-SHA256, and the share extension uses X25519.
+Is my pattern stored anywhere?
+No. Not on the iPhone and not in iCloud. Only a wrapped copy of the vault key is stored, and only the right pattern or recovery phrase unwraps it.
+Can the developer or Apple open my vault?
+No. The keys come from your pattern, which neither of us has. That is also why nobody can reset a forgotten pattern for you.
+Why does each photo have its own key?
+So the vault key never encrypts content directly, an album can have its own key, and changing your pattern only re-wraps one key instead of re-encrypting every file.
+Are file names and dates encrypted?
+Yes. Names, dates, places, album names and notes' text are encrypted. Item kind, size, position and change timestamps stay in plain text so the app can sort and sync.
+Does Face ID weaken the encryption?
+It adds a second way in to the main vault. The key it uses stays on this iPhone, never syncs, and stops working if a new face or finger is added. Leave it off if someone could hold the phone to your face.
+### Sources
+- RFC 9106: Argon2 Memory-Hard Function . Argon2id and why memory hardness raises the cost of each guess. Checked 6 December 2026.
+- libsodium: password hashing . The Argon2id implementation Noxium uses. Checked 6 December 2026.
+- NIST FIPS 197 . The AES standard. Checked 6 December 2026.
+- NIST SP 800-38D . GCM, the authenticated mode used for files and keys. Checked 6 December 2026.
+- Apple CryptoKit: AES.GCM . The AES-GCM implementation Noxium uses. Checked 6 December 2026.
+- RFC 5869: HKDF . Deriving the thumbnail key from the file key. Checked 6 December 2026.
+- Apple Platform Security: Data Protection classes . The "complete" and "complete until first user authentication" classes. Checked 6 December 2026.
+- Apple Platform Security: Keychain data protection . Keychain items that stay on one device. Checked 6 December 2026.
+- SQLite: secure_delete . Overwriting deleted content. Checked 6 December 2026.
+- Apple CloudKit documentation . Private databases and record zones. Checked 6 December 2026.
+- Apple Support: iCloud data security overview . Who holds the keys for standard iCloud data. Checked 6 December 2026.
+- Noxium 1.3 (build 28) source code: key derivation, key wrapping, file format, database, Keychain, share extension and backup records. Checked 6 December 2026.
+How this page was made: drafted with AI help, then checked against the app's code and the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- On-device encryption
+- Pattern lock
+- How encrypted vaults work
+- Encrypted iCloud backup
 - All features
 
 ---
