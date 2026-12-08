@@ -41,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="zh_TW">
   <meta property="article:published_time" content="2026-11-25">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-08">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="照片保險庫復原短語：Noxium 的備用鑰匙">
   <meta name="twitter:description" content="忘記圖形？Noxium 的復原短語能打開你的保險庫，沒有人能替你重設。說明運作方式、保管方法與限制。">
@@ -90,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/zh-hant/features/recovery-phrase",
         "image": "https://getnoxium.app/assets/guides/noxium-recovery.jpg",
         "datePublished": "2026-11-25",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-08",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -134,42 +134,50 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "我忘了保險庫密碼，該怎麼辦？",
+            "name": "我忘了圖形，要怎麼重新進入 Noxium？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "在 Noxium 中，使用設定時抄下的復原短語，它能打開你的保險庫。在其他保險庫 App 中，請查看該 App 的說明頁面了解它的復原方式。Apple 的「已隱藏」相簿以 Face ID 或 Touch ID 打開。"
+              "text": "在鎖定畫面上點一下「忘記圖形？」，然後輸入你的復原短語。它會打開你的主要保險庫。"
             }
           },
           {
             "@type": "Question",
-            "name": "保險庫密碼可以重設嗎？",
+            "name": "開發者能重設我的圖形，或告訴我我的短語嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Noxium 不行。沒有人能重設圖形：開發者不行，Apple 也不行。提供重設功能的 App（常常透過電子郵件），也可能讓掌控那個電子郵件的人進去。"
+              "text": "不能。Noxium 沒有帳號，你的圖形和短語都沒有儲存在任何地方。沒有人能重設圖形：開發者不行，Apple 也不行。"
             }
           },
           {
             "@type": "Question",
-            "name": "要怎麼查出我的保險庫密碼？",
+            "name": "Noxium 的復原短語和加密貨幣助記詞一樣嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "無法查詢。Noxium 從不儲存你的圖形，所以沒有人能顯示給你看。請改用你的復原短語。"
+              "text": "它使用同一份 2,048 個單字的 BIP-39 英文清單，但不是錢包助記詞。這 8 個單字全部隨機，沒有校驗用的單字，並經過 Argon2id 來解鎖你的保險庫鑰匙。"
             }
           },
           {
             "@type": "Question",
-            "name": "Noxium 的開發者能復原我的保險庫嗎？",
+            "name": "設定時可以略過復原短語嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "不能。Noxium 沒有帳號、不收集資料，你的圖形也從不儲存。所以短語才這麼重要。"
+              "text": "設定畫面沒有「略過」按鈕。如果你在儲存短語前關閉了 App，保險庫就沒有短語：請打開「設定 › 復原短語」製作一組。"
             }
           },
           {
             "@type": "Question",
-            "name": "照片保險庫的復原短語是什麼？",
+            "name": "我可以再看一次我的復原短語嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "在設定時抄下的一組單字，忘記密碼時可以用來打開保險庫。和電子郵件重設不同，只有持有這些單字的人才能使用。"
+              "text": "不行。Noxium 只保留包裝後的鑰匙，不保留單字。如果你弄丟了那張紙，但還打得開保險庫，請在「設定 › 復原短語」製作新的短語。舊短語會失效。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "輸入時，大小寫或空格有影響嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "沒有。Noxium 使用短語前會先把它轉成小寫，並用單一空格把單字接起來，所以從紙上抄來、帶有大寫字母或多一個空格的短語仍然可以用。單字和它們的順序必須相符。"
             }
           }
         ]
@@ -236,69 +244,158 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>功能</p>
         <h1>復原短語：只有你持有的備用鑰匙</h1>
         <!-- build:byline -->
-        <p class="byline"><span>作者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>發表於<time datetime="2026-11-25">2026年11月25日</time></span><span aria-hidden="true">·</span><span>最後更新：<time datetime="2026-12-03">2026年12月3日</time></span></p>
+        <p class="byline"><span>作者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>發表於<time datetime="2026-11-25">2026年11月25日</time></span><span aria-hidden="true">·</span><span>最後更新：<time datetime="2026-12-08">2026年12月8日</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">簡短回答</span>
-          <p>如果你忘了 Noxium 保險庫的圖形，設定時抄下的復原短語就能打開你的保險庫。這裡沒有重設密碼這回事：沒有人能重設圖形，開發者不行，Apple 也不行，所以短語是你唯一的備用鑰匙。把它寫在紙上，和手機分開存放。其他保險庫 App 的復原方式因 App 而異，請查看該 App 自己的說明頁面。</p>
+          <p>如果你忘了 Noxium 保險庫的圖形，設定時抄下的復原短語就能打開你的保險庫。這裡沒有密碼重設：沒有人能重設圖形，開發者不行，Apple 也不行，所以這組短語是你唯一的備用鑰匙。把它寫在紙上，放在離手機遠一點的地方。在其他保險庫 App 中，復原方式取決於該 App，請查看它自己的說明頁面。</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>如果你忘了 Noxium（我們開發的照片保險庫）的保險庫密碼，請輸入設定時抄下的復原短語：它能打開你的保險庫。沒有人能重設 Noxium 的圖形，我們不行，Apple 也不行，所以這組短語是唯一的備用鑰匙。本頁寫給被鎖在保險庫外，或正要設定保險庫的人：忘記保險庫密碼時可以怎麼做、復原短語如何運作、該保管在哪裡，以及它做不到什麼。</p>
+        <p>如果你忘了打開 Noxium（我們開發的照片保險庫）的圖形，設定時儲存的復原短語就能改用來打開保險庫。沒有人能重設 Noxium 的圖形，我們不行，Apple 也不行，所以這組短語是唯一的備用鑰匙。本頁說明短語如何變成鑰匙、它有多強、該放在哪裡，以及它做不到什麼。</p>
 
-        <h2 id="forgot">忘記保險庫密碼時可以怎麼做？</h2>
-        <p>要看是哪種保險庫。先弄清楚你用的是哪一種鎖，再用對應的方法回到裡面。</p>
-        <ol class="steps">
-          <li><strong>Noxium：</strong>使用設定時抄下的復原短語。它能打開你的保險庫。</li>
-          <li><strong>Apple 的「已隱藏」相簿：</strong>沒有另外的密碼。在 iPhone 和 iPad 上，「已隱藏」相簿預設為鎖定，並以 Face ID 或 Touch ID 打開（<a href="https://support.apple.com/zh-tw/104987" rel="noopener">Apple 支援：「已隱藏」相簿</a>）。</li>
-          <li><strong>其他保險庫 App：</strong>到該 App 自己的說明頁面查它的復原方式。有些用電子郵件重設，有些用復原碼，有些完全無法復原。我們的指南「<a href="/zh-hant/guides/forgot-photo-vault-password">忘記照片保險庫密碼</a>」逐一說明常見情況。</li>
-        </ol>
-        <p>小心那些聲稱能「找回」保險庫密碼的工具或網站。如果 App 的加密做得正確，沒有金鑰的人誰都打不開；聲稱做得到的工具，不是說錯了，就是在向你要它不該拿到的東西。</p>
+        <h2 id="what">什麼是復原短語？</h2>
+        <p>復原短語是一小串普通單字，用來代替一長串隨機的秘密，並保留到你平常的進入方式遺失時使用。資安指引對這種備援方式有個名稱：NIST 的數位身分指引描述了「查找秘密」（look-up secret），例如事先儲存的一次性復原碼，保留下來在其他驗證方式遺失時使用（<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>）。</p>
+        <p>最廣為人知的復原短語，是加密貨幣錢包的助記詞。大多數遵循 BIP-39，這是一項比特幣標準，把隨機位元切成每組 11 位元，再把每一組轉成一份固定 2,048 個單字清單中的一個單字（<a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki" rel="noopener">BIP-39</a>）。標準直接說明了原因：由單字組成的句子，比原始的二進位或十六進位更容易讓人處理，而且可以寫在紙上，或在電話中唸出來。「Crowd pencil」很難抄錯，「7fQ2xK9p」很容易抄錯。</p>
+        <p>Noxium 把同一份英文單字清單用在另一件事上。它的短語不是錢包助記詞，而是第二組密碼，能解鎖和你的圖形同一把保險庫鑰匙。</p>
         <figure class="shot">
           <img src="/assets/guides/noxium-recovery.jpg" alt="Noxium 的設定畫面，第 5 步，共 5 步：復原短語，畫面上有產生的單字、「新短語」按鈕、「拷貝」和「儲存到『檔案』」按鈕，以及「我已儲存」按鈕" width="559" height="1216" loading="lazy" decoding="async">
           <figcaption>設定時的復原短語畫面。把這些單字抄在紙上。</figcaption>
         </figure>
 
-        <h2 id="how">Noxium 的復原短語如何運作？</h2>
-        <p>它是只有你持有的第二條路。你在設定時抄下它，忘記圖形時它就能打開你的保險庫。</p>
-        <p>Noxium 無法重設你的圖形，因為它從來沒有你的圖形。你的金鑰是透過 Argon2id 從圖形推導而來，圖形本身從不儲存（見<a href="/zh-hant/features/on-device-encryption">裝置端加密</a>）。能用電子郵件重設密碼的 App，必須保留一種不需要密碼就能打開你資料的方法，而任何掌控那個電子郵件的人都能使用它。Noxium 沒有帳號，也沒有電子郵件，所以沒有東西可以重設；你持有的短語取代了重設連結。</p>
-        <p>這和 NIST 數位身分指引中的「已儲存復原碼」是同一個概念：由你自己保管、只在平常的進入方式遺失時才使用的秘密（<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>）。</p>
+        <h2 id="how">Noxium 的復原短語在內部如何運作？</h2>
+        <p>短語會經過和圖形相同的金鑰衍生流程，再把同一把保險庫鑰匙包裝第二次。</p>
 
-        <h2 id="know">可以查到保險庫密碼嗎？</h2>
-        <p>不行。Noxium 從不儲存你的圖形，所以不論在 iPhone、iCloud 還是我們這裡，都沒有東西可查。唯一的副本在你的記憶裡。</p>
+        <h3>步驟 1：隨機抽出八個單字</h3>
+        <p>設定時，Noxium 會從 2,048 個單字的 BIP-39 英文清單中選出 8 個單字。每個單字都用系統的安全亂數產生器（Swift 的 <code>SystemRandomNumberGenerator</code>）個別抽出，所以每個單字都是 2,048 個機率相同的選項之一。每個單字帶有 11 位元，8 個單字就是 88 位元。和錢包助記詞不同，這裡沒有校驗用的單字：8 個單字全部都是隨機的。</p>
+
+        <h3>步驟 2：將短語正規化</h3>
+        <p>使用前，短語會先轉成單一的標準形式。它會轉換成 Unicode 正準組合形式（因此用兩種不同方式輸入的帶重音字母會變成相同的字元），依空格拆開，轉成小寫，再用單一空格接回去。所以含有大寫和兩個空格的「Crowd  Pencil」，仍然和你紙上的「crowd pencil」相符。</p>
+
+        <h3>步驟 3：用前綴區分短語和圖形</h3>
+        <p>在金鑰衍生之前，Noxium 會在正規化後的短語前加上一段簡短的固定前綴。圖形則以自己的格式、搭配不同的前綴來編碼。因此，短語和圖形絕不會產生相同的輸入，也絕不會被誤認為對方。</p>
+
+        <h3>步驟 4：Argon2id 把短語變成金鑰</h3>
+        <p>加上前綴的短語會透過 libsodium 的 <code>crypto_pwhash</code>，送進 <a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a> 標準化的記憶體密集型密碼雜湊函數 Argon2id。Noxium 使用和圖形相同的設定：3 次迭代、64 MiB 記憶體、32 位元組輸出，以及這次安裝專屬的隨機 16 位元組鹽值。攻擊者每猜一次，也都得付出這份記憶體成本。</p>
+
+        <h3>步驟 5：結果包裝同一把保險庫鑰匙</h3>
+        <p>你的主要保險庫有一把隨機的 256 位元保險庫鑰匙。圖形的金鑰已經用 AES-256-GCM 包裝（加密）了它。短語的金鑰再用 AES-256-GCM 把同一把保險庫鑰匙包裝第二次，並綁定其用途，讓包裝後的鑰匙無法被挪去扮演別的角色。只有這兩份包裝後的副本會被儲存，單字本身從不儲存。</p>
+
+        <h3>步驟 6：兩扇門，一個保險庫</h3>
+        <p>所以短語是通往同一個保險庫的第二扇獨立的門，而不是重設碼。設定或更換短語時，不會重新加密任何東西。保險庫鑰匙之後如何保護每個檔案，請參閱 <a href="/features/security-architecture">Noxium 的安全架構</a>（英文）。</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>8 個隨機單字</strong><span>從 2,048 個單字的 BIP-39 英文清單抽出</span></li>
+            <li><strong>正規化並加上前綴</strong><span>Unicode 正準形式、小寫、單一空格、固定前綴</span></li>
+            <li><strong>Argon2id</strong><span>3 次迭代、64 MiB、這次安裝的 16 位元組鹽值</span></li>
+            <li><strong>短語金鑰</strong><span>32 位元組，從不儲存</span></li>
+            <li><strong>第二層包裝</strong><span>以 AES-256-GCM 包裝你的圖形所打開的同一把保險庫鑰匙</span></li>
+          </ol>
+          <figcaption>從單字到保險庫鑰匙。圖形以自己的編碼走同一條路，產生第一層包裝。</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>產生的短語單字數</dt><dd>8</dd></div>
+          <div><dt>清單中的單字數</dt><dd>2,048</dd></div>
+          <div><dt>產生的短語強度</dt><dd>約 88 位元</dd></div>
+          <div><dt>自訂短語的單字數</dt><dd>6 到 9</dd></div>
+        </dl>
+
+        <h2 id="strength">88 位元和圖形或 PIN 碼相比有多強？</h2>
+        <p>強得多。這些數字都是簡單的算術。</p>
         <ul>
-          <li><strong>你的圖形</strong>無法顯示給你、傳送給你或用電子郵件寄給你，因為它沒有存在任何地方。</li>
-          <li><strong>你的復原短語</strong>是你在設定時抄下的那份副本。把那張紙當作正本對待。</li>
-          <li><strong>其他人也無法告訴你。</strong>我們不行，Apple 也不行。如果有人說他做得到，其實做不到。</li>
+          <li><strong>8 個隨機單字：</strong>2,048<sup>8</sup> = 2<sup>88</sup>，約 3 × 10<sup>26</sup> 種可能的短語。</li>
+          <li><strong>6 位數 PIN 碼：</strong>10<sup>6</sup> = 1,000,000 組號碼，約 20 位元。</li>
+          <li><strong>經過 8 顆螺栓的 Noxium 圖形：</strong>最多 25 × 24 × 23 × 22 × 21 × 20 × 19 × 18 = 43,609,104,000 種順序，約 35 位元，而實際上畫得出來的更少（請參閱<a href="/zh-hant/features/pattern-lock">圖形鎖</a>）。</li>
+        </ul>
+        <p>所以，產生的短語的可能性約是 6 位數 PIN 碼的 3 × 10<sup>20</sup> 倍，約是 8 顆螺栓圖形上限的 7 × 10<sup>15</sup> 倍。把 2<sup>88</sup> 換成時間來看：假設每秒能猜 10 億次，試遍所有短語也要約 100 億年。而 Argon2id 每猜一次就要用 64 MiB，實際的猜測速度遠比這慢。</p>
+        <p>這些數字只在隨機選擇時成立，所以預設使用產生的短語。想看看長度如何改變猜中所需的時間，可以試試<a href="/free-tools/passcode-crack-time">密碼破解時間計算器</a>（英文）。</p>
+
+        <h2 id="own">可以自己選短語嗎？</h2>
+        <p>可以。在設定畫面選「自訂」，或之後到 <span class="path">設定 › 復原短語 › 選擇自己的短語</span>。App 程式碼中的規則如下：</p>
+        <ul>
+          <li><strong>6 到 9 個單字。</strong>少於或多於這個數量會被拒絕（「請至少使用 6 個單字。」或「請最多使用 9 個單字。」）。</li>
+          <li><strong>總共至少 20 個字元</strong>，單字之間的單一空格也算在內。單字太短會顯示「請使用較長的單字：總共至少 20 個字元。」</li>
+          <li><strong>大小寫和空格不影響</strong>，和產生的短語一樣。</li>
+          <li><strong>不能和同一部 iPhone 上其他保險庫的短語相同</strong>。</li>
+        </ul>
+        <p>自己想出來的短語，即使看起來很長，也比 8 個隨機單字弱。人們常選歌詞、名言、名字和彼此相關的單字，而攻擊者正是先試這些。NIST 正是因為這個原因，要求服務把新密碼和「常用、可預期或已外洩」值的封鎖清單比對（<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>）。一句知名台詞幾乎沒有任何強度。如果你想用自己的單字，就讓產生器替你選：我們免費的<a href="/free-tools/password-generator">密碼與通行短語產生器</a>（英文）只在你的瀏覽器中執行，而<a href="/free-tools/password-strength-checker">密碼強度檢查器</a>（英文）會說明為什麼可預期的短語分數很低。</p>
+
+        <h2 id="setup">如何設定？可以略過嗎？</h2>
+        <p>你會在設定的最後一步儲存短語，之後隨時都能在「設定」中製作新的短語。</p>
+        <h3>初次設定時</h3>
+        <ol class="steps">
+          <li><strong>在「復原短語」畫面上</strong>（第 5 步，共 5 步，在圖形、Face ID 和 iCloud 備份之後），保留「自動產生」，或切換到「自訂」。</li>
+          <li><strong>把單字抄在紙上。</strong>畫面上也有「拷貝」和「儲存到『檔案』」（請參閱下方的保管注意事項）。</li>
+          <li><strong>點一下「我已儲存」。</strong>如果是產生的短語，接著會有一個簡短的確認。</li>
+        </ol>
+        <h3>簡短的確認</h3>
+        <p>如果是產生的短語，Noxium 會問「你短語中的第 3 個單字是哪一個？」，接著再問第 7 個單字。每個問題都會顯示四個單字：正確的那一個，以及清單中三個不在你短語裡的單字。選錯會顯示「不太對。請再看一次你的短語。」，點「顯示我的短語」可以回到單字畫面。兩題都答對後，短語才會儲存。你不需要重新輸入整組短語，而自己輸入的短語不會經過確認，所以點「我已儲存」之前請仔細再讀一遍。</p>
+        <h3>這一步可以略過嗎？</h3>
+        <p>這一步的設定畫面沒有「略過」或「返回」按鈕，而且在短語有效之前，「我已儲存」會一直呈灰色。不過有一個缺口：你的保險庫在設定較早的階段、你畫圖形時就已建立。如果在短語儲存前關閉 App，下次保險庫會用圖形打開，但沒有短語。遇到這種情況，請立刻到「設定」中新增一組。</p>
+        <h3>之後製作新的短語</h3>
+        <ol class="steps">
+          <li><strong>打開保險庫</strong>，使用你的圖形或 Face ID。</li>
+          <li><strong>前往</strong> <span class="path">設定 › 復原短語</span>。</li>
+          <li><strong>點一下「製作新的復原短語」</strong>取得 8 個新的隨機單字（同樣有簡短的確認），或點<strong>「選擇自己的短語」</strong>。</li>
+          <li><strong>儲存。</strong>Noxium 會確認：「已儲存新的復原短語。舊短語已失效。」</li>
+        </ol>
+        <p>新短語會取代舊短語。在「設定」中設定的，是當下打開的那個保險庫的短語。</p>
+
+        <h2 id="store">復原短語應該放在哪裡？</h2>
+        <p>寫在紙上，放在安全的地方，遠離手機。</p>
+        <ul>
+          <li><strong>寫在紙上，放在你會放護照的地方。</strong>例如家中的抽屜或文件夾，而不是錢包或手機殼裡。</li>
+          <li><strong>不要截圖。</strong>截圖會進入保險庫外的照片圖庫，並同步到你照片會同步的每個地方。</li>
+          <li><strong>不要存在 iCloud 備忘錄，也不要寄電子郵件給自己。</strong>任何進得了那個帳號的人，都能讀到一般的備忘錄或電子郵件，而那正是攻擊者要取得你的備份所需的同一個帳號。</li>
+          <li><strong>對某些人來說，可以用密碼管理工具。</strong>如果你已經妥善使用，並設有強的主密碼，那是個合理的地方：它有加密，也有備份。</li>
+          <li><strong>絕對不要放在保險庫裡。</strong>短語是在你進不去時用的。</li>
+        </ul>
+        <p>設定畫面上的「拷貝」只會把短語放進這部 iPhone 的剪貼板，App 會在 2 分鐘後清除。「儲存到『檔案』」會寫出一個沒有加密的普通文字檔。如果你用了其中任何一種，請把單字抄到紙上，再刪除副本。</p>
+
+        <div class="callout is-warn"><span class="callout-title">妥善保管短語，也要保密</span><p>如果你忘了圖形又遺失短語，沒有人能打開你的保險庫：我們不行，Apple 也不行。Noxium 只儲存包裝後的鑰匙，不儲存單字，所以無法再把短語顯示給你看。而任何讀到短語的人，都能不用你的圖形就打開你的主要保險庫。請像對待家門鑰匙一樣對待那張紙。</p></div>
+
+        <h2 id="can">復原短語能做什麼，不能做什麼？</h2>
+        <h3>它能打開你的主要保險庫</h3>
+        <p>在鎖定畫面上點一下「忘記圖形？」，然後在「使用你的復原短語」面板中輸入短語。輸入欄位會隱藏你輸入的內容。輸入錯誤的短語，和錯誤的圖形一樣計入失敗後的等待時間：錯 5 次等 30 秒，錯 10 次等五分鐘，錯 15 次等三十分鐘。</p>
+        <h3>它能在新 iPhone 上從 iCloud 回復</h3>
+        <p>在回復畫面上點一下「使用復原短語」。短語會從加密 iCloud 備份的標頭中解開保險庫鑰匙，然後項目開始下載，縮圖優先。請參閱<a href="/zh-hant/features/encrypted-icloud-backup">加密 iCloud 備份</a>。</p>
+        <h3>它打不開偽裝保險庫或上鎖的相簿</h3>
+        <p>設定時儲存的短語只包裝主要保險庫的鑰匙。<a href="/zh-hant/features/decoy-vault">偽裝保險庫</a>用它自己的圖形打開，而有自己圖形的相簿也有自己的金鑰，保險庫鑰匙打不開。這些圖形請另外記住。至於 Noxium 為什麼從不列出它的保險庫，請參閱<a href="/features/hidden-vaults">隱藏保險庫</a>（英文）。</p>
+        <h3>其他人都無法替你找回</h3>
+        <p>Noxium 沒有帳號，也不保留你的單字或圖形的任何副本，不論在 iPhone 上、iCloud 中，還是我們這裡。也沒有電子郵件重設：能用電子郵件重設的 App 會保留一條進入你資料的路，而掌控那個電子郵件的人也有這條路。</p>
+        <h3>任何人找到它，都能打開你的主要保險庫</h3>
+        <p>短語是一把完整的鑰匙，不是提示。它不需要圖形，也不需要 Face ID。</p>
+
+        <h2 id="when">什麼時候用它</h2>
+        <h3>你忘了圖形</h3>
+        <p>使用短語，然後到 <span class="path">設定 › 更改圖形</span> 設定新的圖形，短語維持不變。更改圖形只會重新包裝保險庫鑰匙。</p>
+        <h3>你換了新 iPhone</h3>
+        <p>在回復畫面上畫出你的圖形，或使用短語。其餘步驟請看我們的指南：<a href="/zh-hant/guides/move-photo-vault-to-new-iphone">把照片保險庫移到新 iPhone</a>。</p>
+        <h3>Face ID 打不開保險庫了</h3>
+        <p>在 iPhone 上新增一張臉或一根手指，會關閉 Noxium 的 Face ID 金鑰，因此又需要圖形。如果你不記得圖形，短語可以用。</p>
+        <h3>你被鎖在另一個保險庫 App 外面</h3>
+        <p>復原方式取決於那個 App。我們的指南「<a href="/zh-hant/guides/forgot-photo-vault-password">忘記照片保險庫密碼</a>」逐一說明常見情況。Apple 的「已隱藏」相簿沒有另外的密碼：它預設為鎖定，並會要求你在「照片」中驗證身分（<a href="https://support.apple.com/zh-tw/104987" rel="noopener">Apple 支援</a>）。</p>
+
+        <h2 id="limits">復原短語無法防範什麼？</h2>
+        <ul>
+          <li><strong>兩樣都遺失。</strong>沒有圖形也沒有短語，就沒有保險庫。這是一個別人都打不開的保險庫要付出的代價。</li>
+          <li><strong>被別人找到的短語。</strong>紙張的安全程度，只取決於你存放它的地方。</li>
+          <li><strong>有人進入你的 iCloud 帳號。</strong>短語包裝的鑰匙和鹽值都在你的 iCloud 備份中，所以進入帳號的人可以離線嘗試短語。面對 8 個隨機單字，這毫無希望；面對一句歌詞，就不一定了。</li>
+          <li><strong>沒有短語的保險庫。</strong>如果設定中途被打斷，在你到「設定」中製作一組之前，都沒有短語。</li>
+          <li><strong>刪除了 App 又沒有備份。</strong>短語能打開的是仍存在於 iPhone 或 iCloud 中的保險庫。兩邊都沒有了，就沒有東西可打開。</li>
         </ul>
 
-        <h2 id="store">復原短語應該保管在哪裡？</h2>
-        <p>抄在紙上，放在安全的地方，和手機分開。</p>
-        <ul>
-          <li><strong>放護照的地方。</strong>家裡的抽屜或文件夾，不要放在錢包或手機殼裡。</li>
-          <li><strong>密碼管理 App（如果你已經用得很熟）。</strong>它有加密也有備份。不要把短語存在一般備忘錄、寄給自己的電子郵件或照片裡。</li>
-          <li><strong>不要放在保險庫裡。</strong>短語是給你進不去的時候用的。</li>
-          <li><strong>絕不分享。</strong>任何拿到短語的人，不用你的圖形就能打開你的保險庫。</li>
-          <li><strong>不要截圖。</strong>截圖會存進保險庫外的照片圖庫，正是你最不希望它出現的地方。</li>
-        </ul>
-
-        <h2 id="limits">復原短語保護不了什麼？</h2>
-        <ul>
-          <li><strong>兩樣都弄丟。</strong>如果你忘了圖形又遺失短語，沒有人能打開保險庫：我們不行，Apple 也不行。這是「其他人都打不開」的保險庫必須付出的代價。</li>
-          <li><strong>被別人找到的短語。</strong>寫在紙上的短語，安全程度取決於你放在哪裡。</li>
-          <li><strong>偽裝保險庫。</strong><a href="/zh-hant/guides/what-is-a-decoy-vault">偽裝保險庫</a>要用它自己的第二個圖形打開。請另外記住那個圖形。</li>
-          <li><strong>刪除了 App 又沒有備份。</strong>短語能打開的是仍然存在的保險庫。如果 App 已刪除，又沒有加密的 iCloud 備份，就沒有東西可以打開了。</li>
-        </ul>
-
-        <h2 id="plans">復原短語是免費還是 Pro？</h2>
-        <p>不論免費或 Pro，每種方案都會在設定時抄下一組短語。免費方案包含 150 張照片、10 部影片、備忘錄不限、1 個偽裝保險庫，以及完整的 iCloud 備份與回復。</p>
+        <h2 id="plans">復原短語是免費還是 Pro 功能？</h2>
+        <p>免費，所有方案都有。短語是每個人設定流程的一部分，而在 App 程式碼中，<span class="path">設定 › 復原短語</span> 沒有任何 Pro 限制。免費方案包含 150 張照片、10 部影片、無限備忘錄、1 個偽裝保險庫，以及完整的 iCloud 備份與回復。</p>
 
         <div class="cta-card">
           <p class="cta-card-title">不會被鎖在外面，也不會被別人重設</p>
-          <p>你在設定時抄下復原短語，它就能打開你的保險庫。沒有人能重設圖形：開發者不行，Apple 也不行。</p>
+          <p>你在設定時抄下一組復原短語，它就能打開你的保險庫。沒有人能重設圖形：開發者不行，Apple 也不行。</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="加入 Beta" data-label-live="在 App Store 下載">在 App Store 下載</a>
           <!-- build:status -->
           <span class="release-status">可在 App Store 下載，支援 iPhone 和 iPad。</span>
@@ -308,34 +405,41 @@
         <h2 id="faq">常見問題</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>我忘了保險庫密碼，該怎麼辦？</span></span></summary>
-            <div class="faq-body"><p>在 Noxium 中，使用設定時抄下的復原短語，它能打開你的保險庫。在其他保險庫 App 中，請查看該 App 的說明頁面了解它的復原方式。Apple 的「已隱藏」相簿以 Face ID 或 Touch ID 打開。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>我忘了圖形，要怎麼重新進入 Noxium？</span></span></summary>
+            <div class="faq-body"><p>在鎖定畫面上點一下「忘記圖形？」，然後輸入你的復原短語。它會打開你的主要保險庫。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>保險庫密碼可以重設嗎？</span></span></summary>
-            <div class="faq-body"><p>Noxium 不行。沒有人能重設圖形：開發者不行，Apple 也不行。提供重設功能的 App（常常透過電子郵件），也可能讓掌控那個電子郵件的人進去。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>開發者能重設我的圖形，或告訴我我的短語嗎？</span></span></summary>
+            <div class="faq-body"><p>不能。Noxium 沒有帳號，你的圖形和短語都沒有儲存在任何地方。沒有人能重設圖形：開發者不行，Apple 也不行。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>要怎麼查出我的保險庫密碼？</span></span></summary>
-            <div class="faq-body"><p>無法查詢。Noxium 從不儲存你的圖形，所以沒有人能顯示給你看。請改用你的復原短語。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Noxium 的復原短語和加密貨幣助記詞一樣嗎？</span></span></summary>
+            <div class="faq-body"><p>它使用同一份 2,048 個單字的 BIP-39 英文清單，但不是錢包助記詞。這 8 個單字全部隨機，沒有校驗用的單字，並經過 Argon2id 來解鎖你的保險庫鑰匙。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Noxium 的開發者能復原我的保險庫嗎？</span></span></summary>
-            <div class="faq-body"><p>不能。Noxium 沒有帳號、不收集資料，你的圖形也從不儲存。所以短語才這麼重要。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>設定時可以略過復原短語嗎？</span></span></summary>
+            <div class="faq-body"><p>設定畫面沒有「略過」按鈕。如果你在儲存短語前關閉了 App，保險庫就沒有短語：請打開「設定 › 復原短語」製作一組。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>照片保險庫的復原短語是什麼？</span></span></summary>
-            <div class="faq-body"><p>在設定時抄下的一組單字，忘記密碼時可以用來打開保險庫。和電子郵件重設不同，只有持有這些單字的人才能使用。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>我可以再看一次我的復原短語嗎？</span></span></summary>
+            <div class="faq-body"><p>不行。Noxium 只保留包裝後的鑰匙，不保留單字。如果你弄丟了那張紙，但還打得開保險庫，請在「設定 › 復原短語」製作新的短語。舊短語會失效。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>輸入時，大小寫或空格有影響嗎？</span></span></summary>
+            <div class="faq-body"><p>沒有。Noxium 使用短語前會先把它轉成小寫，並用單一空格把單字接起來，所以從紙上抄來、帶有大寫字母或多一個空格的短語仍然可以用。單字和它們的順序必須相符。</p></div>
           </details>
         </div>
 
         <h2 id="sources">資料來源</h2>
         <ul>
-          <li><a href="https://support.apple.com/zh-tw/104987">Apple 支援：使用「已隱藏」相簿隱藏照片</a>：在 iPhone 和 iPad 上，「已隱藏」相簿預設為鎖定，並以 Face ID 或 Touch ID 打開。2026 年 11 月 29 日查核。</li>
-          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>（英文）：使用者自行保管、在其他進入方式遺失時使用的已儲存復原碼。2026 年 11 月 29 日查核。</li>
+          <li><a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki">BIP-39: Mnemonic code for generating deterministic keys</a>（英文）：每個單字 11 位元，作為 2,048 個單字清單的索引，以及為什麼單字比二進位更容易寫下或唸出來。2026 年 12 月 6 日查核。</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106: Argon2 memory-hard function</a>（英文）：Noxium 用來把短語變成金鑰的 Argon2id 函數。2026 年 12 月 6 日查核。</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium: password hashing (crypto_pwhash)</a>（英文）：Argon2id 1.3 版、opslimit 與 memlimit，以及必要的隨機鹽值。2026 年 12 月 6 日查核。</li>
+          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>（英文）：查找秘密，例如在其他進入方式遺失時使用的已儲存復原碼，以及常用、可預期或已外洩密碼的封鎖清單。2026 年 12 月 6 日查核。</li>
+          <li><a href="https://support.apple.com/zh-tw/104987">Apple 支援：使用「已隱藏」相簿隱藏照片</a>：「已隱藏」相簿預設為鎖定，在「照片」中解鎖需要驗證身分。2026 年 12 月 6 日查核。</li>
         </ul>
 
-        <p class="how-made"><em>本指南的製作方式：在 AI 協助下起草，再由開發 Noxium 的 Inertia Projects 依上列資料來源查核。</em></p>
+        <p class="how-made"><em>本頁的製作方式：在 AI 協助下起草，再由開發 Noxium 的 Inertia Projects 依 App 程式碼與上列資料來源查核。</em></p>
         <p><em>發現錯誤或過時的資訊？請寫信到 <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>，我們會修正。</em></p>
       </article>
 
@@ -343,11 +447,16 @@
         <nav class="toc" aria-label="目錄">
           <p class="toc-title">本頁內容</p>
           <ol>
-            <li><a href="#forgot">忘記保險庫密碼</a></li>
-            <li><a href="#how">短語如何運作</a></li>
-            <li><a href="#know">可以查到嗎？</a></li>
-            <li><a href="#store">保管在哪裡</a></li>
-            <li><a href="#limits">保護不了什麼</a></li>
+            <li><a href="#what">什麼是復原短語</a></li>
+            <li><a href="#how">內部運作方式</a></li>
+            <li><a href="#strength">88 位元與圖形、PIN 碼比較</a></li>
+            <li><a href="#own">自己選短語</a></li>
+            <li><a href="#setup">設定方式</a></li>
+            <li><a href="#store">存放位置</a></li>
+            <li><a href="#can">能做與不能做的事</a></li>
+            <li><a href="#when">什麼時候用</a></li>
+            <li><a href="#limits">無法防範的事</a></li>
+            <li><a href="#plans">免費還是 Pro</a></li>
             <li><a href="#faq">常見問題</a></li>
             <li><a href="#sources">資料來源</a></li>
           </ol>

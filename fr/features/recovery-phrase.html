@@ -41,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="fr_CA">
   <meta property="article:published_time" content="2026-11-25">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-08">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Phrase de récupération du coffre photo Noxium">
   <meta name="twitter:description" content="Schéma oublié? La phrase de récupération de Noxium ouvre votre coffre, et personne ne peut le réinitialiser pour vous. Fonctionnement, rangement, limites.">
@@ -90,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/fr/features/recovery-phrase",
         "image": "https://getnoxium.app/assets/guides/noxium-recovery.jpg",
         "datePublished": "2026-11-25",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-08",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -134,42 +134,50 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "J’ai oublié le mot de passe de mon coffre. Que faire?",
+            "name": "J’ai oublié mon schéma. Comment rentrer dans Noxium?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Dans Noxium, utilisez la phrase de récupération notée à la configuration; elle ouvre votre coffre. Dans une autre app de coffre, consultez ses pages d’aide pour connaître sa méthode de récupération. L’album Masquées d’Apple s’ouvre avec Face ID ou Touch ID."
+              "text": "Sur l’écran verrouillé, touchez « Schéma oublié ? » et tapez votre phrase de récupération. Elle ouvre votre coffre principal."
             }
           },
           {
             "@type": "Question",
-            "name": "Peut-on réinitialiser le mot de passe d’un coffre?",
+            "name": "Le développeur peut-il réinitialiser mon schéma ou me dire ma phrase?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pas dans Noxium. Personne ne peut réinitialiser un schéma : ni le développeur, ni Apple. Les apps qui offrent une réinitialisation, souvent par courriel, peuvent aussi laisser entrer quiconque contrôle cette adresse courriel."
+              "text": "Non. Noxium n’a pas de comptes, et ni votre schéma ni votre phrase ne sont stockés nulle part. Personne ne peut réinitialiser un schéma : ni le développeur, ni Apple."
             }
           },
           {
             "@type": "Question",
-            "name": "Comment retrouver le mot de passe de mon coffre?",
+            "name": "La phrase de récupération de Noxium est-elle la même chose qu’une phrase secrète de cryptomonnaie?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Vous ne pouvez pas le retrouver. Noxium ne stocke jamais votre schéma, alors personne ne peut vous le montrer. Utilisez plutôt votre phrase de récupération."
+              "text": "Elle utilise la même liste anglaise BIP-39 de 2 048 mots, mais ce n’est pas la phrase secrète d’un portefeuille. Les 8 mots sont tous aléatoires, sans mot de somme de contrôle, et ils passent par Argon2id pour déverrouiller votre clé de coffre."
             }
           },
           {
             "@type": "Question",
-            "name": "Le développeur de Noxium peut-il récupérer mon coffre?",
+            "name": "Puis-je sauter la phrase de récupération à la configuration?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Non. Noxium n’a pas de comptes et ne recueille aucune donnée, et votre schéma n’est jamais stocké. C’est pour ça que la phrase compte."
+              "text": "L’écran de configuration n’a pas de bouton Passer. Si l’app a été fermée avant que vous en enregistriez une, votre coffre n’a pas de phrase : ouvrez Réglages › Phrase de récupération et créez-en une."
             }
           },
           {
             "@type": "Question",
-            "name": "Qu’est-ce qu’une phrase de récupération dans un coffre photo?",
+            "name": "Puis-je revoir ma phrase de récupération?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Des mots que vous notez à la configuration et qui peuvent ouvrir le coffre si vous oubliez votre code. Contrairement à une réinitialisation par courriel, seule la personne qui détient les mots peut s’en servir."
+              "text": "Non. Noxium ne garde que la clé enveloppée, pas les mots. Si vous avez perdu le papier mais pouvez encore ouvrir le coffre, créez une nouvelle phrase dans Réglages › Phrase de récupération. L’ancienne cesse de fonctionner."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Les majuscules ou les espaces comptent-ils quand je la tape?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non. Noxium met la phrase en minuscules et réunit les mots avec des espaces simples avant de l’utiliser, donc une phrase recopiée du papier avec une majuscule ou une espace de trop fonctionne quand même. Les mots et leur ordre doivent correspondre."
             }
           }
         ]
@@ -236,65 +244,154 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Fonction</p>
         <h1>Phrase de récupération : la clé de rechange que vous seul détenez</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Par <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publié le <time datetime="2026-11-25">25 novembre 2026</time></span><span aria-hidden="true">·</span><span>Mis à jour le <time datetime="2026-12-03">3 décembre 2026</time></span></p>
+        <p class="byline"><span>Par <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publié le <time datetime="2026-11-25">25 novembre 2026</time></span><span aria-hidden="true">·</span><span>Mis à jour le <time datetime="2026-12-08">8 décembre 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">En bref</span>
-          <p>Si vous avez oublié le schéma de votre coffre dans Noxium, la phrase de récupération notée à la configuration ouvre votre coffre. Il n’y a pas de réinitialisation du mot de passe : personne ne peut réinitialiser un schéma, ni le développeur ni Apple, alors la phrase est votre seule clé de rechange. Gardez-la sur papier, loin du téléphone. Dans les autres apps de coffre, la récupération dépend de l’app : consultez ses propres pages d’aide.</p>
+          <p>Si vous avez oublié le schéma de votre coffre dans Noxium, la phrase de récupération que vous avez notée à la configuration ouvre votre coffre. Il n’y a pas de réinitialisation du mot de passe : personne ne peut réinitialiser un schéma, ni le développeur ni Apple, donc la phrase est votre seule clé de rechange. Gardez-la sur papier, loin du téléphone. Dans les autres apps de coffre, la récupération dépend de l’app : consultez ses propres pages d’aide.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Si vous avez oublié le mot de passe de votre coffre dans Noxium, le coffre photo que nous faisons, entrez la phrase de récupération notée à la configuration : elle ouvre votre coffre. Personne ne peut réinitialiser un schéma Noxium, ni nous ni Apple, alors cette phrase est la seule clé de rechange. Cette page s’adresse à quiconque est bloqué hors d’un coffre ou en configure un : quoi faire si vous avez oublié le mot de passe de votre coffre, comment fonctionne la phrase de récupération, où la garder et ce qu’elle ne peut pas faire.</p>
+        <p>Si vous oubliez le schéma qui ouvre Noxium, le coffre photo que nous faisons, la phrase de récupération enregistrée à la configuration ouvre votre coffre à sa place. Personne ne peut réinitialiser un schéma Noxium, ni nous ni Apple, donc cette phrase est la seule clé de rechange. Cette page explique comment la phrase devient une clé, quelle est sa solidité, où la garder et ce qu’elle ne peut pas faire.</p>
 
-        <h2 id="forgot">Que faire si vous avez oublié le mot de passe de votre coffre?</h2>
-        <p>Ça dépend du coffre. Trouvez quel type de verrou vous avez, puis prenez le chemin de retour qui lui correspond.</p>
-        <ol class="steps">
-          <li><strong>Noxium :</strong> utilisez la phrase de récupération notée à la configuration. Elle ouvre votre coffre.</li>
-          <li><strong>L’album Masquées d’Apple :</strong> il n’y a pas de mot de passe distinct. Sur iPhone et iPad, l’album Masquées est verrouillé par défaut et s’ouvre avec Face ID ou Touch ID (<a href="https://support.apple.com/fr-ca/104987" rel="noopener">Assistance Apple : l’album Masquées</a>).</li>
-          <li><strong>Une autre app de coffre :</strong> cherchez sa méthode de récupération dans les pages d’aide de cette app. Certaines réinitialisent par courriel, d’autres utilisent un code de récupération, et certaines ne peuvent rien récupérer du tout. Notre guide <a href="/fr/guides/forgot-photo-vault-password">mot de passe du coffre photo oublié</a> passe en revue les cas courants.</li>
-        </ol>
-        <p>Méfiez-vous des outils ou des sites Web qui promettent de « récupérer » le mot de passe d’un coffre. Si le chiffrement d’une app est bien fait, personne ne peut l’ouvrir sans la clé, et un outil qui prétend le contraire se trompe ou vous demande quelque chose qu’il ne devrait pas avoir.</p>
+        <h2 id="what">Qu’est-ce qu’une phrase de récupération?</h2>
+        <p>Une phrase de récupération est une courte liste de mots ordinaires qui remplace un long secret aléatoire, gardée pour le jour où votre moyen habituel d’entrer est perdu. Les recommandations de sécurité ont un nom pour ce genre de solution de repli : les lignes directrices du NIST sur l’identité numérique décrivent des « look-up secrets », comme des codes de récupération à usage unique enregistrés, gardés pour servir si un autre authentifiant est perdu (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</p>
+        <p>Les phrases de récupération les plus connues sont les phrases secrètes (seed phrases) des portefeuilles de cryptomonnaie. La plupart suivent BIP-39, une norme Bitcoin qui découpe des bits aléatoires en groupes de 11 bits et transforme chaque groupe en un mot tiré d’une liste fixe de 2 048 mots (<a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki" rel="noopener">BIP-39</a>). La norme en donne clairement la raison : une phrase faite de mots est plus facile à manier pour les gens que du binaire ou de l’hexadécimal bruts, et on peut l’écrire sur papier ou la lire au téléphone. « Crowd pencil » est difficile à mal recopier. « 7fQ2xK9p » est facile à mal recopier.</p>
+        <p>Noxium utilise la même liste de mots anglais pour une autre tâche. Sa phrase n’est pas la phrase secrète d’un portefeuille. C’est un deuxième mot de passe qui déverrouille la même clé de coffre que votre schéma.</p>
         <figure class="shot">
           <img src="/assets/guides/noxium-recovery.jpg" alt="Écran de configuration de Noxium, étape 5 sur 5 : Phrase de récupération, avec des mots générés, un bouton Nouvelle phrase, les boutons Copier et Enregistrer dans Fichiers, et un bouton Je l’ai enregistrée" width="559" height="1216" loading="lazy" decoding="async">
           <figcaption>L’écran de la phrase de récupération à la configuration. Notez les mots sur papier.</figcaption>
         </figure>
 
-        <h2 id="how">Comment fonctionne la phrase de récupération de Noxium?</h2>
-        <p>C’est un deuxième moyen d’entrer que vous seul détenez. Vous la notez à la configuration, et elle ouvre votre coffre si vous oubliez votre schéma.</p>
-        <p>Noxium ne peut pas réinitialiser votre schéma parce qu’il ne l’a jamais. Vos clés sont tirées de votre schéma par Argon2id, et le schéma lui-même n’est jamais stocké (voir <a href="/fr/features/on-device-encryption">chiffrement sur l’appareil</a>). Une app qui peut réinitialiser votre mot de passe par courriel doit garder un moyen d’ouvrir vos données sans votre mot de passe, et quiconque contrôle cette adresse courriel peut s’en servir. Noxium n’a ni compte ni courriel, alors il n’y a rien à réinitialiser, et la phrase que vous détenez remplace le lien de réinitialisation.</p>
-        <p>C’est la même idée que les codes de récupération enregistrés des lignes directrices du NIST sur l’identité numérique : des secrets que vous gardez vous-même et n’utilisez que si votre moyen habituel d’entrer est perdu (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</p>
+        <h2 id="how">Comment fonctionne la phrase de récupération de Noxium, sous le capot?</h2>
+        <p>La phrase passe par la même dérivation de clé que votre schéma et enveloppe une deuxième fois la même clé de coffre.</p>
 
-        <h2 id="know">Pouvez-vous retrouver le mot de passe de votre coffre?</h2>
-        <p>Non. Noxium ne stocke jamais votre schéma, alors il n’y a rien à retrouver, ni sur l’iPhone, ni dans iCloud, ni chez nous. La seule copie est dans votre mémoire.</p>
+        <h3>Étape 1 : huit mots sont tirés au hasard</h3>
+        <p>À la configuration, Noxium choisit 8 mots dans la liste anglaise BIP-39 de 2 048 mots. Chaque mot est tiré séparément avec le générateur de nombres aléatoires sécurisé du système (<code>SystemRandomNumberGenerator</code> en Swift), donc chacun est l’un de 2 048 choix également probables. Chaque mot porte 11 bits, donc 8 mots portent 88 bits. Contrairement à la phrase d’un portefeuille, il n’y a pas de mot de somme de contrôle : les 8 mots sont tous aléatoires.</p>
+
+        <h3>Étape 2 : la phrase est normalisée</h3>
+        <p>Avant d’être utilisée, la phrase est mise sous une forme standard unique. Elle est convertie en composition canonique Unicode (une lettre accentuée tapée de deux façons différentes devient ainsi les mêmes caractères), découpée aux espaces, mise en minuscules et réunie avec des espaces simples. C’est pourquoi « Crowd  Pencil », avec une majuscule et une double espace, correspond quand même à « crowd pencil » sur votre papier.</p>
+
+        <h3>Étape 3 : un préfixe sépare les phrases et les schémas</h3>
+        <p>Noxium ajoute un court préfixe fixe à la phrase normalisée avant la dérivation de clé. Les schémas sont encodés dans leur propre format, avec un préfixe différent. Ainsi, une phrase et un schéma ne peuvent jamais produire la même entrée, et l’un ne peut jamais être pris pour l’autre.</p>
+
+        <h3>Étape 4 : Argon2id transforme la phrase en clé</h3>
+        <p>La phrase préfixée passe par Argon2id, la fonction de hachage de mots de passe à forte consommation de mémoire normalisée dans la <a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>, au moyen de <code>crypto_pwhash</code> de libsodium. Noxium utilise les mêmes réglages que pour votre schéma : 3 passes, 64 Mio de mémoire, une sortie de 32 octets et le sel aléatoire de 16 octets de l’installation. Chaque essai d’un attaquant paie lui aussi ce coût en mémoire.</p>
+
+        <h3>Étape 5 : le résultat enveloppe la même clé de coffre</h3>
+        <p>Votre coffre principal a une clé de coffre aléatoire de 256 bits. La clé de votre schéma l’enveloppe (la chiffre) déjà avec AES-256-GCM. La clé de la phrase enveloppe la même clé de coffre une deuxième fois, aussi avec AES-256-GCM, liée à son usage pour que la clé enveloppée ne puisse pas être déplacée vers un autre rôle. Seules les deux copies enveloppées sont stockées. Les mots eux-mêmes ne sont jamais enregistrés.</p>
+
+        <h3>Étape 6 : deux portes, un coffre</h3>
+        <p>La phrase est donc une deuxième porte, indépendante, vers le même coffre, pas un code de réinitialisation. Rien n’est rechiffré quand vous la définissez ou la changez. Pour la façon dont la clé de coffre protège ensuite chaque fichier, voyez <a href="/features/security-architecture">l’architecture de sécurité de Noxium</a> (en anglais).</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>8 mots aléatoires</strong><span>Tirés de la liste anglaise BIP-39 de 2 048 mots</span></li>
+            <li><strong>Normalisation et préfixe</strong><span>Unicode canonique, minuscules, espaces simples, un préfixe fixe</span></li>
+            <li><strong>Argon2id</strong><span>3 passes, 64 Mio, le sel de 16 octets de l’installation</span></li>
+            <li><strong>Clé de la phrase</strong><span>32 octets, jamais stockée</span></li>
+            <li><strong>Deuxième enveloppe</strong><span>Enveloppe AES-256-GCM de la même clé de coffre que votre schéma ouvre</span></li>
+          </ol>
+          <figcaption>Des mots à la clé de coffre. Le schéma suit le même chemin avec son propre encodage et produit la première enveloppe.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>Mots dans une phrase générée</dt><dd>8</dd></div>
+          <div><dt>Mots dans la liste</dt><dd>2 048</dd></div>
+          <div><dt>Solidité d’une phrase générée</dt><dd>Environ 88 bits</dd></div>
+          <div><dt>Mots dans votre propre phrase</dt><dd>6 à 9</dd></div>
+        </dl>
+
+        <h2 id="strength">Que valent 88 bits face à un schéma ou un NIP?</h2>
+        <p>Beaucoup plus. Les chiffres relèvent de la simple arithmétique.</p>
         <ul>
-          <li><strong>Votre schéma</strong> ne peut pas vous être affiché, envoyé ni transmis par courriel, parce qu’il n’est gardé nulle part.</li>
-          <li><strong>Votre phrase de récupération</strong> est la copie que vous avez notée à la configuration. Traitez ce papier comme l’original.</li>
-          <li><strong>Personne d’autre ne peut vous le dire non plus.</strong> Ni nous, ni Apple. Si quelqu’un prétend le pouvoir, c’est faux.</li>
+          <li><strong>8 mots aléatoires :</strong> 2 048<sup>8</sup> = 2<sup>88</sup>, environ 3 × 10<sup>26</sup> phrases possibles.</li>
+          <li><strong>Un NIP de 6 chiffres :</strong> 10<sup>6</sup> = 1 000 000 de codes, environ 20 bits.</li>
+          <li><strong>Un schéma Noxium de 8 boulons :</strong> au plus 25 × 24 × 23 × 22 × 21 × 20 × 19 × 18 = 43 609 104 000 séquences, environ 35 bits, et on peut en réalité en tracer moins (voir <a href="/fr/features/pattern-lock">verrou par schéma</a>).</li>
         </ul>
+        <p>Une phrase générée offre donc environ 3 × 10<sup>20</sup> fois plus de possibilités qu’un NIP de 6 chiffres, et environ 7 × 10<sup>15</sup> fois la limite supérieure des schémas de 8 boulons. Pour traduire 2<sup>88</sup> en temps : à un rythme hypothétique d’un milliard d’essais par seconde, essayer toutes les phrases prendrait environ 10 milliards d’années. Argon2id, à 64 Mio par essai, rend tout rythme réel bien plus lent que cela.</p>
+        <p>Ces chiffres ne valent que pour des choix aléatoires, c’est pourquoi la phrase générée est l’option par défaut. Pour voir comment la longueur change le temps de devinette, essayez le <a href="/free-tools/passcode-crack-time">calculateur de temps de craquage d’un code</a> (en anglais).</p>
+
+        <h2 id="own">Pouvez-vous choisir votre propre phrase?</h2>
+        <p>Oui. Choisissez « La vôtre » sur l’écran de configuration, ou plus tard <span class="path">Réglages › Phrase de récupération › Choisir ma propre phrase</span>. Les règles, d’après le code de l’app :</p>
+        <ul>
+          <li><strong>6 à 9 mots.</strong> Moins ou plus est refusé (« Utilisez au moins 6 mots. » ou « Utilisez au plus 9 mots. »).</li>
+          <li><strong>Au moins 20 caractères au total</strong>, en comptant les espaces simples entre les mots. Des mots trop courts affichent « Utilisez des mots plus longs : au moins 20 caractères au total. »</li>
+          <li><strong>Les majuscules et les espaces ne comptent pas</strong>, comme pour une phrase générée.</li>
+          <li><strong>Elle ne peut pas être identique à la phrase d’un autre coffre</strong> sur le même iPhone.</li>
+        </ul>
+        <p>Une phrase que vous inventez est plus faible que 8 mots aléatoires, même si elle paraît longue. Les gens choisissent des paroles de chansons, des citations, des noms et des mots qui vont ensemble, et les attaquants essaient ceux-là en premier. Le NIST demande aux services de vérifier les nouveaux mots de passe contre une liste noire de valeurs « couramment utilisées, prévisibles ou compromises » précisément pour cette raison (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>). Une réplique célèbre n’apporte presque aucune solidité. Si vous voulez vos propres mots, laissez un générateur les choisir : notre <a href="/free-tools/password-generator">générateur de mots de passe et de phrases de passe</a> gratuit (en anglais) fonctionne dans votre navigateur, et le <a href="/free-tools/password-strength-checker">vérificateur de solidité de mot de passe</a> (en anglais) montre pourquoi les phrases prévisibles obtiennent un mauvais score.</p>
+
+        <h2 id="setup">Comment la configurer, et peut-on sauter cette étape?</h2>
+        <p>Vous enregistrez une phrase à la dernière étape de la configuration, et vous pouvez en créer une nouvelle à tout moment dans les Réglages.</p>
+        <h3>À la configuration</h3>
+        <ol class="steps">
+          <li><strong>Sur l’écran Phrase de récupération</strong> (étape 5 sur 5, après votre schéma, Face ID et la sauvegarde iCloud), gardez « Générée » ou passez à « La vôtre ».</li>
+          <li><strong>Notez les mots sur papier.</strong> « Copier » et « Enregistrer dans Fichiers » sont aussi offerts (voir les remarques sur le rangement plus bas).</li>
+          <li><strong>Touchez « Je l’ai enregistrée ».</strong> Pour une phrase générée, une courte vérification suit.</li>
+        </ol>
+        <h3>La courte vérification</h3>
+        <p>Pour une phrase générée, Noxium demande « Quel est le mot nº 3 de votre phrase ? », puis le mot 7. Chaque question montre quatre mots : le bon et trois autres de la liste qui ne sont pas dans votre phrase. Un mauvais choix affiche « Pas tout à fait. Relisez votre phrase. », et « Afficher ma phrase » vous ramène aux mots. La phrase n’est enregistrée qu’une fois les deux réponses justes. Vous ne retapez pas toute la phrase, et une phrase que vous avez tapée vous-même n’est pas vérifiée : relisez-la attentivement avant de toucher « Je l’ai enregistrée ».</p>
+        <h3>Peut-on sauter l’étape?</h3>
+        <p>Les écrans de configuration n’offrent ni bouton Passer ni bouton Retour à cette étape, et « Je l’ai enregistrée » reste grisé tant que la phrase n’est pas valide. Il existe une faille : votre coffre est créé plus tôt dans la configuration, quand vous tracez votre schéma. Si l’app est fermée avant que la phrase soit enregistrée, le coffre s’ouvre avec son schéma la fois suivante et n’a pas de phrase. Dans ce cas, ajoutez-en une dans les Réglages tout de suite.</p>
+        <h3>En créer une nouvelle plus tard</h3>
+        <ol class="steps">
+          <li><strong>Ouvrez le coffre</strong> avec votre schéma ou Face ID.</li>
+          <li><strong>Allez dans</strong> <span class="path">Réglages › Phrase de récupération</span>.</li>
+          <li><strong>Touchez « Créer une nouvelle phrase de récupération »</strong> pour 8 nouveaux mots aléatoires (avec la même courte vérification), ou <strong>« Choisir ma propre phrase »</strong>.</li>
+          <li><strong>Enregistrez-la.</strong> Noxium confirme : « Nouvelle phrase de récupération enregistrée. L’ancienne ne fonctionne plus. »</li>
+        </ol>
+        <p>Une nouvelle phrase remplace l’ancienne. Les Réglages définissent la phrase du coffre ouvert à ce moment-là.</p>
 
         <h2 id="store">Où garder votre phrase de récupération?</h2>
         <p>Sur papier, en lieu sûr, loin du téléphone.</p>
         <ul>
-          <li><strong>Là où vous garderiez un passeport.</strong> Un tiroir ou un classeur de documents à la maison, pas votre portefeuille ni l’étui de votre téléphone.</li>
-          <li><strong>Un gestionnaire de mots de passe, si vous en utilisez déjà un sérieusement.</strong> Il est chiffré et sauvegardé. Ne mettez pas la phrase dans une simple note, un courriel à vous-même ou une photo.</li>
-          <li><strong>Pas dans le coffre.</strong> La phrase sert quand vous ne pouvez pas entrer.</li>
-          <li><strong>Ne la partagez jamais.</strong> Quiconque a la phrase peut ouvrir votre coffre sans votre schéma.</li>
-          <li><strong>Pas en capture d’écran.</strong> Une capture d’écran est enregistrée dans votre photothèque, hors du coffre, exactement là où vous ne la voulez pas.</li>
+          <li><strong>Sur papier, là où vous rangeriez un passeport.</strong> Un tiroir ou une chemise de documents à la maison, pas votre portefeuille ni votre étui de téléphone.</li>
+          <li><strong>Pas de capture d’écran.</strong> Une capture d’écran atterrit dans votre photothèque, hors du coffre, et se synchronise partout où vos photos se synchronisent.</li>
+          <li><strong>Pas dans Notes iCloud ni dans un courriel à vous-même.</strong> Une note ou un courriel ordinaire peut être lu par quiconque entre dans ce compte, et c’est le même compte dont un attaquant aurait besoin pour votre sauvegarde.</li>
+          <li><strong>Un gestionnaire de mots de passe, pour certaines personnes.</strong> Si vous en utilisez déjà un correctement, avec un mot de passe principal solide, c’est un endroit raisonnable : il est chiffré et sauvegardé.</li>
+          <li><strong>Jamais dans le coffre.</strong> La phrase sert quand vous ne pouvez pas y entrer.</li>
         </ul>
+        <p>« Copier », sur l’écran de configuration, place la phrase dans le presse-papiers de cet iPhone seulement, et l’app l’en retire après 2 minutes. « Enregistrer dans Fichiers » écrit un fichier texte ordinaire qui n’est pas chiffré. Si vous utilisez l’un ou l’autre, recopiez les mots sur papier et supprimez la copie.</p>
+
+        <div class="callout is-warn"><span class="callout-title">Gardez la phrase en sûreté, et gardez-la secrète</span><p>Si vous oubliez votre schéma et perdez la phrase, personne ne peut ouvrir votre coffre : ni nous, ni Apple. Noxium ne stocke que la clé enveloppée, pas les mots, donc il ne peut pas vous montrer la phrase de nouveau. Et quiconque lit la phrase peut ouvrir votre coffre principal sans votre schéma. Traitez le papier comme une clé de maison.</p></div>
+
+        <h2 id="can">Que peut faire la phrase de récupération, et que ne peut-elle pas faire?</h2>
+        <h3>Elle ouvre votre coffre principal</h3>
+        <p>Sur l’écran verrouillé, touchez « Schéma oublié ? » et tapez la phrase dans la fenêtre « Utilisez votre phrase de récupération ». Le champ masque ce que vous tapez. Les phrases erronées comptent dans les mêmes délais d’attente que les schémas erronés : 30 secondes après 5 essais, cinq minutes après 10, trente minutes après 15.</p>
+        <h3>Elle restaure depuis iCloud sur un nouvel iPhone</h3>
+        <p>Sur l’écran de restauration, touchez « Utiliser la phrase de récupération ». La phrase désenveloppe la clé de coffre à partir de l’en-tête de votre sauvegarde iCloud chiffrée, et les éléments se téléchargent, les vignettes d’abord. Voir <a href="/fr/features/encrypted-icloud-backup">sauvegarde iCloud chiffrée</a>.</p>
+        <h3>Elle n’ouvre ni les coffres leurres ni les albums verrouillés</h3>
+        <p>La phrase enregistrée à la configuration n’enveloppe que la clé du coffre principal. Un <a href="/fr/features/decoy-vault">coffre leurre</a> s’ouvre avec son propre schéma, et un album doté de son propre schéma a sa propre clé, que la clé de coffre n’ouvre pas. Retenez ces schémas séparément. Pour savoir pourquoi Noxium ne liste jamais ses coffres, voyez <a href="/features/hidden-vaults">coffres cachés</a> (en anglais).</p>
+        <h3>Personne d’autre ne peut la récupérer</h3>
+        <p>Noxium n’a pas de comptes et ne garde aucune copie de vos mots ni de votre schéma, ni sur l’iPhone, ni dans iCloud, ni chez nous. Il n’y a pas de réinitialisation par courriel : une app qui réinitialise par courriel garde un accès à vos données, et quiconque contrôle cette adresse courriel aussi.</p>
+        <h3>Quiconque la trouve peut ouvrir votre coffre principal</h3>
+        <p>La phrase est une clé complète, pas un indice. Elle ne demande ni schéma ni Face ID.</p>
+
+        <h2 id="when">Quand l’utiliser</h2>
+        <h3>Vous avez oublié votre schéma</h3>
+        <p>Utilisez la phrase, puis définissez un nouveau schéma dans <span class="path">Réglages › Changer de schéma</span> et gardez la même phrase. Changer de schéma ne fait que réenvelopper la clé de coffre.</p>
+        <h3>Vous êtes passé à un nouvel iPhone</h3>
+        <p>Tracez votre schéma sur l’écran de restauration, ou utilisez la phrase. Notre guide pour <a href="/fr/guides/move-photo-vault-to-new-iphone">transférer un coffre photo vers un nouvel iPhone</a> couvre le reste.</p>
+        <h3>Face ID n’ouvre plus le coffre</h3>
+        <p>Ajouter un nouveau visage ou un nouveau doigt à l’iPhone désactive la clé Face ID de Noxium, et le schéma redevient nécessaire. Si vous ne vous en souvenez pas, la phrase fonctionne.</p>
+        <h3>Vous êtes bloqué hors d’une autre app de coffre</h3>
+        <p>La récupération dépend de cette app. Notre guide <a href="/fr/guides/forgot-photo-vault-password">mot de passe du coffre photo oublié</a> passe en revue les cas courants. L’album Masquées d’Apple n’a pas de mot de passe distinct : il est verrouillé par défaut et vous demande de vous authentifier dans Photos (<a href="https://support.apple.com/fr-ca/104987" rel="noopener">Assistance Apple</a>).</p>
 
         <h2 id="limits">Contre quoi la phrase de récupération ne protège-t-elle pas?</h2>
         <ul>
-          <li><strong>Perdre les deux.</strong> Si vous oubliez votre schéma et perdez la phrase, personne ne peut ouvrir le coffre : ni nous, ni Apple. C’est le prix d’un coffre que personne d’autre ne peut ouvrir.</li>
-          <li><strong>Une phrase que quelqu’un trouve.</strong> Une phrase sur papier n’est sûre que si l’endroit où vous la gardez l’est.</li>
-          <li><strong>Un coffre leurre.</strong> Un <a href="/fr/guides/what-is-a-decoy-vault">coffre leurre</a> s’ouvre avec son propre schéma, un deuxième. Retenez ce schéma séparément.</li>
-          <li><strong>Une app supprimée sans sauvegarde.</strong> La phrase ouvre un coffre qui existe encore. Si l’app est supprimée et qu’il n’y a pas de sauvegarde iCloud chiffrée, il ne reste rien à ouvrir.</li>
+          <li><strong>Perdre les deux.</strong> Pas de schéma et pas de phrase, c’est pas de coffre. C’est le prix d’un coffre que personne d’autre ne peut ouvrir.</li>
+          <li><strong>Une phrase que quelqu’un trouve.</strong> Le papier n’est sûr que dans la mesure où l’endroit où vous le gardez l’est.</li>
+          <li><strong>Quelqu’un dans votre compte iCloud.</strong> La clé enveloppée de la phrase et le sel se trouvent dans votre sauvegarde iCloud, donc une personne entrée dans le compte pourrait essayer des phrases hors ligne. Contre 8 mots aléatoires, c’est sans espoir. Contre des paroles de chanson, peut-être pas.</li>
+          <li><strong>Un coffre resté sans phrase.</strong> Si la configuration a été interrompue, il n’y a pas de phrase tant que vous n’en créez pas une dans les Réglages.</li>
+          <li><strong>Une app supprimée sans sauvegarde.</strong> La phrase ouvre un coffre qui existe encore sur l’iPhone ou dans iCloud. Si les deux ont disparu, il n’y a rien à ouvrir.</li>
         </ul>
 
         <h2 id="plans">La phrase de récupération est-elle gratuite ou Pro?</h2>
-        <p>Vous en notez une à la configuration avec chaque forfait, gratuit et Pro. Le forfait gratuit comprend 150 photos, 10 vidéos, des notes illimitées, 1 coffre leurre, et la sauvegarde et la restauration iCloud complètes.</p>
+        <p>Gratuite, dans tous les forfaits. La phrase fait partie de la configuration pour tout le monde, et <span class="path">Réglages › Phrase de récupération</span> n’a aucun verrou Pro dans le code de l’app. Le forfait gratuit comprend 150 photos, 10 vidéos, des notes illimitées, 1 coffre leurre, ainsi que la sauvegarde et la restauration iCloud complètes.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">Jamais bloqué, jamais réinitialisé par quelqu’un d’autre</p>
@@ -308,34 +405,41 @@
         <h2 id="faq">Questions fréquentes</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>J’ai oublié le mot de passe de mon coffre. Que faire?</span></span></summary>
-            <div class="faq-body"><p>Dans Noxium, utilisez la phrase de récupération notée à la configuration; elle ouvre votre coffre. Dans une autre app de coffre, consultez ses pages d’aide pour connaître sa méthode de récupération. L’album Masquées d’Apple s’ouvre avec Face ID ou Touch ID.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>J’ai oublié mon schéma. Comment rentrer dans Noxium?</span></span></summary>
+            <div class="faq-body"><p>Sur l’écran verrouillé, touchez « Schéma oublié ? » et tapez votre phrase de récupération. Elle ouvre votre coffre principal.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Peut-on réinitialiser le mot de passe d’un coffre?</span></span></summary>
-            <div class="faq-body"><p>Pas dans Noxium. Personne ne peut réinitialiser un schéma : ni le développeur, ni Apple. Les apps qui offrent une réinitialisation, souvent par courriel, peuvent aussi laisser entrer quiconque contrôle cette adresse courriel.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Le développeur peut-il réinitialiser mon schéma ou me dire ma phrase?</span></span></summary>
+            <div class="faq-body"><p>Non. Noxium n’a pas de comptes, et ni votre schéma ni votre phrase ne sont stockés nulle part. Personne ne peut réinitialiser un schéma : ni le développeur, ni Apple.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Comment retrouver le mot de passe de mon coffre?</span></span></summary>
-            <div class="faq-body"><p>Vous ne pouvez pas le retrouver. Noxium ne stocke jamais votre schéma, alors personne ne peut vous le montrer. Utilisez plutôt votre phrase de récupération.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>La phrase de récupération de Noxium est-elle la même chose qu’une phrase secrète de cryptomonnaie?</span></span></summary>
+            <div class="faq-body"><p>Elle utilise la même liste anglaise BIP-39 de 2 048 mots, mais ce n’est pas la phrase secrète d’un portefeuille. Les 8 mots sont tous aléatoires, sans mot de somme de contrôle, et ils passent par Argon2id pour déverrouiller votre clé de coffre.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Le développeur de Noxium peut-il récupérer mon coffre?</span></span></summary>
-            <div class="faq-body"><p>Non. Noxium n’a pas de comptes et ne recueille aucune donnée, et votre schéma n’est jamais stocké. C’est pour ça que la phrase compte.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Puis-je sauter la phrase de récupération à la configuration?</span></span></summary>
+            <div class="faq-body"><p>L’écran de configuration n’a pas de bouton Passer. Si l’app a été fermée avant que vous en enregistriez une, votre coffre n’a pas de phrase : ouvrez Réglages › Phrase de récupération et créez-en une.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Qu’est-ce qu’une phrase de récupération dans un coffre photo?</span></span></summary>
-            <div class="faq-body"><p>Des mots que vous notez à la configuration et qui peuvent ouvrir le coffre si vous oubliez votre code. Contrairement à une réinitialisation par courriel, seule la personne qui détient les mots peut s’en servir.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Puis-je revoir ma phrase de récupération?</span></span></summary>
+            <div class="faq-body"><p>Non. Noxium ne garde que la clé enveloppée, pas les mots. Si vous avez perdu le papier mais pouvez encore ouvrir le coffre, créez une nouvelle phrase dans Réglages › Phrase de récupération. L’ancienne cesse de fonctionner.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Les majuscules ou les espaces comptent-ils quand je la tape?</span></span></summary>
+            <div class="faq-body"><p>Non. Noxium met la phrase en minuscules et réunit les mots avec des espaces simples avant de l’utiliser, donc une phrase recopiée du papier avec une majuscule ou une espace de trop fonctionne quand même. Les mots et leur ordre doivent correspondre.</p></div>
           </details>
         </div>
 
         <h2 id="sources">Sources</h2>
         <ul>
-          <li><a href="https://support.apple.com/fr-ca/104987">Assistance Apple : Masquer des photos avec l’album Masquées</a> : l’album Masquées est verrouillé par défaut et s’ouvre avec Face ID ou Touch ID sur iPhone et iPad. Vérifié le 29 novembre 2026.</li>
-          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a> (en anglais) : des codes de récupération enregistrés, gardés par l’utilisateur pour le cas où un autre moyen d’entrer est perdu. Vérifié le 29 novembre 2026.</li>
+          <li><a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki">BIP-39: Mnemonic code for generating deterministic keys</a> (en anglais) : 11 bits par mot comme index dans une liste de 2 048 mots, et pourquoi des mots sont plus faciles à écrire ou à lire à voix haute que du binaire. Vérifié le 6 décembre 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106: Argon2 memory-hard function</a> (en anglais) : la fonction Argon2id que Noxium utilise pour transformer la phrase en clé. Vérifié le 6 décembre 2026.</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium: password hashing (crypto_pwhash)</a> (en anglais) : Argon2id version 1.3, opslimit et memlimit, et un sel aléatoire obligatoire. Vérifié le 6 décembre 2026.</li>
+          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a> (en anglais) : les « look-up secrets », comme les codes de récupération enregistrés, gardés pour le cas où un autre moyen d’entrer est perdu, et les listes noires de mots de passe couramment utilisés, prévisibles ou compromis. Vérifié le 6 décembre 2026.</li>
+          <li><a href="https://support.apple.com/fr-ca/104987">Assistance Apple : Masquer des photos avec l’album Masquées</a> : l’album Masquées est verrouillé par défaut et demande une authentification pour être déverrouillé dans Photos. Vérifié le 6 décembre 2026.</li>
         </ul>
 
-        <p class="how-made"><em>Comment ce guide a été fait : rédigé avec l’aide de l’IA, puis vérifié à partir des sources ci-dessus par Inertia Projects, qui fait Noxium.</em></p>
+        <p class="how-made"><em>Comment cette page a été faite : rédigée avec l’aide de l’IA, puis vérifiée à partir du code de l’app et des sources ci-dessus par Inertia Projects, qui fait Noxium.</em></p>
         <p><em>Une erreur ou une info périmée? Écrivez à <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> et nous corrigerons.</em></p>
       </article>
 
@@ -343,11 +447,16 @@
         <nav class="toc" aria-label="Table des matières">
           <p class="toc-title">Sur cette page</p>
           <ol>
-            <li><a href="#forgot">Mot de passe oublié</a></li>
-            <li><a href="#how">Fonctionnement de la phrase</a></li>
-            <li><a href="#know">Peut-on le retrouver?</a></li>
+            <li><a href="#what">Ce qu’est une phrase de récupération</a></li>
+            <li><a href="#how">Comment elle fonctionne</a></li>
+            <li><a href="#strength">88 bits face à un schéma ou un NIP</a></li>
+            <li><a href="#own">Choisir votre propre phrase</a></li>
+            <li><a href="#setup">La configurer</a></li>
             <li><a href="#store">Où la garder</a></li>
+            <li><a href="#can">Ce qu’elle peut faire ou non</a></li>
+            <li><a href="#when">Quand l’utiliser</a></li>
             <li><a href="#limits">Ce qu’elle ne protège pas</a></li>
+            <li><a href="#plans">Gratuite ou Pro</a></li>
             <li><a href="#faq">Questions fréquentes</a></li>
             <li><a href="#sources">Sources</a></li>
           </ol>

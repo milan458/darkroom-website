@@ -41,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="it_IT">
   <meta property="article:published_time" content="2026-11-25">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-08">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Frase di recupero della cassaforte foto Noxium">
   <meta name="twitter:description" content="Sequenza dimenticata? La frase di recupero di Noxium apre la cassaforte, e nessuno può reimpostarla per te. Come funziona, dove tenerla e i suoi limiti.">
@@ -90,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/it/features/recovery-phrase",
         "image": "https://getnoxium.app/assets/guides/noxium-recovery.jpg",
         "datePublished": "2026-11-25",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-08",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -134,42 +134,50 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Ho dimenticato la password della cassaforte. Cosa posso fare?",
+            "name": "Ho dimenticato la sequenza. Come rientro in Noxium?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "In Noxium, usa la frase di recupero che hai scritto durante la configurazione; apre la tua cassaforte. In un’altra app cassaforte, cerca il metodo di recupero nelle pagine di assistenza dell’app. L’album Nascosti di Apple si apre con Face ID o Touch ID."
+              "text": "Nella schermata di blocco, tocca “Hai dimenticato la sequenza?” e digita la frase di recupero. Apre la tua cassaforte principale."
             }
           },
           {
             "@type": "Question",
-            "name": "Si può reimpostare la password di una cassaforte?",
+            "name": "Lo sviluppatore può reimpostare la mia sequenza o dirmi la mia frase?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Non in Noxium. Nessuno può reimpostare una sequenza: né lo sviluppatore, né Apple. Le app che offrono il ripristino, spesso via email, possono anche far entrare chi controlla quell’email."
+              "text": "No. Noxium non ha account, e né la tua sequenza né la tua frase sono memorizzate da nessuna parte. Nessuno può reimpostare una sequenza: né lo sviluppatore, né Apple."
             }
           },
           {
             "@type": "Question",
-            "name": "Come scopro la password della mia cassaforte?",
+            "name": "La frase di recupero di Noxium è la stessa cosa di una seed phrase crypto?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Non puoi ritrovarla. Noxium non salva mai la tua sequenza, quindi nessuno può mostrartela. Usa invece la frase di recupero."
+              "text": "Usa lo stesso elenco BIP-39 inglese di 2.048 parole, ma non è la seed di un wallet. Le 8 parole sono tutte casuali, senza parola di checksum, e passano per Argon2id per sbloccare la chiave della tua cassaforte."
             }
           },
           {
             "@type": "Question",
-            "name": "Lo sviluppatore di Noxium può recuperare la mia cassaforte?",
+            "name": "Posso saltare la frase di recupero durante la configurazione?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Noxium non ha account e non raccoglie dati, e la tua sequenza non viene mai salvata. Per questo la frase conta."
+              "text": "La schermata di configurazione non ha un pulsante Salta. Se l’app è stata chiusa prima che tu ne salvassi una, la tua cassaforte non ha una frase: apri Impostazioni › Frase di recupero e creane una."
             }
           },
           {
             "@type": "Question",
-            "name": "Cos’è una frase di recupero in una cassaforte per foto?",
+            "name": "Posso rivedere la mia frase di recupero?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Parole che scrivi durante la configurazione e che possono aprire la cassaforte se dimentichi il codice. A differenza di un ripristino via email, può usarle solo chi ha le parole."
+              "text": "No. Noxium conserva solo la chiave avvolta, non le parole. Se hai perso il foglio ma riesci ancora ad aprire la cassaforte, crea una nuova frase in Impostazioni › Frase di recupero. Quella vecchia smette di funzionare."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Maiuscole o spazi contano quando la digito?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Noxium converte la frase in minuscolo e unisce le parole con spazi singoli prima di usarla, quindi una frase ricopiata dal foglio con una maiuscola o uno spazio in più funziona lo stesso. Le parole e il loro ordine devono corrispondere."
             }
           }
         ]
@@ -236,69 +244,158 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Funzione</p>
         <h1>Frase di recupero: la chiave di riserva che hai solo tu</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Di <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Pubblicato il <time datetime="2026-11-25">25 novembre 2026</time></span><span aria-hidden="true">·</span><span>Aggiornato il <time datetime="2026-12-03">3 dicembre 2026</time></span></p>
+        <p class="byline"><span>Di <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Pubblicato il <time datetime="2026-11-25">25 novembre 2026</time></span><span aria-hidden="true">·</span><span>Aggiornato il <time datetime="2026-12-08">8 dicembre 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">In breve</span>
-          <p>Se hai dimenticato la sequenza della tua cassaforte in Noxium, la frase di recupero che hai scritto durante la configurazione apre la cassaforte. Non esiste il ripristino della password: nessuno può reimpostare una sequenza, né lo sviluppatore né Apple, quindi la frase è la tua unica chiave di riserva. Tienila su carta, lontano dal telefono. Nelle altre app cassaforte il recupero dipende dall’app, quindi controlla le sue pagine di assistenza.</p>
+          <p>Se hai dimenticato la sequenza della tua cassaforte in Noxium, la frase di recupero che hai scritto durante la configurazione apre la cassaforte. Non esiste un ripristino della password: nessuno può reimpostare una sequenza, né lo sviluppatore né Apple, quindi la frase è la tua unica chiave di riserva. Tienila su carta, lontano dal telefono. Nelle altre app cassaforte il recupero dipende dall’app, quindi consulta le sue pagine di assistenza.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Se hai dimenticato la password della cassaforte in Noxium, la cassaforte per foto che sviluppiamo, inserisci la frase di recupero che hai scritto durante la configurazione: apre la tua cassaforte. Nessuno può reimpostare una sequenza di Noxium, né noi né Apple, quindi quella frase è l’unica chiave di riserva. Questa pagina è per chi è rimasto chiuso fuori da una cassaforte o ne sta configurando una: cosa fare se hai dimenticato la password della cassaforte, come funziona la frase di recupero, dove conservarla e cosa non può fare.</p>
+        <p>Se dimentichi la sequenza che apre Noxium, la cassaforte per foto che sviluppiamo, la frase di recupero che hai salvato durante la configurazione apre la cassaforte al suo posto. Nessuno può reimpostare una sequenza di Noxium, né noi né Apple, quindi quella frase è l’unica chiave di riserva. Questa pagina spiega come la frase diventa una chiave, quanto è robusta, dove conservarla e cosa non può fare.</p>
 
-        <h2 id="forgot">Cosa puoi fare se hai dimenticato la password della cassaforte?</h2>
-        <p>Dipende dalla cassaforte. Scopri che tipo di blocco hai, poi usa il modo giusto per rientrare.</p>
-        <ol class="steps">
-          <li><strong>Noxium:</strong> usa la frase di recupero che hai scritto durante la configurazione. Apre la tua cassaforte.</li>
-          <li><strong>L’album Nascosti di Apple:</strong> non c’è una password separata. Su iPhone e iPad l’album Nascosti è bloccato per impostazione predefinita e si apre con Face ID o Touch ID (<a href="https://support.apple.com/it-it/104987" rel="noopener">Supporto Apple: l’album Nascosti</a>).</li>
-          <li><strong>Un’altra app cassaforte:</strong> cerca il metodo di recupero nelle pagine di assistenza di quell’app. Alcune reimpostano via email, alcune usano un codice di recupero e alcune non possono recuperare nulla. La nostra guida <a href="/it/guides/forgot-photo-vault-password">password della cassaforte per foto dimenticata</a> passa in rassegna i casi più comuni.</li>
-        </ol>
-        <p>Fai attenzione a strumenti o siti che promettono di “recuperare” la password di una cassaforte. Se la cifratura di un’app è fatta bene, nessuno senza la chiave può aprirla, e uno strumento che dice il contrario o si sbaglia o ti chiede qualcosa che non dovrebbe avere.</p>
+        <h2 id="what">Che cos’è una frase di recupero?</h2>
+        <p>Una frase di recupero è un breve elenco di parole comuni che sostituisce un lungo segreto casuale, conservato per quando perdi il tuo solito modo di entrare. Le linee guida sulla sicurezza hanno un nome per questo tipo di soluzione di riserva: le linee guida del NIST sull’identità digitale descrivono i “look-up secret”, come i codici di recupero monouso salvati, conservati per l’uso nel caso in cui si perda un altro autenticatore (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</p>
+        <p>Le frasi di recupero più note sono le seed phrase dei wallet di criptovalute. La maggior parte segue BIP-39, uno standard di Bitcoin che divide bit casuali in gruppi da 11 bit e trasforma ogni gruppo in una parola presa da un elenco fisso di 2.048 parole (<a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki" rel="noopener">BIP-39</a>). Lo standard spiega il motivo senza giri di parole: una frase fatta di parole è più facile da gestire per le persone rispetto al binario o all’esadecimale puro, e si può scrivere su carta o leggere al telefono. “Crowd pencil” è difficile da ricopiare male. “7fQ2xK9p” è facile da ricopiare male.</p>
+        <p>Noxium usa lo stesso elenco di parole inglesi per un compito diverso. La sua frase non è la seed di un wallet. È una seconda password che sblocca la stessa chiave della cassaforte della tua sequenza.</p>
         <figure class="shot">
           <img src="/assets/guides/noxium-recovery.jpg" alt="Schermata di configurazione di Noxium, passo 5 di 5: Frase di recupero, con parole generate, un pulsante Nuova frase, i pulsanti Copia e Salva in File e un pulsante L’ho salvata" width="559" height="1216" loading="lazy" decoding="async">
           <figcaption>La schermata della frase di recupero durante la configurazione. Scrivi le parole su carta.</figcaption>
         </figure>
 
-        <h2 id="how">Come funziona la frase di recupero di Noxium?</h2>
-        <p>È un secondo modo per entrare che hai solo tu. La scrivi durante la configurazione e apre la tua cassaforte se dimentichi la sequenza.</p>
-        <p>Noxium non può reimpostare la tua sequenza perché non la possiede mai. Le tue chiavi derivano dalla sequenza tramite Argon2id, e la sequenza in sé non viene mai salvata (vedi <a href="/it/features/on-device-encryption">cifratura sul dispositivo</a>). Un’app che può reimpostare la password via email deve conservare un modo per aprire i tuoi dati senza la password, e chi controlla quell’email può usarlo. Noxium non ha account né email, quindi non c’è nulla da reimpostare, e la frase che conservi sostituisce il link di ripristino.</p>
-        <p>È la stessa idea dei codici di recupero salvati nelle linee guida del NIST sull’identità digitale: segreti che conservi tu e che usi solo se perdi il tuo solito modo di entrare (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</p>
+        <h2 id="how">Come funziona dietro le quinte la frase di recupero di Noxium?</h2>
+        <p>La frase passa per la stessa derivazione della chiave della tua sequenza e avvolge una seconda volta la stessa chiave della cassaforte.</p>
 
-        <h2 id="know">Puoi ritrovare la password della cassaforte?</h2>
-        <p>No. Noxium non salva mai la tua sequenza, quindi non c’è niente da cercare, né sull’iPhone, né su iCloud, né da noi. L’unica copia è nella tua memoria.</p>
+        <h3>Passo 1: otto parole estratte a caso</h3>
+        <p>Durante la configurazione, Noxium sceglie 8 parole dall’elenco BIP-39 inglese di 2.048 parole. Ogni parola viene estratta singolarmente con il generatore di numeri casuali sicuro del sistema (<code>SystemRandomNumberGenerator</code> in Swift), quindi ognuna è una tra 2.048 scelte ugualmente probabili. Ogni parola porta 11 bit, quindi 8 parole portano 88 bit. A differenza della seed di un wallet, non c’è una parola di checksum: tutte e 8 le parole sono casuali.</p>
+
+        <h3>Passo 2: la frase viene normalizzata</h3>
+        <p>Prima di essere usata, la frase viene portata in un’unica forma standard. Viene convertita nella composizione canonica Unicode (così una lettera accentata digitata in due modi diversi diventa gli stessi caratteri), divisa sugli spazi, convertita in minuscolo e ricomposta con spazi singoli. Per questo “Crowd  Pencil”, con la maiuscola e uno spazio doppio, corrisponde comunque a “crowd pencil” scritto sul tuo foglio.</p>
+
+        <h3>Passo 3: un prefisso tiene separate frasi e sequenze</h3>
+        <p>Noxium aggiunge un breve prefisso fisso alla frase normalizzata prima della derivazione della chiave. Le sequenze sono codificate in un formato proprio, con un prefisso diverso. Così una frase e una sequenza non possono mai produrre lo stesso input, e l’una non può mai essere scambiata per l’altra.</p>
+
+        <h3>Passo 4: Argon2id trasforma la frase in una chiave</h3>
+        <p>La frase con il prefisso passa per Argon2id, la funzione di hashing delle password ad alto uso di memoria standardizzata nella <a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>, tramite <code>crypto_pwhash</code> di libsodium. Noxium usa le stesse impostazioni della tua sequenza: 3 passaggi, 64 MiB di memoria, un output di 32 byte e il salt casuale di 16 byte dell’installazione. Ogni tentativo di un aggressore paga anch’esso quel costo in memoria.</p>
+
+        <h3>Passo 5: il risultato avvolge la stessa chiave della cassaforte</h3>
+        <p>La tua cassaforte principale ha una chiave casuale a 256 bit. La chiave della tua sequenza la avvolge (la cifra) già con AES-256-GCM. La chiave della frase avvolge la stessa chiave della cassaforte una seconda volta, sempre con AES-256-GCM, legata al suo scopo in modo che la chiave avvolta non possa essere spostata in un altro ruolo. Vengono memorizzate solo le due copie avvolte. Le parole stesse non vengono mai salvate.</p>
+
+        <h3>Passo 6: due porte, una cassaforte</h3>
+        <p>La frase è quindi una seconda porta, indipendente, verso la stessa cassaforte, non un codice di reimpostazione. Niente viene cifrato di nuovo quando la imposti o la cambi. Per come la chiave della cassaforte protegge poi ogni file, vedi <a href="/features/security-architecture">l’architettura di sicurezza di Noxium</a> (in inglese).</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>8 parole casuali</strong><span>Estratte dall’elenco BIP-39 inglese di 2.048 parole</span></li>
+            <li><strong>Normalizzazione e prefisso</strong><span>Unicode canonico, minuscolo, spazi singoli, un prefisso fisso</span></li>
+            <li><strong>Argon2id</strong><span>3 passaggi, 64 MiB, il salt di 16 byte dell’installazione</span></li>
+            <li><strong>Chiave della frase</strong><span>32 byte, mai memorizzata</span></li>
+            <li><strong>Secondo involucro</strong><span>Involucro AES-256-GCM della stessa chiave della cassaforte che apre la tua sequenza</span></li>
+          </ol>
+          <figcaption>Dalle parole alla chiave della cassaforte. La sequenza fa lo stesso percorso con la propria codifica e produce il primo involucro.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>Parole in una frase generata</dt><dd>8</dd></div>
+          <div><dt>Parole nell’elenco</dt><dd>2.048</dd></div>
+          <div><dt>Robustezza di una frase generata</dt><dd>Circa 88 bit</dd></div>
+          <div><dt>Parole nella tua frase personale</dt><dd>Da 6 a 9</dd></div>
+        </dl>
+
+        <h2 id="strength">Quanto sono robusti 88 bit rispetto a una sequenza o a un PIN?</h2>
+        <p>Molto di più. I numeri sono semplice aritmetica.</p>
         <ul>
-          <li><strong>La tua sequenza</strong> non può esserti mostrata, inviata o mandata via email, perché non è conservata da nessuna parte.</li>
-          <li><strong>La tua frase di recupero</strong> è la copia che hai scritto durante la configurazione. Tratta quel foglio come l’originale.</li>
-          <li><strong>Nemmeno altri possono dirtela.</strong> Né noi né Apple. Se qualcuno dice di poterlo fare, non è vero.</li>
+          <li><strong>8 parole casuali:</strong> 2.048<sup>8</sup> = 2<sup>88</sup>, circa 3 × 10<sup>26</sup> frasi possibili.</li>
+          <li><strong>Un PIN di 6 cifre:</strong> 10<sup>6</sup> = 1.000.000 di codici, circa 20 bit.</li>
+          <li><strong>Una sequenza Noxium di 8 bulloni:</strong> al massimo 25 × 24 × 23 × 22 × 21 × 20 × 19 × 18 = 43.609.104.000 sequenze, circa 35 bit, e quelle che si possono davvero disegnare sono meno (vedi <a href="/it/features/pattern-lock">blocco con sequenza</a>).</li>
         </ul>
+        <p>Una frase generata ha quindi circa 3 × 10<sup>20</sup> volte le possibilità di un PIN di 6 cifre, e circa 7 × 10<sup>15</sup> volte il limite massimo delle sequenze di 8 bulloni. Per tradurre 2<sup>88</sup> in tempo: a un ritmo ipotetico di un miliardo di tentativi al secondo, provare tutte le frasi richiederebbe circa 10 miliardi di anni. Argon2id, con 64 MiB per tentativo, rende un ritmo reale molto più lento.</p>
+        <p>Questi conteggi valgono solo per scelte casuali, ed è per questo che la frase generata è l’impostazione predefinita. Per vedere come la lunghezza cambia il tempo necessario a indovinare, prova il <a href="/free-tools/passcode-crack-time">calcolatore del tempo per forzare un codice</a> (in inglese).</p>
 
-        <h2 id="store">Dove conservare la frase di recupero?</h2>
+        <h2 id="own">Puoi scegliere una frase tua?</h2>
+        <p>Sì. Scegli “Personale” nella schermata di configurazione, oppure più tardi <span class="path">Impostazioni › Frase di recupero › Scegli la mia frase</span>. Le regole, dal codice dell’app:</p>
+        <ul>
+          <li><strong>Da 6 a 9 parole.</strong> Meno o più vengono rifiutate (“Usa almeno 6 parole.” o “Usa al massimo 9 parole.”).</li>
+          <li><strong>Almeno 20 caratteri in tutto</strong>, contando gli spazi singoli tra le parole. Con parole corte compare “Usa parole più lunghe: almeno 20 caratteri in tutto.”</li>
+          <li><strong>Maiuscole e spazi non contano</strong>, come per una frase generata.</li>
+          <li><strong>Non può coincidere con la frase di un’altra cassaforte</strong> sullo stesso iPhone.</li>
+        </ul>
+        <p>Una frase che inventi tu è più debole di 8 parole casuali, anche quando sembra lunga. Le persone scelgono testi di canzoni, citazioni, nomi e parole che stanno bene insieme, e gli aggressori provano proprio quelli per primi. Il NIST chiede ai servizi di confrontare le nuove password con una lista di blocco di valori “di uso comune, prevedibili o compromessi” esattamente per questo motivo (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>). Una frase famosa non aggiunge quasi nessuna robustezza. Se vuoi parole tue, lascia che le scelga un generatore: il nostro <a href="/free-tools/password-generator">generatore di password e passphrase</a> gratuito (in inglese) funziona nel tuo browser, e il <a href="/free-tools/password-strength-checker">verificatore della robustezza delle password</a> (in inglese) mostra perché le frasi prevedibili ottengono un punteggio basso.</p>
+
+        <h2 id="setup">Come si configura, e si può saltare?</h2>
+        <p>Salvi una frase come ultimo passo della configurazione, e puoi crearne una nuova in qualsiasi momento nelle Impostazioni.</p>
+        <h3>Durante la configurazione</h3>
+        <ol class="steps">
+          <li><strong>Nella schermata Frase di recupero</strong> (passo 5 di 5, dopo sequenza, Face ID e backup iCloud), lascia “Generata” oppure passa a “Personale”.</li>
+          <li><strong>Scrivi le parole su carta.</strong> Ci sono anche “Copia” e “Salva in File” (vedi le note su dove conservarla più sotto).</li>
+          <li><strong>Tocca “L’ho salvata”.</strong> Per una frase generata segue un breve controllo.</li>
+        </ol>
+        <h3>Il breve controllo</h3>
+        <p>Per una frase generata, Noxium chiede “Qual è la parola 3 della tua frase?” e poi la parola 7. Ogni domanda mostra quattro parole: quella giusta e altre tre dell’elenco che non sono nella tua frase. Una scelta sbagliata mostra “Non proprio. Ricontrolla la frase.”, e “Mostra la mia frase” ti riporta alle parole. La frase viene salvata solo quando entrambe le risposte sono giuste. Non ridigiti l’intera frase, e una frase digitata da te non viene controllata, quindi rileggila con attenzione prima di toccare “L’ho salvata”.</p>
+        <h3>Il passo si può saltare?</h3>
+        <p>In questo passo le schermate di configurazione non hanno né un pulsante Salta né Indietro, e “L’ho salvata” resta in grigio finché la frase non è valida. C’è una scappatoia: la cassaforte viene creata prima, durante la configurazione, quando disegni la sequenza. Se l’app viene chiusa prima che la frase sia salvata, la volta successiva la cassaforte si apre con la sua sequenza e non ha una frase. In quel caso, aggiungine subito una nelle Impostazioni.</p>
+        <h3>Crearne una nuova in seguito</h3>
+        <ol class="steps">
+          <li><strong>Apri la cassaforte</strong> con la sequenza o con Face ID.</li>
+          <li><strong>Vai in</strong> <span class="path">Impostazioni › Frase di recupero</span>.</li>
+          <li><strong>Tocca “Crea una nuova frase di recupero”</strong> per 8 nuove parole casuali (con lo stesso breve controllo), oppure <strong>“Scegli la mia frase”</strong>.</li>
+          <li><strong>Salvala.</strong> Noxium conferma: “Nuova frase di recupero salvata. Quella precedente non funziona più.”</li>
+        </ol>
+        <p>Una nuova frase sostituisce la precedente. Le Impostazioni impostano la frase della cassaforte aperta in quel momento.</p>
+
+        <h2 id="store">Dove dovresti conservare la frase di recupero?</h2>
         <p>Su carta, in un posto sicuro, lontano dal telefono.</p>
         <ul>
-          <li><strong>Dove terresti un passaporto.</strong> Un cassetto o una cartella di documenti a casa, non il portafoglio o la custodia del telefono.</li>
-          <li><strong>Un gestore di password, se ne usi già uno bene.</strong> È cifrato e ha un backup. Non mettere la frase in una nota qualsiasi, in un’email a te stesso o in una foto.</li>
-          <li><strong>Non dentro la cassaforte.</strong> La frase serve quando non riesci a entrare.</li>
-          <li><strong>Non condividerla mai.</strong> Chi ha la frase può aprire la tua cassaforte senza la tua sequenza.</li>
-          <li><strong>Non in uno screenshot.</strong> Uno screenshot viene salvato nella libreria di Foto, fuori dalla cassaforte, proprio dove non la vuoi.</li>
+          <li><strong>Su carta, dove terresti un passaporto.</strong> Un cassetto o una cartella di documenti a casa, non il portafoglio o la custodia del telefono.</li>
+          <li><strong>Niente screenshot.</strong> Uno screenshot finisce nella tua libreria di Foto, fuori dalla cassaforte, e si sincronizza ovunque si sincronizzino le tue foto.</li>
+          <li><strong>Niente Note di iCloud né email a te stesso.</strong> Una nota o un’email normale può leggerla chiunque entri in quell’account, ed è lo stesso account che servirebbe a un aggressore per il tuo backup.</li>
+          <li><strong>Un gestore di password, per alcune persone.</strong> Se ne usi già uno bene, con una password principale robusta, è un posto ragionevole: è cifrato e ha un backup.</li>
+          <li><strong>Mai dentro la cassaforte.</strong> La frase serve quando non riesci a entrare.</li>
         </ul>
+        <p>“Copia”, nella schermata di configurazione, mette la frase solo negli appunti di questo iPhone, e l’app la rimuove dopo 2 minuti. “Salva in File” scrive un normale file di testo non cifrato. Se usi una delle due, ricopia le parole su carta ed elimina la copia.</p>
+
+        <div class="callout is-warn"><span class="callout-title">Conserva la frase al sicuro, e tienila segreta</span><p>Se dimentichi la sequenza e perdi la frase, nessuno può aprire la tua cassaforte: né noi, né Apple. Noxium memorizza solo la chiave avvolta, non le parole, quindi non può mostrarti di nuovo la frase. E chiunque legga la frase può aprire la tua cassaforte principale senza la sequenza. Tratta il foglio come la chiave di casa.</p></div>
+
+        <h2 id="can">Cosa può fare la frase di recupero, e cosa no?</h2>
+        <h3>Apre la tua cassaforte principale</h3>
+        <p>Nella schermata di blocco, tocca “Hai dimenticato la sequenza?” e digita la frase nella finestra “Usa la frase di recupero”. Il campo nasconde ciò che digiti. Le frasi sbagliate contano per le stesse attese dopo tentativi errati delle sequenze sbagliate: 30 secondi dopo 5, cinque minuti dopo 10, trenta minuti dopo 15.</p>
+        <h3>Ripristina da iCloud su un nuovo iPhone</h3>
+        <p>Nella schermata di ripristino, tocca “Usa frase di recupero”. La frase estrae la chiave della cassaforte dall’intestazione del tuo backup iCloud cifrato, e gli elementi vengono scaricati, prima le miniature. Vedi <a href="/it/features/encrypted-icloud-backup">backup iCloud cifrato</a>.</p>
+        <h3>Non apre le casseforti esca né gli album bloccati</h3>
+        <p>La frase che salvi durante la configurazione avvolge solo la chiave della cassaforte principale. Una <a href="/it/features/decoy-vault">cassaforte esca</a> si apre con la propria sequenza, e un album con una sequenza propria ha una chiave propria che la chiave della cassaforte non apre. Ricorda quelle sequenze separatamente. Per sapere perché Noxium non elenca mai le sue casseforti, vedi <a href="/features/hidden-vaults">casseforti nascoste</a> (in inglese).</p>
+        <h3>Nessun altro può recuperarla</h3>
+        <p>Noxium non ha account e non conserva alcuna copia delle tue parole o della tua sequenza, né sull’iPhone, né in iCloud, né da noi. Non c’è un ripristino via email: un’app che reimposta via email si tiene un accesso ai tuoi dati, e ce l’ha anche chi controlla quell’email.</p>
+        <h3>Chiunque la trovi può aprire la tua cassaforte principale</h3>
+        <p>La frase è una chiave completa, non un indizio. Non servono né la sequenza né Face ID.</p>
+
+        <h2 id="when">Quando usarla</h2>
+        <h3>Hai dimenticato la sequenza</h3>
+        <p>Usa la frase, poi imposta una nuova sequenza in <span class="path">Impostazioni › Cambia sequenza</span> e mantieni la stessa frase. Cambiare la sequenza riavvolge solo la chiave della cassaforte.</p>
+        <h3>Sei passato a un nuovo iPhone</h3>
+        <p>Disegna la sequenza nella schermata di ripristino, oppure usa la frase. La nostra guida su <a href="/it/guides/move-photo-vault-to-new-iphone">come spostare una cassaforte per foto su un nuovo iPhone</a> spiega il resto.</p>
+        <h3>Face ID non apre più la cassaforte</h3>
+        <p>Aggiungere un nuovo volto o un nuovo dito all’iPhone disattiva la chiave Face ID di Noxium, quindi serve di nuovo la sequenza. Se non la ricordi, la frase funziona.</p>
+        <h3>Sei rimasto chiuso fuori da un’altra app cassaforte</h3>
+        <p>Il recupero dipende da quell’app. La nostra guida <a href="/it/guides/forgot-photo-vault-password">password della cassaforte per foto dimenticata</a> esamina i casi più comuni. L’album Nascosti di Apple non ha una password separata: è bloccato per impostazione predefinita e ti chiede di autenticarti in Foto (<a href="https://support.apple.com/it-it/104987" rel="noopener">Supporto Apple</a>).</p>
 
         <h2 id="limits">Da cosa non protegge la frase di recupero?</h2>
         <ul>
-          <li><strong>Perdere entrambe.</strong> Se dimentichi la sequenza e perdi la frase, nessuno può aprire la cassaforte: né noi, né Apple. È il prezzo di una cassaforte che nessun altro può aprire.</li>
-          <li><strong>Una frase che qualcuno trova.</strong> Una frase su carta è sicura solo quanto il posto in cui la tieni.</li>
-          <li><strong>Una cassaforte esca.</strong> Una <a href="/it/guides/what-is-a-decoy-vault">cassaforte esca</a> si apre con una sua seconda sequenza. Ricorda quella sequenza a parte.</li>
-          <li><strong>Un’app eliminata senza backup.</strong> La frase apre una cassaforte che esiste ancora. Se l’app è stata eliminata e non c’è un backup iCloud cifrato, non resta niente da aprire.</li>
+          <li><strong>Perdere entrambe.</strong> Niente sequenza e niente frase significa niente cassaforte. È il prezzo di una cassaforte che nessun altro può aprire.</li>
+          <li><strong>Una frase che qualcuno trova.</strong> La carta è sicura solo quanto il posto in cui la tieni.</li>
+          <li><strong>Qualcuno dentro il tuo account iCloud.</strong> La chiave avvolta della frase e il salt sono nel tuo backup iCloud, quindi chi fosse entrato nell’account potrebbe provare frasi offline. Contro 8 parole casuali è un’impresa senza speranza. Contro il testo di una canzone, forse no.</li>
+          <li><strong>Una cassaforte rimasta senza frase.</strong> Se la configurazione è stata interrotta, non c’è nessuna frase finché non ne crei una nelle Impostazioni.</li>
+          <li><strong>Un’app eliminata senza backup.</strong> La frase apre una cassaforte che esiste ancora sull’iPhone o in iCloud. Se non c’è più in nessuno dei due, non c’è niente da aprire.</li>
         </ul>
 
-        <h2 id="plans">La frase di recupero è gratis o Pro?</h2>
-        <p>La scrivi durante la configurazione con ogni piano, gratis e Pro. Il piano gratuito include 150 foto, 10 video, note illimitate, 1 cassaforte esca e backup e ripristino completi su iCloud.</p>
+        <h2 id="plans">La frase di recupero è gratuita o Pro?</h2>
+        <p>Gratuita, in tutti i piani. La frase fa parte della configurazione per tutti, e <span class="path">Impostazioni › Frase di recupero</span> non ha alcun blocco Pro nel codice dell’app. Il piano gratuito include 150 foto, 10 video, note illimitate, 1 cassaforte esca, e backup e ripristino iCloud completi.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">Mai chiuso fuori, mai reimpostato da altri</p>
-          <p>Durante la configurazione scrivi una frase di recupero, e quella frase apre la cassaforte. Nessuno può reimpostare una sequenza: né lo sviluppatore, né Apple.</p>
+          <p>Durante la configurazione scrivi una frase di recupero, e quella frase apre la tua cassaforte. Nessuno può reimpostare una sequenza: né lo sviluppatore, né Apple.</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="Unisciti alla beta" data-label-live="Scarica dall’App Store">Scarica dall’App Store</a>
           <!-- build:status -->
           <span class="release-status">Disponibile sull’App Store per iPhone e iPad.</span>
@@ -308,34 +405,41 @@
         <h2 id="faq">Domande frequenti</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Ho dimenticato la password della cassaforte. Cosa posso fare?</span></span></summary>
-            <div class="faq-body"><p>In Noxium, usa la frase di recupero che hai scritto durante la configurazione; apre la tua cassaforte. In un’altra app cassaforte, cerca il metodo di recupero nelle pagine di assistenza dell’app. L’album Nascosti di Apple si apre con Face ID o Touch ID.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Ho dimenticato la sequenza. Come rientro in Noxium?</span></span></summary>
+            <div class="faq-body"><p>Nella schermata di blocco, tocca “Hai dimenticato la sequenza?” e digita la frase di recupero. Apre la tua cassaforte principale.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Si può reimpostare la password di una cassaforte?</span></span></summary>
-            <div class="faq-body"><p>Non in Noxium. Nessuno può reimpostare una sequenza: né lo sviluppatore, né Apple. Le app che offrono il ripristino, spesso via email, possono anche far entrare chi controlla quell’email.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Lo sviluppatore può reimpostare la mia sequenza o dirmi la mia frase?</span></span></summary>
+            <div class="faq-body"><p>No. Noxium non ha account, e né la tua sequenza né la tua frase sono memorizzate da nessuna parte. Nessuno può reimpostare una sequenza: né lo sviluppatore, né Apple.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Come scopro la password della mia cassaforte?</span></span></summary>
-            <div class="faq-body"><p>Non puoi ritrovarla. Noxium non salva mai la tua sequenza, quindi nessuno può mostrartela. Usa invece la frase di recupero.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>La frase di recupero di Noxium è la stessa cosa di una seed phrase crypto?</span></span></summary>
+            <div class="faq-body"><p>Usa lo stesso elenco BIP-39 inglese di 2.048 parole, ma non è la seed di un wallet. Le 8 parole sono tutte casuali, senza parola di checksum, e passano per Argon2id per sbloccare la chiave della tua cassaforte.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Lo sviluppatore di Noxium può recuperare la mia cassaforte?</span></span></summary>
-            <div class="faq-body"><p>No. Noxium non ha account e non raccoglie dati, e la tua sequenza non viene mai salvata. Per questo la frase conta.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Posso saltare la frase di recupero durante la configurazione?</span></span></summary>
+            <div class="faq-body"><p>La schermata di configurazione non ha un pulsante Salta. Se l’app è stata chiusa prima che tu ne salvassi una, la tua cassaforte non ha una frase: apri Impostazioni › Frase di recupero e creane una.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Cos’è una frase di recupero in una cassaforte per foto?</span></span></summary>
-            <div class="faq-body"><p>Parole che scrivi durante la configurazione e che possono aprire la cassaforte se dimentichi il codice. A differenza di un ripristino via email, può usarle solo chi ha le parole.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Posso rivedere la mia frase di recupero?</span></span></summary>
+            <div class="faq-body"><p>No. Noxium conserva solo la chiave avvolta, non le parole. Se hai perso il foglio ma riesci ancora ad aprire la cassaforte, crea una nuova frase in Impostazioni › Frase di recupero. Quella vecchia smette di funzionare.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Maiuscole o spazi contano quando la digito?</span></span></summary>
+            <div class="faq-body"><p>No. Noxium converte la frase in minuscolo e unisce le parole con spazi singoli prima di usarla, quindi una frase ricopiata dal foglio con una maiuscola o uno spazio in più funziona lo stesso. Le parole e il loro ordine devono corrispondere.</p></div>
           </details>
         </div>
 
         <h2 id="sources">Fonti</h2>
         <ul>
-          <li><a href="https://support.apple.com/it-it/104987">Supporto Apple: Nascondere le foto con l’album Nascosti</a>: su iPhone e iPad l’album Nascosti è bloccato per impostazione predefinita e si apre con Face ID o Touch ID. Verificato il 29 novembre 2026.</li>
-          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a> (in inglese): codici di recupero salvati, conservati dall’utente per quando perde un altro modo di entrare. Verificato il 29 novembre 2026.</li>
+          <li><a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki">BIP-39: Mnemonic code for generating deterministic keys</a> (in inglese): 11 bit per parola come indice in un elenco di 2.048 parole, e perché le parole sono più facili da scrivere o leggere ad alta voce del binario. Verificato il 6 dicembre 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106: Argon2 memory-hard function</a> (in inglese): la funzione Argon2id che Noxium usa per trasformare la frase in una chiave. Verificato il 6 dicembre 2026.</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium: password hashing (crypto_pwhash)</a> (in inglese): Argon2id versione 1.3, opslimit e memlimit, e un salt casuale obbligatorio. Verificato il 6 dicembre 2026.</li>
+          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a> (in inglese): i “look-up secret”, come i codici di recupero salvati, conservati per quando si perde un altro modo di entrare, e le liste di blocco di password di uso comune, prevedibili o compromesse. Verificato il 6 dicembre 2026.</li>
+          <li><a href="https://support.apple.com/it-it/104987">Supporto Apple: Nascondere le foto con l’album Nascosti</a>: l’album Nascosti è bloccato per impostazione predefinita e richiede l’autenticazione per essere sbloccato in Foto. Verificato il 6 dicembre 2026.</li>
         </ul>
 
-        <p class="how-made"><em>Come è stata fatta questa guida: scritta con l’aiuto dell’IA, poi verificata sulle fonti qui sopra da Inertia Projects, che sviluppa Noxium.</em></p>
+        <p class="how-made"><em>Come è stata fatta questa pagina: scritta con l’aiuto dell’IA, poi verificata sul codice dell’app e sulle fonti qui sopra da Inertia Projects, che sviluppa Noxium.</em></p>
         <p><em>Hai trovato un errore o un’informazione superata? Scrivi a <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> e la correggeremo.</em></p>
       </article>
 
@@ -343,11 +447,16 @@
         <nav class="toc" aria-label="Indice">
           <p class="toc-title">In questa pagina</p>
           <ol>
-            <li><a href="#forgot">Password dimenticata</a></li>
-            <li><a href="#how">Come funziona la frase</a></li>
-            <li><a href="#know">Si può ritrovare?</a></li>
+            <li><a href="#what">Che cos’è una frase di recupero</a></li>
+            <li><a href="#how">Come funziona dietro le quinte</a></li>
+            <li><a href="#strength">88 bit contro sequenza o PIN</a></li>
+            <li><a href="#own">Scegliere una frase tua</a></li>
+            <li><a href="#setup">Configurarla</a></li>
             <li><a href="#store">Dove conservarla</a></li>
-            <li><a href="#limits">Cosa non protegge</a></li>
+            <li><a href="#can">Cosa può fare e cosa no</a></li>
+            <li><a href="#when">Quando usarla</a></li>
+            <li><a href="#limits">Da cosa non protegge</a></li>
+            <li><a href="#plans">Gratuita o Pro</a></li>
             <li><a href="#faq">Domande frequenti</a></li>
             <li><a href="#sources">Fonti</a></li>
           </ol>

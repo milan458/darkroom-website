@@ -41,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="ja_JP">
   <meta property="article:published_time" content="2026-11-25">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-08">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="写真保管庫の復元フレーズ：Noxium の予備の鍵">
   <meta name="twitter:description" content="パターンを忘れても、Noxium の復元フレーズで保管庫を開けます。誰にもリセットできません。しくみ、保管のしかた、限界を説明します。">
@@ -90,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/ja/features/recovery-phrase",
         "image": "https://getnoxium.app/assets/guides/noxium-recovery.jpg",
         "datePublished": "2026-11-25",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-08",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -134,42 +134,50 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "保管庫のパスワードを忘れました。どうすればいいですか？",
+            "name": "パターンを忘れました。Noxium にどうやって戻れますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Noxium では、設定時に書き留めた復元フレーズを使ってください。それで保管庫が開きます。ほかの保管庫アプリでは、そのアプリのヘルプページで復元方法を確認してください。Apple の「非表示」アルバムは Face ID または Touch ID で開きます。"
+              "text": "ロック画面で「パターンを忘れた場合」をタップし、復元フレーズを入力してください。メイン保管庫が開きます。"
             }
           },
           {
             "@type": "Question",
-            "name": "保管庫のパスワードはリセットできますか？",
+            "name": "開発者がパターンをリセットしたり、フレーズを教えてくれたりできますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Noxium ではできません。パターンは誰にもリセットできず、開発者にも Apple にもできません。リセットできるアプリ（多くはメール経由）は、そのメールを握る人まで中に入れてしまうおそれがあります。"
+              "text": "できません。Noxium にはアカウントがなく、パターンもフレーズもどこにも保存されていません。パターンは誰にもリセットできず、開発者にも Apple にもできません。"
             }
           },
           {
             "@type": "Question",
-            "name": "保管庫のパスワードを確認するには？",
+            "name": "Noxium の復元フレーズは暗号資産のシードフレーズと同じですか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "調べることはできません。Noxium はパターンを一切保存しないので、誰にも表示できません。代わりに復元フレーズを使ってください。"
+              "text": "同じ 2,048 語の BIP-39 英語リストを使いますが、ウォレットのシードではありません。8 語はすべてランダムでチェックサム用の単語はなく、Argon2id を通して保管庫の鍵を解錠します。"
             }
           },
           {
             "@type": "Question",
-            "name": "Noxium の開発者は保管庫を復元できますか？",
+            "name": "設定時に復元フレーズをスキップできますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "できません。Noxium にはアカウントがなく、データも収集せず、パターンも保存されません。だからこそフレーズが大切です。"
+              "text": "設定画面に「スキップ」ボタンはありません。フレーズを保存する前にアプリが閉じられた場合、保管庫にはフレーズがありません。設定 › 復元フレーズ を開いて作成してください。"
             }
           },
           {
             "@type": "Question",
-            "name": "写真保管庫の復元フレーズとは？",
+            "name": "復元フレーズをもう一度見られますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "設定時に書き留める単語で、コードを忘れたときに保管庫を開けられます。メールでのリセットと違い、その単語を持つ人しか使えません。"
+              "text": "見られません。Noxium が持っているのはラップされた鍵だけで、単語ではありません。紙をなくしても保管庫をまだ開けるなら、設定 › 復元フレーズ で新しいフレーズを作成してください。古いフレーズは使えなくなります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "入力するとき、大文字・小文字やスペースは関係ありますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "関係ありません。Noxium は使う前にフレーズを小文字にし、単語を 1 つずつのスペースでつなぐので、紙から写したフレーズに大文字や余分なスペースが入っていても使えます。単語とその順番は一致している必要があります。"
             }
           }
         ]
@@ -236,69 +244,158 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>機能</p>
         <h1>復元フレーズ：あなただけが持つ予備の鍵</h1>
         <!-- build:byline -->
-        <p class="byline"><span>著者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>公開日：<time datetime="2026-11-25">2026年11月25日</time></span><span aria-hidden="true">·</span><span>最終更新日：<time datetime="2026-12-03">2026年12月3日</time></span></p>
+        <p class="byline"><span>著者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>公開日：<time datetime="2026-11-25">2026年11月25日</time></span><span aria-hidden="true">·</span><span>最終更新日：<time datetime="2026-12-08">2026年12月8日</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">結論</span>
-          <p>Noxium で保管庫のパターンを忘れたら、設定時に書き留めた復元フレーズで保管庫を開けられます。パスワードのリセットはありません。パターンは誰にもリセットできず、開発者にも Apple にもできないため、フレーズが唯一の予備の鍵です。紙に書いて、iPhone とは離して保管してください。ほかの保管庫アプリでは復元方法がアプリごとに違うので、そのアプリのヘルプページを確認してください。</p>
+          <p>Noxium で保管庫のパターンを忘れたら、設定時に書き留めた復元フレーズで保管庫を開けます。パスワードのリセットはありません。パターンは誰にもリセットできず、開発者にも Apple にもできないので、フレーズが唯一の予備の鍵です。紙に書いて、スマートフォンから離れた場所に保管してください。ほかの保管庫アプリでは、復旧の方法はアプリしだいなので、そのアプリのヘルプページを確認してください。</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>私たちが開発する写真保管庫 Noxium で保管庫のパスワードを忘れたら、設定時に書き留めた復元フレーズを入力してください。それで保管庫が開きます。Noxium のパターンは誰にもリセットできません。私たちにも Apple にもできないため、このフレーズが唯一の予備の鍵です。このページは、保管庫から締め出された人やこれから保管庫を設定する人に向けて、保管庫のパスワードを忘れたときの対処法、復元フレーズのしくみ、保管場所、そしてフレーズにできないことを説明します。</p>
+        <p>私たちが開発している写真保管庫 Noxium を開くパターンを忘れても、設定時に保存した復元フレーズが代わりに保管庫を開きます。Noxium のパターンは誰にもリセットできず、私たちにも Apple にもできないので、このフレーズが唯一の予備の鍵です。このページでは、フレーズがどのように鍵になるのか、どれくらい強いのか、どこに保管すべきか、そして何ができないのかを説明します。</p>
 
-        <h2 id="forgot">保管庫のパスワードを忘れたらどうする？</h2>
-        <p>保管庫によって違います。どの種類のロックかを確かめてから、それに合った方法で中に戻りましょう。</p>
-        <ol class="steps">
-          <li><strong>Noxium：</strong>設定時に書き留めた復元フレーズを使います。それで保管庫が開きます。</li>
-          <li><strong>Apple の「非表示」アルバム：</strong>専用のパスワードはありません。iPhone と iPad では「非表示」アルバムはデフォルトでロックされており、Face ID または Touch ID で開きます（<a href="https://support.apple.com/ja-jp/104987" rel="noopener">Apple サポート：「非表示」アルバム</a>）。</li>
-          <li><strong>ほかの保管庫アプリ：</strong>そのアプリのヘルプページで復元方法を調べてください。メールでリセットするもの、リカバリーコードを使うもの、まったく復元できないものがあります。ガイド「<a href="/ja/guides/forgot-photo-vault-password">写真保管庫のパスワードを忘れたとき</a>」で、よくあるケースを順に説明しています。</li>
-        </ol>
-        <p>保管庫のパスワードを「復元」できるとうたうツールやサイトには注意してください。アプリの暗号化が正しく実装されていれば、鍵を持たない人には誰にも開けられません。開けられると言うツールは、間違っているか、渡すべきでないものを求めています。</p>
+        <h2 id="what">復元フレーズとは？</h2>
+        <p>復元フレーズとは、長いランダムな秘密の代わりになる、ふつうの単語の短いリストです。いつもの入り方を失ったときのために保管しておきます。セキュリティの指針には、この種の予備手段を指す名前があります。NIST のデジタルアイデンティティ・ガイドラインは「ルックアップシークレット」として、保存しておく使い捨てのリカバリーコードなどを挙げ、ほかの認証手段を失ったときに使うものとしています（<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>）。</p>
+        <p>いちばんよく知られた復元フレーズは、暗号資産ウォレットのシードフレーズです。多くは BIP-39 に従っています。これはランダムなビット列を 11 ビットずつのグループに分け、各グループを 2,048 語の固定リストの 1 語に変える Bitcoin の規格です（<a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki" rel="noopener">BIP-39</a>）。規格はその理由をはっきり述べています。単語でできた文は、生の 2 進数や 16 進数よりも人が扱いやすく、紙に書いたり電話で読み上げたりできるからです。「Crowd pencil」は書き写し間違えにくく、「7fQ2xK9p」は書き写し間違えやすいのです。</p>
+        <p>Noxium は同じ英単語リストを別の目的に使います。Noxium のフレーズはウォレットのシードではありません。パターンと同じ保管庫の鍵を解錠する、2 つ目のパスワードです。</p>
         <figure class="shot">
           <img src="/assets/guides/noxium-recovery.jpg" alt="Noxium の設定画面、ステップ 5/5：復元フレーズ。生成された単語、「新しいフレーズ」ボタン、「コピー」と「“ファイル”に保存」ボタン、「保存しました」ボタンがある" width="559" height="1216" loading="lazy" decoding="async">
           <figcaption>設定時の復元フレーズ画面。単語は紙に書き留めてください。</figcaption>
         </figure>
 
-        <h2 id="how">Noxium の復元フレーズのしくみは？</h2>
-        <p>あなただけが持つ、もうひとつの入り口です。設定時に書き留めておけば、パターンを忘れたときに保管庫を開けられます。</p>
-        <p>Noxium はパターンを一度も持たないので、リセットできません。鍵は Argon2id でパターンから作られ、パターン自体はどこにも保存されません（<a href="/ja/features/on-device-encryption">デバイス上の暗号化</a>を参照）。メールでパスワードをリセットできるアプリは、パスワードなしでデータを開く手段を残しておく必要があり、そのメールを握る人なら誰でもその手段を使えます。Noxium にはアカウントもメールもないので、リセットするものがありません。リセット用リンクの代わりになるのが、あなたの持つフレーズです。</p>
-        <p>これは NIST のデジタルアイデンティティ・ガイドラインにある「保存型リカバリーコード」と同じ考え方です。自分で保管し、ふだんの入り方を失ったときだけ使う秘密のことです（<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>）。</p>
+        <h2 id="how">Noxium の復元フレーズは内部でどう動くのか？</h2>
+        <p>フレーズはパターンと同じ鍵導出を通り、同じ保管庫の鍵をもう一度ラップします。</p>
 
-        <h2 id="know">保管庫のパスワードを調べることはできる？</h2>
-        <p>できません。Noxium はパターンを一切保存しないので、iPhone にも iCloud にも私たちのところにも、調べられるものはありません。唯一のコピーはあなたの記憶の中です。</p>
+        <h3>ステップ 1：8 つの単語をランダムに選ぶ</h3>
+        <p>設定時に、Noxium は 2,048 語の BIP-39 英語リストから 8 語を選びます。各単語はシステムの安全な乱数生成器（Swift の <code>SystemRandomNumberGenerator</code>）で 1 語ずつ選ばれるので、どの単語も 2,048 通りの等しく起こりうる選択肢の 1 つです。1 語が 11 ビットを担うので、8 語で 88 ビットになります。ウォレットのシードと違ってチェックサム用の単語はなく、8 語すべてがランダムです。</p>
+
+        <h3>ステップ 2：フレーズを正規化する</h3>
+        <p>使う前に、フレーズは 1 つの標準形にそろえられます。Unicode の正準合成に変換され（そのため、2 通りの入力方法で打たれたアクセント付き文字も同じ文字になります）、スペースで区切られ、小文字にされ、1 つずつのスペースでつなぎ直されます。だから、大文字と 2 つ続きのスペースを含む「Crowd  Pencil」も、紙に書いた「crowd pencil」と一致します。</p>
+
+        <h3>ステップ 3：プレフィックスでフレーズとパターンを区別する</h3>
+        <p>Noxium は鍵導出の前に、正規化したフレーズに短い固定のプレフィックスを付けます。パターンは別のプレフィックスを付けた独自の形式でエンコードされます。そのため、フレーズとパターンが同じ入力になることはなく、一方がもう一方と取り違えられることもありません。</p>
+
+        <h3>ステップ 4：Argon2id でフレーズを鍵に変える</h3>
+        <p>プレフィックス付きのフレーズは、<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a> で標準化されたメモリハードなパスワードハッシュ関数 Argon2id に、libsodium の <code>crypto_pwhash</code> を通して入力されます。Noxium はパターンと同じ設定を使います。3 パス、64 MiB のメモリ、32 バイトの出力、そしてインストールごとのランダムな 16 バイトのソルトです。攻撃者が推測するたびに、このメモリのコストも払わされます。</p>
+
+        <h3>ステップ 5：結果が同じ保管庫の鍵をラップする</h3>
+        <p>メイン保管庫には、ランダムな 256 ビットの保管庫の鍵が 1 つあります。パターンの鍵はすでにそれを AES-256-GCM でラップ（暗号化）しています。フレーズの鍵は同じ保管庫の鍵を、同じく AES-256-GCM でもう一度ラップします。このラップは用途に結び付けられているので、ラップされた鍵を別の役割に移すことはできません。保存されるのはラップされた 2 つのコピーだけです。単語そのものは一度も保存されません。</p>
+
+        <h3>ステップ 6：扉は 2 つ、保管庫は 1 つ</h3>
+        <p>つまりフレーズは、同じ保管庫へ通じる独立した 2 つ目の扉であって、リセット用のコードではありません。フレーズを設定したり変更したりしても、再暗号化は何も起きません。保管庫の鍵がその後どのように各ファイルを守るかは、<a href="/features/security-architecture">Noxium のセキュリティアーキテクチャ</a>（英語）を参照してください。</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>ランダムな 8 語</strong><span>2,048 語の BIP-39 英語リストから選択</span></li>
+            <li><strong>正規化とプレフィックス</strong><span>Unicode 正準形、小文字、1 つずつのスペース、固定のプレフィックス</span></li>
+            <li><strong>Argon2id</strong><span>3 パス、64 MiB、インストールごとの 16 バイトのソルト</span></li>
+            <li><strong>フレーズの鍵</strong><span>32 バイト、保存されない</span></li>
+            <li><strong>2 つ目のラップ</strong><span>パターンが開くのと同じ保管庫の鍵を AES-256-GCM でラップ</span></li>
+          </ol>
+          <figcaption>単語から保管庫の鍵まで。パターンも独自のエンコードで同じ道筋をたどり、1 つ目のラップを作ります。</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>生成されるフレーズの単語数</dt><dd>8</dd></div>
+          <div><dt>リストの単語数</dt><dd>2,048</dd></div>
+          <div><dt>生成されるフレーズの強度</dt><dd>約 88 ビット</dd></div>
+          <div><dt>自分で決めるフレーズの単語数</dt><dd>6〜9</dd></div>
+        </dl>
+
+        <h2 id="strength">88 ビットはパターンや PIN と比べてどれくらい強い？</h2>
+        <p>はるかに強いです。数字は単純な計算です。</p>
         <ul>
-          <li><strong>パターン</strong>はどこにも保存されていないため、表示することも、送ることも、メールすることもできません。</li>
-          <li><strong>復元フレーズ</strong>は、設定時に書き留めたコピーです。その紙を原本として扱ってください。</li>
-          <li><strong>ほかの誰にも教えられません。</strong>私たちにも Apple にもできません。できると言う人がいても、実際にはできません。</li>
+          <li><strong>ランダムな 8 語：</strong>2,048<sup>8</sup> = 2<sup>88</sup>、約 3 × 10<sup>26</sup> 通りのフレーズ。</li>
+          <li><strong>6 桁の PIN：</strong>10<sup>6</sup> = 1,000,000 通りのコード、約 20 ビット。</li>
+          <li><strong>8 ボルトの Noxium パターン：</strong>最大で 25 × 24 × 23 × 22 × 21 × 20 × 19 × 18 = 43,609,104,000 通りの順序、約 35 ビット。実際に描けるのはそれより少なくなります（<a href="/ja/features/pattern-lock">パターンロック</a>を参照）。</li>
         </ul>
+        <p>つまり、生成されたフレーズの可能性は 6 桁の PIN の約 3 × 10<sup>20</sup> 倍、8 ボルトのパターンの上限の約 7 × 10<sup>15</sup> 倍です。2<sup>88</sup> を時間に置き換えると、仮に 1 秒に 10 億回推測できたとしても、すべてのフレーズを試すには約 100 億年かかります。推測 1 回ごとに 64 MiB を使う Argon2id のおかげで、現実の推測速度はそれよりはるかに遅くなります。</p>
+        <p>この数字が成り立つのはランダムに選んだ場合だけです。だから生成されたフレーズが標準になっています。長さで推測時間がどう変わるかは、<a href="/free-tools/passcode-crack-time">パスコード解読時間の計算ツール</a>（英語）で試せます。</p>
+
+        <h2 id="own">自分でフレーズを決められる？</h2>
+        <p>はい。設定画面で「自分で決める」を選ぶか、あとから <span class="path">設定 › 復元フレーズ › 自分でフレーズを決める</span> を使います。アプリのコードにあるルールは次のとおりです。</p>
+        <ul>
+          <li><strong>6〜9 語。</strong>それより少なくても多くても受け付けられません（「6 個以上の単語を使用してください。」または「単語は 9 個以内にしてください。」）。</li>
+          <li><strong>合計 20 文字以上</strong>。単語の間の 1 つずつのスペースも数えます。短い単語だと「もっと長い単語を使用してください。合計 20 文字以上必要です。」と表示されます。</li>
+          <li><strong>大文字・小文字やスペースは区別されません</strong>。生成されたフレーズと同じです。</li>
+          <li><strong>同じ iPhone 上のほかの保管庫のフレーズと同じにはできません</strong>。</li>
+        </ul>
+        <p>自分で考えたフレーズは、長く見えてもランダムな 8 語より弱くなります。人は歌詞、引用、名前、組み合わせの決まった単語を選びがちで、攻撃者はそうしたものから試すからです。NIST は、まさにこの理由から、新しいパスワードを「よく使われる、予想しやすい、または漏えいした」値のブロックリストと照合するよう各サービスに求めています（<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>）。有名なセリフには強度がほとんどありません。自分の単語を使いたいなら、生成ツールに選ばせてください。無料の<a href="/free-tools/password-generator">パスワード・パスフレーズ生成ツール</a>（英語）はブラウザの中だけで動き、<a href="/free-tools/password-strength-checker">パスワード強度チェッカー</a>（英語）では、予想しやすいフレーズの点数が低い理由がわかります。</p>
+
+        <h2 id="setup">設定のしかたと、スキップできるかどうか</h2>
+        <p>フレーズは設定の最後のステップで保存し、新しいフレーズはいつでも設定で作成できます。</p>
+        <h3>最初の設定時</h3>
+        <ol class="steps">
+          <li><strong>復元フレーズ画面で</strong>（パターン、Face ID、iCloud バックアップのあとのステップ 5/5）、「自動生成」のままにするか、「自分で決める」に切り替えます。</li>
+          <li><strong>単語を紙に書きます。</strong>「コピー」と「“ファイル”に保存」もあります（下の保管についての注意を参照）。</li>
+          <li><strong>「保存しました」をタップします。</strong>生成されたフレーズの場合は、続いて簡単な確認があります。</li>
+        </ol>
+        <h3>簡単な確認</h3>
+        <p>生成されたフレーズの場合、Noxium は「フレーズの 3 番目の単語はどれですか?」と尋ね、続けて 7 番目の単語を尋ねます。各質問には 4 つの単語が表示されます。正解の 1 語と、フレーズに含まれないリストの 3 語です。間違えると「違います。フレーズをもう一度確認してください。」と表示され、「フレーズを表示」で単語の画面に戻れます。2 つとも正解して初めてフレーズが保存されます。フレーズ全体を打ち直すことはなく、自分で入力したフレーズには確認がないので、「保存しました」をタップする前によく読み返してください。</p>
+        <h3>このステップはスキップできる？</h3>
+        <p>このステップの設定画面には「スキップ」も「戻る」もなく、フレーズが有効になるまで「保存しました」はグレー表示のままです。ただし抜け道が 1 つあります。保管庫は、パターンを描いた時点で、設定の途中ですでに作成されています。フレーズを保存する前にアプリが閉じられると、次回はパターンで保管庫が開きますが、フレーズはありません。その場合は、すぐに設定でフレーズを追加してください。</p>
+        <h3>あとから新しく作る</h3>
+        <ol class="steps">
+          <li><strong>保管庫を開きます。</strong>パターンか Face ID を使います。</li>
+          <li><strong>次の場所に移動します：</strong><span class="path">設定 › 復元フレーズ</span>。</li>
+          <li><strong>「新しい復元フレーズを作成」をタップすると</strong>新しいランダムな 8 語になります（同じ簡単な確認付き）。または<strong>「自分でフレーズを決める」</strong>をタップします。</li>
+          <li><strong>保存します。</strong>Noxium に「新しい復元フレーズを保存しました。古いフレーズは使えなくなりました。」と表示されます。</li>
+        </ol>
+        <p>新しいフレーズは古いフレーズに置き換わります。設定で決めるのは、そのとき開いている保管庫のフレーズです。</p>
 
         <h2 id="store">復元フレーズはどこに保管すべき？</h2>
-        <p>紙に書いて、安全な場所に、iPhone とは離して。</p>
+        <p>紙に書いて、安全な場所に、スマートフォンから離して。</p>
         <ul>
-          <li><strong>パスポートをしまう場所。</strong>自宅の引き出しや書類フォルダに。財布やスマホケースには入れないでください。</li>
-          <li><strong>パスワード管理アプリ（ふだんからきちんと使っているなら）。</strong>暗号化され、バックアップもされます。普通のメモ、自分宛てのメール、写真にはフレーズを残さないでください。</li>
-          <li><strong>保管庫の中には入れない。</strong>フレーズは中に入れないときのためのものです。</li>
-          <li><strong>決して人に教えない。</strong>フレーズを持つ人は、パターンなしで保管庫を開けられます。</li>
-          <li><strong>スクリーンショットにしない。</strong>スクリーンショットは保管庫の外の写真ライブラリに保存されます。まさに置いてはいけない場所です。</li>
+          <li><strong>紙に書いて、パスポートを置くような場所に。</strong>自宅の引き出しや書類ファイルなど。財布やスマートフォンのケースは避けてください。</li>
+          <li><strong>スクリーンショットは不可。</strong>スクリーンショットは保管庫の外の写真ライブラリに入り、写真が同期される先すべてに同期されます。</li>
+          <li><strong>iCloud のメモや自分宛てのメールも不可。</strong>ふつうのメモやメールは、そのアカウントに入った人なら誰でも読めます。それは攻撃者があなたのバックアップを狙うときに必要なアカウントと同じです。</li>
+          <li><strong>人によってはパスワードマネージャー。</strong>強いマスターパスワードで、すでにきちんと使っているなら、妥当な保管場所です。暗号化され、バックアップもされます。</li>
+          <li><strong>保管庫の中には絶対に置かない。</strong>フレーズは、中に入れないときのためのものです。</li>
+        </ul>
+        <p>設定画面の「コピー」は、フレーズをこの iPhone のクリップボードにだけ置き、アプリが 2 分後に消去します。「“ファイル”に保存」は、暗号化されていないふつうのテキストファイルを書き出します。どちらかを使った場合は、単語を紙に写してからコピーを削除してください。</p>
+
+        <div class="callout is-warn"><span class="callout-title">フレーズは安全に、そして秘密に保管する</span><p>パターンを忘れてフレーズもなくしたら、誰にも保管庫を開けません。私たちにも Apple にもできません。Noxium が保存しているのはラップされた鍵だけで、単語ではないので、フレーズをもう一度表示することもできません。そして、フレーズを読んだ人は誰でも、パターンなしであなたのメイン保管庫を開けます。その紙は家の鍵と同じように扱ってください。</p></div>
+
+        <h2 id="can">復元フレーズにできること、できないこと</h2>
+        <h3>メイン保管庫を開ける</h3>
+        <p>ロック画面で「パターンを忘れた場合」をタップし、「復元フレーズを使用」のシートにフレーズを入力します。入力した内容は表示されません。間違ったフレーズは、間違ったパターンと同じ失敗回数の待ち時間に数えられます。5 回で 30 秒、10 回で 5 分、15 回で 30 分です。</p>
+        <h3>新しい iPhone で iCloud から復元できる</h3>
+        <p>復元画面で「復元フレーズを使用」をタップします。フレーズが暗号化 iCloud バックアップのヘッダーから保管庫の鍵を取り出し、項目がサムネールから順にダウンロードされます。<a href="/ja/features/encrypted-icloud-backup">暗号化 iCloud バックアップ</a>を参照してください。</p>
+        <h3>おとり保管庫やロックされたアルバムは開けない</h3>
+        <p>設定時に保存するフレーズがラップするのは、メイン保管庫の鍵だけです。<a href="/ja/features/decoy-vault">おとり保管庫</a>はそれ自身のパターンで開き、独自のパターンを持つアルバムには、保管庫の鍵では開けない独自の鍵があります。それらのパターンは別に覚えておいてください。Noxium が保管庫の一覧を決して表示しない理由は、<a href="/features/hidden-vaults">隠し保管庫</a>（英語）を参照してください。</p>
+        <h3>ほかの誰にも復旧できない</h3>
+        <p>Noxium にはアカウントがなく、単語のコピーもパターンのコピーも、iPhone にも iCloud にも私たちの手元にも持っていません。メールでのリセットもありません。メールでリセットできるアプリは、あなたのデータへの入り口を残しており、そのメールを管理する人もそこから入れてしまいます。</p>
+        <h3>見つけた人は誰でもメイン保管庫を開ける</h3>
+        <p>フレーズはヒントではなく、完全な鍵です。パターンも Face ID も必要ありません。</p>
+
+        <h2 id="when">使う場面</h2>
+        <h3>パターンを忘れた</h3>
+        <p>フレーズを使ってから、<span class="path">設定 › パターンを変更</span> で新しいパターンを設定し、フレーズはそのまま使い続けます。パターンを変更しても、保管庫の鍵がラップし直されるだけです。</p>
+        <h3>新しい iPhone に移った</h3>
+        <p>復元画面でパターンを描くか、フレーズを使います。続きは、<a href="/ja/guides/move-photo-vault-to-new-iphone">写真保管庫を新しい iPhone に移す</a>ガイドで説明しています。</p>
+        <h3>Face ID で保管庫が開かなくなった</h3>
+        <p>iPhone に新しい顔や指を登録すると、Noxium の Face ID 用の鍵がオフになり、もう一度パターンが必要になります。パターンを覚えていなければ、フレーズが使えます。</p>
+        <h3>別の保管庫アプリから締め出された</h3>
+        <p>復旧の方法はそのアプリしだいです。ガイド「<a href="/ja/guides/forgot-photo-vault-password">写真保管庫のパスワードを忘れたら</a>」で、よくあるケースを順に説明しています。Apple の「非表示」アルバムには専用のパスワードはありません。デフォルトでロックされていて、「写真」で認証を求められます（<a href="https://support.apple.com/ja-jp/104987" rel="noopener">Apple サポート</a>）。</p>
+
+        <h2 id="limits">復元フレーズで守れないもの</h2>
+        <ul>
+          <li><strong>両方をなくすこと。</strong>パターンもフレーズもなければ、保管庫は開けません。それが、ほかの誰にも開けない保管庫の代償です。</li>
+          <li><strong>誰かに見つけられたフレーズ。</strong>紙の安全性は、保管場所の安全性しだいです。</li>
+          <li><strong>あなたの iCloud アカウントに入り込んだ人。</strong>フレーズのラップされた鍵とソルトは iCloud バックアップにあるので、アカウントに入った人はオフラインでフレーズを試せます。ランダムな 8 語が相手なら望みはありません。歌詞が相手なら、そうとは限りません。</li>
+          <li><strong>フレーズのないままの保管庫。</strong>設定が途中で終わった場合、設定でフレーズを作成するまでフレーズはありません。</li>
+          <li><strong>バックアップのないまま削除されたアプリ。</strong>フレーズが開けるのは、iPhone か iCloud にまだ存在する保管庫です。どちらにもなければ、開くものがありません。</li>
         </ul>
 
-        <h2 id="limits">復元フレーズで守れないことは？</h2>
-        <ul>
-          <li><strong>両方なくした場合。</strong>パターンを忘れてフレーズもなくすと、誰も保管庫を開けられません。私たちにも Apple にもできません。ほかの誰にも開けられない保管庫の代償です。</li>
-          <li><strong>誰かに見つかったフレーズ。</strong>紙に書いたフレーズの安全性は、保管場所しだいです。</li>
-          <li><strong>おとり保管庫。</strong><a href="/ja/guides/what-is-a-decoy-vault">おとり保管庫</a>は、それ専用の 2 つ目のパターンで開きます。そのパターンは別に覚えておいてください。</li>
-          <li><strong>バックアップなしで削除したアプリ。</strong>フレーズで開けるのは、まだ存在する保管庫です。アプリを削除していて、暗号化された iCloud バックアップもなければ、開けるものは何も残っていません。</li>
-        </ul>
-
-        <h2 id="plans">復元フレーズは無料？ Pro？</h2>
-        <p>無料でも Pro でも、どのプランでも設定時にフレーズを書き留めます。無料プランには写真 150 枚、ビデオ 10 本、メモ無制限、おとり保管庫 1 つ、そして iCloud への完全なバックアップと復元が含まれます。</p>
+        <h2 id="plans">復元フレーズは無料？それとも Pro？</h2>
+        <p>すべてのプランで無料です。フレーズは誰にとっても設定の一部で、アプリのコードでも <span class="path">設定 › 復元フレーズ</span> に Pro の制限はありません。無料プランには、写真 150 枚、ビデオ 10 本、無制限のメモ、おとり保管庫 1 つ、そして iCloud への完全なバックアップと復元が含まれます。</p>
 
         <div class="cta-card">
           <p class="cta-card-title">締め出されない。ほかの誰にもリセットされない。</p>
-          <p>設定時に書き留めた復元フレーズで、保管庫を開けます。パターンをリセットできる人はいません。開発者も Apple もできません。</p>
+          <p>設定時に復元フレーズを書き留めれば、それで保管庫を開けます。パターンは誰にもリセットできません。開発者にも Apple にもできません。</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="ベータに参加" data-label-live="App Store でダウンロード">App Store でダウンロード</a>
           <!-- build:status -->
           <span class="release-status">iPhone と iPad 向けに App Store で配信中。</span>
@@ -308,34 +405,41 @@
         <h2 id="faq">よくある質問</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>保管庫のパスワードを忘れました。どうすればいいですか？</span></span></summary>
-            <div class="faq-body"><p>Noxium では、設定時に書き留めた復元フレーズを使ってください。それで保管庫が開きます。ほかの保管庫アプリでは、そのアプリのヘルプページで復元方法を確認してください。Apple の「非表示」アルバムは Face ID または Touch ID で開きます。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>パターンを忘れました。Noxium にどうやって戻れますか？</span></span></summary>
+            <div class="faq-body"><p>ロック画面で「パターンを忘れた場合」をタップし、復元フレーズを入力してください。メイン保管庫が開きます。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>保管庫のパスワードはリセットできますか？</span></span></summary>
-            <div class="faq-body"><p>Noxium ではできません。パターンは誰にもリセットできず、開発者にも Apple にもできません。リセットできるアプリ（多くはメール経由）は、そのメールを握る人まで中に入れてしまうおそれがあります。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>開発者がパターンをリセットしたり、フレーズを教えてくれたりできますか？</span></span></summary>
+            <div class="faq-body"><p>できません。Noxium にはアカウントがなく、パターンもフレーズもどこにも保存されていません。パターンは誰にもリセットできず、開発者にも Apple にもできません。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>保管庫のパスワードを確認するには？</span></span></summary>
-            <div class="faq-body"><p>調べることはできません。Noxium はパターンを一切保存しないので、誰にも表示できません。代わりに復元フレーズを使ってください。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Noxium の復元フレーズは暗号資産のシードフレーズと同じですか？</span></span></summary>
+            <div class="faq-body"><p>同じ 2,048 語の BIP-39 英語リストを使いますが、ウォレットのシードではありません。8 語はすべてランダムでチェックサム用の単語はなく、Argon2id を通して保管庫の鍵を解錠します。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Noxium の開発者は保管庫を復元できますか？</span></span></summary>
-            <div class="faq-body"><p>できません。Noxium にはアカウントがなく、データも収集せず、パターンも保存されません。だからこそフレーズが大切です。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>設定時に復元フレーズをスキップできますか？</span></span></summary>
+            <div class="faq-body"><p>設定画面に「スキップ」ボタンはありません。フレーズを保存する前にアプリが閉じられた場合、保管庫にはフレーズがありません。設定 › 復元フレーズ を開いて作成してください。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>写真保管庫の復元フレーズとは？</span></span></summary>
-            <div class="faq-body"><p>設定時に書き留める単語で、コードを忘れたときに保管庫を開けられます。メールでのリセットと違い、その単語を持つ人しか使えません。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>復元フレーズをもう一度見られますか？</span></span></summary>
+            <div class="faq-body"><p>見られません。Noxium が持っているのはラップされた鍵だけで、単語ではありません。紙をなくしても保管庫をまだ開けるなら、設定 › 復元フレーズ で新しいフレーズを作成してください。古いフレーズは使えなくなります。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>入力するとき、大文字・小文字やスペースは関係ありますか？</span></span></summary>
+            <div class="faq-body"><p>関係ありません。Noxium は使う前にフレーズを小文字にし、単語を 1 つずつのスペースでつなぐので、紙から写したフレーズに大文字や余分なスペースが入っていても使えます。単語とその順番は一致している必要があります。</p></div>
           </details>
         </div>
 
         <h2 id="sources">出典</h2>
         <ul>
-          <li><a href="https://support.apple.com/ja-jp/104987">Apple サポート：「非表示」アルバムで写真を非表示にする</a>：iPhone と iPad では「非表示」アルバムはデフォルトでロックされ、Face ID または Touch ID で開きます。2026 年 11 月 29 日に確認。</li>
-          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>（英語）：ほかの入り方を失ったときのために、利用者が自分で保管する保存型リカバリーコード。2026 年 11 月 29 日に確認。</li>
+          <li><a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki">BIP-39: Mnemonic code for generating deterministic keys</a>（英語）：1 語あたり 11 ビットを 2,048 語のリストの索引として使うこと、そして単語のほうが 2 進数より書き留めたり読み上げたりしやすい理由。2026 年 12 月 6 日に確認。</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106: Argon2 memory-hard function</a>（英語）：Noxium がフレーズを鍵に変えるのに使う Argon2id 関数。2026 年 12 月 6 日に確認。</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium: password hashing (crypto_pwhash)</a>（英語）：Argon2id バージョン 1.3、opslimit と memlimit、必須のランダムなソルト。2026 年 12 月 6 日に確認。</li>
+          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>（英語）：ほかの入り方を失ったときのために保管する、保存型リカバリーコードなどのルックアップシークレット、そしてよく使われる、予想しやすい、または漏えいしたパスワードのブロックリスト。2026 年 12 月 6 日に確認。</li>
+          <li><a href="https://support.apple.com/ja-jp/104987">Apple サポート：「非表示」アルバムで写真を非表示にする</a>：「非表示」アルバムはデフォルトでロックされており、「写真」でロックを解除するには認証が必要です。2026 年 12 月 6 日に確認。</li>
         </ul>
 
-        <p class="how-made"><em>このガイドの作り方：AI の助けを借りて下書きし、Noxium を開発する Inertia Projects が上記の出典と照らし合わせて確認しました。</em></p>
+        <p class="how-made"><em>このページの作り方：AI の助けを借りて下書きし、Noxium を開発する Inertia Projects がアプリのコードと上記の出典と照らし合わせて確認しました。</em></p>
         <p><em>誤りや古い情報を見つけたら、<a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> までお知らせください。修正します。</em></p>
       </article>
 
@@ -343,11 +447,16 @@
         <nav class="toc" aria-label="目次">
           <p class="toc-title">このページの内容</p>
           <ol>
-            <li><a href="#forgot">パスワードを忘れたら</a></li>
-            <li><a href="#how">フレーズのしくみ</a></li>
-            <li><a href="#know">調べられる？</a></li>
+            <li><a href="#what">復元フレーズとは</a></li>
+            <li><a href="#how">内部のしくみ</a></li>
+            <li><a href="#strength">88 ビットとパターン・PIN の比較</a></li>
+            <li><a href="#own">自分でフレーズを決める</a></li>
+            <li><a href="#setup">設定する</a></li>
             <li><a href="#store">保管場所</a></li>
-            <li><a href="#limits">守れないこと</a></li>
+            <li><a href="#can">できること、できないこと</a></li>
+            <li><a href="#when">使う場面</a></li>
+            <li><a href="#limits">守れないもの</a></li>
+            <li><a href="#plans">無料か Pro か</a></li>
             <li><a href="#faq">よくある質問</a></li>
             <li><a href="#sources">出典</a></li>
           </ol>

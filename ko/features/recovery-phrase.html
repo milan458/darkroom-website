@@ -41,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="ko_KR">
   <meta property="article:published_time" content="2026-11-25">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-08">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="사진 금고 복구 문구: Noxium의 예비 키">
   <meta name="twitter:description" content="패턴을 잊어도 Noxium 복구 문구로 금고를 엽니다. 누구도 대신 재설정할 수 없습니다. 원리, 보관법, 한계를 설명합니다.">
@@ -90,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/ko/features/recovery-phrase",
         "image": "https://getnoxium.app/assets/guides/noxium-recovery.jpg",
         "datePublished": "2026-11-25",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-08",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -134,42 +134,50 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "금고 비밀번호를 잊었습니다. 어떻게 하나요?",
+            "name": "패턴을 잊었습니다. Noxium에 어떻게 다시 들어가나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Noxium에서는 설정할 때 적어 둔 복구 문구를 사용하세요. 그러면 금고가 열립니다. 다른 금고 앱이라면 해당 앱의 도움말에서 복구 방법을 확인하세요. Apple의 '가려진 항목' 앨범은 Face ID 또는 Touch ID로 열립니다."
+              "text": "잠금 화면에서 '패턴을 잊으셨습니까?'를 탭하고 복구 문구를 입력하세요. 기본 금고가 열립니다."
             }
           },
           {
             "@type": "Question",
-            "name": "금고 비밀번호를 재설정할 수 있나요?",
+            "name": "개발자가 패턴을 재설정하거나 문구를 알려 줄 수 있나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Noxium에서는 할 수 없습니다. 패턴은 누구도 재설정할 수 없습니다. 개발자도, Apple도요. 재설정을 제공하는 앱은(흔히 이메일로) 그 이메일을 손에 넣은 사람까지 들여보낼 수 있습니다."
+              "text": "아니요. Noxium에는 계정이 없고, 패턴도 문구도 어디에도 저장되지 않습니다. 누구도 패턴을 재설정할 수 없습니다. 개발자도, Apple도 마찬가지입니다."
             }
           },
           {
             "@type": "Question",
-            "name": "금고 비밀번호를 알아내려면 어떻게 하나요?",
+            "name": "Noxium 복구 문구는 암호화폐 시드 문구와 같은 건가요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "조회할 수 없습니다. Noxium은 패턴을 절대 저장하지 않으므로 누구도 보여 줄 수 없습니다. 대신 복구 문구를 사용하세요."
+              "text": "같은 2,048개 단어의 BIP-39 영어 목록을 쓰지만 지갑 시드는 아닙니다. 8개 단어는 체크섬 단어 없이 모두 무작위이며, Argon2id를 거쳐 금고 키를 엽니다."
             }
           },
           {
             "@type": "Question",
-            "name": "Noxium 개발자가 내 금고를 복구할 수 있나요?",
+            "name": "설정할 때 복구 문구를 건너뛸 수 있나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "아니요. Noxium에는 계정이 없고 데이터도 수집하지 않으며, 패턴은 절대 저장되지 않습니다. 그래서 문구가 중요합니다."
+              "text": "설정 화면에는 건너뛰기 버튼이 없습니다. 문구를 저장하기 전에 앱이 닫혔다면 금고에 문구가 없으니, 설정 › 복구 문구를 열어 하나 만드세요."
             }
           },
           {
             "@type": "Question",
-            "name": "사진 금고의 복구 문구란 무엇인가요?",
+            "name": "복구 문구를 다시 볼 수 있나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "설정할 때 적어 두는 단어들로, 코드를 잊었을 때 금고를 열 수 있습니다. 이메일 재설정과 달리 그 단어를 가진 사람만 사용할 수 있습니다."
+              "text": "아니요. Noxium은 단어가 아니라 감싼 키만 보관합니다. 종이를 잃어버렸지만 아직 금고를 열 수 있다면 설정 › 복구 문구에서 새 문구를 만드세요. 이전 문구는 더 이상 작동하지 않습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "입력할 때 대소문자나 공백이 중요한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. Noxium은 사용하기 전에 문구를 소문자로 바꾸고 단어를 공백 하나씩으로 이으므로, 종이에서 옮겨 적은 문구에 대문자나 여분의 공백이 있어도 작동합니다. 단어와 그 순서는 일치해야 합니다."
             }
           }
         ]
@@ -236,69 +244,158 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>기능</p>
         <h1>복구 문구: 나만 가진 예비 키</h1>
         <!-- build:byline -->
-        <p class="byline"><span>작성:<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>게시일:<time datetime="2026-11-25">2026년 11월 25일</time></span><span aria-hidden="true">·</span><span>최종 업데이트:<time datetime="2026-12-03">2026년 12월 3일</time></span></p>
+        <p class="byline"><span>작성:<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>게시일:<time datetime="2026-11-25">2026년 11월 25일</time></span><span aria-hidden="true">·</span><span>최종 업데이트:<time datetime="2026-12-08">2026년 12월 8일</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">짧은 답변</span>
-          <p>Noxium에서 금고 패턴을 잊었다면, 설정할 때 적어 둔 복구 문구로 금고를 열 수 있습니다. 비밀번호 재설정은 없습니다. 패턴은 누구도 재설정할 수 없고 개발자도 Apple도 마찬가지이므로, 문구가 유일한 예비 키입니다. 종이에 적어 폰과 떨어진 곳에 보관하세요. 다른 금고 앱은 복구 방법이 앱마다 다르니 해당 앱의 도움말을 확인하세요.</p>
+          <p>Noxium에서 금고 패턴을 잊었다면, 설정할 때 적어 둔 복구 문구로 금고를 열 수 있습니다. 비밀번호 재설정은 없습니다. 누구도 패턴을 재설정할 수 없고, 개발자도 Apple도 마찬가지이므로 이 문구가 유일한 예비 키입니다. 종이에 적어 휴대폰과 떨어진 곳에 보관하세요. 다른 금고 앱에서는 복구 방법이 앱마다 다르니 해당 앱의 도움말 페이지를 확인하세요.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>저희가 만드는 사진 금고 Noxium에서 금고 비밀번호를 잊었다면, 설정할 때 적어 둔 복구 문구를 입력하세요. 그러면 금고가 열립니다. Noxium 패턴은 누구도 재설정할 수 없습니다. 저희도 Apple도 할 수 없으므로 그 문구가 유일한 예비 키입니다. 이 페이지는 금고에 들어가지 못하게 된 분이나 금고를 새로 설정하는 분을 위해, 금고 비밀번호를 잊었을 때 할 일, 복구 문구의 작동 방식, 보관 장소, 그리고 문구로 할 수 없는 일을 설명합니다.</p>
+        <p>저희가 만드는 사진 금고 Noxium을 여는 패턴을 잊어도, 설정할 때 저장한 복구 문구가 대신 금고를 열어 줍니다. Noxium 패턴은 누구도 재설정할 수 없고, 저희도 Apple도 마찬가지이므로 이 문구가 유일한 예비 키입니다. 이 페이지에서는 문구가 어떻게 키가 되는지, 얼마나 강력한지, 어디에 보관해야 하는지, 그리고 무엇을 할 수 없는지 설명합니다.</p>
 
-        <h2 id="forgot">금고 비밀번호를 잊었다면 어떻게 해야 하나요?</h2>
-        <p>금고에 따라 다릅니다. 어떤 잠금 방식인지 먼저 확인한 다음, 그에 맞는 방법으로 다시 들어가세요.</p>
-        <ol class="steps">
-          <li><strong>Noxium:</strong> 설정할 때 적어 둔 복구 문구를 사용하세요. 그러면 금고가 열립니다.</li>
-          <li><strong>Apple의 '가려진 항목' 앨범:</strong> 별도의 비밀번호가 없습니다. iPhone과 iPad에서 '가려진 항목' 앨범은 기본적으로 잠겨 있으며 Face ID 또는 Touch ID로 열립니다(<a href="https://support.apple.com/ko-kr/104987" rel="noopener">Apple 지원: '가려진 항목' 앨범</a>).</li>
-          <li><strong>다른 금고 앱:</strong> 해당 앱의 도움말에서 복구 방법을 찾아보세요. 이메일로 재설정하는 앱도 있고, 복구 코드를 쓰는 앱도 있으며, 아예 복구할 수 없는 앱도 있습니다. 가이드 <a href="/ko/guides/forgot-photo-vault-password">사진 금고 비밀번호를 잊었을 때</a>에서 흔한 경우를 차례로 설명합니다.</li>
-        </ol>
-        <p>금고 비밀번호를 '복구'해 준다고 약속하는 도구나 웹사이트는 조심하세요. 앱의 암호화가 제대로 되어 있다면 키가 없는 사람은 누구도 열 수 없습니다. 그렇지 않다고 말하는 도구는 틀렸거나, 가져서는 안 되는 것을 요구하는 것입니다.</p>
+        <h2 id="what">복구 문구란?</h2>
+        <p>복구 문구는 길고 무작위한 비밀 대신 쓰는 평범한 단어 몇 개의 목록으로, 평소의 접근 방법을 잃었을 때를 대비해 보관합니다. 보안 지침에는 이런 대비책을 부르는 이름이 있습니다. NIST 디지털 신원 지침은 저장해 두는 일회용 복구 코드 같은 '룩업 시크릿(look-up secret)'을 다른 인증 수단을 잃었을 때 쓰도록 보관하는 것으로 설명합니다(<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</p>
+        <p>가장 잘 알려진 복구 문구는 암호화폐 지갑의 시드 문구입니다. 대부분 BIP-39를 따르는데, 이는 무작위 비트를 11비트씩 묶고 각 묶음을 고정된 2,048개 단어 목록의 한 단어로 바꾸는 비트코인 표준입니다(<a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki" rel="noopener">BIP-39</a>). 표준은 그 이유를 분명히 밝힙니다. 단어로 된 문장은 날것의 2진수나 16진수보다 사람이 다루기 쉽고, 종이에 적거나 전화로 불러 줄 수 있다는 것입니다. 'Crowd pencil'은 잘못 옮겨 적기 어렵습니다. '7fQ2xK9p'는 잘못 옮겨 적기 쉽습니다.</p>
+        <p>Noxium은 같은 영어 단어 목록을 다른 용도로 씁니다. Noxium의 문구는 지갑 시드가 아닙니다. 패턴과 같은 금고 키를 여는 두 번째 비밀번호입니다.</p>
         <figure class="shot">
           <img src="/assets/guides/noxium-recovery.jpg" alt="Noxium 설정 화면, 5단계 중 5단계: 복구 문구. 생성된 단어, 새 문구 버튼, 복사 및 파일 앱에 저장 버튼, 저장했습니다 버튼이 보임" width="559" height="1216" loading="lazy" decoding="async">
           <figcaption>설정 중의 복구 문구 화면. 단어를 종이에 적어 두세요.</figcaption>
         </figure>
 
-        <h2 id="how">Noxium 복구 문구는 어떻게 작동하나요?</h2>
-        <p>나만 가진 두 번째 입구입니다. 설정할 때 적어 두면, 패턴을 잊었을 때 금고를 열어 줍니다.</p>
-        <p>Noxium은 패턴을 가진 적이 없기 때문에 재설정할 수 없습니다. 키는 Argon2id를 통해 패턴에서 만들어지고, 패턴 자체는 어디에도 저장되지 않습니다(<a href="/ko/features/on-device-encryption">기기 내 암호화</a> 참고). 이메일로 비밀번호를 재설정할 수 있는 앱은 비밀번호 없이 데이터를 여는 방법을 남겨 둬야 하고, 그 이메일을 손에 넣은 사람은 누구든 그 방법을 쓸 수 있습니다. Noxium에는 계정도 이메일도 없어서 재설정할 것이 없고, 내가 가진 문구가 재설정 링크를 대신합니다.</p>
-        <p>이는 NIST 디지털 신원 지침에 나오는 '저장형 복구 코드'와 같은 개념입니다. 직접 보관하다가 평소의 접근 방법을 잃었을 때만 쓰는 비밀입니다(<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</p>
+        <h2 id="how">Noxium 복구 문구는 내부적으로 어떻게 작동하나요?</h2>
+        <p>문구는 패턴과 같은 키 유도 과정을 거쳐, 같은 금고 키를 한 번 더 감쌉니다.</p>
 
-        <h2 id="know">금고 비밀번호를 조회할 수 있나요?</h2>
-        <p>아니요. Noxium은 패턴을 절대 저장하지 않으므로 iPhone에도, iCloud에도, 저희에게도 조회할 것이 없습니다. 유일한 사본은 내 기억 속에 있습니다.</p>
+        <h3>1단계: 단어 8개를 무작위로 뽑습니다</h3>
+        <p>설정할 때 Noxium은 2,048개 단어로 된 BIP-39 영어 목록에서 단어 8개를 고릅니다. 각 단어는 시스템의 안전한 난수 생성기(Swift의 <code>SystemRandomNumberGenerator</code>)로 하나씩 따로 뽑히므로, 각 단어는 똑같이 나올 수 있는 2,048가지 중 하나입니다. 단어 하나가 11비트를 담으므로 8개는 88비트를 담습니다. 지갑 시드와 달리 체크섬 단어가 없어 8개 단어 모두 무작위입니다.</p>
+
+        <h3>2단계: 문구를 정규화합니다</h3>
+        <p>사용하기 전에 문구를 하나의 표준 형태로 맞춥니다. 유니코드 정준 결합 형식으로 변환하고(그래서 두 가지 방식으로 입력한 악센트 문자도 같은 문자가 됩니다), 공백으로 나누고, 소문자로 바꾼 뒤, 공백 하나씩으로 다시 잇습니다. 그래서 대문자와 이중 공백이 들어간 'Crowd  Pencil'도 종이에 적은 'crowd pencil'과 일치합니다.</p>
+
+        <h3>3단계: 접두사로 문구와 패턴을 구분합니다</h3>
+        <p>Noxium은 키를 유도하기 전에 정규화된 문구 앞에 짧은 고정 접두사를 붙입니다. 패턴은 다른 접두사를 붙인 고유한 형식으로 인코딩됩니다. 그래서 문구와 패턴이 같은 입력을 만드는 일은 없고, 하나가 다른 하나로 오인되는 일도 없습니다.</p>
+
+        <h3>4단계: Argon2id가 문구를 키로 바꿉니다</h3>
+        <p>접두사가 붙은 문구는 libsodium의 <code>crypto_pwhash</code>를 통해 <a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>에서 표준화된 메모리 하드 비밀번호 해시 함수 Argon2id를 거칩니다. Noxium은 패턴과 같은 설정을 씁니다. 3회 반복, 64MiB 메모리, 32바이트 출력, 그리고 설치별 무작위 16바이트 솔트입니다. 공격자도 추측할 때마다 이 메모리 비용을 치러야 합니다.</p>
+
+        <h3>5단계: 결과가 같은 금고 키를 감쌉니다</h3>
+        <p>기본 금고에는 무작위 256비트 금고 키가 하나 있습니다. 패턴의 키는 이미 이 키를 AES-256-GCM으로 감싸고(암호화하고) 있습니다. 문구의 키는 같은 금고 키를 역시 AES-256-GCM으로 한 번 더 감싸며, 감싼 키를 다른 역할로 옮길 수 없도록 그 용도에 묶여 있습니다. 저장되는 것은 감싼 사본 두 개뿐입니다. 단어 자체는 절대 저장되지 않습니다.</p>
+
+        <h3>6단계: 문은 두 개, 금고는 하나</h3>
+        <p>즉 문구는 같은 금고로 들어가는 독립된 두 번째 문이지, 재설정 코드가 아닙니다. 문구를 설정하거나 바꿔도 다시 암호화되는 것은 없습니다. 그다음 금고 키가 각 파일을 어떻게 보호하는지는 <a href="/features/security-architecture">Noxium 보안 아키텍처</a>(영어)를 참고하세요.</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>무작위 단어 8개</strong><span>2,048개 단어로 된 BIP-39 영어 목록에서 뽑음</span></li>
+            <li><strong>정규화와 접두사</strong><span>정준 유니코드, 소문자, 공백 하나씩, 고정 접두사</span></li>
+            <li><strong>Argon2id</strong><span>3회 반복, 64MiB, 설치별 16바이트 솔트</span></li>
+            <li><strong>문구 키</strong><span>32바이트, 저장되지 않음</span></li>
+            <li><strong>두 번째 감싸기</strong><span>패턴이 여는 것과 같은 금고 키를 AES-256-GCM으로 감쌈</span></li>
+          </ol>
+          <figcaption>단어에서 금고 키까지. 패턴도 고유한 인코딩으로 같은 경로를 거쳐 첫 번째 감싸기를 만듭니다.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>생성된 문구의 단어 수</dt><dd>8</dd></div>
+          <div><dt>목록의 단어 수</dt><dd>2,048</dd></div>
+          <div><dt>생성된 문구의 강도</dt><dd>약 88비트</dd></div>
+          <div><dt>직접 정한 문구의 단어 수</dt><dd>6~9</dd></div>
+        </dl>
+
+        <h2 id="strength">88비트는 패턴이나 PIN과 비교해 얼마나 강력한가요?</h2>
+        <p>훨씬 강력합니다. 숫자는 단순한 산수입니다.</p>
         <ul>
-          <li><strong>패턴</strong>은 어디에도 보관되지 않으므로 보여 주거나 보내거나 이메일로 전달할 수 없습니다.</li>
-          <li><strong>복구 문구</strong>는 설정할 때 적어 둔 사본입니다. 그 종이를 원본으로 다루세요.</li>
-          <li><strong>다른 누구도 알려 줄 수 없습니다.</strong> 저희도, Apple도 마찬가지입니다. 알려 줄 수 있다고 하는 사람이 있어도, 실제로는 할 수 없습니다.</li>
+          <li><strong>무작위 단어 8개:</strong> 2,048<sup>8</sup> = 2<sup>88</sup>, 약 3 × 10<sup>26</sup>가지 문구.</li>
+          <li><strong>6자리 PIN:</strong> 10<sup>6</sup> = 1,000,000가지 코드, 약 20비트.</li>
+          <li><strong>볼트 8개짜리 Noxium 패턴:</strong> 최대 25 × 24 × 23 × 22 × 21 × 20 × 19 × 18 = 43,609,104,000가지 순서, 약 35비트이며, 실제로 그릴 수 있는 것은 더 적습니다(<a href="/ko/features/pattern-lock">패턴 잠금</a> 참고).</li>
         </ul>
+        <p>따라서 생성된 문구의 경우의 수는 6자리 PIN의 약 3 × 10<sup>20</sup>배, 볼트 8개 패턴 상한의 약 7 × 10<sup>15</sup>배입니다. 2<sup>88</sup>을 시간으로 바꾸면, 가상으로 1초에 10억 번 추측한다 해도 모든 문구를 시도하는 데 약 100억 년이 걸립니다. 추측 한 번에 64MiB를 쓰는 Argon2id 때문에 실제 추측 속도는 그보다 훨씬 느립니다.</p>
+        <p>이 숫자는 무작위로 고른 경우에만 성립하며, 그래서 생성된 문구가 기본값입니다. 길이에 따라 추측 시간이 어떻게 달라지는지는 <a href="/free-tools/passcode-crack-time">암호 해독 시간 계산기</a>(영어)에서 확인해 보세요.</p>
+
+        <h2 id="own">문구를 직접 정할 수 있나요?</h2>
+        <p>네. 설정 화면에서 '직접 입력'을 고르거나, 나중에 <span class="path">설정 › 복구 문구 › 직접 문구 선택</span>을 사용하세요. 앱 코드에 있는 규칙은 다음과 같습니다.</p>
+        <ul>
+          <li><strong>단어 6~9개.</strong> 더 적거나 많으면 거부됩니다('최소 6개의 단어를 사용하십시오.' 또는 '최대 9개의 단어를 사용하십시오.').</li>
+          <li><strong>모두 합쳐 20자 이상</strong>이어야 하며, 단어 사이의 공백도 셉니다. 단어가 짧으면 '더 긴 단어를 사용하십시오. 총 20자 이상이어야 합니다.'가 표시됩니다.</li>
+          <li><strong>대소문자와 공백은 상관없습니다.</strong> 생성된 문구와 같습니다.</li>
+          <li><strong>같은 iPhone에 있는 다른 금고의 문구와 같을 수 없습니다.</strong></li>
+        </ul>
+        <p>직접 지어낸 문구는 길어 보여도 무작위 단어 8개보다 약합니다. 사람들은 노래 가사, 인용구, 이름, 서로 어울리는 단어를 고르고, 공격자는 바로 그런 것부터 시도합니다. NIST가 새 비밀번호를 '흔히 쓰이거나, 예상 가능하거나, 유출된' 값의 차단 목록과 대조하라고 서비스에 요구하는 것도 바로 이 때문입니다(<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>). 유명한 대사는 강도가 거의 없습니다. 직접 단어를 쓰고 싶다면 생성기에 고르게 하세요. 무료 <a href="/free-tools/password-generator">비밀번호·패스프레이즈 생성기</a>(영어)는 브라우저 안에서만 작동하고, <a href="/free-tools/password-strength-checker">비밀번호 강도 검사기</a>(영어)는 예측 가능한 문구의 점수가 낮은 이유를 보여 줍니다.</p>
+
+        <h2 id="setup">설정 방법과 건너뛸 수 있는지</h2>
+        <p>문구는 설정의 마지막 단계에서 저장하며, 언제든 설정에서 새로 만들 수 있습니다.</p>
+        <h3>처음 설정할 때</h3>
+        <ol class="steps">
+          <li><strong>복구 문구 화면에서</strong>(패턴, Face ID, iCloud 백업 다음의 5단계 중 5단계) '자동 생성'을 그대로 두거나 '직접 입력'으로 바꿉니다.</li>
+          <li><strong>단어를 종이에 적습니다.</strong> '복사'와 '파일 앱에 저장'도 있습니다(아래 보관 관련 참고 사항 참고).</li>
+          <li><strong>'저장했습니다'를 탭합니다.</strong> 생성된 문구라면 간단한 확인이 이어집니다.</li>
+        </ol>
+        <h3>간단한 확인</h3>
+        <p>생성된 문구라면 Noxium이 '문구의 3번째 단어는 무엇입니까?'라고 묻고, 이어서 7번째 단어를 묻습니다. 질문마다 단어 네 개가 보입니다. 정답 하나와, 목록에 있지만 내 문구에는 없는 단어 세 개입니다. 잘못 고르면 '아닙니다. 문구를 다시 확인하십시오.'가 표시되고, '내 문구 보기'를 누르면 단어 화면으로 돌아갑니다. 두 답이 모두 맞아야 문구가 저장됩니다. 문구 전체를 다시 입력하지는 않으며, 직접 입력한 문구는 확인 과정이 없으니 '저장했습니다'를 탭하기 전에 꼼꼼히 다시 읽어 보세요.</p>
+        <h3>이 단계를 건너뛸 수 있나요?</h3>
+        <p>이 단계의 설정 화면에는 건너뛰기 버튼도 뒤로 버튼도 없고, 문구가 유효해질 때까지 '저장했습니다'는 회색으로 비활성화되어 있습니다. 다만 빈틈이 하나 있습니다. 금고는 설정 초반, 패턴을 그릴 때 이미 만들어집니다. 문구를 저장하기 전에 앱이 닫히면 다음번에는 패턴으로 금고가 열리지만 문구는 없습니다. 이럴 때는 바로 설정에서 문구를 추가하세요.</p>
+        <h3>나중에 새로 만들기</h3>
+        <ol class="steps">
+          <li><strong>금고를 엽니다.</strong> 패턴이나 Face ID를 사용합니다.</li>
+          <li><strong>다음으로 이동합니다:</strong> <span class="path">설정 › 복구 문구</span>.</li>
+          <li><strong>'새 복구 문구 만들기'를 탭하면</strong> 새 무작위 단어 8개가 만들어지고(같은 간단한 확인 포함), 또는 <strong>'직접 문구 선택'</strong>을 탭합니다.</li>
+          <li><strong>저장합니다.</strong> Noxium이 '새 복구 문구가 저장되었습니다. 이전 문구는 더 이상 작동하지 않습니다.'라고 확인해 줍니다.</li>
+        </ol>
+        <p>새 문구는 이전 문구를 대체합니다. 설정에서 정하는 문구는 그때 열려 있는 금고의 문구입니다.</p>
 
         <h2 id="store">복구 문구는 어디에 보관해야 하나요?</h2>
-        <p>종이에 적어, 안전한 곳에, 폰과 떨어진 곳에 두세요.</p>
+        <p>종이에 적어, 안전한 곳에, 휴대폰과 떨어뜨려 두세요.</p>
         <ul>
-          <li><strong>여권을 두는 곳.</strong> 집 서랍이나 서류 폴더에 두고, 지갑이나 폰 케이스에는 넣지 마세요.</li>
-          <li><strong>비밀번호 관리 앱(이미 잘 쓰고 있다면).</strong> 암호화되고 백업도 됩니다. 일반 메모, 나에게 보내는 이메일, 사진에는 문구를 남기지 마세요.</li>
-          <li><strong>금고 안에는 두지 않기.</strong> 문구는 들어갈 수 없을 때를 위한 것입니다.</li>
-          <li><strong>절대 공유하지 않기.</strong> 문구를 가진 사람은 패턴 없이 금고를 열 수 있습니다.</li>
-          <li><strong>스크린샷으로 남기지 않기.</strong> 스크린샷은 금고 밖의 사진 보관함에 저장됩니다. 바로 문구를 두면 안 되는 곳입니다.</li>
+          <li><strong>종이에 적어 여권을 두는 곳에.</strong> 집 안의 서랍이나 서류철이 좋고, 지갑이나 휴대폰 케이스는 피하세요.</li>
+          <li><strong>스크린샷은 안 됩니다.</strong> 스크린샷은 금고 밖의 사진 보관함에 들어가고, 사진이 동기화되는 모든 곳으로 동기화됩니다.</li>
+          <li><strong>iCloud 메모나 나에게 보내는 이메일도 안 됩니다.</strong> 일반 메모나 이메일은 그 계정에 들어간 누구나 읽을 수 있고, 그 계정은 공격자가 내 백업을 노릴 때 필요한 바로 그 계정입니다.</li>
+          <li><strong>사람에 따라서는 비밀번호 관리자.</strong> 강력한 마스터 비밀번호로 이미 잘 쓰고 있다면 괜찮은 보관처입니다. 암호화되고 백업도 됩니다.</li>
+          <li><strong>금고 안에는 절대 두지 마세요.</strong> 문구는 금고에 들어갈 수 없을 때 쓰는 것입니다.</li>
         </ul>
+        <p>설정 화면의 '복사'는 문구를 이 iPhone의 클립보드에만 넣고, 앱이 2분 뒤에 지웁니다. '파일 앱에 저장'은 암호화되지 않은 일반 텍스트 파일을 만듭니다. 둘 중 하나를 썼다면 단어를 종이에 옮겨 적고 사본은 삭제하세요.</p>
 
-        <h2 id="limits">복구 문구가 지켜 주지 못하는 것은?</h2>
+        <div class="callout is-warn"><span class="callout-title">문구는 안전하게, 그리고 비밀로 보관하세요</span><p>패턴을 잊고 문구도 잃어버리면 누구도 금고를 열 수 없습니다. 저희도, Apple도 할 수 없습니다. Noxium은 단어가 아니라 감싼 키만 저장하므로 문구를 다시 보여 줄 수 없습니다. 그리고 문구를 읽은 사람은 누구나 패턴 없이 기본 금고를 열 수 있습니다. 그 종이는 집 열쇠처럼 다루세요.</p></div>
+
+        <h2 id="can">복구 문구로 할 수 있는 것과 없는 것</h2>
+        <h3>기본 금고를 엽니다</h3>
+        <p>잠금 화면에서 '패턴을 잊으셨습니까?'를 탭하고 '복구 문구 사용' 시트에 문구를 입력하세요. 입력란은 입력한 내용을 가립니다. 틀린 문구는 틀린 패턴과 똑같이 실패 횟수에 따른 대기 시간에 포함됩니다. 5회 후 30초, 10회 후 5분, 15회 후 30분입니다.</p>
+        <h3>새 iPhone에서 iCloud로부터 복원합니다</h3>
+        <p>복원 화면에서 '복구 문구 사용'을 탭하세요. 문구가 암호화된 iCloud 백업의 헤더에서 금고 키를 풀어내고, 항목이 썸네일부터 다운로드됩니다. <a href="/ko/features/encrypted-icloud-backup">암호화된 iCloud 백업</a>을 참고하세요.</p>
+        <h3>위장 금고나 잠긴 앨범은 열지 못합니다</h3>
+        <p>설정할 때 저장하는 문구는 기본 금고의 키만 감쌉니다. <a href="/ko/features/decoy-vault">위장 금고</a>는 자체 패턴으로 열리고, 자체 패턴이 있는 앨범에는 금고 키로 열 수 없는 자체 키가 있습니다. 그 패턴들은 따로 기억해 두세요. Noxium이 금고 목록을 절대 보여 주지 않는 이유는 <a href="/features/hidden-vaults">숨겨진 금고</a>(영어)를 참고하세요.</p>
+        <h3>다른 누구도 복구해 줄 수 없습니다</h3>
+        <p>Noxium에는 계정이 없고, 단어나 패턴의 사본을 iPhone에도, iCloud에도, 저희에게도 두지 않습니다. 이메일 재설정도 없습니다. 이메일로 재설정하는 앱은 데이터로 들어가는 길을 남겨 두고, 그 이메일을 장악한 사람도 그 길을 쓸 수 있습니다.</p>
+        <h3>찾은 사람은 누구나 기본 금고를 열 수 있습니다</h3>
+        <p>문구는 힌트가 아니라 완전한 키입니다. 패턴도 Face ID도 필요 없습니다.</p>
+
+        <h2 id="when">언제 사용하나요</h2>
+        <h3>패턴을 잊었을 때</h3>
+        <p>문구를 사용한 뒤 <span class="path">설정 › 패턴 변경</span>에서 새 패턴을 정하고, 문구는 그대로 두세요. 패턴을 바꾸면 금고 키만 다시 감싸집니다.</p>
+        <h3>새 iPhone으로 옮겼을 때</h3>
+        <p>복원 화면에서 패턴을 그리거나 문구를 사용하세요. 나머지는 <a href="/ko/guides/move-photo-vault-to-new-iphone">사진 금고를 새 iPhone으로 옮기는 방법</a> 가이드에서 다룹니다.</p>
+        <h3>Face ID로 금고가 열리지 않을 때</h3>
+        <p>iPhone에 새 얼굴이나 손가락을 추가하면 Noxium의 Face ID 키가 꺼지므로 다시 패턴이 필요합니다. 패턴이 기억나지 않으면 문구를 쓰면 됩니다.</p>
+        <h3>다른 금고 앱에서 잠겨 버렸을 때</h3>
+        <p>복구 방법은 그 앱에 달려 있습니다. <a href="/ko/guides/forgot-photo-vault-password">사진 금고 비밀번호를 잊었을 때</a> 가이드에서 흔한 경우를 차례로 살펴봅니다. Apple의 '가려진 항목' 앨범에는 별도 비밀번호가 없습니다. 기본적으로 잠겨 있고 사진 앱에서 인증을 요구합니다(<a href="https://support.apple.com/ko-kr/104987" rel="noopener">Apple 지원</a>).</p>
+
+        <h2 id="limits">복구 문구가 막아 주지 못하는 것</h2>
         <ul>
-          <li><strong>둘 다 잃었을 때.</strong> 패턴을 잊고 문구도 잃으면 누구도 금고를 열 수 없습니다. 저희도, Apple도요. 다른 누구도 열 수 없는 금고의 대가입니다.</li>
-          <li><strong>누군가 찾아낸 문구.</strong> 종이에 적은 문구는 보관 장소만큼만 안전합니다.</li>
-          <li><strong>위장 금고.</strong> <a href="/ko/guides/what-is-a-decoy-vault">위장 금고</a>는 자기만의 두 번째 패턴으로 열립니다. 그 패턴은 따로 기억해 두세요.</li>
-          <li><strong>백업 없이 삭제한 앱.</strong> 문구는 아직 존재하는 금고를 엽니다. 앱을 지웠고 암호화된 iCloud 백업도 없다면 열 것이 남아 있지 않습니다.</li>
+          <li><strong>둘 다 잃어버리는 경우.</strong> 패턴도 문구도 없으면 금고도 없습니다. 다른 누구도 열 수 없는 금고의 대가입니다.</li>
+          <li><strong>누군가 찾아낸 문구.</strong> 종이는 보관 장소만큼만 안전합니다.</li>
+          <li><strong>내 iCloud 계정에 들어온 사람.</strong> 문구로 감싼 키와 솔트는 iCloud 백업에 있으므로, 계정에 들어온 사람은 오프라인으로 문구를 시도해 볼 수 있습니다. 무작위 단어 8개라면 가망이 없습니다. 노래 가사라면 그렇지 않을 수도 있습니다.</li>
+          <li><strong>문구 없이 남겨진 금고.</strong> 설정이 중간에 끊겼다면 설정에서 만들기 전까지 문구가 없습니다.</li>
+          <li><strong>백업 없이 삭제된 앱.</strong> 문구는 iPhone이나 iCloud에 아직 남아 있는 금고를 엽니다. 둘 다 없으면 열 것이 없습니다.</li>
         </ul>
 
         <h2 id="plans">복구 문구는 무료인가요, Pro인가요?</h2>
-        <p>무료든 Pro든 모든 요금제에서 설정할 때 문구를 하나 적어 둡니다. 무료 요금제에는 사진 150장, 비디오 10개, 메모 무제한, 위장 금고 1개, iCloud 전체 백업과 복원이 들어 있습니다.</p>
+        <p>모든 요금제에서 무료입니다. 문구는 누구에게나 설정 과정의 일부이며, 앱 코드상 <span class="path">설정 › 복구 문구</span>에는 Pro 잠금이 없습니다. 무료 요금제에는 사진 150장, 동영상 10개, 무제한 메모, 위장 금고 1개, 그리고 전체 iCloud 백업과 복원이 포함됩니다.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">잠겨 버리지 않고, 남이 재설정할 수도 없게</p>
-          <p>설정할 때 적어 둔 복구 문구로 금고를 엽니다. 패턴은 누구도 재설정할 수 없습니다. 개발자도, Apple도요.</p>
+          <p>설정할 때 복구 문구를 적어 두면, 그 문구로 금고를 열 수 있습니다. 누구도 패턴을 재설정할 수 없습니다. 개발자도, Apple도 마찬가지입니다.</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="베타 참여하기" data-label-live="App Store에서 받기">App Store에서 받기</a>
           <!-- build:status -->
           <span class="release-status">iPhone 및 iPad용으로 App Store에서 받을 수 있습니다.</span>
@@ -308,34 +405,41 @@
         <h2 id="faq">자주 묻는 질문</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>금고 비밀번호를 잊었습니다. 어떻게 하나요?</span></span></summary>
-            <div class="faq-body"><p>Noxium에서는 설정할 때 적어 둔 복구 문구를 사용하세요. 그러면 금고가 열립니다. 다른 금고 앱이라면 해당 앱의 도움말에서 복구 방법을 확인하세요. Apple의 '가려진 항목' 앨범은 Face ID 또는 Touch ID로 열립니다.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>패턴을 잊었습니다. Noxium에 어떻게 다시 들어가나요?</span></span></summary>
+            <div class="faq-body"><p>잠금 화면에서 '패턴을 잊으셨습니까?'를 탭하고 복구 문구를 입력하세요. 기본 금고가 열립니다.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>금고 비밀번호를 재설정할 수 있나요?</span></span></summary>
-            <div class="faq-body"><p>Noxium에서는 할 수 없습니다. 패턴은 누구도 재설정할 수 없습니다. 개발자도, Apple도요. 재설정을 제공하는 앱은(흔히 이메일로) 그 이메일을 손에 넣은 사람까지 들여보낼 수 있습니다.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>개발자가 패턴을 재설정하거나 문구를 알려 줄 수 있나요?</span></span></summary>
+            <div class="faq-body"><p>아니요. Noxium에는 계정이 없고, 패턴도 문구도 어디에도 저장되지 않습니다. 누구도 패턴을 재설정할 수 없습니다. 개발자도, Apple도 마찬가지입니다.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>금고 비밀번호를 알아내려면 어떻게 하나요?</span></span></summary>
-            <div class="faq-body"><p>조회할 수 없습니다. Noxium은 패턴을 절대 저장하지 않으므로 누구도 보여 줄 수 없습니다. 대신 복구 문구를 사용하세요.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Noxium 복구 문구는 암호화폐 시드 문구와 같은 건가요?</span></span></summary>
+            <div class="faq-body"><p>같은 2,048개 단어의 BIP-39 영어 목록을 쓰지만 지갑 시드는 아닙니다. 8개 단어는 체크섬 단어 없이 모두 무작위이며, Argon2id를 거쳐 금고 키를 엽니다.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Noxium 개발자가 내 금고를 복구할 수 있나요?</span></span></summary>
-            <div class="faq-body"><p>아니요. Noxium에는 계정이 없고 데이터도 수집하지 않으며, 패턴은 절대 저장되지 않습니다. 그래서 문구가 중요합니다.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>설정할 때 복구 문구를 건너뛸 수 있나요?</span></span></summary>
+            <div class="faq-body"><p>설정 화면에는 건너뛰기 버튼이 없습니다. 문구를 저장하기 전에 앱이 닫혔다면 금고에 문구가 없으니, 설정 › 복구 문구를 열어 하나 만드세요.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>사진 금고의 복구 문구란 무엇인가요?</span></span></summary>
-            <div class="faq-body"><p>설정할 때 적어 두는 단어들로, 코드를 잊었을 때 금고를 열 수 있습니다. 이메일 재설정과 달리 그 단어를 가진 사람만 사용할 수 있습니다.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>복구 문구를 다시 볼 수 있나요?</span></span></summary>
+            <div class="faq-body"><p>아니요. Noxium은 단어가 아니라 감싼 키만 보관합니다. 종이를 잃어버렸지만 아직 금고를 열 수 있다면 설정 › 복구 문구에서 새 문구를 만드세요. 이전 문구는 더 이상 작동하지 않습니다.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>입력할 때 대소문자나 공백이 중요한가요?</span></span></summary>
+            <div class="faq-body"><p>아니요. Noxium은 사용하기 전에 문구를 소문자로 바꾸고 단어를 공백 하나씩으로 이으므로, 종이에서 옮겨 적은 문구에 대문자나 여분의 공백이 있어도 작동합니다. 단어와 그 순서는 일치해야 합니다.</p></div>
           </details>
         </div>
 
         <h2 id="sources">출처</h2>
         <ul>
-          <li><a href="https://support.apple.com/ko-kr/104987">Apple 지원: '가려진 항목' 앨범으로 사진 가리기</a>: iPhone과 iPad에서 '가려진 항목' 앨범은 기본적으로 잠겨 있으며 Face ID 또는 Touch ID로 열립니다. 2026년 11월 29일 확인.</li>
-          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>(영어): 다른 접근 방법을 잃었을 때를 대비해 사용자가 보관하는 저장형 복구 코드. 2026년 11월 29일 확인.</li>
+          <li><a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki">BIP-39: Mnemonic code for generating deterministic keys</a>(영어): 단어 하나당 11비트를 2,048개 단어 목록의 색인으로 쓰는 방식과, 단어가 2진수보다 적어 두거나 불러 주기 쉬운 이유. 2026년 12월 6일 확인.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106: Argon2 memory-hard function</a>(영어): Noxium이 문구를 키로 바꿀 때 쓰는 Argon2id 함수. 2026년 12월 6일 확인.</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium: password hashing (crypto_pwhash)</a>(영어): Argon2id 버전 1.3, opslimit과 memlimit, 필수 무작위 솔트. 2026년 12월 6일 확인.</li>
+          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>(영어): 다른 접근 방법을 잃었을 때를 대비해 보관하는 저장형 복구 코드 같은 룩업 시크릿, 그리고 흔히 쓰이거나 예상 가능하거나 유출된 비밀번호의 차단 목록. 2026년 12월 6일 확인.</li>
+          <li><a href="https://support.apple.com/ko-kr/104987">Apple 지원: '가려진 항목' 앨범으로 사진 가리기</a>: '가려진 항목' 앨범은 기본적으로 잠겨 있으며 사진 앱에서 잠금을 해제하려면 인증이 필요합니다. 2026년 12월 6일 확인.</li>
         </ul>
 
-        <p class="how-made"><em>이 가이드를 만든 방법: AI의 도움으로 초안을 쓰고, Noxium을 만드는 Inertia Projects가 위 출처와 대조해 확인했습니다.</em></p>
+        <p class="how-made"><em>이 페이지를 만든 방법: AI의 도움으로 초안을 쓰고, Noxium을 만드는 Inertia Projects가 앱 코드 및 위 출처와 대조해 확인했습니다.</em></p>
         <p><em>틀리거나 오래된 정보를 발견하셨나요? <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>로 알려 주시면 고치겠습니다.</em></p>
       </article>
 
@@ -343,11 +447,16 @@
         <nav class="toc" aria-label="목차">
           <p class="toc-title">이 페이지의 내용</p>
           <ol>
-            <li><a href="#forgot">비밀번호를 잊었을 때</a></li>
-            <li><a href="#how">문구의 작동 방식</a></li>
-            <li><a href="#know">조회할 수 있나요?</a></li>
+            <li><a href="#what">복구 문구란</a></li>
+            <li><a href="#how">내부 작동 방식</a></li>
+            <li><a href="#strength">88비트와 패턴·PIN 비교</a></li>
+            <li><a href="#own">문구 직접 정하기</a></li>
+            <li><a href="#setup">설정하기</a></li>
             <li><a href="#store">보관 장소</a></li>
-            <li><a href="#limits">지켜 주지 못하는 것</a></li>
+            <li><a href="#can">할 수 있는 것과 없는 것</a></li>
+            <li><a href="#when">사용하는 경우</a></li>
+            <li><a href="#limits">막아 주지 못하는 것</a></li>
+            <li><a href="#plans">무료 또는 Pro</a></li>
             <li><a href="#faq">자주 묻는 질문</a></li>
             <li><a href="#sources">출처</a></li>
           </ol>
