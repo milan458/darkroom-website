@@ -41,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="es_ES">
   <meta property="article:published_time" content="2026-11-22">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-08">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Caja fuerte de fotos con patrón: así funciona Noxium">
   <meta name="twitter:description" content="Noxium se abre con un patrón que pasa por 6 o más de 25 pernos. Cómo se convierte en tu clave, cuántos patrones hay y cómo elegir uno fuerte.">
@@ -90,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/es/features/pattern-lock",
         "image": "https://getnoxium.app/assets/guides/noxium-lock.jpg",
         "datePublished": "2026-11-22",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-08",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -134,26 +134,34 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "¿Es más seguro un bloqueo con patrón que un PIN?",
+            "name": "¿Es un bloqueo con patrón más seguro que un PIN?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Puede serlo, si el patrón es largo e irregular. Seis pernos en orden entre 25 permiten como máximo 127.512.000 secuencias, frente a 10.000 de un PIN de 4 cifras. Pero los estudios muestran que la gente elige patrones predecibles, y un patrón predecible es más débil que un PIN aleatorio."
+              "text": "Puede serlo, si es largo e irregular. La placa de Noxium permite 19.174.112 patrones dibujables de 6 pernos, frente a 10.000 códigos de un PIN de 4 dígitos. Pero la gente elige patrones predecibles, y esos son más débiles que un PIN aleatorio."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Se guarda mi patrón en el móvil?",
+            "name": "¿Se guarda mi patrón en el teléfono?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Noxium nunca guarda tu patrón. Cada vez que lo dibujas, lo convierte en claves mediante Argon2id, y solo el patrón correcto produce claves que descifran la caja fuerte."
+              "text": "No. Noxium nunca guarda tu patrón. Cada vez que lo dibujas, Argon2id lo convierte en una clave, y solo la clave correcta desbloquea una clave de caja fuerte."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Qué pasa si olvido mi patrón?",
+            "name": "¿Y si olvido mi patrón?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Usa la frase de recuperación que apuntaste al configurarla; abre tu caja fuerte. Nadie puede restablecer un patrón: ni nosotros ni Apple. Para otras apps, consulta he olvidado la contraseña de mi caja fuerte de fotos ."
+              "text": "Toca ¿Has olvidado tu patrón? en la pantalla de bloqueo y escribe la frase de recuperación que anotaste al configurarla; abre tu caja principal. Nadie puede restablecer un patrón: ni nosotros ni Apple. Para otras apps, consulta contraseña de la caja fuerte de fotos olvidada ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cambiar mi patrón vuelve a cifrar mis fotos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Ajustes › Bloqueo › Cambiar patrón vuelve a envolver la clave de la caja fuerte con tu nuevo patrón. Los archivos y sus claves quedan como están."
             }
           },
           {
@@ -161,7 +169,7 @@
             "name": "¿Puedo usar Face ID en lugar de un patrón?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Para la caja fuerte principal, sí: Face ID puede abrirla. Aun así necesitas un patrón, porque de él salen tus claves, y una caja señuelo se abre con su propio patrón."
+              "text": "Para la caja principal, sí: Face ID puede abrirla. Sigues necesitando un patrón, porque de él salen tus claves, y una caja señuelo solo se abre con su propio patrón."
             }
           },
           {
@@ -169,7 +177,7 @@
             "name": "¿Necesito el mismo patrón en un iPhone nuevo?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sí. Noxium guarda una copia cifrada de tu caja fuerte en tu propio iCloud. En un iPhone nuevo, dibujas tu patrón y la caja fuerte se restaura."
+              "text": "Sí. En un iPhone nuevo, dibuja tu patrón, o escribe tu frase de recuperación, y tu copia cifrada de iCloud se restaura."
             }
           }
         ]
@@ -236,34 +244,68 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Función</p>
         <h1>Bloqueo con patrón: Noxium se abre con una forma, no con un PIN</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Por <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publicado el <time datetime="2026-11-22">22 de noviembre de 2026</time></span><span aria-hidden="true">·</span><span>Última actualización: <time datetime="2026-12-03">3 de diciembre de 2026</time></span></p>
+        <p class="byline"><span>Por <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publicado el <time datetime="2026-11-22">22 de noviembre de 2026</time></span><span aria-hidden="true">·</span><span>Última actualización: <time datetime="2026-12-08">8 de diciembre de 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Respuesta corta</span>
-          <p>Noxium se abre cuando dibujas un patrón que pasa por al menos 6 pernos en una placa de 5×5 pernos, 25 en total. El patrón no es una pantalla delante de tus fotos: Noxium lo convierte, mediante Argon2id, en las claves que las descifran, y el patrón en sí nunca se guarda. Face ID puede abrir la caja fuerte principal. Un patrón solo es tan fuerte como impredecible, así que usa más de 6 pernos y evita letras y formas simples.</p>
+          <p>Noxium se abre cuando dibujas un patrón que pasa por al menos 6 pernos en una placa de 5×5 pernos, 25 en total. El patrón no es una pantalla delante de tus fotos: Argon2id lo convierte en una clave que desbloquea la clave de tu caja fuerte, y el patrón en sí nunca se guarda. Un patrón incorrecto no abre nada. Face ID puede abrir la caja principal. Un patrón solo es tan fuerte como impredecible, así que usa 8 pernos o más y evita letras y formas simples.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Una caja fuerte de fotos con patrón se abre cuando dibujas una forma en lugar de escribir un PIN. En Noxium, la caja fuerte de fotos que hacemos, esa forma se dibuja sobre al menos 6 de 25 pernos, y se convierte en las claves de cifrado de tu caja fuerte en vez de compararse con una copia guardada. Esta página es para quien se pregunta si un patrón es lo bastante seguro para fotos privadas: cómo funciona el bloqueo de Noxium, cómo elegir un patrón fuerte y qué no puede proteger un patrón.</p>
+        <p>Una caja fuerte de fotos con patrón se abre cuando dibujas una forma en lugar de escribir un PIN. En Noxium, la caja fuerte de fotos que hacemos, esa forma pasa por al menos 6 de 25 pernos, y no desbloquea una pantalla: se convierte en la clave de cifrado que abre tu caja fuerte. Esta página es para quien quiera saber si un patrón es lo bastante seguro para fotos privadas: cómo funciona, cuántos patrones existen y qué no puede proteger.</p>
 
-        <h2 id="how">¿Cómo funciona el bloqueo con patrón de Noxium?</h2>
-        <p>Tu patrón se convierte en una clave en el iPhone, y esa clave descifra la caja fuerte. Noxium nunca guarda el patrón, así que no hay ninguna copia guardada con la que comparar ni que robar.</p>
-        <ol class="steps">
-          <li><strong>Dibujas.</strong> La placa tiene 25 pernos en 5 filas de 5. Un patrón tiene que pasar por al menos 6 de ellos.</li>
-          <li><strong>El patrón se convierte en una clave.</strong> Noxium lo pasa por Argon2id, con la biblioteca libsodium. Argon2id es una función de hash de contraseñas diseñada para ser lenta y necesitar mucha memoria, de modo que cada intento le cuesta a un atacante tiempo y hardware reales (<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>). libsodium describe la misma función como una forma de derivar una clave a partir de una entrada de baja entropía, como una contraseña (<a href="https://doc.libsodium.org/password_hashing/default_phf" rel="noopener">documentación de libsodium</a>).</li>
-          <li><strong>La clave abre tus archivos.</strong> Todo lo que hay en la caja fuerte está sellado con AES-256-GCM de CryptoKit, de Apple. Con la clave correcta, tus fotos se abren. Con la incorrecta, no se descifra nada.</li>
-        </ol>
-        <p>Esa es la diferencia con una pantalla de bloqueo que solo esconde archivos normales: una copia de los datos de Noxium no sirve de nada sin la clave que crea tu patrón. Para entender las ideas de fondo en lenguaje sencillo, lee <a href="/es/guides/how-encrypted-photo-vaults-work">cómo funcionan las cajas fuertes de fotos cifradas</a>.</p>
+        <h2 id="what">¿Qué es el cifrado por patrón?</h2>
+        <p>El cifrado por patrón significa que el patrón que dibujas es el secreto del que salen las claves de cifrado, no una contraseña que la app comprueba. Sin el patrón correcto, los datos siguen siendo texto cifrado, incluso para quien copie todos los archivos.</p>
+        <p>Muchas pantallas de bloqueo guardan en cambio un PIN, o un hash de él, y comparan lo que introduces con esa copia. Una coincidencia muestra archivos que siempre fueron legibles, así que quien los lea desde una copia de seguridad nunca necesita el PIN. Con el cifrado por patrón no hay ninguna copia con la que comparar ni nada legible detrás de la pantalla.</p>
+        <p>Así lo hace Noxium: tu patrón pasa por Argon2id, una función lenta a propósito y que consume mucha memoria, y el resultado desbloquea una clave aleatoria de la caja fuerte que descifra tus fotos. El patrón en sí nunca se guarda. Para ver la cadena completa del patrón a la foto, lee <a href="/features/security-architecture">la arquitectura de seguridad de Noxium</a>.</p>
+
+        <h2 id="how">Cómo funciona por dentro</h2>
+        <p>Cada vez que dibujas se ejecutan cinco pasos. El lento, Argon2id, tarda alrededor de medio segundo en un iPhone 12, según la medición del propio desarrollador.</p>
+
+        <h3>Paso 1: dibujas en una placa de 5×5</h3>
+        <p>La placa tiene 25 pernos en 5 filas de 5, numerados del 0 al 24, fila por fila desde la esquina superior izquierda. Un patrón debe pasar por al menos 6 pernos, y ningún perno se puede usar dos veces. Si tu línea pasa justo por encima de un perno que no has usado, Noxium lo añade por ti, como hacen los bloqueos con patrón de Android. Una línea de la esquina superior izquierda a la superior derecha da 5 pernos, no 2. Un salto sin ningún perno exactamente en la línea, como dos a la derecha y uno abajo, no añade nada.</p>
         <figure class="shot">
           <img src="/assets/guides/noxium-lock.jpg" alt="Pantalla de bloqueo de Noxium: una placa de 5×5 pernos con un patrón de 6 pernos dibujado en rojo" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>La pantalla de bloqueo: dibuja sobre al menos 6 de los 25 pernos. Esta captura es de antes de que la app cambiara su nombre de Darkroom a Noxium.</figcaption>
+          <figcaption>La pantalla de bloqueo: dibuja pasando por al menos 6 de los 25 pernos. Esta captura se hizo antes de que la app cambiara su nombre de Darkroom a Noxium.</figcaption>
         </figure>
 
-        <h2 id="strength">¿Cuántos patrones hay?</h2>
-        <p>En teoría, más de los que puede ofrecer cualquier PIN de 4 cifras. Elegir 6 pernos distintos en orden entre 25 da 25 × 24 × 23 × 22 × 21 × 20 = 127.512.000 secuencias. No todas se pueden dibujar como una sola línea, así que el número real de patrones de 6 pernos es menor que ese techo. Cada perno más vuelve a multiplicar el techo:</p>
+        <h3>Paso 2: el patrón se convierte en una lista ordenada</h3>
+        <p>Noxium escribe el patrón como los números de los pernos en el orden en que los cruzaste, con una etiqueta de versión delante, por ejemplo <code>v1:20-16-11-7-8-4</code>. Los mismos pernos en otro orden son otro patrón y otra clave. Los patrones de álbum y las frases escritas llevan sus propios prefijos, así que nunca pueden producir la misma entrada que un patrón.</p>
+
+        <h3>Paso 3: Argon2id lo estira hasta una clave</h3>
+        <p>El patrón codificado pasa por Argon2id, con <code>argon2id13</code> de libsodium (Argon2id versión 1.3). Noxium lo ejecuta con 3 pasadas sobre 64 MiB de memoria, una sal aleatoria de 16 bytes y una salida de 32 bytes. Argon2id necesita mucha memoria (memory-hard): cada intento tiene que llenar esa memoria, así que adivinar le cuesta tiempo y hardware a un atacante (<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>). El número de pasadas, la memoria, la longitud de la sal y la de la salida coinciden con la segunda opción que recomienda el RFC 9106 para entornos con poca memoria; la opción del RFC también indica 4 carriles paralelos.</p>
+        <p>La sal se crea una vez por instalación y se guarda en la base de datos de la app y en tu copia de iCloud. El mismo patrón genera una clave distinta en el iPhone de otra persona, así que nadie puede precalcular claves para los patrones habituales. Una <a href="/features/shared-vaults">caja compartida</a> tiene su propia sal. Los parámetros se guardan con cada caja fuerte para poder subirlos más adelante.</p>
+
+        <h3>Paso 4: la clave desbloquea la clave de la caja fuerte</h3>
+        <p>La salida de Argon2id, la clave del patrón, no descifra las fotos directamente. Cada caja fuerte tiene una clave aleatoria de 256 bits, y la clave del patrón la «envuelve»: la clave de la caja fuerte se cifra con AES-256-GCM bajo la clave del patrón, con un nonce de 12 bytes y una etiqueta de autenticación de 16 bytes. Una etiqueta con la función de la clave va unida como datos asociados, así que una clave de caja envuelta no puede hacerse pasar por una clave de archivo o de álbum. GCM es cifrado autenticado (<a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D</a>): con la clave del patrón equivocada, la comprobación de la etiqueta falla. No hace falta ningún hash guardado para distinguir lo correcto de lo incorrecto.</p>
+        <p>Después, la clave de la caja fuerte desbloquea la clave de archivo propia de cada elemento, que descifra la foto.</p>
+
+        <h3>Paso 5: Noxium prueba cada caja fuerte del dispositivo</h3>
+        <p>Noxium obtiene la clave una vez y la prueba contra la cabecera de cada caja fuerte del iPhone, y sigue probando las demás incluso después de una coincidencia, para que el tiempo que tarda el desbloqueo no revele qué caja se abrió ni cuántas hay. La app nunca muestra una lista de cajas. Un patrón incorrecto no abre nada y suma uno al contador de intentos fallidos. Eso es lo que permite que las <a href="/features/hidden-vaults">cajas ocultas</a> no dejen rastro en la pantalla de bloqueo.</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>Dibujar</strong><span>6 o más de 25 pernos, con los pernos intermedios añadidos</span></li>
+            <li><strong>Codificar</strong><span>Números de pernos en orden, como v1:20-16-11-7-8-4</span></li>
+            <li><strong>Argon2id</strong><span>3 pasadas, 64 MiB, sal de instalación de 16 bytes, clave de 32 bytes</span></li>
+            <li><strong>Desenvolver</strong><span>AES-256-GCM abre la clave aleatoria de la caja fuerte, o falla</span></li>
+            <li><strong>Abrir</strong><span>Se prueba en cada caja; se abre la que coincide y no se muestra nada más</span></li>
+          </ol>
+          <figcaption>De tu dedo a tus fotos. El patrón y la clave del patrón nunca se guardan.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>Pernos en la placa</dt><dd>25</dd></div>
+          <div><dt>Mínimo de pernos por patrón</dt><dd>6</dd></div>
+          <div><dt>Memoria por intento</dt><dd>64 MiB</dd></div>
+          <div><dt>Pasadas de Argon2id</dt><dd>3</dd></div>
+        </dl>
+
+        <h2 id="strength">¿Cuántos patrones puedes dibujar?</h2>
+        <p>Muchos más de los que ofrece un PIN, pero menos de los que sugiere la cuenta a secas. Elegir 6 pernos distintos en orden entre 25 da 25 × 24 × 23 × 22 × 21 × 20 = 127.512.000 secuencias. Es un límite superior, y cada perno de más lo multiplica de nuevo:</p>
         <!-- build:chart-patterns -->
         <figure class="chart" id="chart-patterns">
           <table class="chart-table">
@@ -280,41 +322,80 @@
           <figcaption>Cálculo simple; las filas de patrón son máximos, porque no toda secuencia se puede trazar de un solo trazo. Las barras usan una escala logarítmica: cada paso a la derecha son diez veces más códigos.</figcaption>
         </figure>
         <!-- /build:chart-patterns -->
-        <p>Estas cifras cuentan lo que es posible, no lo que la gente elige. Un estudio sobre el bloqueo con patrón de 3×3 de Android encontró que, en la mitad de los patrones recogidos, los patrones reales de la gente eran más o menos tan fáciles de descifrar como un PIN aleatorio de 3 cifras, y que la esquina superior izquierda era un punto de partida habitual (<a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf" rel="noopener">Aviv, Maguire y Luning Prak, USEC 2016</a>). La placa de Noxium es más grande, pero las personas son las mismas. Una forma predecible se adivina mucho antes de que importen las cifras grandes.</p>
+        <p>La regla de los pernos intermedios del paso 1 reduce el número real. Una secuencia que salta directamente por encima de un perno sin usar no se puede dibujar, porque Noxium añade ese perno. Contamos todos los patrones que permite la regla: 19.174.112 patrones de exactamente 6 pernos, alrededor del 15 % del máximo; 261.248.096 de 7 pernos, alrededor del 11 %; y 3.428.210.784 de 8 pernos, alrededor del 8 %. Aplicado a la cuadrícula de 3×3 de Android, con 4 a 9 puntos, el mismo recuento da 389.112. Aun así, son 19 veces los 1.000.000 de códigos de un PIN de 6 dígitos.</p>
+        <p>Son cifras de lo posible, no de lo que la gente elige. Un estudio sobre el bloqueo con patrón de 3×3 de Android halló que, en la mitad de los patrones recogidos, los patrones reales de la gente eran más o menos igual de fáciles de descifrar que un PIN aleatorio de 3 dígitos, y que la esquina superior izquierda era un punto de partida habitual (<a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf" rel="noopener">Aviv, Maguire y Luning Prak, USEC 2016</a>). Una placa más grande no cambia a las personas: una forma predecible cae mucho antes de que importen los números grandes.</p>
+
+        <h2 id="stored">Qué se guarda y qué no</h2>
+        <p>El patrón no se guarda en ninguna parte. Lo que sí se guarda basta para comprobar un intento, y por eso el patrón tiene que ser difícil de adivinar.</p>
+        <h3>Tu patrón y la clave del patrón</h3>
+        <p>Ninguno de los dos se escribe en el almacenamiento, en el llavero ni en iCloud.</p>
+        <h3>En este iPhone</h3>
+        <p>La base de datos de la app guarda la sal, los parámetros de Argon2id, la clave envuelta de cada caja fuerte y el contador de intentos fallidos. El archivo de la base de datos usa la clase de protección de datos de iOS «Complete Until First User Authentication» (protegido hasta la primera autenticación del usuario).</p>
+        <h3>En tu iCloud</h3>
+        <p>Con la copia activada (la opción predeterminada), tu iCloud privado guarda la sal, los parámetros y la clave envuelta de cada caja fuerte, para que un iPhone nuevo pueda restaurar con tu patrón. Consulta <a href="/es/features/encrypted-icloud-backup">la copia de seguridad cifrada en iCloud</a> para ver todo lo que se sube.</p>
+        <h3>En el llavero, solo con Face ID activado</h3>
+        <p>La clave de la caja principal, ligada a este dispositivo y a tu Face ID actual. Más sobre esto abajo.</p>
+
+        <h2 id="backoff">¿Qué pasa tras varios patrones incorrectos?</h2>
+        <p>Noxium frena los patrones incorrectos repetidos en la pantalla de bloqueo. A partir del 5.º patrón incorrecto, cada patrón incorrecto bloquea la placa durante 30 segundos. A partir del 10.º, la espera es de 5 minutos. A partir del 15.º, de 30 minutos. La pantalla de bloqueo muestra «Demasiados intentos» y cuánto hay que esperar. Los patrones incorrectos al restaurar desde iCloud también cuentan. Abrir la caja fuerte, con el patrón o con Face ID, pone el contador a cero.</p>
+        <div class="callout is-warn">
+          <span class="callout-title">La espera protege la pantalla de bloqueo, no una copia de tus datos</span>
+          <p>El contador de intentos fallidos está en la app. Alguien con una copia de la sal y de una clave envuelta, por ejemplo de una cuenta de iCloud en la que haya entrado, ejecuta Argon2id en su propio hardware sin ningún contador. Frente a eso solo ayudan dos cosas: el coste que Argon2id pone a cada intento y lo impredecible que sea tu patrón. Con el medio segundo por intento que midió el desarrollador, probar los 19.174.112 patrones de 6 pernos en un solo iPhone 12 llevaría unos 111 días; un atacante con muchas máquinas trabaja en paralelo, así que tómalo como una ilustración, no como una promesa. Prueba nuestra <a href="/free-tools/passcode-crack-time">calculadora del tiempo para descifrar un código</a> para ver cómo cambia esto según el ritmo de intentos.</p>
+        </div>
 
         <h2 id="choose">¿Cómo eliges un patrón fuerte?</h2>
-        <p>Usa más de 6 pernos, cambia de dirección y evita todo lo que alguien que te conozca podría adivinar.</p>
+        <p>Usa más de 6 pernos, cambia de dirección a menudo y evita cualquier cosa que pueda adivinar alguien que te conozca.</p>
         <ul>
-          <li><strong>Llega a 8 pernos o más.</strong> Cada perno más multiplica el número de patrones posibles.</li>
+          <li><strong>Llega a 8 pernos o más.</strong> Los patrones dibujables de 8 pernos superan a los de 6 en una proporción de unos 179 a 1.</li>
+          <li><strong>No cuentes con los pernos añadidos solos.</strong> Una línea recta a lo largo de una fila da 5 pernos, pero es un único trazo evidente.</li>
+          <li><strong>Usa saltos sin perno en la línea.</strong> Dos a la derecha y uno abajo, como el caballo del ajedrez, está permitido y solo añade el perno que elegiste.</li>
           <li><strong>No empieces en la esquina superior izquierda.</strong> Es un punto de partida habitual en los estudios sobre bloqueos con patrón.</li>
-          <li><strong>Cambia de dirección y cruza tu propia línea.</strong> Las líneas rectas de izquierda a derecha y de arriba abajo son lo primero que se prueba.</li>
-          <li><strong>Olvídate de letras, iniciales y contornos.</strong> Una L, una Z, un cuadrado o tu inicial son intentos obvios. La guía de contraseñas del NIST dice lo mismo de las contraseñas de texto: hay que rechazar los valores comunes y esperables (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</li>
-          <li><strong>Usa un patrón distinto para cada caja fuerte.</strong> Una <a href="/es/guides/what-is-a-decoy-vault">caja señuelo</a> se abre con un segundo patrón, así que haz que los dos no se parezcan en nada.</li>
+          <li><strong>Olvídate de letras, iniciales y contornos.</strong> Una L, una Z, un cuadrado o tu inicial están entre los primeros intentos. El NIST dice lo mismo de las contraseñas de texto: hay que rechazar los valores comunes y esperables (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</li>
           <li><strong>No reutilices la forma del código de tu iPhone.</strong> Si alguien descubre uno, no debería descubrir el otro.</li>
         </ul>
 
-        <h2 id="setup">¿Cómo se configura y qué papel tiene Face ID?</h2>
-        <p>Eliges tu patrón al configurar Noxium, y la configuración termina con una frase de recuperación que apuntas.</p>
-        <ol class="steps">
-          <li><strong>Dibuja tu patrón.</strong> Pasa por al menos 6 pernos. Cuanto más largo, mejor.</li>
-          <li><strong>Apunta tu frase de recuperación.</strong> Si algún día olvidas tu patrón, la <a href="/es/features/recovery-phrase">frase de recuperación</a> abre tu caja fuerte. Nadie puede restablecer un patrón: ni nosotros ni Apple.</li>
-          <li><strong>Decide si usas Face ID.</strong> Face ID puede abrir la caja fuerte principal, así no tienes que dibujar tu patrón cada vez que alguien podría estar mirando.</li>
-        </ol>
-        <p>Face ID es una comodidad, no un sustituto del patrón. Según Apple, los datos de Face ID no salen del dispositivo y nunca se incluyen en las copias de seguridad de iCloud. Apple también enumera casos en los que el iPhone pide el código en su lugar, como después de reiniciarlo, tras 48 horas sin desbloquearlo o tras 5 intentos fallidos de reconocimiento facial (<a href="https://support.apple.com/es-es/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>). Tu patrón sigue siendo la clave que hay detrás de la caja fuerte, así que elígelo como si Face ID no existiera. Una caja señuelo se abre con su propio patrón.</p>
+        <h2 id="when">Cuándo un patrón es el bloqueo adecuado</h2>
+        <h3>Abrirla donde te pueden ver</h3>
+        <p>Un patrón se sigue fácilmente por encima del hombro. En público usa Face ID; nuestra guía para <a href="/es/guides/lock-photos-iphone-face-id">bloquear fotos con Face ID</a> explica la parte del iPhone.</p>
+        <h3>Tener más de una caja fuerte</h3>
+        <p>Cada caja fuerte se abre con su propio patrón, y Noxium rechaza un patrón que ya abre otra caja del iPhone. Así funciona un señuelo: lee <a href="/es/guides/what-is-a-decoy-vault">qué es una caja señuelo</a> y dale un patrón que no se parezca en nada al real.</p>
+        <h3>Bloquear un solo álbum</h3>
+        <p>Un <a href="/features/album-patterns">patrón del álbum</a> (Pro) pone un segundo patrón a un álbum. Pasa por los mismos ajustes de Argon2id y envuelve la clave propia de ese álbum.</p>
 
-        <h2 id="limits">¿De qué no te protege el bloqueo con patrón?</h2>
-        <p>Un patrón es tan privado como el momento en que lo dibujas. Estos son sus límites:</p>
+        <h2 id="setup">¿Cómo se configura?</h2>
+        <p>Eliges tu patrón la primera vez que abres Noxium, y la configuración termina con una frase de recuperación.</p>
+        <ol class="steps">
+          <li><strong>Define tu patrón.</strong> Dibuja al menos 6 pernos («Paso 1 de 2») y luego dibuja otra vez el mismo patrón («Paso 2 de 2»).</li>
+          <li><strong>Decide sobre Face ID.</strong> Noxium pregunta «¿Usar Face ID?». Toca Usar Face ID o Ahora no; puedes cambiarlo más tarde en <span class="path">Ajustes › Bloqueo › Face ID</span>.</li>
+          <li><strong>Anota tu frase de recuperación.</strong> La <a href="/es/features/recovery-phrase">frase de recuperación</a> es una segunda llave de tu caja principal, para el día en que olvides tu patrón.</li>
+        </ol>
+        <h3>Cambiar tu patrón</h3>
+        <p>Abre la caja fuerte, ve a <span class="path">Ajustes › Bloqueo › Cambiar patrón</span> y dibuja el nuevo patrón dos veces. Noxium vuelve a envolver la clave de la caja fuerte con la nueva clave del patrón. Los archivos no se vuelven a cifrar, porque la clave de la caja fuerte no cambia; por eso Face ID sigue funcionando. Con la copia activada, la cabecera de la caja con la nueva clave envuelta queda en cola para subirse, así que un iPhone nuevo restaura con el nuevo patrón.</p>
+        <h3>Si te cuesta dibujar</h3>
+        <p>El botón <span class="path">¿Has olvidado tu patrón?</span> de la pantalla de bloqueo te permite escribir tu frase de recuperación en lugar de dibujar. Abre la caja principal y cuenta para el mismo límite de intentos fallidos.</p>
+
+        <div class="callout is-warn">
+          <span class="callout-title">Nadie puede restablecer un patrón</span>
+          <p>No hay ningún patrón guardado que restablecer ni ninguna copia de tu clave en un servidor: ni con nosotros ni con Apple. Si olvidas tu patrón y pierdes tu frase de recuperación, la caja fuerte no se puede abrir.</p>
+        </div>
+
+        <h2 id="faceid">¿Qué papel tiene Face ID?</h2>
+        <p>Face ID es un atajo a la caja principal, no un sustituto del patrón. Al activarlo, la clave de la caja principal se guarda en el llavero de iOS como un elemento «solo este dispositivo» que exige tener un código configurado, con una regla de acceso ligada a tu registro actual de Face ID. Apple dice que esos elementos no se sincronizan con el Llavero de iCloud, no se incluyen en copias de seguridad y se descartan si se quita el código, y que una regla ligada al registro impide que alguien añada su propia biometría para llegar a un elemento (<a href="https://support.apple.com/guide/security/keychain-data-protection-secb0694df1a/web" rel="noopener">Apple Platform Security</a>). Con las palabras de Noxium al configurarlo: «Si alguien añade una cara a este iPhone, volverás a necesitar tu patrón».</p>
+        <p>Face ID solo abre la caja principal, nunca un señuelo. El interruptor aparece en los ajustes de cada caja fuerte para que ninguna se vea distinta, pero solo la caja principal guarda una clave. Apple dice que los datos de Face ID nunca salen del dispositivo y que el iPhone pide su código tras un reinicio o tras 5 intentos fallidos de reconocimiento facial (<a href="https://support.apple.com/es-es/102381" rel="noopener">Soporte técnico de Apple</a>).</p>
+
+        <h2 id="limits">¿Qué no protege el bloqueo con patrón?</h2>
+        <p>Un patrón solo es tan privado como el momento en que lo dibujas, y solo tan fuerte como impredecible.</p>
         <ul>
-          <li><strong>Alguien mirando.</strong> Un patrón se sigue por encima del hombro más fácilmente que un PIN. Inclina la pantalla para que no se vea o usa Face ID en público.</li>
-          <li><strong>Las marcas de los dedos.</strong> Las huellas en la pantalla pueden delatar lo que introduces. El catálogo de amenazas móviles del NIST recoge este ataque y recomienda limpiar la pantalla a menudo (<a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html" rel="noopener">NIST Mobile Threat Catalogue, AUT-4</a>).</li>
-          <li><strong>Un patrón corto u obvio.</strong> Argon2id hace lento cada intento, pero una Z sigue siendo de lo primero que se prueba.</li>
-          <li><strong>Que te obliguen a abrirla.</strong> Ningún bloqueo detiene a quien te obliga a dibujarlo. Para eso está la caja señuelo.</li>
-          <li><strong>Una caja fuerte abierta.</strong> Mientras la caja fuerte está desbloqueada, cualquiera que tenga el móvil ve lo mismo que tú. No le dejes el móvil a nadie con la caja fuerte abierta.</li>
+          <li><strong>Alguien que mira.</strong> Un patrón se sigue por encima del hombro con más facilidad que un PIN.</li>
+          <li><strong>Las marcas de los dedos.</strong> Las huellas en la pantalla pueden delatar lo que dibujas; el NIST recomienda limpiar la pantalla a menudo (<a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html" rel="noopener">NIST Mobile Threat Catalogue, AUT-4</a>).</li>
+          <li><strong>Intentos sin conexión.</strong> Con acceso a tu cuenta de iCloud, alguien puede probar patrones contra la copia sin ninguna espera. Argon2id hace que cada intento salga caro; aun así, un patrón corto u obvio cae primero.</li>
+          <li><strong>Tu frase de recuperación.</strong> Es una segunda llave de la caja principal. Quien la encuentre no necesita tu patrón.</li>
+          <li><strong>Que te obliguen a abrirla.</strong> Ningún bloqueo detiene a quien te obliga a dibujar tu patrón. Para eso están una caja señuelo o el <a href="/es/features/emergency-erase">borrado de emergencia</a>.</li>
           <li><strong>Copias fuera de la caja fuerte.</strong> Los originales que quedan en la app Fotos, las capturas de pantalla y los archivos exportados no están protegidos por tu patrón.</li>
         </ul>
 
         <h2 id="plans">¿El bloqueo con patrón es gratis o Pro?</h2>
-        <p>Todas las cajas fuertes de Noxium se abren con un patrón, en el plan gratuito y en Pro. El plan gratuito incluye 150 fotos, 10 vídeos, notas ilimitadas, 1 caja señuelo y copia de seguridad y restauración completas en iCloud. Noxium Pro añade elementos ilimitados y patrones por álbum, que ponen un patrón aparte a un solo álbum, además del patrón de borrado de emergencia, la sincronización con iPhone y iPad, iconos de app personalizados y cajas compartidas.</p>
+        <p>Todas las cajas fuertes de Noxium se abren con un patrón, en el plan gratuito y en Pro. El plan gratuito incluye 150 fotos, 10 vídeos, notas ilimitadas, 1 caja señuelo y copia de seguridad y restauración completas en iCloud. Noxium Pro añade elementos ilimitados y patrones de álbum, además del borrado de emergencia, la sincronización con iPhone y iPad, los iconos de app personalizados y las cajas compartidas.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">Un candado que también es la llave</p>
@@ -328,37 +409,44 @@
         <h2 id="faq">Preguntas frecuentes</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Es más seguro un bloqueo con patrón que un PIN?</span></span></summary>
-            <div class="faq-body"><p>Puede serlo, si el patrón es largo e irregular. Seis pernos en orden entre 25 permiten como máximo 127.512.000 secuencias, frente a 10.000 de un PIN de 4 cifras. Pero los estudios muestran que la gente elige patrones predecibles, y un patrón predecible es más débil que un PIN aleatorio.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Es un bloqueo con patrón más seguro que un PIN?</span></span></summary>
+            <div class="faq-body"><p>Puede serlo, si es largo e irregular. La placa de Noxium permite 19.174.112 patrones dibujables de 6 pernos, frente a 10.000 códigos de un PIN de 4 dígitos. Pero la gente elige patrones predecibles, y esos son más débiles que un PIN aleatorio.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Se guarda mi patrón en el móvil?</span></span></summary>
-            <div class="faq-body"><p>No. Noxium nunca guarda tu patrón. Cada vez que lo dibujas, lo convierte en claves mediante Argon2id, y solo el patrón correcto produce claves que descifran la caja fuerte.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Se guarda mi patrón en el teléfono?</span></span></summary>
+            <div class="faq-body"><p>No. Noxium nunca guarda tu patrón. Cada vez que lo dibujas, Argon2id lo convierte en una clave, y solo la clave correcta desbloquea una clave de caja fuerte.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Qué pasa si olvido mi patrón?</span></span></summary>
-            <div class="faq-body"><p>Usa la frase de recuperación que apuntaste al configurarla; abre tu caja fuerte. Nadie puede restablecer un patrón: ni nosotros ni Apple. Para otras apps, consulta <a href="/es/guides/forgot-photo-vault-password">he olvidado la contraseña de mi caja fuerte de fotos</a>.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Y si olvido mi patrón?</span></span></summary>
+            <div class="faq-body"><p>Toca ¿Has olvidado tu patrón? en la pantalla de bloqueo y escribe la frase de recuperación que anotaste al configurarla; abre tu caja principal. Nadie puede restablecer un patrón: ni nosotros ni Apple. Para otras apps, consulta <a href="/es/guides/forgot-photo-vault-password">contraseña de la caja fuerte de fotos olvidada</a>.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Cambiar mi patrón vuelve a cifrar mis fotos?</span></span></summary>
+            <div class="faq-body"><p>No. Ajustes › Bloqueo › Cambiar patrón vuelve a envolver la clave de la caja fuerte con tu nuevo patrón. Los archivos y sus claves quedan como están.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>¿Puedo usar Face ID en lugar de un patrón?</span></span></summary>
-            <div class="faq-body"><p>Para la caja fuerte principal, sí: Face ID puede abrirla. Aun así necesitas un patrón, porque de él salen tus claves, y una caja señuelo se abre con su propio patrón.</p></div>
+            <div class="faq-body"><p>Para la caja principal, sí: Face ID puede abrirla. Sigues necesitando un patrón, porque de él salen tus claves, y una caja señuelo solo se abre con su propio patrón.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>¿Necesito el mismo patrón en un iPhone nuevo?</span></span></summary>
-            <div class="faq-body"><p>Sí. Noxium guarda una copia cifrada de tu caja fuerte en tu propio iCloud. En un iPhone nuevo, dibujas tu patrón y la caja fuerte se restaura.</p></div>
+            <div class="faq-body"><p>Sí. En un iPhone nuevo, dibuja tu patrón, o escribe tu frase de recuperación, y tu copia cifrada de iCloud se restaura.</p></div>
           </details>
         </div>
 
         <h2 id="sources">Fuentes</h2>
         <ul>
-          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>: Argon2id exige mucha memoria (memory-hard) y está pensado para encarecer los intentos por fuerza bruta. Consultada el 29 de noviembre de 2026.</li>
-          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium documentation, the pwhash API</a>: Argon2id es la función por defecto de libsodium y deriva una clave a partir de una entrada de baja entropía. Consultada el 29 de noviembre de 2026.</li>
-          <li><a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf">Aviv, Maguire and Luning Prak, "Analyzing the Impact of Collection Methods and Demographics for Android's Pattern Unlock", USEC 2016</a>: en la mitad de los datos, los patrones elegidos por los usuarios son más o menos tan fuertes como un PIN aleatorio de 3 cifras; empezar arriba a la izquierda es habitual. Consultado el 29 de noviembre de 2026.</li>
-          <li><a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html">NIST Mobile Threat Catalogue, AUT-4</a> y <a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>: ataques por marcas de dedos y limpieza de la pantalla; rechazo de secretos comunes y esperables. Consultados el 29 de noviembre de 2026.</li>
-          <li><a href="https://support.apple.com/es-es/102381">Apple Support: About Face ID advanced technology</a>: los datos de Face ID se quedan en el dispositivo, y cuándo pide el iPhone el código en su lugar. Consultada el 29 de noviembre de 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>: Argon2id necesita mucha memoria (memory-hard); longitud de sal recomendada y opciones de parámetros. Consultado el 6 de diciembre de 2026.</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium documentation, the pwhash API</a>: obtención de claves a partir de una entrada de baja entropía; <code>argon2id13</code> es Argon2id versión 1.3. Consultado el 6 de diciembre de 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D</a>: GCM es cifrado autenticado con datos asociados. Consultado el 6 de diciembre de 2026.</li>
+          <li><a href="https://support.apple.com/guide/security/keychain-data-protection-secb0694df1a/web">Apple Platform Security, Keychain data protection</a>: elementos «solo este dispositivo» y acceso ligado al registro biométrico. Consultado el 6 de diciembre de 2026.</li>
+          <li><a href="https://support.apple.com/es-es/102381">Apple Support: About Face ID advanced technology</a>: los datos de Face ID se quedan en el dispositivo; cuándo se pide el código. Consultado el 6 de diciembre de 2026.</li>
+          <li><a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf">Aviv, Maguire and Luning Prak, "Analyzing the Impact of Collection Methods and Demographics for Android's Pattern Unlock", USEC 2016</a>: lo predecibles que son los patrones reales. Consultado el 29 de noviembre de 2026.</li>
+          <li><a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html">NIST Mobile Threat Catalogue, AUT-4</a> y <a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>: ataques por marcas de los dedos; rechazar secretos comunes. Consultados el 29 de noviembre de 2026.</li>
+          <li>Número de patrones: nuestro propio recuento de cada secuencia que permite la regla de los pernos intermedios de Noxium, comprobado con una cuadrícula de 3×3. 6 de diciembre de 2026.</li>
         </ul>
 
-        <p class="how-made"><em>Cómo se hizo esta guía: redactada con ayuda de IA y revisada después con las fuentes anteriores por Inertia Projects, que hace Noxium.</em></p>
+        <p class="how-made"><em>Cómo se hizo esta página: redactada con ayuda de IA y revisada después con el código de la app y las fuentes anteriores por Inertia Projects, que hace Noxium.</em></p>
         <p><em>¿Algo incorrecto o desactualizado? Escribe a <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> y lo corregiremos.</em></p>
       </article>
 
@@ -366,11 +454,16 @@
         <nav class="toc" aria-label="Índice">
           <p class="toc-title">En esta página</p>
           <ol>
+            <li><a href="#what">Qué es el cifrado por patrón</a></li>
             <li><a href="#how">Cómo funciona</a></li>
-            <li><a href="#strength">Cuántos patrones hay</a></li>
+            <li><a href="#strength">Cuántos patrones</a></li>
+            <li><a href="#stored">Qué se guarda</a></li>
+            <li><a href="#backoff">Patrones incorrectos</a></li>
             <li><a href="#choose">Elegir un patrón fuerte</a></li>
-            <li><a href="#setup">Configuración y Face ID</a></li>
-            <li><a href="#limits">Lo que no protege</a></li>
+            <li><a href="#when">Cuándo usarlo</a></li>
+            <li><a href="#setup">Configurar y cambiar</a></li>
+            <li><a href="#faceid">Face ID</a></li>
+            <li><a href="#limits">Qué no protege</a></li>
             <li><a href="#plans">Gratis o Pro</a></li>
             <li><a href="#faq">Preguntas frecuentes</a></li>
             <li><a href="#sources">Fuentes</a></li>
