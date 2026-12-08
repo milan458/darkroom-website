@@ -41,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="es_ES">
   <meta property="article:published_time" content="2026-11-25">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-08">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Frase de recuperación de la caja fuerte de fotos">
   <meta name="twitter:description" content="¿Olvidaste tu patrón? La frase de recuperación de Noxium abre tu caja fuerte y nadie puede restablecerla por ti. Cómo funciona, dónde guardarla y límites.">
@@ -90,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/es/features/recovery-phrase",
         "image": "https://getnoxium.app/assets/guides/noxium-recovery.jpg",
         "datePublished": "2026-11-25",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-08",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -134,42 +134,50 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "He olvidado la contraseña de mi caja fuerte. ¿Qué puedo hacer?",
+            "name": "He olvidado mi patrón. ¿Cómo vuelvo a entrar en Noxium?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "En Noxium, usa la frase de recuperación que apuntaste al configurarla; abre tu caja fuerte. En otra app de caja fuerte, consulta sus páginas de ayuda para ver su método de recuperación. El álbum Oculto de Apple se abre con Face ID o Touch ID."
+              "text": "En la pantalla de bloqueo, toca «¿Has olvidado tu patrón?» y escribe tu frase de recuperación. Abre tu caja fuerte principal."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Se puede restablecer la contraseña de una caja fuerte?",
+            "name": "¿Puede el desarrollador restablecer mi patrón o decirme mi frase?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "En Noxium, no. Nadie puede restablecer un patrón: ni el desarrollador ni Apple. Las apps que sí ofrecen restablecerla, a menudo por correo, también pueden dejar entrar a quien controle ese correo."
+              "text": "No. Noxium no tiene cuentas, y ni tu patrón ni tu frase se guardan en ningún sitio. Nadie puede restablecer un patrón: ni el desarrollador ni Apple."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Cómo averiguo la contraseña de mi caja fuerte?",
+            "name": "¿La frase de recuperación de Noxium es lo mismo que una frase semilla de criptomonedas?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No se puede consultar. Noxium nunca guarda tu patrón, así que nadie te lo puede mostrar. Usa tu frase de recuperación."
+              "text": "Usa la misma lista BIP-39 en inglés de 2.048 palabras, pero no es la semilla de un monedero. Las 8 palabras son todas aleatorias, sin palabra de suma de verificación, y pasan por Argon2id para desbloquear la llave de tu caja fuerte."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Puede el desarrollador de Noxium recuperar mi caja fuerte?",
+            "name": "¿Puedo omitir la frase de recuperación al configurar la app?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Noxium no tiene cuentas ni recopila datos, y tu patrón nunca se guarda. Por eso importa la frase."
+              "text": "La pantalla de configuración no tiene botón Omitir. Si la app se cerró antes de que guardaras una, tu caja fuerte no tiene frase: abre Ajustes › Frase de recuperación y crea una."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Qué es una frase de recuperación en una caja fuerte de fotos?",
+            "name": "¿Puedo volver a ver mi frase de recuperación?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Palabras que apuntas al configurarla y que pueden abrir la caja fuerte si olvidas tu código. A diferencia de un restablecimiento por correo, solo puede usarlas quien tiene las palabras."
+              "text": "No. Noxium solo conserva la llave envuelta, no las palabras. Si perdiste el papel pero aún puedes abrir la caja fuerte, crea una frase nueva en Ajustes › Frase de recuperación. La anterior deja de funcionar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Importan las mayúsculas o los espacios al escribirla?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Noxium pasa la frase a minúsculas y une las palabras con espacios simples antes de usarla, así que una frase copiada del papel con una mayúscula o un espacio de más sigue funcionando. Las palabras y su orden tienen que coincidir."
             }
           }
         ]
@@ -236,65 +244,154 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Función</p>
         <h1>Frase de recuperación: la llave de repuesto que solo tienes tú</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Por <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publicado el <time datetime="2026-11-25">25 de noviembre de 2026</time></span><span aria-hidden="true">·</span><span>Última actualización: <time datetime="2026-12-03">3 de diciembre de 2026</time></span></p>
+        <p class="byline"><span>Por <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publicado el <time datetime="2026-11-25">25 de noviembre de 2026</time></span><span aria-hidden="true">·</span><span>Última actualización: <time datetime="2026-12-08">8 de diciembre de 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Respuesta corta</span>
-          <p>Si has olvidado el patrón de tu caja fuerte en Noxium, la frase de recuperación que apuntaste al configurarla abre tu caja fuerte. No hay restablecimiento de contraseña: nadie puede restablecer un patrón, ni el desarrollador ni Apple, así que la frase es tu única llave de repuesto. Guárdala en papel, lejos del teléfono. En otras apps de caja fuerte, la recuperación depende de la app, así que consulta sus propias páginas de ayuda.</p>
+          <p>Si has olvidado el patrón de tu caja fuerte en Noxium, la frase de recuperación que apuntaste al configurarla abre tu caja fuerte. No hay restablecimiento de contraseña: nadie puede restablecer un patrón, ni el desarrollador ni Apple, así que la frase es tu única llave de repuesto. Guárdala en papel, lejos del móvil. En otras apps de caja fuerte, la recuperación depende de la app, así que consulta sus propias páginas de ayuda.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Si has olvidado la contraseña de tu caja fuerte en Noxium, la caja fuerte de fotos que hacemos, escribe la frase de recuperación que apuntaste al configurarla: abre tu caja fuerte. Nadie puede restablecer un patrón de Noxium, ni nosotros ni Apple, así que esa frase es la única llave de repuesto. Esta página es para quien se ha quedado fuera de una caja fuerte o está configurando una: qué hacer si has olvidado la contraseña de tu caja fuerte, cómo funciona la frase de recuperación, dónde guardarla y qué no puede hacer.</p>
+        <p>Si olvidas el patrón que abre Noxium, la caja fuerte de fotos que hacemos, la frase de recuperación que guardaste al configurarla abre tu caja fuerte en su lugar. Nadie puede restablecer un patrón de Noxium, ni nosotros ni Apple, así que esa frase es la única llave de repuesto. Esta página explica cómo la frase se convierte en una llave, lo robusta que es, dónde guardarla y lo que no puede hacer.</p>
 
-        <h2 id="forgot">¿Qué puedes hacer si has olvidado la contraseña de tu caja fuerte?</h2>
-        <p>Depende de la caja fuerte. Averigua qué tipo de bloqueo tienes y usa la forma de volver a entrar que le corresponde.</p>
-        <ol class="steps">
-          <li><strong>Noxium:</strong> usa la frase de recuperación que apuntaste al configurarla. Abre tu caja fuerte.</li>
-          <li><strong>El álbum Oculto de Apple:</strong> no hay una contraseña aparte. En el iPhone y el iPad, el álbum Oculto está bloqueado por defecto y se abre con Face ID o Touch ID (<a href="https://support.apple.com/es-es/104987" rel="noopener">Soporte técnico de Apple: el álbum Oculto</a>).</li>
-          <li><strong>Otra app de caja fuerte:</strong> busca su método de recuperación en las páginas de ayuda de esa app. Algunas restablecen por correo, otras usan un código de recuperación y otras no pueden recuperar nada. Nuestra guía <a href="/es/guides/forgot-photo-vault-password">he olvidado la contraseña de mi caja fuerte de fotos</a> repasa los casos más comunes.</li>
-        </ol>
-        <p>Ten cuidado con las herramientas o webs que prometen «recuperar» la contraseña de una caja fuerte. Si el cifrado de una app está bien hecho, nadie sin la clave puede abrirla, y una herramienta que diga lo contrario o se equivoca o te pide algo que no debería tener.</p>
+        <h2 id="what">¿Qué es una frase de recuperación?</h2>
+        <p>Una frase de recuperación es una lista corta de palabras corrientes que sustituye a un secreto aleatorio largo y que se guarda para cuando pierdes tu forma habitual de entrar. Las guías de seguridad tienen un nombre para este tipo de plan B: las directrices de identidad digital del NIST describen los «look-up secrets», como los códigos de recuperación de un solo uso guardados, que se conservan para usarlos si se pierde otro autenticador (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</p>
+        <p>Las frases de recuperación más conocidas son las frases semilla de los monederos de criptomonedas. La mayoría siguen BIP-39, un estándar de Bitcoin que divide bits aleatorios en grupos de 11 bits y convierte cada grupo en una palabra de una lista fija de 2.048 palabras (<a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki" rel="noopener">BIP-39</a>). El estándar da el motivo sin rodeos: una frase hecha de palabras es más fácil de manejar para las personas que el binario o el hexadecimal en bruto, y se puede escribir en papel o leer por teléfono. «Crowd pencil» es difícil de copiar mal. «7fQ2xK9p» es fácil de copiar mal.</p>
+        <p>Noxium usa la misma lista de palabras en inglés para otra tarea. Su frase no es la semilla de un monedero. Es una segunda contraseña que desbloquea la misma llave de la caja fuerte que tu patrón.</p>
         <figure class="shot">
           <img src="/assets/guides/noxium-recovery.jpg" alt="Pantalla de configuración de Noxium, paso 5 de 5: Frase de recuperación, con palabras generadas, un botón Nueva frase, los botones Copiar y Guardar en Archivos, y un botón Ya la he guardado" width="559" height="1216" loading="lazy" decoding="async">
           <figcaption>La pantalla de la frase de recuperación al configurar la app. Apunta las palabras en papel.</figcaption>
         </figure>
 
-        <h2 id="how">¿Cómo funciona la frase de recuperación de Noxium?</h2>
-        <p>Es una segunda forma de entrar que solo tienes tú. La apuntas al configurar la app y abre tu caja fuerte si olvidas el patrón.</p>
-        <p>Noxium no puede restablecer tu patrón porque nunca lo tiene. Tus claves salen de tu patrón mediante Argon2id, y el patrón en sí nunca se guarda (consulta <a href="/es/features/on-device-encryption">cifrado en el dispositivo</a>). Una app que puede restablecer tu contraseña por correo tiene que conservar una forma de abrir tus datos sin tu contraseña, y quien controle ese correo puede usarla. Noxium no tiene cuentas ni correo, así que no hay nada que restablecer, y la frase que tienes sustituye al enlace de restablecimiento.</p>
-        <p>Es la misma idea que los códigos de recuperación guardados de las directrices de identidad digital del NIST: secretos que guardas tú y que solo usas si pierdes tu forma habitual de entrar (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</p>
+        <h2 id="how">¿Cómo funciona por dentro la frase de recuperación de Noxium?</h2>
+        <p>La frase pasa por la misma derivación de claves que tu patrón y envuelve por segunda vez la misma llave de la caja fuerte.</p>
 
-        <h2 id="know">¿Puedes consultar la contraseña de tu caja fuerte?</h2>
-        <p>No. Noxium nunca guarda tu patrón, así que no hay nada que consultar, ni en el iPhone, ni en iCloud, ni con nosotros. La única copia está en tu memoria.</p>
+        <h3>Paso 1: se eligen ocho palabras al azar</h3>
+        <p>Al configurar la app, Noxium elige 8 palabras de la lista BIP-39 en inglés de 2.048 palabras. Cada palabra se elige por separado con el generador seguro de números aleatorios del sistema (<code>SystemRandomNumberGenerator</code> en Swift), así que cada una es una de 2.048 opciones igual de probables. Cada palabra aporta 11 bits, así que 8 palabras aportan 88 bits. A diferencia de la semilla de un monedero, no hay palabra de suma de verificación: las 8 palabras son aleatorias.</p>
+
+        <h3>Paso 2: la frase se normaliza</h3>
+        <p>Antes de usarla, la frase se pone en una única forma estándar. Se convierte a la composición canónica de Unicode (así, una letra con tilde escrita de dos formas distintas pasa a ser los mismos caracteres), se separa por los espacios, se pasa a minúsculas y se vuelve a unir con espacios simples. Por eso «Crowd  Pencil», con mayúscula y doble espacio, sigue coincidiendo con «crowd pencil» de tu papel.</p>
+
+        <h3>Paso 3: un prefijo separa frases y patrones</h3>
+        <p>Noxium añade un prefijo corto y fijo a la frase normalizada antes de derivar la clave. Los patrones se codifican en su propio formato, con un prefijo distinto. Así, una frase y un patrón nunca pueden producir la misma entrada, y uno nunca puede confundirse con el otro.</p>
+
+        <h3>Paso 4: Argon2id convierte la frase en una clave</h3>
+        <p>La frase con prefijo pasa por Argon2id, la función de hash de contraseñas de uso intensivo de memoria estandarizada en el <a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>, mediante <code>crypto_pwhash</code> de libsodium. Noxium usa los mismos ajustes que para tu patrón: 3 pasadas, 64 MiB de memoria, una salida de 32 bytes y la sal aleatoria de 16 bytes de la instalación. Cada intento de un atacante también paga ese coste de memoria.</p>
+
+        <h3>Paso 5: el resultado envuelve la misma llave de la caja fuerte</h3>
+        <p>Tu caja fuerte principal tiene una llave aleatoria de 256 bits. La clave de tu patrón ya la envuelve (la cifra) con AES-256-GCM. La clave de la frase envuelve esa misma llave por segunda vez, también con AES-256-GCM, vinculada a su función para que la llave envuelta no pueda trasladarse a otro papel. Solo se guardan las dos copias envueltas. Las palabras en sí nunca se guardan.</p>
+
+        <h3>Paso 6: dos puertas, una caja fuerte</h3>
+        <p>Así que la frase es una segunda puerta, independiente, a la misma caja fuerte, no un código de restablecimiento. No se vuelve a cifrar nada cuando la creas o la cambias. Para ver cómo la llave de la caja fuerte protege después cada archivo, consulta <a href="/features/security-architecture">la arquitectura de seguridad de Noxium</a> (en inglés).</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>8 palabras aleatorias</strong><span>Elegidas de la lista BIP-39 en inglés de 2.048 palabras</span></li>
+            <li><strong>Normalizar y añadir prefijo</strong><span>Unicode canónico, minúsculas, espacios simples, un prefijo fijo</span></li>
+            <li><strong>Argon2id</strong><span>3 pasadas, 64 MiB, la sal de 16 bytes de la instalación</span></li>
+            <li><strong>Clave de la frase</strong><span>32 bytes, nunca se guarda</span></li>
+            <li><strong>Segundo envoltorio</strong><span>Envoltorio AES-256-GCM de la misma llave de la caja fuerte que abre tu patrón</span></li>
+          </ol>
+          <figcaption>De las palabras a la llave de la caja fuerte. El patrón sigue el mismo camino con su propia codificación y produce el primer envoltorio.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>Palabras en una frase generada</dt><dd>8</dd></div>
+          <div><dt>Palabras en la lista</dt><dd>2.048</dd></div>
+          <div><dt>Robustez de una frase generada</dt><dd>Unos 88 bits</dd></div>
+          <div><dt>Palabras en tu propia frase</dt><dd>De 6 a 9</dd></div>
+        </dl>
+
+        <h2 id="strength">¿Qué robustez tienen 88 bits frente a un patrón o un PIN?</h2>
+        <p>Mucha más. Las cifras son simple aritmética.</p>
         <ul>
-          <li><strong>Tu patrón</strong> no se te puede mostrar, enviar ni mandar por correo, porque no se guarda en ningún sitio.</li>
-          <li><strong>Tu frase de recuperación</strong> es la copia que apuntaste al configurar la app. Trata ese papel como el original.</li>
-          <li><strong>Nadie más te lo puede decir.</strong> Ni nosotros ni Apple. Si alguien dice que puede, no puede.</li>
+          <li><strong>8 palabras aleatorias:</strong> 2.048<sup>8</sup> = 2<sup>88</sup>, unos 3 × 10<sup>26</sup> frases posibles.</li>
+          <li><strong>Un PIN de 6 dígitos:</strong> 10<sup>6</sup> = 1.000.000 de códigos, unos 20 bits.</li>
+          <li><strong>Un patrón de Noxium de 8 pernos:</strong> como máximo 25 × 24 × 23 × 22 × 21 × 20 × 19 × 18 = 43.609.104.000 secuencias, unos 35 bits, y en realidad se pueden dibujar menos (consulta <a href="/es/features/pattern-lock">bloqueo con patrón</a>).</li>
         </ul>
+        <p>Así que una frase generada tiene unas 3 × 10<sup>20</sup> veces más posibilidades que un PIN de 6 dígitos, y unas 7 × 10<sup>15</sup> veces el límite superior de los patrones de 8 pernos. Para traducir 2<sup>88</sup> a tiempo: a un ritmo hipotético de mil millones de intentos por segundo, probar todas las frases llevaría unos 10.000 millones de años. Argon2id, con 64 MiB por intento, hace que un ritmo real sea mucho más lento.</p>
+        <p>Estas cifras solo valen para elecciones aleatorias, por eso la frase generada es la opción por defecto. Para ver cómo cambia la longitud el tiempo necesario para adivinarla, prueba la <a href="/free-tools/passcode-crack-time">calculadora del tiempo para descifrar un código</a> (en inglés).</p>
+
+        <h2 id="own">¿Puedes elegir tu propia frase?</h2>
+        <p>Sí. Elige «Tu propia frase» en la pantalla de configuración, o más tarde <span class="path">Ajustes › Frase de recuperación › Elegir mi propia frase</span>. Las reglas, según el código de la app:</p>
+        <ul>
+          <li><strong>De 6 a 9 palabras.</strong> Menos o más se rechaza («Usa al menos 6 palabras.» o «Usa como máximo 9 palabras.»).</li>
+          <li><strong>Al menos 20 caracteres en total</strong>, contando los espacios simples entre palabras. Con palabras cortas aparece «Usa palabras más largas: al menos 20 caracteres en total.».</li>
+          <li><strong>Las mayúsculas y los espacios no importan</strong>, igual que en una frase generada.</li>
+          <li><strong>No puede coincidir con la frase de otra caja fuerte</strong> del mismo iPhone.</li>
+        </ul>
+        <p>Una frase que te inventas es más débil que 8 palabras aleatorias, aunque parezca larga. La gente elige letras de canciones, citas, nombres y palabras que van juntas, y los atacantes prueban eso primero. El NIST pide a los servicios que comprueben las contraseñas nuevas con una lista de bloqueo de valores «de uso común, previsibles o comprometidos» justo por este motivo (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>). Una frase famosa no aporta casi nada de robustez. Si quieres tus propias palabras, deja que las elija un generador: nuestro <a href="/free-tools/password-generator">generador de contraseñas y frases de contraseña</a> gratuito (en inglés) funciona en tu navegador, y el <a href="/free-tools/password-strength-checker">comprobador de robustez de contraseñas</a> (en inglés) muestra por qué las frases previsibles puntúan bajo.</p>
+
+        <h2 id="setup">¿Cómo se configura y se puede omitir?</h2>
+        <p>Guardas una frase como último paso de la configuración, y puedes crear una nueva cuando quieras en Ajustes.</p>
+        <h3>Al configurar la app</h3>
+        <ol class="steps">
+          <li><strong>En la pantalla Frase de recuperación</strong> (paso 5 de 5, después del patrón, Face ID y la copia en iCloud), deja «Generada» o cambia a «Tu propia frase».</li>
+          <li><strong>Apunta las palabras en papel.</strong> También están «Copiar» y «Guardar en Archivos» (consulta las notas sobre dónde guardarla más abajo).</li>
+          <li><strong>Toca «Ya la he guardado».</strong> Con una frase generada, sigue una comprobación rápida.</li>
+        </ol>
+        <h3>La comprobación rápida</h3>
+        <p>Con una frase generada, Noxium pregunta «¿Cuál es la palabra 3 de tu frase?» y después por la palabra 7. Cada pregunta muestra cuatro palabras: la correcta y otras tres de la lista que no están en tu frase. Si eliges mal, aparece «No exactamente. Vuelve a mirar tu frase.», y «Mostrar mi frase» te lleva de vuelta a las palabras. La frase solo se guarda cuando las dos respuestas son correctas. No vuelves a escribir la frase entera, y una frase que escribiste tú no pasa ninguna comprobación, así que reléela con cuidado antes de tocar «Ya la he guardado».</p>
+        <h3>¿Se puede omitir el paso?</h3>
+        <p>Las pantallas de configuración no ofrecen botón Omitir ni Atrás en este paso, y «Ya la he guardado» sigue en gris hasta que la frase es válida. Hay un hueco: tu caja fuerte se crea antes en la configuración, cuando dibujas el patrón. Si la app se cierra antes de guardar la frase, la caja fuerte se abre con su patrón la próxima vez y no tiene frase. En ese caso, añade una en Ajustes enseguida.</p>
+        <h3>Crear una nueva más adelante</h3>
+        <ol class="steps">
+          <li><strong>Abre la caja fuerte</strong> con tu patrón o Face ID.</li>
+          <li><strong>Ve a</strong> <span class="path">Ajustes › Frase de recuperación</span>.</li>
+          <li><strong>Toca «Crear una nueva frase de recuperación»</strong> para tener 8 palabras aleatorias nuevas (con la misma comprobación rápida), o <strong>«Elegir mi propia frase»</strong>.</li>
+          <li><strong>Guárdala.</strong> Noxium confirma: «Nueva frase de recuperación guardada. La anterior ya no funciona.».</li>
+        </ol>
+        <p>Una frase nueva sustituye a la anterior. Ajustes define la frase de la caja fuerte que está abierta en ese momento.</p>
 
         <h2 id="store">¿Dónde deberías guardar tu frase de recuperación?</h2>
-        <p>En papel, en un sitio seguro, lejos del teléfono.</p>
+        <p>En papel, en un lugar seguro, lejos del móvil.</p>
         <ul>
-          <li><strong>Donde guardarías un pasaporte.</strong> Un cajón o una carpeta de documentos en casa, no la cartera ni la funda del móvil.</li>
-          <li><strong>Un gestor de contraseñas, si ya usas uno bien.</strong> Está cifrado y tiene copia de seguridad. No pongas la frase en una nota normal, un correo a ti mismo o una foto.</li>
-          <li><strong>No dentro de la caja fuerte.</strong> La frase es para cuando no puedes entrar.</li>
-          <li><strong>No la compartas nunca.</strong> Quien tenga la frase puede abrir tu caja fuerte sin tu patrón.</li>
-          <li><strong>Nada de capturas de pantalla.</strong> Una captura de pantalla se guarda en tu fototeca, fuera de la caja fuerte, justo donde no quieres que esté.</li>
+          <li><strong>En papel, donde guardarías el pasaporte.</strong> Un cajón o una carpeta de documentos en casa, no la cartera ni la funda del móvil.</li>
+          <li><strong>Nada de capturas de pantalla.</strong> Una captura acaba en tu fototeca, fuera de la caja fuerte, y se sincroniza dondequiera que se sincronicen tus fotos.</li>
+          <li><strong>Ni en Notas de iCloud ni en un correo a ti mismo.</strong> Una nota o un correo normal lo puede leer cualquiera que entre en esa cuenta, que es la misma cuenta que un atacante necesitaría para tu copia.</li>
+          <li><strong>Un gestor de contraseñas, para algunas personas.</strong> Si ya usas uno bien, con una contraseña maestra fuerte, es un sitio razonable: está cifrado y tiene copia de seguridad.</li>
+          <li><strong>Nunca dentro de la caja fuerte.</strong> La frase es para cuando no puedes entrar.</li>
         </ul>
+        <p>«Copiar», en la pantalla de configuración, pone la frase solo en el portapapeles de este iPhone, y la app la borra pasados 2 minutos. «Guardar en Archivos» crea un archivo de texto normal que no está cifrado. Si usas cualquiera de los dos, pasa las palabras a papel y borra la copia.</p>
+
+        <div class="callout is-warn"><span class="callout-title">Guarda bien la frase, y guárdala en secreto</span><p>Si olvidas el patrón y pierdes la frase, nadie puede abrir tu caja fuerte: ni nosotros ni Apple. Noxium solo guarda la llave envuelta, no las palabras, así que no puede volver a mostrarte la frase. Y cualquiera que lea la frase puede abrir tu caja fuerte principal sin tu patrón. Trata el papel como la llave de tu casa.</p></div>
+
+        <h2 id="can">¿Qué puede hacer la frase de recuperación y qué no?</h2>
+        <h3>Abre tu caja fuerte principal</h3>
+        <p>En la pantalla de bloqueo, toca «¿Has olvidado tu patrón?» y escribe la frase en la ventana «Usa tu frase de recuperación». El campo oculta lo que escribes. Las frases incorrectas cuentan para las mismas esperas por intentos fallidos que los patrones incorrectos: 30 segundos tras 5, cinco minutos tras 10, treinta minutos tras 15.</p>
+        <h3>Restaura desde iCloud en un iPhone nuevo</h3>
+        <p>En la pantalla de restauración, toca «Usar frase de recuperación». La frase desenvuelve la llave de la caja fuerte a partir de la cabecera de tu copia cifrada en iCloud, y los elementos se descargan, primero las miniaturas. Consulta <a href="/es/features/encrypted-icloud-backup">copia cifrada en iCloud</a>.</p>
+        <h3>No abre cajas señuelo ni álbumes bloqueados</h3>
+        <p>La frase que guardas al configurar la app solo envuelve la llave de la caja fuerte principal. Una <a href="/es/features/decoy-vault">caja señuelo</a> se abre con su propio patrón, y un álbum con su propio patrón tiene su propia clave, que la llave de la caja fuerte no abre. Recuerda esos patrones por separado. Para saber por qué Noxium nunca enumera sus cajas fuertes, consulta <a href="/features/hidden-vaults">cajas fuertes ocultas</a> (en inglés).</p>
+        <h3>Nadie más puede recuperarla</h3>
+        <p>Noxium no tiene cuentas y no guarda ninguna copia de tus palabras ni de tu patrón, ni en el iPhone, ni en iCloud, ni con nosotros. No hay restablecimiento por correo: una app que restablece por correo conserva una forma de entrar en tus datos, y también la tiene quien controle ese correo.</p>
+        <h3>Quien la encuentre puede abrir tu caja fuerte principal</h3>
+        <p>La frase es una llave completa, no una pista. No necesita patrón ni Face ID.</p>
+
+        <h2 id="when">Cuándo usarla</h2>
+        <h3>Has olvidado tu patrón</h3>
+        <p>Usa la frase, luego crea un patrón nuevo en <span class="path">Ajustes › Cambiar patrón</span> y conserva la misma frase. Cambiar el patrón solo vuelve a envolver la llave de la caja fuerte.</p>
+        <h3>Te has cambiado a un iPhone nuevo</h3>
+        <p>Dibuja tu patrón en la pantalla de restauración, o usa la frase. Nuestra guía para <a href="/es/guides/move-photo-vault-to-new-iphone">pasar una caja fuerte de fotos a un iPhone nuevo</a> cubre el resto.</p>
+        <h3>Face ID ya no abre la caja fuerte</h3>
+        <p>Añadir una cara o un dedo nuevos al iPhone desactiva la clave de Face ID de Noxium, así que vuelve a hacer falta el patrón. Si no lo recuerdas, la frase funciona.</p>
+        <h3>No puedes entrar en otra app de caja fuerte</h3>
+        <p>La recuperación depende de esa app. Nuestra guía <a href="/es/guides/forgot-photo-vault-password">he olvidado la contraseña de mi caja fuerte de fotos</a> repasa los casos habituales. El álbum Oculto de Apple no tiene una contraseña propia: está bloqueado por defecto y te pide autenticarte en Fotos (<a href="https://support.apple.com/es-es/104987" rel="noopener">Soporte técnico de Apple</a>).</p>
 
         <h2 id="limits">¿De qué no te protege la frase de recuperación?</h2>
         <ul>
-          <li><strong>Perder las dos cosas.</strong> Si olvidas tu patrón y pierdes la frase, nadie puede abrir la caja fuerte: ni nosotros ni Apple. Es el precio de una caja fuerte que nadie más puede abrir.</li>
-          <li><strong>Una frase que alguien encuentra.</strong> Una frase en papel es tan segura como el sitio donde la guardas.</li>
-          <li><strong>Una caja señuelo.</strong> Una <a href="/es/guides/what-is-a-decoy-vault">caja señuelo</a> se abre con su propio patrón, un segundo patrón. Recuerda ese patrón aparte.</li>
-          <li><strong>Una app borrada sin copia.</strong> La frase abre una caja fuerte que todavía existe. Si la app se ha borrado y no hay copia de seguridad cifrada en iCloud, no queda nada que abrir.</li>
+          <li><strong>Perder las dos cosas.</strong> Sin patrón y sin frase, no hay caja fuerte. Es el precio de una caja fuerte que nadie más puede abrir.</li>
+          <li><strong>Una frase que alguien encuentra.</strong> El papel es tan seguro como el lugar donde lo guardas.</li>
+          <li><strong>Alguien dentro de tu cuenta de iCloud.</strong> La llave envuelta de la frase y la sal están en tu copia en iCloud, así que alguien que haya entrado en la cuenta podría probar frases sin conexión. Contra 8 palabras aleatorias, es inútil. Contra la letra de una canción, quizá no.</li>
+          <li><strong>Una caja fuerte que se quedó sin frase.</strong> Si la configuración se interrumpió, no hay frase hasta que crees una en Ajustes.</li>
+          <li><strong>Una app borrada sin copia.</strong> La frase abre una caja fuerte que aún existe en el iPhone o en iCloud. Si ya no está en ninguno de los dos, no hay nada que abrir.</li>
         </ul>
 
         <h2 id="plans">¿La frase de recuperación es gratis o Pro?</h2>
-        <p>En todos los planes, gratis y Pro, apuntas una al configurar la app. El plan gratuito incluye 150 fotos, 10 vídeos, notas ilimitadas, 1 caja señuelo y copia y restauración completas en iCloud.</p>
+        <p>Gratis, en todos los planes. La frase forma parte de la configuración para todo el mundo, y <span class="path">Ajustes › Frase de recuperación</span> no tiene bloqueo Pro en el código de la app. El plan gratuito incluye 150 fotos, 10 vídeos, notas ilimitadas, 1 caja señuelo, y copia y restauración completas en iCloud.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">Nunca te quedas fuera, y nadie más la restablece</p>
@@ -308,34 +405,41 @@
         <h2 id="faq">Preguntas frecuentes</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>He olvidado la contraseña de mi caja fuerte. ¿Qué puedo hacer?</span></span></summary>
-            <div class="faq-body"><p>En Noxium, usa la frase de recuperación que apuntaste al configurarla; abre tu caja fuerte. En otra app de caja fuerte, consulta sus páginas de ayuda para ver su método de recuperación. El álbum Oculto de Apple se abre con Face ID o Touch ID.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>He olvidado mi patrón. ¿Cómo vuelvo a entrar en Noxium?</span></span></summary>
+            <div class="faq-body"><p>En la pantalla de bloqueo, toca «¿Has olvidado tu patrón?» y escribe tu frase de recuperación. Abre tu caja fuerte principal.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Se puede restablecer la contraseña de una caja fuerte?</span></span></summary>
-            <div class="faq-body"><p>En Noxium, no. Nadie puede restablecer un patrón: ni el desarrollador ni Apple. Las apps que sí ofrecen restablecerla, a menudo por correo, también pueden dejar entrar a quien controle ese correo.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Puede el desarrollador restablecer mi patrón o decirme mi frase?</span></span></summary>
+            <div class="faq-body"><p>No. Noxium no tiene cuentas, y ni tu patrón ni tu frase se guardan en ningún sitio. Nadie puede restablecer un patrón: ni el desarrollador ni Apple.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Cómo averiguo la contraseña de mi caja fuerte?</span></span></summary>
-            <div class="faq-body"><p>No se puede consultar. Noxium nunca guarda tu patrón, así que nadie te lo puede mostrar. Usa tu frase de recuperación.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>¿La frase de recuperación de Noxium es lo mismo que una frase semilla de criptomonedas?</span></span></summary>
+            <div class="faq-body"><p>Usa la misma lista BIP-39 en inglés de 2.048 palabras, pero no es la semilla de un monedero. Las 8 palabras son todas aleatorias, sin palabra de suma de verificación, y pasan por Argon2id para desbloquear la llave de tu caja fuerte.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Puede el desarrollador de Noxium recuperar mi caja fuerte?</span></span></summary>
-            <div class="faq-body"><p>No. Noxium no tiene cuentas ni recopila datos, y tu patrón nunca se guarda. Por eso importa la frase.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Puedo omitir la frase de recuperación al configurar la app?</span></span></summary>
+            <div class="faq-body"><p>La pantalla de configuración no tiene botón Omitir. Si la app se cerró antes de que guardaras una, tu caja fuerte no tiene frase: abre Ajustes › Frase de recuperación y crea una.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Qué es una frase de recuperación en una caja fuerte de fotos?</span></span></summary>
-            <div class="faq-body"><p>Palabras que apuntas al configurarla y que pueden abrir la caja fuerte si olvidas tu código. A diferencia de un restablecimiento por correo, solo puede usarlas quien tiene las palabras.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Puedo volver a ver mi frase de recuperación?</span></span></summary>
+            <div class="faq-body"><p>No. Noxium solo conserva la llave envuelta, no las palabras. Si perdiste el papel pero aún puedes abrir la caja fuerte, crea una frase nueva en Ajustes › Frase de recuperación. La anterior deja de funcionar.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Importan las mayúsculas o los espacios al escribirla?</span></span></summary>
+            <div class="faq-body"><p>No. Noxium pasa la frase a minúsculas y une las palabras con espacios simples antes de usarla, así que una frase copiada del papel con una mayúscula o un espacio de más sigue funcionando. Las palabras y su orden tienen que coincidir.</p></div>
           </details>
         </div>
 
         <h2 id="sources">Fuentes</h2>
         <ul>
-          <li><a href="https://support.apple.com/es-es/104987">Soporte técnico de Apple: Ocultar fotos con el álbum Oculto</a>: el álbum Oculto está bloqueado por defecto y se abre con Face ID o Touch ID en el iPhone y el iPad. Consultado el 29 de noviembre de 2026.</li>
-          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a> (en inglés): códigos de recuperación guardados que el usuario conserva para cuando pierde otra forma de entrar. Consultado el 29 de noviembre de 2026.</li>
+          <li><a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki">BIP-39: Mnemonic code for generating deterministic keys</a> (en inglés): 11 bits por palabra como índice en una lista de 2.048 palabras, y por qué las palabras son más fáciles de escribir o leer en voz alta que el binario. Consultado el 6 de diciembre de 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106: Argon2 memory-hard function</a> (en inglés): la función Argon2id que Noxium usa para convertir la frase en una clave. Consultado el 6 de diciembre de 2026.</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium: password hashing (crypto_pwhash)</a> (en inglés): Argon2id versión 1.3, opslimit y memlimit, y una sal aleatoria obligatoria. Consultado el 6 de diciembre de 2026.</li>
+          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a> (en inglés): los «look-up secrets», como los códigos de recuperación guardados, que se conservan para cuando se pierde otra forma de entrar, y las listas de bloqueo de contraseñas de uso común, previsibles o comprometidas. Consultado el 6 de diciembre de 2026.</li>
+          <li><a href="https://support.apple.com/es-es/104987">Soporte técnico de Apple: Ocultar fotos con el álbum Oculto</a>: el álbum Oculto está bloqueado por defecto y requiere autenticación para desbloquearlo en Fotos. Consultado el 6 de diciembre de 2026.</li>
         </ul>
 
-        <p class="how-made"><em>Cómo se hizo esta guía: redactada con ayuda de IA y revisada después con las fuentes anteriores por Inertia Projects, que hace Noxium.</em></p>
+        <p class="how-made"><em>Cómo se hizo esta página: redactada con ayuda de IA y revisada después con el código de la app y las fuentes anteriores por Inertia Projects, que hace Noxium.</em></p>
         <p><em>¿Has visto un error o algo desactualizado? Escribe a <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> y lo corregiremos.</em></p>
       </article>
 
@@ -343,11 +447,16 @@
         <nav class="toc" aria-label="Índice">
           <p class="toc-title">En esta página</p>
           <ol>
-            <li><a href="#forgot">Contraseña olvidada</a></li>
-            <li><a href="#how">Cómo funciona la frase</a></li>
-            <li><a href="#know">¿Se puede consultar?</a></li>
+            <li><a href="#what">Qué es una frase de recuperación</a></li>
+            <li><a href="#how">Cómo funciona por dentro</a></li>
+            <li><a href="#strength">88 bits frente a un patrón o PIN</a></li>
+            <li><a href="#own">Elegir tu propia frase</a></li>
+            <li><a href="#setup">Configurarla</a></li>
             <li><a href="#store">Dónde guardarla</a></li>
-            <li><a href="#limits">Lo que no protege</a></li>
+            <li><a href="#can">Qué puede hacer y qué no</a></li>
+            <li><a href="#when">Cuándo usarla</a></li>
+            <li><a href="#limits">De qué no te protege</a></li>
+            <li><a href="#plans">Gratis o Pro</a></li>
             <li><a href="#faq">Preguntas frecuentes</a></li>
             <li><a href="#sources">Fuentes</a></li>
           </ol>

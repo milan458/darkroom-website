@@ -41,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="pt_BR">
   <meta property="article:published_time" content="2026-11-22">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-08">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Cofre de fotos com padrão: como funciona o Noxium">
   <meta name="twitter:description" content="O Noxium abre com um padrão que passa por 6 ou mais de 25 parafusos. Como ele vira a sua chave, quantos padrões existem e como escolher um forte.">
@@ -90,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/pt-br/features/pattern-lock",
         "image": "https://getnoxium.app/assets/guides/noxium-lock.jpg",
         "datePublished": "2026-11-22",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-08",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -134,26 +134,34 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Bloqueio por padrão é mais seguro que PIN?",
+            "name": "Um bloqueio por padrão é mais seguro que um PIN?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pode ser, se o padrão for longo e irregular. Seis parafusos em ordem entre 25 permitem no máximo 127.512.000 sequências, contra 10.000 de um PIN de 4 dígitos. Mas estudos mostram que as pessoas escolhem padrões previsíveis, e um padrão previsível é mais fraco que um PIN aleatório."
+              "text": "Pode ser, se for longo e irregular. A placa do Noxium permite 19.174.112 padrões desenháveis de 6 parafusos, contra 10.000 códigos de um PIN de 4 dígitos. Mas as pessoas escolhem padrões previsíveis, e esses são mais fracos que um PIN aleatório."
             }
           },
           {
             "@type": "Question",
-            "name": "Meu padrão fica armazenado no celular?",
+            "name": "O meu padrão fica armazenado no celular?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Não. O Noxium nunca armazena o seu padrão. Toda vez que você desenha, ele transforma o padrão em chaves via Argon2id, e só o padrão certo gera chaves que descriptografam o cofre."
+              "text": "Não. O Noxium nunca armazena o seu padrão. Cada vez que você o desenha, o Argon2id o transforma em uma chave, e só a chave certa libera uma chave de cofre."
             }
           },
           {
             "@type": "Question",
-            "name": "E se eu esquecer o padrão?",
+            "name": "E se eu esquecer o meu padrão?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Use a frase de recuperação que você anotou na configuração; ela abre o seu cofre. Ninguém consegue redefinir um padrão: nem nós, nem a Apple. Para outros apps, veja esqueceu a senha do cofre de fotos ."
+              "text": "Toque em Esqueceu o padrão? na tela de bloqueio e digite a frase de recuperação que você anotou na configuração; ela abre o seu cofre principal. Ninguém pode redefinir um padrão: nem nós, nem a Apple. Para outros apps, veja esqueci a senha do cofre de fotos ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Trocar o padrão criptografa as minhas fotos de novo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. Ajustes › Bloqueio › Alterar Padrão embrulha de novo a chave do cofre sob o seu novo padrão. Os arquivos e as chaves deles continuam como estão."
             }
           },
           {
@@ -161,15 +169,15 @@
             "name": "Posso usar o Face ID em vez de um padrão?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Para o cofre principal, sim: o Face ID pode abri-lo. Você ainda precisa de um padrão, porque é dele que as suas chaves vêm, e um cofre isca abre com o próprio padrão."
+              "text": "Para o cofre principal, sim: o Face ID pode abri-lo. Você continua precisando de um padrão, porque é dele que vêm as suas chaves, e um cofre isca só abre com o próprio padrão."
             }
           },
           {
             "@type": "Question",
-            "name": "Preciso do mesmo padrão num iPhone novo?",
+            "name": "Preciso do mesmo padrão em um novo iPhone?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sim. O Noxium faz backup de uma cópia criptografada do seu cofre no seu próprio iCloud. Num iPhone novo, você desenha o seu padrão e o cofre é restaurado."
+              "text": "Sim. Em um novo iPhone, desenhe o seu padrão, ou digite a sua frase de recuperação, e o seu backup criptografado do iCloud é restaurado."
             }
           }
         ]
@@ -236,34 +244,68 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Recurso</p>
         <h1>Bloqueio por padrão: o Noxium abre com uma forma, não com um PIN</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Por <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publicado em <time datetime="2026-11-22">22 de novembro de 2026</time></span><span aria-hidden="true">·</span><span>Atualizado em <time datetime="2026-12-03">3 de dezembro de 2026</time></span></p>
+        <p class="byline"><span>Por <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publicado em <time datetime="2026-11-22">22 de novembro de 2026</time></span><span aria-hidden="true">·</span><span>Atualizado em <time datetime="2026-12-08">8 de dezembro de 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Resposta rápida</span>
-          <p>O Noxium abre quando você desenha um padrão que passa por pelo menos 6 parafusos numa placa de 5×5 parafusos, 25 no total. O padrão não é uma tela na frente das suas fotos: o Noxium transforma o padrão, via Argon2id, nas chaves que descriptografam as fotos, e o padrão em si nunca é armazenado. O Face ID pode abrir o cofre principal. Um padrão só é forte se for imprevisível, então use mais de 6 parafusos e evite letras e formas simples.</p>
+          <p>O Noxium abre quando você desenha um padrão que passa por pelo menos 6 parafusos em uma placa de 5×5 parafusos, 25 no total. O padrão não é uma tela na frente das suas fotos: o Argon2id o transforma em uma chave que libera a chave do seu cofre, e o padrão em si nunca é armazenado. Um padrão errado não abre nada. O Face ID pode abrir o cofre principal. Um padrão só é tão forte quanto imprevisível, então use 8 parafusos ou mais e evite letras e formas simples.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Um cofre de fotos com padrão abre quando você desenha uma forma em vez de digitar um PIN. No Noxium, o cofre de fotos que nós fazemos, essa forma é desenhada sobre pelo menos 6 de 25 parafusos e vira as chaves de criptografia do seu cofre, em vez de ser comparada com uma cópia salva. Esta página é para quem está decidindo se um padrão é seguro o bastante para fotos privadas: como funciona o bloqueio do Noxium, como escolher um padrão forte e o que um padrão não consegue proteger.</p>
+        <p>Um cofre de fotos com padrão abre quando você desenha uma forma em vez de digitar um PIN. No Noxium, o cofre de fotos que nós fazemos, essa forma passa por pelo menos 6 de 25 parafusos, e ela não desbloqueia uma tela: ela vira a chave de criptografia que abre o seu cofre. Esta página é para quem está decidindo se um padrão é seguro o bastante para fotos privadas: como ele funciona, quantos padrões existem e o que ele não consegue proteger.</p>
 
-        <h2 id="how">Como funciona o bloqueio por padrão do Noxium?</h2>
-        <p>Seu padrão vira uma chave no iPhone, e essa chave descriptografa o cofre. O Noxium nunca armazena o padrão, então não existe cópia salva para comparar nem para roubar.</p>
-        <ol class="steps">
-          <li><strong>Você desenha.</strong> A placa tem 25 parafusos em 5 fileiras de 5. Um padrão precisa passar por pelo menos 6 deles.</li>
-          <li><strong>O padrão vira uma chave.</strong> O Noxium passa o padrão pelo Argon2id, usando a biblioteca libsodium. O Argon2id é uma função de hash de senhas feita para ser lenta e exigir muita memória, para que cada tentativa custe tempo e hardware de verdade a um atacante (<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>). A libsodium descreve a mesma função como um jeito de derivar uma chave de uma entrada de baixa entropia, como uma senha (<a href="https://doc.libsodium.org/password_hashing/default_phf" rel="noopener">documentação da libsodium</a>).</li>
-          <li><strong>A chave abre seus arquivos.</strong> Tudo no cofre é selado com AES-256-GCM do CryptoKit, da Apple. Com a chave certa, suas fotos abrem. Com a errada, nada é descriptografado.</li>
-        </ol>
-        <p>Essa é a diferença em relação a uma tela de bloqueio que só esconde arquivos comuns: uma cópia dos dados do Noxium não serve para nada sem a chave que o seu padrão gera. Para entender as ideias por trás disso em linguagem simples, leia <a href="/pt-br/guides/how-encrypted-photo-vaults-work">como funcionam os cofres de fotos criptografados</a>.</p>
+        <h2 id="what">O que é criptografia por padrão?</h2>
+        <p>Criptografia por padrão significa que o padrão que você desenha é o segredo do qual as chaves de criptografia são feitas, e não uma senha conferida pelo app. Sem o padrão certo, os dados continuam sendo texto cifrado, mesmo para quem copia todos os arquivos.</p>
+        <p>Muitas telas de bloqueio guardam um PIN, ou um hash dele, e comparam o que você digita com essa cópia. Uma correspondência mostra arquivos que estavam legíveis o tempo todo, então quem os lê em um backup nunca precisa do PIN. Com a criptografia por padrão, não existe cópia para comparar nem nada legível atrás da tela.</p>
+        <p>É assim que o Noxium faz: o seu padrão passa pelo Argon2id, uma função lenta de propósito e que consome muita memória, e o resultado libera uma chave aleatória do cofre que descriptografa as suas fotos. O padrão em si nunca é armazenado. Para ver toda a cadeia, do padrão até a foto, leia <a href="/features/security-architecture">a arquitetura de segurança do Noxium</a>.</p>
+
+        <h2 id="how">Como funciona por dentro</h2>
+        <p>Cinco etapas rodam toda vez que você desenha. A lenta, o Argon2id, leva cerca de meio segundo em um iPhone 12, segundo a medição do próprio desenvolvedor.</p>
+
+        <h3>Etapa 1: você desenha em uma placa de 5×5</h3>
+        <p>A placa tem 25 parafusos em 5 fileiras de 5, numerados de 0 a 24, fileira por fileira a partir do canto superior esquerdo. Um padrão precisa passar por pelo menos 6 parafusos, e nenhum parafuso pode ser usado duas vezes. Se a sua linha passa exatamente por cima de um parafuso que você ainda não usou, o Noxium acrescenta esse parafuso para você, como fazem os bloqueios por padrão do Android. Uma linha do canto superior esquerdo ao canto superior direito dá 5 parafusos, não 2. Um salto sem nenhum parafuso exatamente na linha, como dois para o lado e um para baixo, não acrescenta nada.</p>
         <figure class="shot">
           <img src="/assets/guides/noxium-lock.jpg" alt="Tela de bloqueio do Noxium: uma placa de 5×5 parafusos com um padrão de 6 parafusos desenhado em vermelho" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>A tela de bloqueio: desenhe sobre pelo menos 6 dos 25 parafusos. Esta captura de tela foi feita antes de o app trocar o nome de Darkroom para Noxium.</figcaption>
+          <figcaption>A tela de bloqueio: desenhe passando por pelo menos 6 dos 25 parafusos. Esta captura foi feita antes de o app mudar de nome, de Darkroom para Noxium.</figcaption>
         </figure>
 
-        <h2 id="strength">Quantos padrões existem?</h2>
-        <p>Mais do que qualquer PIN de 4 dígitos pode oferecer, em teoria. Escolher 6 parafusos diferentes, em ordem, entre 25 dá 25 × 24 × 23 × 22 × 21 × 20 = 127.512.000 sequências. Nem toda sequência pode ser desenhada como uma linha só, então o número real de padrões de 6 parafusos é menor que esse teto. Cada parafuso a mais multiplica o teto de novo:</p>
+        <h3>Etapa 2: o padrão vira uma lista ordenada</h3>
+        <p>O Noxium escreve o padrão como os números dos parafusos na ordem em que você passou por eles, com uma marca de versão na frente, por exemplo <code>v1:20-16-11-7-8-4</code>. Os mesmos parafusos em outra ordem são outro padrão e outra chave. Padrões de álbum e frases digitadas recebem prefixos próprios, então nunca podem gerar a mesma entrada que um padrão.</p>
+
+        <h3>Etapa 3: o Argon2id estica o padrão até virar uma chave</h3>
+        <p>O padrão codificado passa pelo Argon2id, usando o <code>argon2id13</code> da libsodium (Argon2id versão 1.3). O Noxium o executa com 3 passagens sobre 64 MiB de memória, um sal aleatório de 16 bytes e uma saída de 32 bytes. O Argon2id exige muita memória (memory-hard): cada tentativa precisa preencher essa memória, então adivinhar custa tempo e hardware a um atacante (<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>). O número de passagens, a memória, o tamanho do sal e o tamanho da saída seguem a segunda opção que a RFC 9106 recomenda para ambientes com pouca memória; a opção da RFC também prevê 4 faixas paralelas.</p>
+        <p>O sal é criado uma vez por instalação e fica no banco de dados do app e no seu backup do iCloud. O mesmo padrão gera uma chave diferente no iPhone de outra pessoa, então ninguém consegue calcular de antemão as chaves de padrões comuns. Um <a href="/features/shared-vaults">cofre compartilhado</a> tem o seu próprio sal. Os parâmetros ficam registrados com cada cofre para poderem ser aumentados no futuro.</p>
+
+        <h3>Etapa 4: a chave libera a chave do cofre</h3>
+        <p>A saída do Argon2id, a chave do padrão, não descriptografa as fotos diretamente. Cada cofre tem uma chave aleatória de 256 bits, e a chave do padrão a “embrulha”: a chave do cofre é criptografada com AES-256-GCM sob a chave do padrão, com um nonce de 12 bytes e uma tag de autenticação de 16 bytes. Um rótulo com a finalidade da chave entra como dado associado, então uma chave de cofre embrulhada não pode se passar por uma chave de arquivo ou de álbum. O GCM é criptografia autenticada (<a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D</a>): com a chave do padrão errada, a verificação da tag falha. Não é preciso nenhum hash armazenado para distinguir o certo do errado.</p>
+        <p>Depois, a chave do cofre libera a chave de arquivo própria de cada item, que descriptografa a foto.</p>
+
+        <h3>Etapa 5: o Noxium testa cada cofre do aparelho</h3>
+        <p>O Noxium deriva a chave uma vez e a testa contra o cabeçalho de cada cofre no iPhone, e continua testando os outros mesmo depois de uma correspondência, para que o tempo do desbloqueio não revele qual cofre abriu nem quantos existem. O app nunca lista os cofres. Um padrão errado não abre nada e soma um ao contador de tentativas erradas. É isso que permite que os <a href="/features/hidden-vaults">cofres ocultos</a> não deixem rastro na tela de bloqueio.</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>Desenhar</strong><span>6 ou mais de 25 parafusos, com os parafusos do meio acrescentados</span></li>
+            <li><strong>Codificar</strong><span>Números dos parafusos em ordem, como v1:20-16-11-7-8-4</span></li>
+            <li><strong>Argon2id</strong><span>3 passagens, 64 MiB, sal de 16 bytes da instalação, chave de 32 bytes</span></li>
+            <li><strong>Desembrulhar</strong><span>O AES-256-GCM abre a chave aleatória do cofre, ou falha</span></li>
+            <li><strong>Abrir</strong><span>Testada em cada cofre; o que corresponde abre, e nada mais aparece</span></li>
+          </ol>
+          <figcaption>Do seu dedo até as suas fotos. O padrão e a chave do padrão nunca são salvos.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>Parafusos na placa</dt><dd>25</dd></div>
+          <div><dt>Mínimo de parafusos por padrão</dt><dd>6</dd></div>
+          <div><dt>Memória por tentativa</dt><dd>64 MiB</dd></div>
+          <div><dt>Passagens do Argon2id</dt><dd>3</dd></div>
+        </dl>
+
+        <h2 id="strength">Quantos padrões dá para desenhar?</h2>
+        <p>Muito mais do que um PIN oferece, mas menos do que a conta pura sugere. Escolher 6 parafusos diferentes, em ordem, entre 25 dá 25 × 24 × 23 × 22 × 21 × 20 = 127.512.000 sequências. Isso é um limite máximo, e cada parafuso a mais o multiplica de novo:</p>
         <!-- build:chart-patterns -->
         <figure class="chart" id="chart-patterns">
           <table class="chart-table">
@@ -280,45 +322,84 @@
           <figcaption>Conta simples; as linhas de padrão são limites máximos, porque nem toda sequência dá para desenhar num traço só. As barras usam escala logarítmica: cada passo para a direita são dez vezes mais códigos.</figcaption>
         </figure>
         <!-- /build:chart-patterns -->
-        <p>Esses números contam o que é possível, não o que as pessoas escolhem. Um estudo sobre o bloqueio por padrão 3×3 do Android descobriu que, em metade dos padrões coletados, os padrões reais das pessoas eram mais ou menos tão fáceis de quebrar quanto um PIN aleatório de 3 dígitos, e que o canto superior esquerdo era um ponto de partida comum (<a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf" rel="noopener">Aviv, Maguire e Luning Prak, USEC 2016</a>). A placa do Noxium é maior, mas as pessoas são as mesmas. Uma forma previsível é adivinhada muito antes de os números grandes fazerem diferença.</p>
+        <p>A regra dos parafusos do meio, da etapa 1, reduz o número real. Uma sequência que pula direto por cima de um parafuso não usado não pode ser desenhada, porque o Noxium acrescenta esse parafuso. Contamos todos os padrões que a regra permite: 19.174.112 padrões de exatamente 6 parafusos, cerca de 15% do teto; 261.248.096 de 7 parafusos, cerca de 11%; e 3.428.210.784 de 8 parafusos, cerca de 8%. Aplicada à grade 3×3 do Android, com 4 a 9 pontos, a mesma contagem dá 389.112. Ainda assim, são 19 vezes os 1.000.000 de códigos de um PIN de 6 dígitos.</p>
+        <p>Esses números contam o que é possível, não o que as pessoas escolhem. Um estudo sobre o bloqueio por padrão 3×3 do Android concluiu que, em metade dos padrões coletados, os padrões reais das pessoas eram mais ou menos tão fáceis de quebrar quanto um PIN aleatório de 3 dígitos, e que o canto superior esquerdo era um ponto de partida comum (<a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf" rel="noopener">Aviv, Maguire e Luning Prak, USEC 2016</a>). Uma placa maior não muda as pessoas: uma forma previsível cai muito antes de os números grandes fazerem diferença.</p>
+
+        <h2 id="stored">O que fica armazenado, e o que não fica</h2>
+        <p>O padrão não fica armazenado em lugar nenhum. O que fica armazenado basta para testar um palpite, e é por isso que o padrão precisa ser difícil de adivinhar.</p>
+        <h3>O seu padrão e a chave do padrão</h3>
+        <p>Nenhum dos dois é gravado no armazenamento, no Keychain ou no iCloud.</p>
+        <h3>Neste iPhone</h3>
+        <p>O banco de dados do app guarda o sal, os parâmetros do Argon2id, a chave embrulhada de cada cofre e o contador de tentativas erradas. O arquivo do banco de dados usa a classe de proteção de dados do iOS “Complete Until First User Authentication” (protegido até a primeira autenticação do usuário).</p>
+        <h3>No seu iCloud</h3>
+        <p>Com o backup ativado (ele já vem ativado), o seu iCloud privado guarda o sal, os parâmetros e a chave embrulhada de cada cofre, para que um novo iPhone possa restaurar com o seu padrão. Veja <a href="/pt-br/features/encrypted-icloud-backup">o backup criptografado no iCloud</a> para tudo o que é enviado.</p>
+        <h3>No Keychain, só com o Face ID ativado</h3>
+        <p>A chave do cofre principal, presa a este aparelho e ao seu Face ID atual. Mais sobre isso abaixo.</p>
+
+        <h2 id="backoff">O que acontece depois de padrões errados?</h2>
+        <p>O Noxium freia padrões errados repetidos na tela de bloqueio. A partir do 5º padrão errado, cada padrão errado trava a placa por 30 segundos. A partir do 10º, a espera é de 5 minutos. A partir do 15º, de 30 minutos. A tela de bloqueio mostra “Tentativas demais” e quanto tempo é preciso esperar. Padrões errados durante a restauração pelo iCloud também contam. Abrir o cofre, com o padrão ou com o Face ID, zera a contagem.</p>
+        <div class="callout is-warn">
+          <span class="callout-title">A espera protege a tela de bloqueio, não uma cópia dos seus dados</span>
+          <p>O contador de tentativas erradas fica no app. Quem tem uma cópia do sal e de uma chave embrulhada, por exemplo de uma conta do iCloud que invadiu, roda o Argon2id no próprio hardware, sem contador nenhum. Contra isso, só duas coisas ajudam: o custo que o Argon2id impõe a cada tentativa e o quanto o seu padrão é imprevisível. No meio segundo por tentativa medido pelo desenvolvedor, testar todos os 19.174.112 padrões de 6 parafusos em um único iPhone 12 levaria cerca de 111 dias; um atacante com muitas máquinas trabalha em paralelo, então trate isso como uma ilustração, não como uma promessa. Experimente a nossa <a href="/free-tools/passcode-crack-time">calculadora de tempo para quebrar um código</a> para ver como o ritmo de tentativas muda isso.</p>
+        </div>
 
         <h2 id="choose">Como escolher um padrão forte?</h2>
-        <p>Use mais de 6 parafusos, mude de direção e evite qualquer coisa que alguém que conhece você poderia adivinhar.</p>
+        <p>Use mais de 6 parafusos, mude de direção com frequência e evite qualquer coisa que alguém que conhece você poderia adivinhar.</p>
         <ul>
-          <li><strong>Chegue a 8 parafusos ou mais.</strong> Cada parafuso a mais multiplica o número de padrões possíveis.</li>
-          <li><strong>Não comece no canto superior esquerdo.</strong> Ele é um ponto de partida comum nos estudos sobre bloqueio por padrão.</li>
-          <li><strong>Mude de direção e cruze a sua própria linha.</strong> Linhas retas da esquerda para a direita e de cima para baixo são as primeiras coisas que alguém tenta.</li>
-          <li><strong>Deixe de lado letras, iniciais e contornos.</strong> Um L, um Z, um quadrado ou a sua inicial são tentativas óbvias. As diretrizes de senha do NIST dizem o mesmo sobre senhas de texto: valores comuns e esperados devem ser recusados (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</li>
-          <li><strong>Use um padrão diferente para cada cofre.</strong> Um <a href="/pt-br/guides/what-is-a-decoy-vault">cofre isca</a> abre com um segundo padrão, então faça os dois não se parecerem em nada.</li>
-          <li><strong>Não reaproveite a forma do código do seu iPhone.</strong> Se alguém descobrir um, não deveria descobrir o outro.</li>
+          <li><strong>Use 8 parafusos ou mais.</strong> Existem cerca de 179 padrões desenháveis de 8 parafusos para cada um de 6.</li>
+          <li><strong>Não conte com os parafusos acrescentados sozinhos.</strong> Uma linha reta ao longo de uma fileira dá 5 parafusos, mas é um único traço óbvio.</li>
+          <li><strong>Use saltos sem parafuso na linha.</strong> Dois para o lado e um para baixo, como o cavalo do xadrez, é permitido e só acrescenta o parafuso que você escolheu.</li>
+          <li><strong>Não comece no canto superior esquerdo.</strong> Ele é um ponto de partida comum nos estudos sobre bloqueios por padrão.</li>
+          <li><strong>Deixe de lado letras, iniciais e contornos.</strong> Um L, um Z, um quadrado ou a sua inicial estão entre os primeiros palpites. O NIST diz o mesmo sobre senhas de texto: valores comuns e esperados devem ser recusados (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</li>
+          <li><strong>Não repita a forma do código do seu iPhone.</strong> Se alguém descobrir um, não deve descobrir o outro.</li>
         </ul>
 
-        <h2 id="setup">Como configurar, e onde o Face ID entra?</h2>
-        <p>Você escolhe o padrão ao configurar o Noxium, e a configuração termina com uma frase de recuperação que você anota.</p>
-        <ol class="steps">
-          <li><strong>Desenhe seu padrão.</strong> Passe por pelo menos 6 parafusos. Quanto mais longo, melhor.</li>
-          <li><strong>Anote sua frase de recuperação.</strong> Se um dia você esquecer o padrão, a <a href="/pt-br/features/recovery-phrase">frase de recuperação</a> abre o seu cofre. Ninguém consegue redefinir um padrão: nem nós, nem a Apple.</li>
-          <li><strong>Decida sobre o Face ID.</strong> O Face ID pode abrir o cofre principal, assim você não precisa desenhar o padrão toda vez que alguém puder estar olhando.</li>
-        </ol>
-        <p>O Face ID é uma conveniência, não um substituto do padrão. A Apple diz que os dados do Face ID não saem do dispositivo e nunca entram no backup do iCloud. A Apple também lista situações em que o iPhone pede o código em vez disso, como depois de reiniciar, depois de 48 horas sem desbloquear ou depois de 5 tentativas de reconhecimento facial sem sucesso (<a href="https://support.apple.com/pt-br/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>). Seu padrão continua sendo a chave por trás do cofre, então escolha como se o Face ID não existisse. Um cofre isca abre com o próprio padrão.</p>
+        <h2 id="when">Quando um padrão é o bloqueio certo</h2>
+        <h3>Abrir onde as pessoas podem ver</h3>
+        <p>É fácil acompanhar um padrão por cima do ombro. Em público, use o Face ID; o nosso guia para <a href="/pt-br/guides/lock-photos-iphone-face-id">bloquear fotos com o Face ID</a> explica a parte do iPhone.</p>
+        <h3>Ter mais de um cofre</h3>
+        <p>Cada cofre abre com o próprio padrão, e o Noxium recusa um padrão que já abre outro cofre no iPhone. É assim que um cofre isca funciona: leia <a href="/pt-br/guides/what-is-a-decoy-vault">o que é um cofre isca</a> e dê a ele um padrão que não se pareça em nada com o verdadeiro.</p>
+        <h3>Bloquear um álbum</h3>
+        <p>Um <a href="/features/album-patterns">padrão do álbum</a> (Pro) coloca um segundo padrão em um álbum. Ele passa pelos mesmos ajustes do Argon2id e embrulha a chave própria desse álbum.</p>
 
-        <h2 id="limits">Contra o que o bloqueio por padrão não protege?</h2>
-        <p>Um padrão só é tão privado quanto o momento em que você desenha. Estes são os limites dele:</p>
+        <h2 id="setup">Como configurar?</h2>
+        <p>Você escolhe o seu padrão na primeira vez que abre o Noxium, e a configuração termina com uma frase de recuperação.</p>
+        <ol class="steps">
+          <li><strong>Defina o seu padrão.</strong> Desenhe pelo menos 6 parafusos (“Etapa 1 de 2”) e depois desenhe o mesmo padrão de novo (“Etapa 2 de 2”).</li>
+          <li><strong>Decida sobre o Face ID.</strong> O Noxium pergunta “Usar Face ID?”. Toque em Usar Face ID ou Agora Não; você pode mudar isso depois em <span class="path">Ajustes › Bloqueio › Face ID</span>.</li>
+          <li><strong>Anote a sua frase de recuperação.</strong> A <a href="/pt-br/features/recovery-phrase">frase de recuperação</a> é uma segunda chave do seu cofre principal, para o dia em que você esquecer o padrão.</li>
+        </ol>
+        <h3>Trocar o seu padrão</h3>
+        <p>Abra o cofre, vá em <span class="path">Ajustes › Bloqueio › Alterar Padrão</span> e desenhe o novo padrão duas vezes. O Noxium embrulha de novo a chave do cofre sob a nova chave do padrão. Os arquivos não são criptografados de novo, porque a chave do cofre não muda; pelo mesmo motivo, o Face ID continua funcionando. Com o backup ativado, o cabeçalho do cofre com a nova chave embrulhada entra na fila de envio, então um novo iPhone restaura com o novo padrão.</p>
+        <h3>Se desenhar é difícil para você</h3>
+        <p>O botão <span class="path">Esqueceu o padrão?</span> da tela de bloqueio permite digitar a sua frase de recuperação em vez de desenhar. Ela abre o cofre principal e conta para o mesmo limite de tentativas erradas.</p>
+
+        <div class="callout is-warn">
+          <span class="callout-title">Ninguém pode redefinir um padrão</span>
+          <p>Não existe padrão armazenado para redefinir nem cópia da sua chave em um servidor: nem conosco, nem com a Apple. Se você esquecer o padrão e perder a frase de recuperação, o cofre não pode ser aberto.</p>
+        </div>
+
+        <h2 id="faceid">Onde entra o Face ID?</h2>
+        <p>O Face ID é um atalho para o cofre principal, não um substituto do padrão. Ao ativá-lo, a chave do cofre principal vai para o Keychain do iOS como um item “somente este dispositivo”, que exige um código definido, com uma regra de acesso presa ao seu cadastro atual do Face ID. A Apple diz que esses itens não sincronizam com as Chaves do iCloud, não entram em backups e são descartados se o código for removido, e que uma regra de cadastro impede alguém de adicionar a própria biometria para chegar a um item (<a href="https://support.apple.com/guide/security/keychain-data-protection-secb0694df1a/web" rel="noopener">Apple Platform Security</a>). Nas palavras do Noxium na configuração: “Se alguém adicionar um rosto a este iPhone, você precisará do padrão novamente.”</p>
+        <p>O Face ID só abre o cofre principal, nunca um cofre isca. A chave de ativação aparece nos ajustes de todos os cofres, para que nenhum pareça diferente, mas só o cofre principal guarda uma chave. A Apple diz que os dados do Face ID nunca saem do aparelho e que o iPhone pede o código depois de reiniciar ou depois de 5 tentativas de reconhecimento facial sem sucesso (<a href="https://support.apple.com/pt-br/102381" rel="noopener">Suporte da Apple</a>).</p>
+
+        <h2 id="limits">O que o bloqueio por padrão não protege?</h2>
+        <p>Um padrão só é tão privado quanto o momento em que você o desenha, e só tão forte quanto imprevisível.</p>
         <ul>
-          <li><strong>Alguém olhando.</strong> É mais fácil acompanhar um padrão por cima do ombro do que um PIN. Vire a tela para o outro lado ou use o Face ID em público.</li>
-          <li><strong>Marcas de dedo.</strong> Marcas na tela podem entregar o que você digita. O catálogo de ameaças móveis do NIST lista esse ataque e sugere limpar a tela com frequência (<a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html" rel="noopener">NIST Mobile Threat Catalogue, AUT-4</a>).</li>
-          <li><strong>Um padrão curto ou óbvio.</strong> O Argon2id deixa cada tentativa lenta, mas um Z ainda é um dos primeiros palpites.</li>
-          <li><strong>Ser obrigado a abrir.</strong> Nenhum bloqueio impede quem obriga você a desenhar o padrão. É para isso que serve um cofre isca.</li>
-          <li><strong>Um cofre aberto.</strong> Enquanto o cofre está desbloqueado, qualquer pessoa com o celular na mão vê o que você vê. Não entregue o celular com o cofre aberto.</li>
+          <li><strong>Alguém olhando.</strong> É mais fácil acompanhar um padrão por cima do ombro do que um PIN.</li>
+          <li><strong>Marcas de dedo.</strong> As marcas na tela podem entregar o que você desenha; o NIST sugere limpar a tela com frequência (<a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html" rel="noopener">NIST Mobile Threat Catalogue, AUT-4</a>).</li>
+          <li><strong>Palpites offline.</strong> Com acesso à sua conta do iCloud, alguém pode testar padrões contra o backup sem espera nenhuma. O Argon2id torna cada tentativa cara; mesmo assim, um padrão curto ou óbvio cai primeiro.</li>
+          <li><strong>A sua frase de recuperação.</strong> Ela é uma segunda chave do cofre principal. Quem a encontrar não precisa do seu padrão.</li>
+          <li><strong>Ser obrigado a abrir.</strong> Nenhum bloqueio impede quem força você a desenhar o padrão. É para isso que servem um cofre isca e o <a href="/pt-br/features/emergency-erase">apagamento de emergência</a>.</li>
           <li><strong>Cópias fora do cofre.</strong> Originais que ficaram no app Fotos, capturas de tela e arquivos exportados não são protegidos pelo seu padrão.</li>
         </ul>
 
         <h2 id="plans">O bloqueio por padrão é grátis ou Pro?</h2>
-        <p>Todo cofre do Noxium abre com um padrão, no plano gratuito e no Pro. O plano gratuito inclui 150 fotos, 10 vídeos, notas ilimitadas, 1 cofre isca e backup e restauração completos no iCloud. O Noxium Pro acrescenta itens ilimitados e padrões por álbum, que colocam um padrão separado em um único álbum, além do padrão de apagamento de emergência, da sincronização entre iPhone e iPad, de ícones de app personalizados e de cofres compartilhados.</p>
+        <p>Todo cofre do Noxium abre com um padrão, no plano grátis e no Pro. O plano grátis inclui 150 fotos, 10 vídeos, notas ilimitadas, 1 cofre isca e backup e restauração completos no iCloud. O Noxium Pro acrescenta itens ilimitados e padrões de álbum, além do apagamento de emergência, da sincronização entre iPhone e iPad, dos ícones de app personalizados e dos cofres compartilhados.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">Uma fechadura que também é a chave</p>
-          <p>Seu padrão nunca é armazenado. O Argon2id o transforma na chave que abre o seu cofre.</p>
+          <p>O seu padrão nunca é armazenado. O Argon2id o estica até virar a chave que abre o seu cofre.</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="Entrar no beta" data-label-live="Baixar na App Store">Baixar na App Store</a>
           <!-- build:status -->
           <span class="release-status">Disponível na App Store para iPhone e iPad.</span>
@@ -328,37 +409,44 @@
         <h2 id="faq">Perguntas frequentes</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Bloqueio por padrão é mais seguro que PIN?</span></span></summary>
-            <div class="faq-body"><p>Pode ser, se o padrão for longo e irregular. Seis parafusos em ordem entre 25 permitem no máximo 127.512.000 sequências, contra 10.000 de um PIN de 4 dígitos. Mas estudos mostram que as pessoas escolhem padrões previsíveis, e um padrão previsível é mais fraco que um PIN aleatório.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Um bloqueio por padrão é mais seguro que um PIN?</span></span></summary>
+            <div class="faq-body"><p>Pode ser, se for longo e irregular. A placa do Noxium permite 19.174.112 padrões desenháveis de 6 parafusos, contra 10.000 códigos de um PIN de 4 dígitos. Mas as pessoas escolhem padrões previsíveis, e esses são mais fracos que um PIN aleatório.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Meu padrão fica armazenado no celular?</span></span></summary>
-            <div class="faq-body"><p>Não. O Noxium nunca armazena o seu padrão. Toda vez que você desenha, ele transforma o padrão em chaves via Argon2id, e só o padrão certo gera chaves que descriptografam o cofre.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>O meu padrão fica armazenado no celular?</span></span></summary>
+            <div class="faq-body"><p>Não. O Noxium nunca armazena o seu padrão. Cada vez que você o desenha, o Argon2id o transforma em uma chave, e só a chave certa libera uma chave de cofre.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>E se eu esquecer o padrão?</span></span></summary>
-            <div class="faq-body"><p>Use a frase de recuperação que você anotou na configuração; ela abre o seu cofre. Ninguém consegue redefinir um padrão: nem nós, nem a Apple. Para outros apps, veja <a href="/pt-br/guides/forgot-photo-vault-password">esqueceu a senha do cofre de fotos</a>.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>E se eu esquecer o meu padrão?</span></span></summary>
+            <div class="faq-body"><p>Toque em Esqueceu o padrão? na tela de bloqueio e digite a frase de recuperação que você anotou na configuração; ela abre o seu cofre principal. Ninguém pode redefinir um padrão: nem nós, nem a Apple. Para outros apps, veja <a href="/pt-br/guides/forgot-photo-vault-password">esqueci a senha do cofre de fotos</a>.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Trocar o padrão criptografa as minhas fotos de novo?</span></span></summary>
+            <div class="faq-body"><p>Não. Ajustes › Bloqueio › Alterar Padrão embrulha de novo a chave do cofre sob o seu novo padrão. Os arquivos e as chaves deles continuam como estão.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Posso usar o Face ID em vez de um padrão?</span></span></summary>
-            <div class="faq-body"><p>Para o cofre principal, sim: o Face ID pode abri-lo. Você ainda precisa de um padrão, porque é dele que as suas chaves vêm, e um cofre isca abre com o próprio padrão.</p></div>
+            <div class="faq-body"><p>Para o cofre principal, sim: o Face ID pode abri-lo. Você continua precisando de um padrão, porque é dele que vêm as suas chaves, e um cofre isca só abre com o próprio padrão.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Preciso do mesmo padrão num iPhone novo?</span></span></summary>
-            <div class="faq-body"><p>Sim. O Noxium faz backup de uma cópia criptografada do seu cofre no seu próprio iCloud. Num iPhone novo, você desenha o seu padrão e o cofre é restaurado.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Preciso do mesmo padrão em um novo iPhone?</span></span></summary>
+            <div class="faq-body"><p>Sim. Em um novo iPhone, desenhe o seu padrão, ou digite a sua frase de recuperação, e o seu backup criptografado do iCloud é restaurado.</p></div>
           </details>
         </div>
 
         <h2 id="sources">Fontes</h2>
         <ul>
-          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>: o Argon2id exige muita memória (memory-hard) e foi feito para encarecer tentativas por força bruta. Conferida em 29 de novembro de 2026.</li>
-          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium documentation, the pwhash API</a>: o Argon2id é a função padrão da libsodium e deriva uma chave de uma entrada de baixa entropia. Conferida em 29 de novembro de 2026.</li>
-          <li><a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf">Aviv, Maguire and Luning Prak, "Analyzing the Impact of Collection Methods and Demographics for Android's Pattern Unlock", USEC 2016</a>: em metade dos dados, os padrões escolhidos pelos usuários são mais ou menos tão fortes quanto um PIN aleatório de 3 dígitos; começar no canto superior esquerdo é comum. Conferido em 29 de novembro de 2026.</li>
-          <li><a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html">NIST Mobile Threat Catalogue, AUT-4</a> e <a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>: ataques por marcas de dedo e limpeza da tela; recusa de segredos comuns e esperados. Conferidos em 29 de novembro de 2026.</li>
-          <li><a href="https://support.apple.com/pt-br/102381">Apple Support: About Face ID advanced technology</a>: os dados do Face ID ficam no dispositivo, e quando o iPhone pede o código em vez disso. Conferida em 29 de novembro de 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>: o Argon2id exige muita memória (memory-hard); tamanho de sal recomendado e opções de parâmetros. Conferido em 6 de dezembro de 2026.</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium documentation, the pwhash API</a>: derivação de chave a partir de uma entrada de baixa entropia; <code>argon2id13</code> é o Argon2id versão 1.3. Conferido em 6 de dezembro de 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D</a>: o GCM é criptografia autenticada com dados associados. Conferido em 6 de dezembro de 2026.</li>
+          <li><a href="https://support.apple.com/guide/security/keychain-data-protection-secb0694df1a/web">Apple Platform Security, Keychain data protection</a>: itens “somente este dispositivo” e acesso preso ao cadastro biométrico. Conferido em 6 de dezembro de 2026.</li>
+          <li><a href="https://support.apple.com/pt-br/102381">Apple Support: About Face ID advanced technology</a>: os dados do Face ID ficam no aparelho; quando o código é exigido. Conferido em 6 de dezembro de 2026.</li>
+          <li><a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf">Aviv, Maguire and Luning Prak, "Analyzing the Impact of Collection Methods and Demographics for Android's Pattern Unlock", USEC 2016</a>: o quanto os padrões reais são previsíveis. Conferido em 29 de novembro de 2026.</li>
+          <li><a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html">NIST Mobile Threat Catalogue, AUT-4</a> e <a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>: ataques por marcas de dedo; recusar segredos comuns. Conferidos em 29 de novembro de 2026.</li>
+          <li>Número de padrões: nossa própria contagem de cada sequência que a regra dos parafusos do meio do Noxium permite, conferida em uma grade 3×3. 6 de dezembro de 2026.</li>
         </ul>
 
-        <p class="how-made"><em>Como este guia foi feito: escrito com ajuda de IA e depois conferido com as fontes acima pela Inertia Projects, que faz o Noxium.</em></p>
+        <p class="how-made"><em>Como esta página foi feita: escrita com ajuda de IA e depois conferida com o código do app e as fontes acima pela Inertia Projects, que faz o Noxium.</em></p>
         <p><em>Algo errado ou desatualizado? Escreva para <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> e nós corrigimos.</em></p>
       </article>
 
@@ -366,11 +454,16 @@
         <nav class="toc" aria-label="Sumário">
           <p class="toc-title">Nesta página</p>
           <ol>
+            <li><a href="#what">Criptografia por padrão</a></li>
             <li><a href="#how">Como funciona</a></li>
-            <li><a href="#strength">Quantos padrões existem</a></li>
+            <li><a href="#strength">Quantos padrões</a></li>
+            <li><a href="#stored">O que fica armazenado</a></li>
+            <li><a href="#backoff">Padrões errados</a></li>
             <li><a href="#choose">Escolher um padrão forte</a></li>
-            <li><a href="#setup">Configuração e Face ID</a></li>
-            <li><a href="#limits">O que não protege</a></li>
+            <li><a href="#when">Quando usar</a></li>
+            <li><a href="#setup">Configurar e trocar</a></li>
+            <li><a href="#faceid">Face ID</a></li>
+            <li><a href="#limits">O que ele não protege</a></li>
             <li><a href="#plans">Grátis ou Pro</a></li>
             <li><a href="#faq">Perguntas frequentes</a></li>
             <li><a href="#sources">Fontes</a></li>

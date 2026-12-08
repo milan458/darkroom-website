@@ -41,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="de_DE">
   <meta property="article:published_time" content="2026-11-25">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-08">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Wiederherstellungsphrase im Foto-Tresor: Noxium">
   <meta name="twitter:description" content="Muster vergessen? Die Wiederherstellungsphrase von Noxium öffnet deinen Tresor, niemand kann ihn zurücksetzen. So funktioniert sie, das sind ihre Grenzen.">
@@ -90,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/de/features/recovery-phrase",
         "image": "https://getnoxium.app/assets/guides/noxium-recovery.jpg",
         "datePublished": "2026-11-25",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-08",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -134,42 +134,50 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Ich habe mein Tresor-Passwort vergessen. Was kann ich tun?",
+            "name": "Ich habe mein Muster vergessen. Wie komme ich wieder in Noxium hinein?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "In Noxium nimmst du die Wiederherstellungsphrase, die du bei der Einrichtung aufgeschrieben hast; sie öffnet deinen Tresor. Bei einer anderen Tresor-App schau in deren Hilfeseiten nach, wie sie die Wiederherstellung löst. Apples Album „Ausgeblendet“ öffnet sich mit Face ID oder Touch ID."
+              "text": "Tippe auf dem Sperrbildschirm auf „Muster vergessen?“ und gib deine Wiederherstellungsphrase ein. Sie öffnet deinen Haupttresor."
             }
           },
           {
             "@type": "Question",
-            "name": "Lässt sich ein Tresor-Passwort zurücksetzen?",
+            "name": "Kann der Entwickler mein Muster zurücksetzen oder mir meine Phrase sagen?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nicht in Noxium. Niemand kann ein Muster zurücksetzen, weder der Entwickler noch Apple. Apps, die ein Zurücksetzen anbieten, oft per E-Mail, können damit auch jeden hineinlassen, der dieses E-Mail-Konto kontrolliert."
+              "text": "Nein. Noxium hat keine Konten, und weder dein Muster noch deine Phrase wird irgendwo gespeichert. Niemand kann ein Muster zurücksetzen, weder der Entwickler noch Apple."
             }
           },
           {
             "@type": "Question",
-            "name": "Wie finde ich mein Tresor-Passwort heraus?",
+            "name": "Ist die Wiederherstellungsphrase von Noxium dasselbe wie eine Krypto-Seed-Phrase?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nachschlagen kannst du es nicht. Noxium speichert dein Muster nie, also kann es dir niemand zeigen. Nimm stattdessen deine Wiederherstellungsphrase."
+              "text": "Sie nutzt dieselbe englische BIP-39-Liste mit 2.048 Wörtern, ist aber kein Wallet-Seed. Die 8 Wörter sind alle zufällig, ohne Prüfsummenwort, und sie durchlaufen Argon2id, um deinen Tresorschlüssel zu entsperren."
             }
           },
           {
             "@type": "Question",
-            "name": "Kann der Entwickler von Noxium meinen Tresor wiederherstellen?",
+            "name": "Kann ich die Wiederherstellungsphrase bei der Einrichtung überspringen?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nein. Noxium hat keine Konten und erfasst keine Daten, und dein Muster wird nie gespeichert. Genau deshalb ist die Phrase so wichtig."
+              "text": "Der Einrichtungsbildschirm hat keine Taste zum Überspringen. Wurde die App geschlossen, bevor du eine gesichert hast, hat dein Tresor keine Phrase: Öffne Einstellungen › Wiederherstellungsphrase und erstelle eine."
             }
           },
           {
             "@type": "Question",
-            "name": "Was ist eine Wiederherstellungsphrase bei einem Foto-Tresor?",
+            "name": "Kann ich meine Wiederherstellungsphrase noch einmal ansehen?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Wörter, die du bei der Einrichtung aufschreibst und die den Tresor öffnen können, wenn du deinen Code vergisst. Anders als beim Zurücksetzen per E-Mail kann sie nur nutzen, wer die Wörter hat."
+              "text": "Nein. Noxium behält nur den verpackten Schlüssel, nicht die Wörter. Wenn du das Papier verloren hast, den Tresor aber noch öffnen kannst, erstelle unter Einstellungen › Wiederherstellungsphrase eine neue Phrase. Die alte funktioniert dann nicht mehr."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Spielen Groß- und Kleinschreibung oder Leerzeichen beim Eintippen eine Rolle?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nein. Noxium wandelt die Phrase in Kleinbuchstaben um und verbindet die Wörter mit einfachen Leerzeichen, bevor sie verwendet wird. Eine vom Papier abgetippte Phrase mit Großbuchstaben oder einem zusätzlichen Leerzeichen funktioniert also trotzdem. Die Wörter und ihre Reihenfolge müssen stimmen."
             }
           }
         ]
@@ -236,7 +244,7 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Funktion</p>
         <h1>Wiederherstellungs&shy;phrase: der Ersatzschlüssel, den nur du hast</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Von <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Veröffentlicht am <time datetime="2026-11-25">25. November 2026</time></span><span aria-hidden="true">·</span><span>Zuletzt aktualisiert am <time datetime="2026-12-03">3. Dezember 2026</time></span></p>
+        <p class="byline"><span>Von <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Veröffentlicht am <time datetime="2026-11-25">25. November 2026</time></span><span aria-hidden="true">·</span><span>Zuletzt aktualisiert am <time datetime="2026-12-08">8. Dezember 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Kurz gesagt</span>
@@ -247,54 +255,143 @@
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Wenn du dein Tresor-Passwort in Noxium vergessen hast, dem Foto-Tresor, den wir entwickeln, gib die Wiederherstellungsphrase ein, die du bei der Einrichtung aufgeschrieben hast: Sie öffnet deinen Tresor. Niemand kann ein Noxium-Muster zurücksetzen, weder wir noch Apple, also ist diese Phrase der einzige Ersatzschlüssel. Diese Seite ist für alle, die aus einem Tresor ausgesperrt sind oder gerade einen einrichten: was du tun kannst, wenn du dein Tresor-Passwort vergessen hast, wie die Wiederherstellungsphrase funktioniert, wo du sie aufbewahrst und was sie nicht kann.</p>
+        <p>Wenn du das Muster vergisst, das Noxium öffnet, den Foto-Tresor, den wir entwickeln, öffnet stattdessen die Wiederherstellungsphrase, die du bei der Einrichtung gesichert hast, deinen Tresor. Niemand kann ein Noxium-Muster zurücksetzen, weder wir noch Apple, also ist diese Phrase der einzige Ersatzschlüssel. Diese Seite erklärt, wie aus der Phrase ein Schlüssel wird, wie stark sie ist, wo du sie aufbewahrst und was sie nicht kann.</p>
 
-        <h2 id="forgot">Was kannst du tun, wenn du dein Tresor-Passwort vergessen hast?</h2>
-        <p>Das hängt vom Tresor ab. Finde heraus, welche Art von Sperre du hast, und nimm dann den passenden Weg zurück hinein.</p>
-        <ol class="steps">
-          <li><strong>Noxium:</strong> Nimm die Wiederherstellungsphrase, die du bei der Einrichtung aufgeschrieben hast. Sie öffnet deinen Tresor.</li>
-          <li><strong>Apples Album „Ausgeblendet“:</strong> Es gibt kein eigenes Passwort. Auf iPhone und iPad ist das Album „Ausgeblendet“ standardmäßig gesperrt und öffnet sich mit Face ID oder Touch ID (<a href="https://support.apple.com/de-de/104987" rel="noopener">Apple Support: das Album „Ausgeblendet“</a>).</li>
-          <li><strong>Eine andere Tresor-App:</strong> Schau in den Hilfeseiten dieser App nach, wie sie die Wiederherstellung löst. Manche setzen per E-Mail zurück, manche nutzen einen Wiederherstellungscode, und manche können gar nichts wiederherstellen. Unser Ratgeber <a href="/de/guides/forgot-photo-vault-password">Foto-Tresor-Passwort vergessen</a> geht die häufigsten Fälle durch.</li>
-        </ol>
-        <p>Sei vorsichtig bei Tools oder Websites, die versprechen, ein Tresor-Passwort „wiederherzustellen“. Ist die Verschlüsselung einer App richtig umgesetzt, kann niemand ohne den Schlüssel sie öffnen, und ein Tool, das etwas anderes behauptet, irrt sich entweder oder will etwas von dir, das es nicht haben sollte.</p>
+        <h2 id="what">Was ist eine Wiederherstellungs&shy;phrase?</h2>
+        <p>Eine Wiederherstellungsphrase ist eine kurze Liste gewöhnlicher Wörter, die für ein langes zufälliges Geheimnis steht und für den Fall aufbewahrt wird, dass dein üblicher Weg hinein verloren ist. Sicherheitsrichtlinien haben einen Namen für diese Art von Rückfallebene: Die Richtlinien des NIST zur digitalen Identität beschreiben „Look-up Secrets“, etwa einmalig nutzbare, gespeicherte Wiederherstellungscodes, die für den Fall aufbewahrt werden, dass ein anderes Anmeldemittel verloren geht (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</p>
+        <p>Die bekanntesten Wiederherstellungsphrasen sind die Seed-Phrasen von Krypto-Wallets. Die meisten folgen BIP-39, einem Bitcoin-Standard, der Zufallsbits in Gruppen zu je 11 Bit aufteilt und jede Gruppe in ein Wort aus einer festen Liste von 2.048 Wörtern verwandelt (<a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki" rel="noopener">BIP-39</a>). Der Standard nennt den Grund ganz direkt: Ein Satz aus Wörtern ist für Menschen leichter zu handhaben als rohe Binär- oder Hex-Werte, und man kann ihn auf Papier schreiben oder am Telefon vorlesen. „Crowd pencil“ schreibt man kaum falsch ab. „7fQ2xK9p“ schon eher.</p>
+        <p>Noxium nutzt dieselbe englische Wortliste für eine andere Aufgabe. Seine Phrase ist kein Wallet-Seed. Sie ist ein zweites Passwort, das denselben Tresorschlüssel entsperrt wie dein Muster.</p>
         <figure class="shot">
           <img src="/assets/guides/noxium-recovery.jpg" alt="Einrichtungsbildschirm von Noxium, Schritt 5 von 5: Wiederherstellungsphrase, mit erzeugten Wörtern, der Taste Neue Phrase, den Tasten Kopieren und In Dateien sichern und der Taste Ich habe sie gesichert" width="559" height="1216" loading="lazy" decoding="async">
           <figcaption>Der Bildschirm für die Wiederherstellungsphrase bei der Einrichtung. Schreib die Wörter auf Papier.</figcaption>
         </figure>
 
-        <h2 id="how">Wie funktioniert die Wiederherstellungs&shy;phrase von Noxium?</h2>
-        <p>Sie ist ein zweiter Weg hinein, den nur du hast. Du schreibst sie bei der Einrichtung auf, und sie öffnet deinen Tresor, wenn du dein Muster vergisst.</p>
-        <p>Noxium kann dein Muster nicht zurücksetzen, weil es dein Muster nie hat. Deine Schlüssel entstehen per Argon2id aus deinem Muster, und das Muster selbst wird nie gespeichert (siehe <a href="/de/features/on-device-encryption">Verschlüsselung auf dem Gerät</a>). Eine App, die dein Passwort per E-Mail zurücksetzen kann, muss sich einen Weg aufheben, deine Daten ohne dein Passwort zu öffnen, und wer dieses E-Mail-Konto kontrolliert, kann ihn nutzen. Noxium hat keine Konten und keine E-Mail, also gibt es nichts zurückzusetzen, und die Phrase, die du hast, ersetzt den Link zum Zurücksetzen.</p>
-        <p>Das ist dieselbe Idee wie die gespeicherten Wiederherstellungscodes in den Richtlinien des NIST zur digitalen Identität: Geheimnisse, die du selbst aufbewahrst und nur nutzt, wenn dein üblicher Weg hinein verloren ist (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</p>
+        <h2 id="how">Wie funktioniert die Wiederherstellungs&shy;phrase von Noxium technisch?</h2>
+        <p>Die Phrase durchläuft dieselbe Schlüsselableitung wie dein Muster und verpackt denselben Tresorschlüssel ein zweites Mal.</p>
 
-        <h2 id="know">Kannst du dein Tresor-Passwort nachschlagen?</h2>
-        <p>Nein. Noxium speichert dein Muster nie, also gibt es nichts nachzuschlagen, weder auf dem iPhone noch in iCloud noch bei uns. Die einzige Kopie ist in deinem Gedächtnis.</p>
+        <h3>Schritt 1: Acht Wörter werden zufällig gezogen</h3>
+        <p>Bei der Einrichtung wählt Noxium 8 Wörter aus der englischen BIP-39-Liste mit 2.048 Wörtern. Jedes Wort wird einzeln mit dem sicheren Zufallszahlengenerator des Systems gezogen (<code>SystemRandomNumberGenerator</code> in Swift), also ist jedes eine von 2.048 gleich wahrscheinlichen Möglichkeiten. Jedes Wort trägt 11 Bit, 8 Wörter tragen also 88 Bit. Anders als bei einem Wallet-Seed gibt es kein Prüfsummenwort: Alle 8 Wörter sind zufällig.</p>
+
+        <h3>Schritt 2: Die Phrase wird normalisiert</h3>
+        <p>Bevor sie verwendet wird, wird die Phrase in eine einheitliche Form gebracht. Sie wird in die kanonische Unicode-Komposition umgewandelt (so werden aus einem Buchstaben mit Akzent, der auf zwei verschiedene Arten getippt wurde, dieselben Zeichen), an Leerzeichen getrennt, in Kleinbuchstaben umgewandelt und mit einfachen Leerzeichen wieder zusammengefügt. Deshalb passt „Crowd  Pencil“ mit Großbuchstaben und doppeltem Leerzeichen trotzdem zu „crowd pencil“ auf deinem Papier.</p>
+
+        <h3>Schritt 3: Ein Präfix hält Phrasen und Muster auseinander</h3>
+        <p>Noxium setzt vor der Schlüsselableitung ein kurzes festes Präfix vor die normalisierte Phrase. Muster werden in einem eigenen Format mit einem anderen Präfix kodiert. So können eine Phrase und ein Muster nie dieselbe Eingabe ergeben, und das eine kann nie mit dem anderen verwechselt werden.</p>
+
+        <h3>Schritt 4: Argon2id macht aus der Phrase einen Schlüssel</h3>
+        <p>Die Phrase mit Präfix durchläuft Argon2id, die speicherintensive Passwort-Hashfunktion aus <a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>, über <code>crypto_pwhash</code> von libsodium. Noxium verwendet dieselben Einstellungen wie für dein Muster: 3 Durchläufe, 64 MiB Speicher, 32 Byte Ausgabe und das zufällige 16-Byte-Salt der Installation. Jeder Rateversuch eines Angreifers zahlt diese Speicherkosten ebenfalls.</p>
+
+        <h3>Schritt 5: Das Ergebnis verpackt denselben Tresorschlüssel</h3>
+        <p>Dein Haupttresor hat einen zufälligen 256-Bit-Tresorschlüssel. Der Schlüssel deines Musters verpackt (verschlüsselt) ihn bereits mit AES-256-GCM. Der Phrasenschlüssel verpackt denselben Tresorschlüssel ein zweites Mal, ebenfalls mit AES-256-GCM, gebunden an seinen Zweck, damit der verpackte Schlüssel nicht in eine andere Rolle verschoben werden kann. Gespeichert werden nur die zwei verpackten Kopien. Die Wörter selbst werden nie gespeichert.</p>
+
+        <h3>Schritt 6: Zwei Türen, ein Tresor</h3>
+        <p>Die Phrase ist also eine zweite, unabhängige Tür zum selben Tresor, kein Code zum Zurücksetzen. Nichts wird neu verschlüsselt, wenn du sie festlegst oder änderst. Wie der Tresorschlüssel dann jede Datei schützt, steht in <a href="/features/security-architecture">Noxiums Sicherheitsarchitektur</a> (Englisch).</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>8 zufällige Wörter</strong><span>Gezogen aus der englischen BIP-39-Liste mit 2.048 Wörtern</span></li>
+            <li><strong>Normalisieren und Präfix</strong><span>Kanonisches Unicode, Kleinbuchstaben, einfache Leerzeichen, ein festes Präfix</span></li>
+            <li><strong>Argon2id</strong><span>3 Durchläufe, 64 MiB, das 16-Byte-Salt der Installation</span></li>
+            <li><strong>Phrasenschlüssel</strong><span>32 Byte, nie gespeichert</span></li>
+            <li><strong>Zweite Verpackung</strong><span>AES-256-GCM-Verpackung desselben Tresorschlüssels, den dein Muster öffnet</span></li>
+          </ol>
+          <figcaption>Von den Wörtern zum Tresorschlüssel. Das Muster nimmt denselben Weg mit seiner eigenen Kodierung und erzeugt die erste Verpackung.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>Wörter in einer erzeugten Phrase</dt><dd>8</dd></div>
+          <div><dt>Wörter in der Liste</dt><dd>2.048</dd></div>
+          <div><dt>Stärke einer erzeugten Phrase</dt><dd>Etwa 88 Bit</dd></div>
+          <div><dt>Wörter in deiner eigenen Phrase</dt><dd>6 bis 9</dd></div>
+        </dl>
+
+        <h2 id="strength">Wie stark sind 88 Bit im Vergleich zu einem Muster oder einer PIN?</h2>
+        <p>Viel stärker. Die Zahlen sind einfache Rechnung.</p>
         <ul>
-          <li><strong>Dein Muster</strong> kann dir nicht angezeigt, geschickt oder gemailt werden, weil es nirgends aufbewahrt wird.</li>
-          <li><strong>Deine Wiederherstellungsphrase</strong> ist die Kopie, die du bei der Einrichtung aufgeschrieben hast. Behandle dieses Papier als das Original.</li>
-          <li><strong>Sonst kann es dir auch niemand sagen.</strong> Weder wir noch Apple. Wer behauptet, es zu können, kann es nicht.</li>
+          <li><strong>8 zufällige Wörter:</strong> 2.048<sup>8</sup> = 2<sup>88</sup>, etwa 3 × 10<sup>26</sup> mögliche Phrasen.</li>
+          <li><strong>Eine 6-stellige PIN:</strong> 10<sup>6</sup> = 1.000.000 Codes, etwa 20 Bit.</li>
+          <li><strong>Ein Noxium-Muster mit 8 Bolzen:</strong> höchstens 25 × 24 × 23 × 22 × 21 × 20 × 19 × 18 = 43.609.104.000 Abfolgen, etwa 35 Bit, und tatsächlich zeichnen lassen sich weniger (siehe <a href="/de/features/pattern-lock">Mustersperre</a>).</li>
         </ul>
+        <p>Eine erzeugte Phrase hat also rund 3 × 10<sup>20</sup>-mal so viele Möglichkeiten wie eine 6-stellige PIN und etwa 7 × 10<sup>15</sup>-mal so viele wie die Obergrenze für Muster mit 8 Bolzen. Zur Einordnung von 2<sup>88</sup> in Zeit: Bei hypothetischen einer Milliarde Versuchen pro Sekunde würde es etwa 10 Milliarden Jahre dauern, jede Phrase auszuprobieren. Argon2id mit 64 MiB pro Versuch macht eine echte Rate weit langsamer.</p>
+        <p>Diese Zahlen gelten nur für zufällige Auswahl, deshalb ist die erzeugte Phrase die Voreinstellung. Wie die Länge die Ratezeit verändert, zeigt der <a href="/free-tools/passcode-crack-time">Rechner für die Knackzeit von Codes</a> (Englisch).</p>
+
+        <h2 id="own">Kannst du deine eigene Phrase wählen?</h2>
+        <p>Ja. Wähle „Eigene“ auf dem Einrichtungsbildschirm oder später <span class="path">Einstellungen › Wiederherstellungsphrase › Eigene Phrase wählen</span>. Die Regeln, laut Code der App:</p>
+        <ul>
+          <li><strong>6 bis 9 Wörter.</strong> Weniger oder mehr wird abgelehnt („Verwende mindestens 6 Wörter.“ oder „Verwende höchstens 9 Wörter.“).</li>
+          <li><strong>Insgesamt mindestens 20 Zeichen</strong>, die einfachen Leerzeichen zwischen den Wörtern mitgezählt. Bei kurzen Wörtern erscheint „Verwende längere Wörter: insgesamt mindestens 20 Zeichen.“</li>
+          <li><strong>Groß- und Kleinschreibung und Leerzeichen spielen keine Rolle</strong>, genau wie bei einer erzeugten Phrase.</li>
+          <li><strong>Sie darf nicht der Phrase eines anderen Tresors</strong> auf demselben iPhone entsprechen.</li>
+        </ul>
+        <p>Eine selbst ausgedachte Phrase ist schwächer als 8 zufällige Wörter, auch wenn sie lang aussieht. Menschen wählen Liedzeilen, Zitate, Namen und Wörter, die zusammengehören, und genau die probieren Angreifer zuerst. Das NIST verlangt aus genau diesem Grund, neue Passwörter mit einer Sperrliste „häufig verwendeter, erwartbarer oder kompromittierter“ Werte abzugleichen (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>). Eine berühmte Zeile bringt fast gar keine Stärke. Wenn du eigene Wörter willst, lass sie von einem Generator wählen: Unser kostenloser <a href="/free-tools/password-generator">Passwort- und Passphrasen-Generator</a> (Englisch) läuft in deinem Browser, und der <a href="/free-tools/password-strength-checker">Passwortstärke-Check</a> (Englisch) zeigt, warum vorhersehbare Phrasen schlecht abschneiden.</p>
+
+        <h2 id="setup">Wie richtest du sie ein, und kannst du sie überspringen?</h2>
+        <p>Du sicherst eine Phrase als letzten Schritt der Einrichtung, und in den Einstellungen kannst du jederzeit eine neue erstellen.</p>
+        <h3>Bei der Einrichtung</h3>
+        <ol class="steps">
+          <li><strong>Auf dem Bildschirm Wiederherstellungsphrase</strong> (Schritt 5 von 5, nach Muster, Face ID und iCloud-Backup) lässt du „Erzeugt“ ausgewählt oder wechselst zu „Eigene“.</li>
+          <li><strong>Schreib die Wörter auf Papier.</strong> „Kopieren“ und „In Dateien sichern“ gibt es auch (siehe die Hinweise zur Aufbewahrung unten).</li>
+          <li><strong>Tippe auf „Ich habe sie gesichert“.</strong> Bei einer erzeugten Phrase folgt eine kurze Prüfung.</li>
+        </ol>
+        <h3>Die kurze Prüfung</h3>
+        <p>Bei einer erzeugten Phrase fragt Noxium „Welches ist Wort 3 deiner Phrase?“ und danach nach Wort 7. Jede Frage zeigt vier Wörter: das richtige und drei andere aus der Liste, die nicht in deiner Phrase vorkommen. Bei einer falschen Wahl erscheint „Nicht ganz. Sieh dir deine Phrase noch einmal an.“, und „Meine Phrase zeigen“ bringt dich zurück zu den Wörtern. Die Phrase wird erst gesichert, wenn beide Antworten stimmen. Du tippst nicht die ganze Phrase noch einmal ein, und eine selbst eingegebene Phrase wird nicht geprüft, also lies sie sorgfältig gegen, bevor du auf „Ich habe sie gesichert“ tippst.</p>
+        <h3>Lässt sich der Schritt überspringen?</h3>
+        <p>Die Einrichtung bietet bei diesem Schritt keine Taste zum Überspringen oder Zurückgehen, und „Ich habe sie gesichert“ bleibt ausgegraut, bis die Phrase gültig ist. Eine Lücke gibt es: Dein Tresor wird schon früher in der Einrichtung angelegt, wenn du dein Muster zeichnest. Wird die App geschlossen, bevor die Phrase gesichert ist, öffnet sich der Tresor beim nächsten Mal mit seinem Muster und hat keine Phrase. Leg in diesem Fall sofort in den Einstellungen eine an.</p>
+        <h3>Später eine neue erstellen</h3>
+        <ol class="steps">
+          <li><strong>Öffne den Tresor</strong> mit deinem Muster oder Face ID.</li>
+          <li><strong>Geh zu</strong> <span class="path">Einstellungen › Wiederherstellungsphrase</span>.</li>
+          <li><strong>Tippe auf „Neue Wiederherstellungsphrase erstellen“</strong> für 8 neue zufällige Wörter (mit derselben kurzen Prüfung) oder auf <strong>„Eigene Phrase wählen“</strong>.</li>
+          <li><strong>Sichere sie.</strong> Noxium bestätigt: „Neue Wiederherstellungsphrase gesichert. Die alte funktioniert nicht mehr.“</li>
+        </ol>
+        <p>Eine neue Phrase ersetzt die alte. Die Einstellungen legen die Phrase für den Tresor fest, der gerade geöffnet ist.</p>
 
         <h2 id="store">Wo solltest du deine Wiederherstellungs&shy;phrase aufbewahren?</h2>
         <p>Auf Papier, an einem sicheren Ort, nicht beim Handy.</p>
         <ul>
-          <li><strong>Dort, wo du auch einen Reisepass aufbewahrst.</strong> Eine Schublade oder ein Dokumentenordner zu Hause, nicht im Portemonnaie oder in der Handyhülle.</li>
-          <li><strong>Ein Passwortmanager, wenn du schon einen gut nutzt.</strong> Er ist verschlüsselt und gesichert. Leg die Phrase nicht in eine einfache Notiz, eine E-Mail an dich selbst oder ein Foto.</li>
-          <li><strong>Nicht im Tresor.</strong> Die Phrase ist für den Fall, dass du nicht hineinkommst.</li>
-          <li><strong>Gib sie nie weiter.</strong> Wer die Phrase hat, kann deinen Tresor ohne dein Muster öffnen.</li>
-          <li><strong>Kein Bildschirmfoto.</strong> Ein Bildschirmfoto landet in deiner Fotomediathek, außerhalb des Tresors, also genau dort, wo du die Phrase nicht haben willst.</li>
+          <li><strong>Papier, dort, wo du einen Reisepass aufbewahren würdest.</strong> Eine Schublade oder ein Dokumentenordner zu Hause, nicht im Portemonnaie oder in der Handyhülle.</li>
+          <li><strong>Kein Bildschirmfoto.</strong> Ein Bildschirmfoto landet in deiner Fotomediathek, außerhalb des Tresors, und wird überall synchronisiert, wo deine Fotos synchronisiert werden.</li>
+          <li><strong>Keine iCloud-Notiz und keine E-Mail an dich selbst.</strong> Eine gewöhnliche Notiz oder E-Mail kann jeder lesen, der in dieses Konto gelangt, und das ist dasselbe Konto, das ein Angreifer für dein Backup bräuchte.</li>
+          <li><strong>Ein Passwortmanager, für manche.</strong> Wenn du schon einen gut nutzt, mit einem starken Hauptpasswort, ist er ein vernünftiger Ort: Er ist verschlüsselt und gesichert.</li>
+          <li><strong>Nie im Tresor.</strong> Die Phrase ist für den Fall, dass du nicht hineinkommst.</li>
         </ul>
+        <p>„Kopieren“ auf dem Einrichtungsbildschirm legt die Phrase nur in die Zwischenablage dieses iPhone, und die App entfernt sie nach 2 Minuten. „In Dateien sichern“ schreibt eine einfache Textdatei, die nicht verschlüsselt ist. Wenn du eines davon nutzt, übertrage die Wörter auf Papier und lösche die Kopie.</p>
+
+        <div class="callout is-warn"><span class="callout-title">Bewahre die Phrase sicher auf, und halte sie geheim</span><p>Wenn du dein Muster vergisst und die Phrase verlierst, kann niemand deinen Tresor öffnen: weder wir noch Apple. Noxium speichert nur den verpackten Schlüssel, nicht die Wörter, und kann dir die Phrase deshalb nicht noch einmal zeigen. Und wer die Phrase liest, kann deinen Haupttresor ohne dein Muster öffnen. Behandle das Papier wie einen Haustürschlüssel.</p></div>
+
+        <h2 id="can">Was kann die Wiederherstellungs&shy;phrase, und was nicht?</h2>
+        <h3>Sie öffnet deinen Haupttresor</h3>
+        <p>Tippe auf dem Sperrbildschirm auf „Muster vergessen?“ und gib die Phrase im Fenster „Verwende deine Wiederherstellungsphrase“ ein. Das Feld verbirgt, was du tippst. Falsche Phrasen zählen zu denselben Wartezeiten nach Fehlversuchen wie falsche Muster: 30 Sekunden nach 5, fünf Minuten nach 10, dreißig Minuten nach 15.</p>
+        <h3>Sie stellt auf einem neuen iPhone aus iCloud wieder her</h3>
+        <p>Tippe auf dem Bildschirm zum Wiederherstellen auf „Wiederherstellungsphrase verwenden“. Die Phrase entpackt den Tresorschlüssel aus dem Header deines verschlüsselten iCloud-Backups, und die Objekte werden geladen, die Miniaturen zuerst. Siehe <a href="/de/features/encrypted-icloud-backup">verschlüsseltes iCloud-Backup</a>.</p>
+        <h3>Sie öffnet keine Tarntresore und keine gesperrten Alben</h3>
+        <p>Die Phrase, die du bei der Einrichtung sicherst, verpackt nur den Schlüssel des Haupttresors. Ein <a href="/de/features/decoy-vault">Tarntresor</a> öffnet sich mit seinem eigenen Muster, und ein Album mit eigenem Muster hat einen eigenen Schlüssel, den der Tresorschlüssel nicht öffnet. Merk dir diese Muster separat. Warum Noxium seine Tresore nie auflistet, steht unter <a href="/features/hidden-vaults">versteckte Tresore</a> (Englisch).</p>
+        <h3>Niemand sonst kann sie wiederherstellen</h3>
+        <p>Noxium hat keine Konten und bewahrt keine Kopie deiner Wörter oder deines Musters auf, weder auf dem iPhone noch in iCloud noch bei uns. Es gibt kein Zurücksetzen per E-Mail: Eine App, die per E-Mail zurücksetzt, behält einen Weg zu deinen Daten, und den hat auch, wer dieses E-Mail-Konto kontrolliert.</p>
+        <h3>Wer sie findet, kann deinen Haupttresor öffnen</h3>
+        <p>Die Phrase ist ein vollständiger Schlüssel, kein Hinweis. Sie braucht weder Muster noch Face ID.</p>
+
+        <h2 id="when">Wann du sie brauchst</h2>
+        <h3>Du hast dein Muster vergessen</h3>
+        <p>Nimm die Phrase, leg dann unter <span class="path">Einstellungen › Muster ändern</span> ein neues Muster fest und behalte dieselbe Phrase. Wenn du das Muster änderst, wird nur der Tresorschlüssel neu verpackt.</p>
+        <h3>Du bist auf ein neues iPhone umgezogen</h3>
+        <p>Zeichne dein Muster auf dem Bildschirm zum Wiederherstellen, oder nimm die Phrase. Unser Ratgeber zum <a href="/de/guides/move-photo-vault-to-new-iphone">Umzug eines Foto-Tresors auf ein neues iPhone</a> erklärt den Rest.</p>
+        <h3>Face ID öffnet den Tresor nicht mehr</h3>
+        <p>Wenn du dem iPhone ein neues Gesicht oder einen neuen Finger hinzufügst, schaltet das den Face-ID-Schlüssel von Noxium ab, und das Muster wird wieder gebraucht. Wenn du es nicht mehr weißt, funktioniert die Phrase.</p>
+        <h3>Du bist aus einer anderen Tresor-App ausgesperrt</h3>
+        <p>Die Wiederherstellung hängt von dieser App ab. Unser Ratgeber <a href="/de/guides/forgot-photo-vault-password">Foto-Tresor-Passwort vergessen</a> geht die häufigen Fälle durch. Apples Album „Ausgeblendet“ hat kein eigenes Passwort: Es ist standardmäßig gesperrt und verlangt in Fotos eine Authentifizierung (<a href="https://support.apple.com/de-de/104987" rel="noopener">Apple Support</a>).</p>
 
         <h2 id="limits">Wovor schützt die Wiederherstellungs&shy;phrase nicht?</h2>
         <ul>
-          <li><strong>Beides verlieren.</strong> Vergisst du dein Muster und verlierst die Phrase, kann niemand den Tresor öffnen, weder wir noch Apple. Das ist der Preis für einen Tresor, den sonst niemand öffnen kann.</li>
-          <li><strong>Eine Phrase, die jemand findet.</strong> Eine Phrase auf Papier ist nur so sicher wie der Ort, an dem du sie aufbewahrst.</li>
-          <li><strong>Ein Tarntresor.</strong> Ein <a href="/de/guides/what-is-a-decoy-vault">Tarntresor</a> öffnet sich mit seinem eigenen, zweiten Muster. Merk dir dieses Muster separat.</li>
-          <li><strong>Eine gelöschte App ohne Backup.</strong> Die Phrase öffnet einen Tresor, der noch existiert. Ist die App gelöscht und gibt es kein verschlüsseltes iCloud-Backup, ist nichts mehr zum Öffnen da.</li>
+          <li><strong>Beides verlieren.</strong> Kein Muster und keine Phrase heißt kein Tresor. Das ist der Preis für einen Tresor, den sonst niemand öffnen kann.</li>
+          <li><strong>Eine Phrase, die jemand findet.</strong> Papier ist nur so sicher wie der Ort, an dem du es aufbewahrst.</li>
+          <li><strong>Jemand in deinem iCloud-Konto.</strong> Der verpackte Schlüssel der Phrase und das Salt liegen in deinem iCloud-Backup, also könnte jemand, der in das Konto gelangt ist, offline Phrasen durchprobieren. Gegen 8 zufällige Wörter ist das aussichtslos. Gegen eine Liedzeile vielleicht nicht.</li>
+          <li><strong>Ein Tresor, der ohne Phrase geblieben ist.</strong> Wurde die Einrichtung abgebrochen, gibt es keine Phrase, bis du in den Einstellungen eine erstellst.</li>
+          <li><strong>Eine gelöschte App ohne Backup.</strong> Die Phrase öffnet einen Tresor, der noch auf dem iPhone oder in iCloud existiert. Ist beides weg, gibt es nichts zu öffnen.</li>
         </ul>
 
         <h2 id="plans">Ist die Wiederherstellungs&shy;phrase kostenlos oder Pro?</h2>
-        <p>Bei der Einrichtung schreibst du in jedem Plan eine auf, kostenlos und mit Pro. Der kostenlose Plan umfasst 150 Fotos, 10 Videos, unbegrenzt Notizen, 1 Tarntresor sowie vollständiges iCloud-Backup und Wiederherstellen.</p>
+        <p>Kostenlos, in jedem Plan. Die Phrase gehört für alle zur Einrichtung, und <span class="path">Einstellungen › Wiederherstellungsphrase</span> hat laut Code der App keine Pro-Sperre. Der kostenlose Plan umfasst 150 Fotos, 10 Videos, unbegrenzt Notizen, 1 Tarntresor sowie vollständiges iCloud-Backup und Wiederherstellen.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">Nie ausgesperrt, nie von jemand anderem zurückgesetzt</p>
@@ -308,34 +405,41 @@
         <h2 id="faq">Häufige Fragen</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Ich habe mein Tresor-Passwort vergessen. Was kann ich tun?</span></span></summary>
-            <div class="faq-body"><p>In Noxium nimmst du die Wiederherstellungsphrase, die du bei der Einrichtung aufgeschrieben hast; sie öffnet deinen Tresor. Bei einer anderen Tresor-App schau in deren Hilfeseiten nach, wie sie die Wiederherstellung löst. Apples Album „Ausgeblendet“ öffnet sich mit Face ID oder Touch ID.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Ich habe mein Muster vergessen. Wie komme ich wieder in Noxium hinein?</span></span></summary>
+            <div class="faq-body"><p>Tippe auf dem Sperrbildschirm auf „Muster vergessen?“ und gib deine Wiederherstellungsphrase ein. Sie öffnet deinen Haupttresor.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Lässt sich ein Tresor-Passwort zurücksetzen?</span></span></summary>
-            <div class="faq-body"><p>Nicht in Noxium. Niemand kann ein Muster zurücksetzen, weder der Entwickler noch Apple. Apps, die ein Zurücksetzen anbieten, oft per E-Mail, können damit auch jeden hineinlassen, der dieses E-Mail-Konto kontrolliert.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Kann der Entwickler mein Muster zurücksetzen oder mir meine Phrase sagen?</span></span></summary>
+            <div class="faq-body"><p>Nein. Noxium hat keine Konten, und weder dein Muster noch deine Phrase wird irgendwo gespeichert. Niemand kann ein Muster zurücksetzen, weder der Entwickler noch Apple.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Wie finde ich mein Tresor-Passwort heraus?</span></span></summary>
-            <div class="faq-body"><p>Nachschlagen kannst du es nicht. Noxium speichert dein Muster nie, also kann es dir niemand zeigen. Nimm stattdessen deine Wiederherstellungsphrase.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Ist die Wiederherstellungsphrase von Noxium dasselbe wie eine Krypto-Seed-Phrase?</span></span></summary>
+            <div class="faq-body"><p>Sie nutzt dieselbe englische BIP-39-Liste mit 2.048 Wörtern, ist aber kein Wallet-Seed. Die 8 Wörter sind alle zufällig, ohne Prüfsummenwort, und sie durchlaufen Argon2id, um deinen Tresorschlüssel zu entsperren.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Kann der Entwickler von Noxium meinen Tresor wiederherstellen?</span></span></summary>
-            <div class="faq-body"><p>Nein. Noxium hat keine Konten und erfasst keine Daten, und dein Muster wird nie gespeichert. Genau deshalb ist die Phrase so wichtig.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Kann ich die Wiederherstellungsphrase bei der Einrichtung überspringen?</span></span></summary>
+            <div class="faq-body"><p>Der Einrichtungsbildschirm hat keine Taste zum Überspringen. Wurde die App geschlossen, bevor du eine gesichert hast, hat dein Tresor keine Phrase: Öffne Einstellungen › Wiederherstellungsphrase und erstelle eine.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Was ist eine Wiederherstellungsphrase bei einem Foto-Tresor?</span></span></summary>
-            <div class="faq-body"><p>Wörter, die du bei der Einrichtung aufschreibst und die den Tresor öffnen können, wenn du deinen Code vergisst. Anders als beim Zurücksetzen per E-Mail kann sie nur nutzen, wer die Wörter hat.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Kann ich meine Wiederherstellungsphrase noch einmal ansehen?</span></span></summary>
+            <div class="faq-body"><p>Nein. Noxium behält nur den verpackten Schlüssel, nicht die Wörter. Wenn du das Papier verloren hast, den Tresor aber noch öffnen kannst, erstelle unter Einstellungen › Wiederherstellungsphrase eine neue Phrase. Die alte funktioniert dann nicht mehr.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Spielen Groß- und Kleinschreibung oder Leerzeichen beim Eintippen eine Rolle?</span></span></summary>
+            <div class="faq-body"><p>Nein. Noxium wandelt die Phrase in Kleinbuchstaben um und verbindet die Wörter mit einfachen Leerzeichen, bevor sie verwendet wird. Eine vom Papier abgetippte Phrase mit Großbuchstaben oder einem zusätzlichen Leerzeichen funktioniert also trotzdem. Die Wörter und ihre Reihenfolge müssen stimmen.</p></div>
           </details>
         </div>
 
         <h2 id="sources">Quellen</h2>
         <ul>
-          <li><a href="https://support.apple.com/de-de/104987">Apple Support: Fotos mit dem Album „Ausgeblendet“ ausblenden</a>: Das Album „Ausgeblendet“ ist auf iPhone und iPad standardmäßig gesperrt und öffnet sich mit Face ID oder Touch ID. Geprüft am 29. November 2026.</li>
-          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a> (Englisch): gespeicherte Wiederherstellungscodes, die Nutzer für den Fall aufbewahren, dass ein anderer Weg hinein verloren ist. Geprüft am 29. November 2026.</li>
+          <li><a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki">BIP-39: Mnemonic code for generating deterministic keys</a> (Englisch): 11 Bit pro Wort als Index in eine Liste mit 2.048 Wörtern, und warum Wörter leichter aufzuschreiben oder vorzulesen sind als Binärwerte. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106: Argon2 memory-hard function</a> (Englisch): die Funktion Argon2id, mit der Noxium aus der Phrase einen Schlüssel macht. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium: password hashing (crypto_pwhash)</a> (Englisch): Argon2id Version 1.3, opslimit und memlimit sowie ein vorgeschriebenes zufälliges Salt. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a> (Englisch): Look-up Secrets wie gespeicherte Wiederherstellungscodes, aufbewahrt für den Fall, dass ein anderer Weg hinein verloren ist, und Sperrlisten häufig verwendeter, erwartbarer oder kompromittierter Passwörter. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://support.apple.com/de-de/104987">Apple Support: Fotos mit dem Album „Ausgeblendet“ ausblenden</a>: Das Album „Ausgeblendet“ ist standardmäßig gesperrt und verlangt zum Entsperren in Fotos eine Authentifizierung. Geprüft am 6. Dezember 2026.</li>
         </ul>
 
-        <p class="how-made"><em>So ist dieser Ratgeber entstanden: mit KI-Hilfe entworfen und dann von Inertia Projects, dem Entwickler von Noxium, anhand der obigen Quellen geprüft.</em></p>
+        <p class="how-made"><em>So ist diese Seite entstanden: mit KI-Hilfe entworfen und dann von Inertia Projects, dem Entwickler von Noxium, anhand des Codes der App und der obigen Quellen geprüft.</em></p>
         <p><em>Etwas falsch oder veraltet? Schreib an <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>, dann korrigieren wir es.</em></p>
       </article>
 
@@ -343,11 +447,16 @@
         <nav class="toc" aria-label="Inhaltsverzeichnis">
           <p class="toc-title">Auf dieser Seite</p>
           <ol>
-            <li><a href="#forgot">Tresor-Passwort vergessen</a></li>
-            <li><a href="#how">So funktioniert die Phrase</a></li>
-            <li><a href="#know">Lässt es sich nachschlagen?</a></li>
+            <li><a href="#what">Was eine Wiederherstellungsphrase ist</a></li>
+            <li><a href="#how">So funktioniert sie technisch</a></li>
+            <li><a href="#strength">88 Bit gegen Muster oder PIN</a></li>
+            <li><a href="#own">Eine eigene Phrase wählen</a></li>
+            <li><a href="#setup">Einrichten</a></li>
             <li><a href="#store">Wo du sie aufbewahrst</a></li>
+            <li><a href="#can">Was sie kann und was nicht</a></li>
+            <li><a href="#when">Wann du sie brauchst</a></li>
             <li><a href="#limits">Wovor sie nicht schützt</a></li>
+            <li><a href="#plans">Kostenlos oder Pro</a></li>
             <li><a href="#faq">Häufige Fragen</a></li>
             <li><a href="#sources">Quellen</a></li>
           </ol>

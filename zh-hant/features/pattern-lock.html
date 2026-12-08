@@ -41,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="zh_TW">
   <meta property="article:published_time" content="2026-11-22">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-08">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="圖形鎖照片保險庫：Noxium 如何運作">
   <meta name="twitter:description" content="Noxium 用經過 25 顆螺栓中至少 6 顆的圖形打開。圖形如何變成金鑰、共有多少種圖形，以及怎麼選一個強的圖形。">
@@ -90,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/zh-hant/features/pattern-lock",
         "image": "https://getnoxium.app/assets/guides/noxium-lock.jpg",
         "datePublished": "2026-11-22",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-08",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -137,7 +137,7 @@
             "name": "圖形鎖比 PIN 碼安全嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "如果圖形夠長又不規則，就有可能。從 25 顆螺栓中依序選 6 顆，最多有 127,512,000 種排列，而 4 位數 PIN 碼只有 10,000 種。但研究顯示，人們常選好猜的圖形，而好猜的圖形比隨機的 PIN 碼還弱。"
+              "text": "如果圖形夠長又不規則，可以更安全。Noxium 的板子允許 19,174,112 種可畫出的 6 顆螺栓圖形，4 位數 PIN 碼則只有 10,000 組。但人們常選容易預測的圖形，而這些圖形比隨機的 PIN 碼更弱。"
             }
           },
           {
@@ -145,7 +145,7 @@
             "name": "我的圖形會儲存在手機上嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "不會。Noxium 從不儲存你的圖形。每次你畫圖形時，它都會透過 Argon2id 把圖形轉換成金鑰，只有正確的圖形才能產生解密保險庫的金鑰。"
+              "text": "不會。Noxium 從不儲存你的圖形。每次你畫圖形時，Argon2id 會把它變成一把金鑰，只有正確的金鑰能解開保險庫金鑰。"
             }
           },
           {
@@ -153,23 +153,31 @@
             "name": "忘記圖形怎麼辦？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "使用你在設定時抄下的復原短語，它可以打開你的保險庫。沒有人能重置圖形：我們不能，Apple 也不能。如果是其他 App，請看 忘記照片保險庫密碼 。"
+              "text": "在鎖定畫面點一下「忘記圖形？」，輸入你在設定時抄下的復原短語，就能打開主要保險庫。沒有人能重設圖形：我們不行，Apple 也不行。其他 App 的情況，請見 忘記照片保險庫密碼 。"
             }
           },
           {
             "@type": "Question",
-            "name": "可以用 Face ID 取代圖形嗎？",
+            "name": "更改圖形會重新加密我的照片嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "主要保險庫可以：Face ID 能打開它。但你仍然需要一個圖形，因為你的金鑰來自圖形，而偽裝保險庫用它自己的圖形打開。"
+              "text": "不會。設定 › 鎖定 › 更改圖形只會用你的新圖形重新包住保險庫金鑰。檔案和它們的金鑰維持原樣。"
             }
           },
           {
             "@type": "Question",
-            "name": "換新 iPhone 時需要同一個圖形嗎？",
+            "name": "可以用 Face ID 代替圖形嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "需要。Noxium 會把保險庫的加密副本備份到你自己的 iCloud。在新的 iPhone 上畫出你的圖形，保險庫就會回復。"
+              "text": "主要保險庫可以：Face ID 能打開它。但你仍然需要圖形，因為你的金鑰來自圖形，而偽裝保險庫只能用它自己的圖形打開。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "換新 iPhone 需要同一個圖形嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "需要。在新的 iPhone 上畫出你的圖形，或輸入復原短語，加密的 iCloud 備份就會回復。"
             }
           }
         ]
@@ -236,34 +244,68 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>功能</p>
         <h1>圖形鎖：Noxium 用一個形狀打開，而不是 PIN 碼</h1>
         <!-- build:byline -->
-        <p class="byline"><span>作者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>發表於<time datetime="2026-11-22">2026年11月22日</time></span><span aria-hidden="true">·</span><span>最後更新：<time datetime="2026-12-03">2026年12月3日</time></span></p>
+        <p class="byline"><span>作者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>發表於<time datetime="2026-11-22">2026年11月22日</time></span><span aria-hidden="true">·</span><span>最後更新：<time datetime="2026-12-08">2026年12月8日</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">簡短回答</span>
-          <p>在由 25 顆螺栓組成的 5×5 螺栓板上，畫出一個至少經過 6 顆螺栓的圖形，Noxium 就會打開。圖形不是擋在照片前面的一道畫面：Noxium 會透過 Argon2id 把圖形變成解密照片的金鑰，圖形本身從不儲存。主要保險庫可以用 Face ID 打開。圖形的強度取決於它有多難預測，所以請用超過 6 顆螺栓，並避開字母和簡單的形狀。</p>
+          <p>在有 25 顆螺栓的 5×5 螺栓板上，畫出經過至少 6 顆螺栓的圖形，Noxium 就會打開。圖形不是擋在照片前面的一道畫面：Argon2id 會把它變成一把金鑰，用來解開你的保險庫金鑰，而圖形本身從不儲存。畫錯圖形，什麼都打不開。主要保險庫也能用 Face ID 打開。圖形的強度取決於它有多難預測，所以請用 8 顆以上的螺栓，並避開字母和簡單的形狀。</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>圖形鎖照片保險庫的打開方式，是畫出一個形狀，而不是輸入 PIN 碼。在我們開發的照片保險庫 Noxium 裡，這個形狀要經過 25 顆螺栓中的至少 6 顆，而且它會被轉換成保險庫的加密金鑰，而不是拿去和一份儲存的副本比對。這一頁寫給正在考慮圖形是否足以保護私密照片的人：Noxium 的鎖如何運作、怎麼選一個強的圖形，以及圖形保護不了什麼。</p>
+        <p>圖形鎖照片保險庫，是畫出一個形狀來打開，而不是輸入 PIN 碼。在我們開發的照片保險庫 Noxium 裡，這個形狀要經過 25 顆螺栓中至少 6 顆，而且它解開的不是一道畫面：它會變成打開保險庫的加密金鑰。這一頁寫給正在考慮用圖形保護私密照片的人：它如何運作、共有多少種圖形，以及它保護不了什麼。</p>
 
-        <h2 id="how">Noxium 的圖形鎖如何運作？</h2>
-        <p>你的圖形會在 iPhone 上變成一把金鑰，而這把金鑰負責解密保險庫。Noxium 從不儲存圖形，所以沒有任何儲存的副本可以拿來比對，也沒有副本可偷。</p>
-        <ol class="steps">
-          <li><strong>你畫出圖形。</strong>螺栓板上有 25 顆螺栓，排成 5 列、每列 5 顆。圖形至少要經過其中 6 顆。</li>
-          <li><strong>圖形變成金鑰。</strong>Noxium 用 libsodium 函式庫中的 Argon2id 處理圖形。Argon2id 是一種密碼雜湊函式，刻意設計得很慢、又需要大量記憶體，讓攻擊者每猜一次都得付出實際的時間和硬體成本（<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>）。libsodium 也把同一個函式描述為從低熵輸入（例如密碼）推導出金鑰的方法（<a href="https://doc.libsodium.org/password_hashing/default_phf" rel="noopener">libsodium 文件</a>）。</li>
-          <li><strong>金鑰打開你的檔案。</strong>保險庫裡的所有內容都用 Apple CryptoKit 的 AES-256-GCM 封存。金鑰正確，照片就會打開；金鑰錯誤，什麼都解不開。</li>
-        </ol>
-        <p>這就是它和只會把普通檔案藏起來的鎖定畫面不同的地方：沒有你的圖形產生的金鑰，Noxium 的資料就算被複製走也毫無用處。想用淺白的方式了解背後的概念，請讀<a href="/zh-hant/guides/how-encrypted-photo-vaults-work">加密照片保險庫如何運作</a>。</p>
+        <h2 id="what">什麼是圖形加密？</h2>
+        <p>圖形加密的意思是：你畫的圖形就是產生加密金鑰的祕密，而不是由 App 核對的密碼。沒有正確的圖形，資料就一直是密文，即使有人複製了每一個檔案也一樣。</p>
+        <p>許多鎖定畫面則是儲存一組 PIN 碼或它的雜湊值，再拿你輸入的內容和這份副本比對。比對成功後顯示的檔案，其實一直都是可讀的，所以從備份讀取檔案的人根本不需要 PIN 碼。圖形加密沒有可供比對的副本，畫面背後也沒有任何可讀的東西。</p>
+        <p>Noxium 是這樣做的：你的圖形會經過 Argon2id，這是一個刻意設計得很慢、又很吃記憶體的函式，其結果會解開一把隨機的保險庫金鑰，由它解密你的照片。圖形本身從不儲存。從圖形到照片的完整流程，請見 <a href="/features/security-architecture">Noxium 的安全架構</a>。</p>
+
+        <h2 id="how">內部如何運作</h2>
+        <p>每次畫圖形都會執行五個步驟。最慢的一步是 Argon2id，依開發者自己的測量，在 iPhone 12 上約需半秒。</p>
+
+        <h3>步驟 1：在 5×5 板上畫圖形</h3>
+        <p>板上有 25 顆螺栓，排成 5 列、每列 5 顆，從左上角開始逐列編號為 0 到 24。圖形必須經過至少 6 顆螺栓，同一顆螺栓不能用兩次。如果你的線正好經過一顆還沒用過的螺栓，Noxium 會自動幫你加上它，就像 Android 的圖形鎖一樣。從左上角畫到右上角的一條線，會得到 5 顆螺栓，而不是 2 顆。線上沒有剛好落著螺栓的跳躍，例如橫向兩格、向下一格，則不會加上任何螺栓。</p>
         <figure class="shot">
           <img src="/assets/guides/noxium-lock.jpg" alt="Noxium 的鎖定畫面：5×5 螺栓板上，以紅色畫出一個經過 6 顆螺栓的圖形" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>鎖定畫面：畫過 25 顆螺栓中的至少 6 顆。這張截圖拍攝於 App 從 Darkroom 改名之前。</figcaption>
+          <figcaption>鎖定畫面：畫出經過 25 顆螺栓中至少 6 顆的圖形。這張截圖是在 App 從 Darkroom 改名之前拍攝的。</figcaption>
         </figure>
 
-        <h2 id="strength">總共有多少種圖形？</h2>
-        <p>理論上，比任何 4 位數 PIN 碼能提供的還多。從 25 顆螺栓中依序選出 6 顆不同的螺栓，共有 25 × 24 × 23 × 22 × 21 × 20 = 127,512,000 種排列。不是每一種排列都能一筆畫完，所以 6 顆螺栓圖形的實際數量低於這個上限。每多一顆螺栓，上限就再翻好幾倍：</p>
+        <h3>步驟 2：圖形變成一份有順序的清單</h3>
+        <p>Noxium 會把圖形寫成你經過螺栓的順序編號，前面加上版本標記，例如 <code>v1:20-16-11-7-8-4</code>。同樣的螺栓換個順序，就是另一個圖形、另一把金鑰。相簿圖形和輸入的短語各有自己的前綴，所以永遠不會和圖形產生相同的輸入。</p>
+
+        <h3>步驟 3：Argon2id 把它延展成金鑰</h3>
+        <p>編碼後的圖形會經過 Argon2id，使用 libsodium 的 <code>argon2id13</code>（Argon2id 1.3 版）。Noxium 的設定是在 64 MiB 記憶體上執行 3 次運算，搭配隨機的 16 位元組鹽值，輸出 32 位元組。Argon2id 需要大量記憶體（memory-hard）：每次猜測都得填滿這些記憶體，所以猜測會讓攻擊者付出時間和硬體成本（<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>）。運算次數、記憶體、鹽值長度和輸出長度，都與 RFC 9106 為記憶體受限環境建議的第二個選項相同；RFC 的這個選項還列出 4 條平行通道。</p>
+        <p>鹽值在每次安裝時建立一次，保存在 App 的資料庫和你的 iCloud 備份中。同一個圖形在別人的 iPhone 上會產生不同的金鑰，所以沒有人能事先算好常見圖形的金鑰。<a href="/features/shared-vaults">共享保險庫</a>有自己的鹽值。參數會隨每個保險庫一起記錄，以後可以再調高。</p>
+
+        <h3>步驟 4：金鑰解開保險庫金鑰</h3>
+        <p>Argon2id 的輸出，也就是圖形金鑰，不會直接解密照片。每個保險庫都有一把隨機的 256 位元保險庫金鑰，由圖形金鑰把它「包起來」：保險庫金鑰在圖形金鑰之下以 AES-256-GCM 加密，附帶 12 位元組的 nonce 和 16 位元組的驗證標籤。代表金鑰用途的標記會以關聯資料的形式綁在一起，所以包起來的保險庫金鑰無法冒充檔案金鑰或相簿金鑰。GCM 是經過驗證的加密（<a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D</a>）：圖形金鑰錯了，標籤檢查就會失敗。要分辨對錯，不需要任何儲存的雜湊值。</p>
+        <p>接著，保險庫金鑰再解開每個項目各自的檔案金鑰，由檔案金鑰解密照片。</p>
+
+        <h3>步驟 5：Noxium 逐一嘗試裝置上的每個保險庫</h3>
+        <p>Noxium 只推導一次金鑰，再拿它去嘗試 iPhone 上每個保險庫的標頭；即使某個保險庫已經吻合，也會繼續嘗試其餘的保險庫，讓解鎖所花的時間透露不出是哪個保險庫被打開、總共有幾個。App 從不列出保險庫。畫錯圖形什麼都打不開，只會讓錯誤次數加一。正因如此，<a href="/features/hidden-vaults">隱藏保險庫</a>才不會在鎖定畫面上留下痕跡。</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>畫圖形</strong><span>25 顆中選 6 顆以上，中間的螺栓會自動加上</span></li>
+            <li><strong>編碼</strong><span>依序排列的螺栓編號，例如 v1:20-16-11-7-8-4</span></li>
+            <li><strong>Argon2id</strong><span>3 次運算、64 MiB、每次安裝的 16 位元組鹽值、32 位元組金鑰</span></li>
+            <li><strong>解開</strong><span>AES-256-GCM 打開隨機的保險庫金鑰，或是失敗</span></li>
+            <li><strong>打開</strong><span>逐一嘗試每個保險庫；吻合的就打開，其他什麼都不顯示</span></li>
+          </ol>
+          <figcaption>從你的指尖到你的照片。圖形和圖形金鑰都不會儲存。</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>板上的螺栓</dt><dd>25</dd></div>
+          <div><dt>每個圖形最少螺栓數</dt><dd>6</dd></div>
+          <div><dt>每次猜測的記憶體</dt><dd>64 MiB</dd></div>
+          <div><dt>Argon2id 運算次數</dt><dd>3</dd></div>
+        </dl>
+
+        <h2 id="strength">總共能畫出多少種圖形？</h2>
+        <p>遠比 PIN 碼多，但比單純計算的結果少。從 25 顆螺栓中依序選出 6 顆不同的螺栓，共有 25 × 24 × 23 × 22 × 21 × 20 = 127,512,000 種排列。這是上限，而每多一顆螺栓，上限就再翻好幾倍：</p>
         <!-- build:chart-patterns -->
         <figure class="chart" id="chart-patterns">
           <table class="chart-table">
@@ -280,41 +322,80 @@
           <figcaption>單純計算；圖形那幾列是上限，因為不是每個順序都能一筆畫出。 長條採用對數刻度：往右每一格，密碼數多 10 倍。</figcaption>
         </figure>
         <!-- /build:chart-patterns -->
-        <p>這些數字算的是可能有多少種，而不是人們實際會選什麼。一項針對 Android 3×3 圖形鎖的研究發現，在收集到的圖形中，有一半的實際圖形大約和隨機的 3 位數 PIN 碼一樣容易破解，而且左上角是常見的起點（<a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf" rel="noopener">Aviv、Maguire 與 Luning Prak，USEC 2016</a>）。Noxium 的螺栓板比較大，但人還是一樣。好猜的形狀，早在大數字派上用場之前就會被猜中。</p>
+        <p>步驟 1 的「自動加上中間螺栓」規則會讓實際數量變少。直接跳過一顆未使用螺栓的排列畫不出來，因為 Noxium 會把那顆螺栓加上去。我們數了規則允許的每一個圖形：剛好 6 顆螺栓的圖形有 19,174,112 種，約為上限的 15%；7 顆有 261,248,096 種，約 11%；8 顆有 3,428,210,784 種，約 8%。用同樣的方法數 Android 的 3×3 格線（4 到 9 個點），結果是 389,112 種，仍是 6 位數 PIN 碼 1,000,000 種組合的 19 倍。</p>
+        <p>這些是「可能」的數量，不是大家實際會選的數量。一項針對 Android 3×3 圖形鎖的研究發現，在收集到的圖形中有一半，人們實際使用的圖形大約和隨機的 3 位數 PIN 碼一樣容易破解，而且左上角是常見的起點（<a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf" rel="noopener">Aviv、Maguire 與 Luning Prak，USEC 2016</a>）。板子變大，人不會跟著改變：可預測的形狀，早在大數字派上用場之前就會被破解。</p>
+
+        <h2 id="stored">哪些會儲存，哪些不會</h2>
+        <p>圖形不會儲存在任何地方。但儲存下來的資料足以測試一次猜測，所以圖形必須難以猜中。</p>
+        <h3>你的圖形和圖形金鑰</h3>
+        <p>兩者都不會寫入儲存空間、鑰匙圈或 iCloud。</p>
+        <h3>在這部 iPhone 上</h3>
+        <p>App 的資料庫存有鹽值、Argon2id 參數、每個保險庫包起來的金鑰，以及錯誤次數計數器。資料庫檔案採用 iOS 資料保護類別「Complete Until First User Authentication」（在使用者首次認證前受到保護）。</p>
+        <h3>在你的 iCloud 裡</h3>
+        <p>備份開啟時（預設為開啟），你的私人 iCloud 會存放鹽值、參數和每個保險庫包起來的金鑰，讓新的 iPhone 能用你的圖形回復。所有會上傳的內容，請見 <a href="/zh-hant/features/encrypted-icloud-backup">加密的 iCloud 備份</a>。</p>
+        <h3>在鑰匙圈裡（只在開啟 Face ID 時）</h3>
+        <p>主要保險庫的金鑰，綁定這部裝置和你目前的 Face ID。詳情見下文。</p>
+
+        <h2 id="backoff">畫錯圖形之後會怎樣？</h2>
+        <p>Noxium 會在鎖定畫面上拖慢一再畫錯的圖形。從第 5 次畫錯開始，每畫錯一次，板子就鎖住 30 秒。從第 10 次開始，要等 5 分鐘。從第 15 次開始，要等 30 分鐘。鎖定畫面會顯示「嘗試次數過多」和需要等待的時間。從 iCloud 回復時畫錯的圖形也會計入。用圖形或 Face ID 打開保險庫後，次數會歸零。</p>
+        <div class="callout is-warn">
+          <span class="callout-title">等待時間保護的是鎖定畫面，不是你資料的副本</span>
+          <p>錯誤次數計數器在 App 裡。拿到鹽值和一把包起來的金鑰副本的人，例如從他闖入的 iCloud 帳號取得，可以在自己的硬體上執行 Argon2id，完全沒有計數器。面對這種情況，只有兩件事有用：Argon2id 為每次猜測加上的成本，以及你的圖形有多難預測。以開發者測得的每次半秒計算，用一部 iPhone 12 試完全部 19,174,112 種 6 顆螺栓圖形約需 111 天；擁有大量機器的攻擊者可以平行運算，所以請把這當成示意，而不是保證。試試我們的 <a href="/free-tools/passcode-crack-time">密碼破解時間計算機</a>，看看猜測速度會如何改變結果。</p>
+        </div>
 
         <h2 id="choose">怎麼選一個強的圖形？</h2>
-        <p>用超過 6 顆螺栓、改變方向，並避開任何認識你的人可能猜到的東西。</p>
+        <p>用超過 6 顆螺栓、經常改變方向，並避開任何認識你的人可能猜到的東西。</p>
         <ul>
-          <li><strong>用 8 顆以上的螺栓。</strong>每多一顆螺栓，可能的圖形數量就翻好幾倍。</li>
-          <li><strong>不要從左上角開始。</strong>在圖形鎖的研究中，這是很常見的起點。</li>
-          <li><strong>改變方向，並與自己畫過的線交叉。</strong>從左到右、從上到下的直線，是別人最先會試的。</li>
-          <li><strong>別用字母、姓名縮寫和外框。</strong>L、Z、正方形或你的姓名縮寫，都是顯而易見的猜測。NIST 的密碼指引對文字密碼也有同樣的看法：常見、可預期的值應該拒絕（<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>）。</li>
-          <li><strong>每個保險庫用不同的圖形。</strong><a href="/zh-hant/guides/what-is-a-decoy-vault">偽裝保險庫</a>用第二個圖形打開，所以兩個圖形要完全不像。</li>
+          <li><strong>用到 8 顆以上的螺栓。</strong>可畫出的 8 顆螺栓圖形，數量約為 6 顆的 179 倍。</li>
+          <li><strong>別依賴自動加上的螺栓。</strong>橫越一整列的直線會得到 5 顆螺栓，但那只是明顯的一筆。</li>
+          <li><strong>使用線上沒有螺栓的跳躍。</strong>像西洋棋的騎士那樣橫向兩格、向下一格，是允許的，而且只會加上你選的那顆螺栓。</li>
+          <li><strong>不要從左上角開始。</strong>在圖形鎖的研究中，這是常見的起點。</li>
+          <li><strong>別用字母、姓名縮寫和輪廓。</strong>L、Z、方形或你的姓名縮寫，都是最先被試的形狀。NIST 對文字密碼也有同樣的看法：常見、可預期的值應該被拒絕（<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>）。</li>
           <li><strong>不要沿用 iPhone 密碼的形狀。</strong>就算有人知道其中一個，也不該因此知道另一個。</li>
         </ul>
 
-        <h2 id="setup">怎麼設定？Face ID 又扮演什麼角色？</h2>
-        <p>你在設定 Noxium 時選定圖形，設定的最後一步是抄下一段復原短語。</p>
+        <h2 id="when">什麼時候適合用圖形鎖</h2>
+        <h3>在別人看得到的地方打開</h3>
+        <p>圖形很容易被人從背後看去。在公共場合請用 Face ID；iPhone 這邊的設定，可參考我們的 <a href="/zh-hant/guides/lock-photos-iphone-face-id">用 Face ID 鎖住照片</a> 指南。</p>
+        <h3>擁有不只一個保險庫</h3>
+        <p>每個保險庫都用自己的圖形打開，而 Noxium 會拒絕已經能打開 iPhone 上另一個保險庫的圖形。偽裝保險庫就是這樣運作的：請閱讀 <a href="/zh-hant/guides/what-is-a-decoy-vault">什麼是偽裝保險庫</a>，並讓它的圖形和真正的圖形完全不像。</p>
+        <h3>只鎖住一本相簿</h3>
+        <p><a href="/features/album-patterns">相簿圖形</a>（Pro）會替一本相簿再加一個圖形。它經過同樣的 Argon2id 設定，並包住那本相簿自己的金鑰。</p>
+
+        <h2 id="setup">怎麼設定？</h2>
+        <p>你第一次打開 Noxium 時選定圖形，設定的最後一步是一段復原短語。</p>
         <ol class="steps">
-          <li><strong>畫出你的圖形。</strong>至少經過 6 顆螺栓。越長越好。</li>
-          <li><strong>抄下你的復原短語。</strong>萬一忘了圖形，<a href="/zh-hant/features/recovery-phrase">復原短語</a>可以打開你的保險庫。沒有人能重置圖形：我們不能，Apple 也不能。</li>
-          <li><strong>決定是否使用 Face ID。</strong>主要保險庫可以用 Face ID 打開，這樣在可能有人偷看的場合，就不必每次都畫圖形。</li>
+          <li><strong>設定圖形。</strong>畫出至少 6 顆螺栓（「第 1 步，共 2 步」），再畫一次相同的圖形（「第 2 步，共 2 步」）。</li>
+          <li><strong>決定是否使用 Face ID。</strong>Noxium 會問「要使用 Face ID 嗎？」。點一下「使用 Face ID」或「稍後」；之後可以在 <span class="path">設定 › 鎖定 › Face ID</span> 更改。</li>
+          <li><strong>抄下復原短語。</strong><a href="/zh-hant/features/recovery-phrase">復原短語</a>是主要保險庫的第二把鑰匙，留給你忘記圖形的那一天。</li>
         </ol>
-        <p>Face ID 是一種便利功能，不能取代圖形。Apple 表示，Face ID 資料不會離開裝置，也絕不會備份到 iCloud。Apple 也列出 iPhone 會改為要求輸入密碼的情況，例如重新開機後、超過 48 小時沒有解鎖，或臉部比對失敗 5 次後（<a href="https://support.apple.com/zh-tw/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>）。保險庫背後的金鑰仍然來自你的圖形，所以選圖形時，請當作 Face ID 不存在。偽裝保險庫則用它自己的圖形打開。</p>
+        <h3>更改圖形</h3>
+        <p>打開保險庫，前往 <span class="path">設定 › 鎖定 › 更改圖形</span>，把新圖形畫兩次。Noxium 會用新的圖形金鑰重新包住保險庫金鑰。因為保險庫金鑰不變，檔案不會重新加密；同樣的原因，Face ID 也能繼續使用。備份開啟時，含有新包金鑰的保險庫標頭會排入上傳佇列，所以新的 iPhone 會用新圖形回復。</p>
+        <h3>如果畫圖形對你有困難</h3>
+        <p>鎖定畫面上的 <span class="path">忘記圖形？</span> 按鈕，讓你輸入復原短語來代替畫圖形。它會打開主要保險庫，並計入同一個錯誤次數上限。</p>
+
+        <div class="callout is-warn">
+          <span class="callout-title">沒有人能重設圖形</span>
+          <p>沒有儲存的圖形可以重設，伺服器上也沒有你金鑰的副本：我們沒有，Apple 也沒有。如果你忘了圖形，又弄丟了復原短語，保險庫就打不開了。</p>
+        </div>
+
+        <h2 id="faceid">Face ID 扮演什麼角色？</h2>
+        <p>Face ID 是通往主要保險庫的捷徑，不是圖形的替代品。開啟後，主要保險庫的金鑰會以「僅限此裝置」的項目存入 iOS 鑰匙圈；這個項目要求已設定密碼，並附有一條綁定你目前 Face ID 註冊資料的存取規則。Apple 表示，這類項目不會同步到 iCloud 鑰匙圈、不會被備份，移除密碼時就會被捨棄；而綁定註冊資料的規則，能防止別人加入自己的生物辨識資料來取得項目（<a href="https://support.apple.com/guide/security/keychain-data-protection-secb0694df1a/web" rel="noopener">Apple Platform Security</a>）。用 Noxium 在設定時的話來說：「如果有人在這部 iPhone 上加入臉孔，你就需要再次使用圖形。」</p>
+        <p>Face ID 只會打開主要保險庫，絕不會打開偽裝保險庫。為了讓每個保險庫看起來都一樣，每個保險庫的設定裡都有這個開關，但只有主要保險庫會儲存金鑰。Apple 表示，Face ID 資料從不離開裝置；重新開機後，或臉部比對失敗 5 次後，iPhone 會要求輸入密碼（<a href="https://support.apple.com/zh-tw/102381" rel="noopener">Apple 支援</a>）。</p>
 
         <h2 id="limits">圖形鎖保護不了什麼？</h2>
-        <p>圖形的私密程度，取決於你畫它的那一刻。以下是它的限制：</p>
+        <p>圖形的私密程度取決於你畫它的那一刻，強度則取決於它有多難預測。</p>
         <ul>
-          <li><strong>有人在旁邊看。</strong>圖形比 PIN 碼更容易被人從肩膀後方看清楚。請把螢幕轉開，或在公共場合使用 Face ID。</li>
-          <li><strong>指痕。</strong>螢幕上的指紋痕跡可能洩露你輸入的內容。NIST 的行動威脅目錄列出了這種攻擊，並建議經常清潔螢幕（<a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html" rel="noopener">NIST Mobile Threat Catalogue, AUT-4</a>）。</li>
-          <li><strong>太短或太明顯的圖形。</strong>Argon2id 讓每次猜測都變慢，但 Z 仍然是最先被猜的形狀之一。</li>
-          <li><strong>被迫打開。</strong>沒有任何鎖擋得住逼你畫出圖形的人。這正是偽裝保險庫的用途。</li>
-          <li><strong>已經打開的保險庫。</strong>保險庫解鎖期間，任何拿著手機的人都看得到你看到的內容。保險庫開著時，別把手機交給別人。</li>
-          <li><strong>保險庫外的副本。</strong>留在「照片」App 裡的原始檔、截圖和輸出的檔案，都不受你的圖形保護。</li>
+          <li><strong>有人在看。</strong>圖形比 PIN 碼更容易被人從背後看去。</li>
+          <li><strong>指紋痕跡。</strong>螢幕上的指痕可能洩露你畫了什麼；NIST 建議經常擦拭螢幕（<a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html" rel="noopener">NIST Mobile Threat Catalogue, AUT-4</a>）。</li>
+          <li><strong>離線猜測。</strong>能進入你 iCloud 帳號的人，可以拿備份測試圖形，完全沒有等待時間。Argon2id 讓每次猜測都很昂貴；但短的或明顯的圖形還是會最先被破解。</li>
+          <li><strong>你的復原短語。</strong>它是主要保險庫的第二把鑰匙。找到它的人不需要你的圖形。</li>
+          <li><strong>被迫打開。</strong>沒有任何鎖擋得住強迫你畫出圖形的人。這正是偽裝保險庫或 <a href="/zh-hant/features/emergency-erase">緊急清除</a> 的用途。</li>
+          <li><strong>保險庫以外的副本。</strong>留在「照片」App 裡的原始檔、截圖和匯出的檔案，都不受你的圖形保護。</li>
         </ul>
 
         <h2 id="plans">圖形鎖是免費還是 Pro？</h2>
-        <p>不論免費版或 Pro，每個 Noxium 保險庫都用圖形打開。免費版包含 150 張照片、10 個影片、不限數量的備忘錄、1 個偽裝保險庫，以及完整的 iCloud 備份與回復。Noxium Pro 加入不限數量的項目和相簿圖形（替單一相簿另設一個圖形），另外還有緊急清除圖形、iPhone 和 iPad 同步、自訂 App 圖像和共享保險庫。</p>
+        <p>不論免費版或 Pro，每個 Noxium 保險庫都用圖形打開。免費版包含 150 張照片、10 個影片、不限數量的備忘錄、1 個偽裝保險庫，以及完整的 iCloud 備份與回復。Noxium Pro 加入不限數量的項目和相簿圖形，另外還有緊急清除、iPhone 和 iPad 同步、自訂 App 圖像和共享保險庫。</p>
 
         <div class="cta-card">
           <p class="cta-card-title">鎖本身，就是鑰匙</p>
@@ -329,36 +410,43 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>圖形鎖比 PIN 碼安全嗎？</span></span></summary>
-            <div class="faq-body"><p>如果圖形夠長又不規則，就有可能。從 25 顆螺栓中依序選 6 顆，最多有 127,512,000 種排列，而 4 位數 PIN 碼只有 10,000 種。但研究顯示，人們常選好猜的圖形，而好猜的圖形比隨機的 PIN 碼還弱。</p></div>
+            <div class="faq-body"><p>如果圖形夠長又不規則，可以更安全。Noxium 的板子允許 19,174,112 種可畫出的 6 顆螺栓圖形，4 位數 PIN 碼則只有 10,000 組。但人們常選容易預測的圖形，而這些圖形比隨機的 PIN 碼更弱。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>我的圖形會儲存在手機上嗎？</span></span></summary>
-            <div class="faq-body"><p>不會。Noxium 從不儲存你的圖形。每次你畫圖形時，它都會透過 Argon2id 把圖形轉換成金鑰，只有正確的圖形才能產生解密保險庫的金鑰。</p></div>
+            <div class="faq-body"><p>不會。Noxium 從不儲存你的圖形。每次你畫圖形時，Argon2id 會把它變成一把金鑰，只有正確的金鑰能解開保險庫金鑰。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>忘記圖形怎麼辦？</span></span></summary>
-            <div class="faq-body"><p>使用你在設定時抄下的復原短語，它可以打開你的保險庫。沒有人能重置圖形：我們不能，Apple 也不能。如果是其他 App，請看<a href="/zh-hant/guides/forgot-photo-vault-password">忘記照片保險庫密碼</a>。</p></div>
+            <div class="faq-body"><p>在鎖定畫面點一下「忘記圖形？」，輸入你在設定時抄下的復原短語，就能打開主要保險庫。沒有人能重設圖形：我們不行，Apple 也不行。其他 App 的情況，請見 <a href="/zh-hant/guides/forgot-photo-vault-password">忘記照片保險庫密碼</a>。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>可以用 Face ID 取代圖形嗎？</span></span></summary>
-            <div class="faq-body"><p>主要保險庫可以：Face ID 能打開它。但你仍然需要一個圖形，因為你的金鑰來自圖形，而偽裝保險庫用它自己的圖形打開。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>更改圖形會重新加密我的照片嗎？</span></span></summary>
+            <div class="faq-body"><p>不會。設定 › 鎖定 › 更改圖形只會用你的新圖形重新包住保險庫金鑰。檔案和它們的金鑰維持原樣。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>換新 iPhone 時需要同一個圖形嗎？</span></span></summary>
-            <div class="faq-body"><p>需要。Noxium 會把保險庫的加密副本備份到你自己的 iCloud。在新的 iPhone 上畫出你的圖形，保險庫就會回復。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>可以用 Face ID 代替圖形嗎？</span></span></summary>
+            <div class="faq-body"><p>主要保險庫可以：Face ID 能打開它。但你仍然需要圖形，因為你的金鑰來自圖形，而偽裝保險庫只能用它自己的圖形打開。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>換新 iPhone 需要同一個圖形嗎？</span></span></summary>
+            <div class="faq-body"><p>需要。在新的 iPhone 上畫出你的圖形，或輸入復原短語，加密的 iCloud 備份就會回復。</p></div>
           </details>
         </div>
 
         <h2 id="sources">資料來源</h2>
         <ul>
-          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>：Argon2id 需要大量記憶體（memory-hard），設計目的是提高暴力猜測的成本。2026 年 11 月 29 日查詢。</li>
-          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium documentation, the pwhash API</a>：Argon2id 是 libsodium 的預設函式，能從低熵輸入推導出金鑰。2026 年 11 月 29 日查詢。</li>
-          <li><a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf">Aviv, Maguire and Luning Prak, "Analyzing the Impact of Collection Methods and Demographics for Android's Pattern Unlock", USEC 2016</a>：在一半的資料中，使用者自選的圖形強度約等於隨機的 3 位數 PIN 碼；從左上角開始很常見。2026 年 11 月 29 日查詢。</li>
-          <li><a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html">NIST Mobile Threat Catalogue, AUT-4</a> 和 <a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>：利用指痕的攻擊與清潔螢幕；拒絕常見、可預期的密碼。2026 年 11 月 29 日查詢。</li>
-          <li><a href="https://support.apple.com/zh-tw/102381">Apple Support: About Face ID advanced technology</a>：Face ID 資料留在裝置上，以及 iPhone 何時會改為要求輸入密碼。2026 年 11 月 29 日查詢。</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>：Argon2id 需要大量記憶體（memory-hard）；建議的鹽值長度與參數選項。2026 年 12 月 6 日查詢。</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium documentation, the pwhash API</a>：從低熵輸入推導金鑰；<code>argon2id13</code> 即 Argon2id 1.3 版。2026 年 12 月 6 日查詢。</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D</a>：GCM 是含關聯資料的驗證加密。2026 年 12 月 6 日查詢。</li>
+          <li><a href="https://support.apple.com/guide/security/keychain-data-protection-secb0694df1a/web">Apple Platform Security, Keychain data protection</a>：「僅限此裝置」項目，以及綁定生物辨識註冊資料的存取。2026 年 12 月 6 日查詢。</li>
+          <li><a href="https://support.apple.com/zh-tw/102381">Apple Support: About Face ID advanced technology</a>：Face ID 資料留在裝置上；何時需要輸入密碼。2026 年 12 月 6 日查詢。</li>
+          <li><a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf">Aviv, Maguire and Luning Prak, "Analyzing the Impact of Collection Methods and Demographics for Android's Pattern Unlock", USEC 2016</a>：真實圖形有多容易預測。2026 年 11 月 29 日查詢。</li>
+          <li><a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html">NIST Mobile Threat Catalogue, AUT-4</a> 與 <a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a>：指痕攻擊；拒絕常見的祕密。2026 年 11 月 29 日查詢。</li>
+          <li>圖形數量：我們自己計算 Noxium「自動加上中間螺栓」規則允許的每一種排列，並以 3×3 格線驗算。2026 年 12 月 6 日。</li>
         </ul>
 
-        <p class="how-made"><em>本指南的製作方式：在 AI 協助下起草，再由開發 Noxium 的 Inertia Projects 依上列資料來源查核。</em></p>
+        <p class="how-made"><em>本頁的製作方式：在 AI 協助下起草，再由開發 Noxium 的 Inertia Projects 依 App 程式碼與上列資料來源查核。</em></p>
         <p><em>內容有誤或過時？請寫信到 <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>，我們會修正。</em></p>
       </article>
 
@@ -366,10 +454,15 @@
         <nav class="toc" aria-label="目錄">
           <p class="toc-title">本頁內容</p>
           <ol>
+            <li><a href="#what">什麼是圖形加密</a></li>
             <li><a href="#how">運作方式</a></li>
-            <li><a href="#strength">圖形有多少種</a></li>
+            <li><a href="#strength">有多少種圖形</a></li>
+            <li><a href="#stored">哪些會儲存</a></li>
+            <li><a href="#backoff">畫錯圖形</a></li>
             <li><a href="#choose">選一個強的圖形</a></li>
-            <li><a href="#setup">設定與 Face ID</a></li>
+            <li><a href="#when">適用時機</a></li>
+            <li><a href="#setup">設定與更改</a></li>
+            <li><a href="#faceid">Face ID</a></li>
             <li><a href="#limits">保護不了什麼</a></li>
             <li><a href="#plans">免費或 Pro</a></li>
             <li><a href="#faq">常見問題</a></li>

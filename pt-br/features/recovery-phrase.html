@@ -41,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="pt_BR">
   <meta property="article:published_time" content="2026-11-25">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-08">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Frase de recuperação do cofre de fotos Noxium">
   <meta name="twitter:description" content="Esqueceu o padrão? A frase de recuperação do Noxium abre o seu cofre, e ninguém consegue redefinir por você. Como funciona, onde guardar e limites.">
@@ -90,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/pt-br/features/recovery-phrase",
         "image": "https://getnoxium.app/assets/guides/noxium-recovery.jpg",
         "datePublished": "2026-11-25",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-08",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -134,42 +134,50 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Esqueci a senha do meu cofre. O que posso fazer?",
+            "name": "Esqueci o meu padrão. Como volto a entrar no Noxium?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No Noxium, use a frase de recuperação que você anotou na configuração; ela abre o seu cofre. Em outro app de cofre, veja nas páginas de ajuda dele qual é o método de recuperação. O álbum Itens Ocultos da Apple abre com Face ID ou Touch ID."
+              "text": "Na tela bloqueada, toque em “Esqueceu o padrão?” e digite a sua frase de recuperação. Ela abre o seu cofre principal."
             }
           },
           {
             "@type": "Question",
-            "name": "Dá para redefinir a senha de um cofre?",
+            "name": "O desenvolvedor consegue redefinir o meu padrão ou me dizer a minha frase?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No Noxium, não. Ninguém consegue redefinir um padrão: nem o desenvolvedor, nem a Apple. Apps que oferecem redefinição, muitas vezes por e-mail, também podem deixar entrar quem controla esse e-mail."
+              "text": "Não. O Noxium não tem contas, e nem o seu padrão nem a sua frase ficam armazenados em lugar nenhum. Ninguém consegue redefinir um padrão: nem o desenvolvedor, nem a Apple."
             }
           },
           {
             "@type": "Question",
-            "name": "Como descubro a senha do meu cofre?",
+            "name": "A frase de recuperação do Noxium é a mesma coisa que uma frase-semente de cripto?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Não dá para consultar. O Noxium nunca armazena o seu padrão, então ninguém consegue mostrar para você. Use a sua frase de recuperação."
+              "text": "Ela usa a mesma lista BIP-39 em inglês de 2.048 palavras, mas não é a semente de uma carteira. As 8 palavras são todas aleatórias, sem palavra de checksum, e passam pelo Argon2id para desbloquear a chave do seu cofre."
             }
           },
           {
             "@type": "Question",
-            "name": "O desenvolvedor do Noxium consegue recuperar meu cofre?",
+            "name": "Posso pular a frase de recuperação na configuração?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Não. O Noxium não tem contas e não coleta dados, e o seu padrão nunca é armazenado. É por isso que a frase importa."
+              "text": "A tela de configuração não tem botão Ignorar. Se o app foi fechado antes de você salvar uma, o seu cofre está sem frase: abra Ajustes › Frase de Recuperação e crie uma."
             }
           },
           {
             "@type": "Question",
-            "name": "O que é uma frase de recuperação num cofre de fotos?",
+            "name": "Posso ver a minha frase de recuperação de novo?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Palavras que você anota na configuração e que podem abrir o cofre se você esquecer o código. Ao contrário de uma redefinição por e-mail, só quem tem as palavras consegue usá-las."
+              "text": "Não. O Noxium guarda só a chave embrulhada, não as palavras. Se você perdeu o papel mas ainda consegue abrir o cofre, crie uma frase nova em Ajustes › Frase de Recuperação. A antiga para de funcionar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Maiúsculas ou espaços fazem diferença na hora de digitar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. O Noxium passa a frase para minúsculas e une as palavras com espaços simples antes de usá-la, então uma frase copiada do papel com uma letra maiúscula ou um espaço a mais continua funcionando. As palavras e a ordem delas precisam bater."
             }
           }
         ]
@@ -236,65 +244,154 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Recurso</p>
         <h1>Frase de recuperação: a chave reserva que só você tem</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Por <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publicado em <time datetime="2026-11-25">25 de novembro de 2026</time></span><span aria-hidden="true">·</span><span>Atualizado em <time datetime="2026-12-03">3 de dezembro de 2026</time></span></p>
+        <p class="byline"><span>Por <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publicado em <time datetime="2026-11-25">25 de novembro de 2026</time></span><span aria-hidden="true">·</span><span>Atualizado em <time datetime="2026-12-08">8 de dezembro de 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Resposta rápida</span>
-          <p>Se você esqueceu o padrão do seu cofre no Noxium, a frase de recuperação que você anotou na configuração abre o cofre. Não existe redefinição de senha: ninguém consegue redefinir um padrão, nem o desenvolvedor, nem a Apple, então a frase é a sua única chave reserva. Guarde no papel, longe do celular. Em outros apps de cofre, a recuperação depende do app, então confira as páginas de ajuda dele.</p>
+          <p>Se você esqueceu o padrão do seu cofre no Noxium, a frase de recuperação que você anotou na configuração abre o seu cofre. Não existe redefinição de senha: ninguém consegue redefinir um padrão, nem o desenvolvedor nem a Apple, então a frase é a sua única chave reserva. Guarde-a no papel, longe do celular. Em outros apps de cofre, a recuperação depende do app, então consulte as páginas de ajuda dele.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Se você esqueceu a senha do cofre no Noxium, o cofre de fotos que a gente faz, digite a frase de recuperação que você anotou na configuração: ela abre o seu cofre. Ninguém consegue redefinir um padrão do Noxium, nem nós, nem a Apple, então essa frase é a única chave reserva. Esta página é para quem ficou trancado fora de um cofre ou está configurando um: o que fazer se você esqueceu a senha do cofre, como funciona a frase de recuperação, onde guardar e o que ela não faz.</p>
+        <p>Se você esquecer o padrão que abre o Noxium, o cofre de fotos que fazemos, a frase de recuperação que você salvou na configuração abre o seu cofre no lugar dele. Ninguém consegue redefinir um padrão do Noxium, nem nós nem a Apple, então essa frase é a única chave reserva. Esta página explica como a frase vira uma chave, o quanto ela é forte, onde guardá-la e o que ela não consegue fazer.</p>
 
-        <h2 id="forgot">O que fazer se você esqueceu a senha do cofre?</h2>
-        <p>Depende do cofre. Descubra que tipo de bloqueio você tem e use o caminho de volta que combina com ele.</p>
-        <ol class="steps">
-          <li><strong>Noxium:</strong> use a frase de recuperação que você anotou na configuração. Ela abre o seu cofre.</li>
-          <li><strong>O álbum Itens Ocultos da Apple:</strong> não há uma senha separada. No iPhone e no iPad, o álbum Itens Ocultos fica bloqueado por padrão e abre com Face ID ou Touch ID (<a href="https://support.apple.com/pt-br/104987" rel="noopener">Suporte da Apple: o álbum Itens Ocultos</a>).</li>
-          <li><strong>Outro app de cofre:</strong> procure o método de recuperação nas páginas de ajuda desse app. Alguns redefinem por e-mail, outros usam um código de recuperação e alguns não conseguem recuperar nada. Nosso guia <a href="/pt-br/guides/forgot-photo-vault-password">esqueceu a senha do cofre de fotos</a> mostra os casos mais comuns.</li>
-        </ol>
-        <p>Cuidado com ferramentas ou sites que prometem “recuperar” a senha de um cofre. Se a criptografia de um app é bem feita, ninguém sem a chave consegue abrir, e uma ferramenta que diz o contrário está errada ou está pedindo algo que não deveria ter.</p>
+        <h2 id="what">O que é uma frase de recuperação?</h2>
+        <p>Uma frase de recuperação é uma lista curta de palavras comuns que substitui um segredo aleatório longo, guardada para quando você perde o seu jeito normal de entrar. As orientações de segurança têm um nome para esse tipo de plano B: as diretrizes de identidade digital do NIST descrevem os “look-up secrets”, como códigos de recuperação de uso único salvos, guardados para uso caso outro autenticador se perca (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</p>
+        <p>As frases de recuperação mais conhecidas são as frases-semente das carteiras de criptomoedas. A maioria segue o BIP-39, um padrão do Bitcoin que divide bits aleatórios em grupos de 11 bits e transforma cada grupo em uma palavra de uma lista fixa de 2.048 palavras (<a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki" rel="noopener">BIP-39</a>). O padrão explica o motivo sem rodeios: uma frase feita de palavras é mais fácil de lidar para as pessoas do que binário ou hexadecimal puro, e dá para escrevê-la no papel ou ler em voz alta pelo telefone. “Crowd pencil” é difícil de copiar errado. “7fQ2xK9p” é fácil de copiar errado.</p>
+        <p>O Noxium usa a mesma lista de palavras em inglês para outra função. A frase dele não é a semente de uma carteira. É uma segunda senha que desbloqueia a mesma chave do cofre que o seu padrão.</p>
         <figure class="shot">
           <img src="/assets/guides/noxium-recovery.jpg" alt="Tela de configuração do Noxium, etapa 5 de 5: Frase de Recuperação, com palavras geradas, um botão Nova frase, os botões Copiar e Salvar no Arquivos e um botão Já Salvei" width="559" height="1216" loading="lazy" decoding="async">
           <figcaption>A tela da frase de recuperação na configuração. Anote as palavras no papel.</figcaption>
         </figure>
 
-        <h2 id="how">Como funciona a frase de recuperação do Noxium?</h2>
-        <p>É uma segunda forma de entrar que só você tem. Você anota na configuração, e ela abre o seu cofre se você esquecer o padrão.</p>
-        <p>O Noxium não consegue redefinir o seu padrão porque nunca tem o padrão. Suas chaves são derivadas do padrão com Argon2id, e o padrão em si nunca é armazenado (veja <a href="/pt-br/features/on-device-encryption">criptografia no aparelho</a>). Um app que consegue redefinir sua senha por e-mail precisa manter um jeito de abrir seus dados sem a sua senha, e quem controla esse e-mail pode usar esse jeito. O Noxium não tem contas nem e-mail, então não há nada para redefinir, e a frase que você guarda substitui o link de redefinição.</p>
-        <p>É a mesma ideia dos códigos de recuperação salvos das diretrizes de identidade digital do NIST: segredos que você mesmo guarda e só usa se perder o seu jeito normal de entrar (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</p>
+        <h2 id="how">Como a frase de recuperação do Noxium funciona por dentro?</h2>
+        <p>A frase passa pela mesma derivação de chave que o seu padrão e embrulha a mesma chave do cofre uma segunda vez.</p>
 
-        <h2 id="know">Dá para consultar a senha do cofre?</h2>
-        <p>Não. O Noxium nunca armazena o seu padrão, então não há nada para consultar, nem no iPhone, nem no iCloud, nem com a gente. A única cópia está na sua memória.</p>
+        <h3>Etapa 1: oito palavras são sorteadas</h3>
+        <p>Na configuração, o Noxium escolhe 8 palavras da lista BIP-39 em inglês de 2.048 palavras. Cada palavra é sorteada separadamente com o gerador seguro de números aleatórios do sistema (<code>SystemRandomNumberGenerator</code> em Swift), então cada uma é uma entre 2.048 opções igualmente prováveis. Cada palavra carrega 11 bits, então 8 palavras carregam 88 bits. Diferente da semente de uma carteira, não há palavra de checksum: as 8 palavras são todas aleatórias.</p>
+
+        <h3>Etapa 2: a frase é normalizada</h3>
+        <p>Antes de ser usada, a frase é colocada em uma forma padrão única. Ela é convertida para a composição canônica do Unicode (assim, uma letra acentuada digitada de dois jeitos diferentes vira os mesmos caracteres), separada nos espaços, passada para minúsculas e unida de novo com espaços simples. É por isso que “Crowd  Pencil”, com maiúscula e espaço duplo, ainda corresponde a “crowd pencil” do seu papel.</p>
+
+        <h3>Etapa 3: um prefixo separa frases e padrões</h3>
+        <p>O Noxium acrescenta um prefixo curto e fixo à frase normalizada antes da derivação de chave. Os padrões são codificados em um formato próprio, com um prefixo diferente. Assim, uma frase e um padrão nunca podem gerar a mesma entrada, e um nunca pode ser confundido com o outro.</p>
+
+        <h3>Etapa 4: o Argon2id transforma a frase em uma chave</h3>
+        <p>A frase com prefixo passa pelo Argon2id, a função de hash de senhas com uso intenso de memória padronizada na <a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>, por meio do <code>crypto_pwhash</code> da libsodium. O Noxium usa as mesmas configurações do seu padrão: 3 passagens, 64 MiB de memória, uma saída de 32 bytes e o salt aleatório de 16 bytes da instalação. Cada tentativa de um atacante também paga esse custo de memória.</p>
+
+        <h3>Etapa 5: o resultado embrulha a mesma chave do cofre</h3>
+        <p>O seu cofre principal tem uma chave aleatória de 256 bits. A chave do seu padrão já a embrulha (criptografa) com AES-256-GCM. A chave da frase embrulha a mesma chave do cofre uma segunda vez, também com AES-256-GCM, vinculada à sua finalidade para que a chave embrulhada não possa ser movida para outra função. Só as duas cópias embrulhadas são armazenadas. As palavras em si nunca são salvas.</p>
+
+        <h3>Etapa 6: duas portas, um cofre</h3>
+        <p>Então a frase é uma segunda porta, independente, para o mesmo cofre, não um código de redefinição. Nada é criptografado de novo quando você a define ou a troca. Para saber como a chave do cofre protege cada arquivo depois disso, veja <a href="/features/security-architecture">a arquitetura de segurança do Noxium</a> (em inglês).</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>8 palavras aleatórias</strong><span>Sorteadas da lista BIP-39 em inglês de 2.048 palavras</span></li>
+            <li><strong>Normalizar e prefixar</strong><span>Unicode canônico, minúsculas, espaços simples, um prefixo fixo</span></li>
+            <li><strong>Argon2id</strong><span>3 passagens, 64 MiB, o salt de 16 bytes da instalação</span></li>
+            <li><strong>Chave da frase</strong><span>32 bytes, nunca armazenada</span></li>
+            <li><strong>Segundo embrulho</strong><span>Embrulho AES-256-GCM da mesma chave do cofre que o seu padrão abre</span></li>
+          </ol>
+          <figcaption>Das palavras à chave do cofre. O padrão faz o mesmo caminho com a própria codificação e gera o primeiro embrulho.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>Palavras em uma frase gerada</dt><dd>8</dd></div>
+          <div><dt>Palavras na lista</dt><dd>2.048</dd></div>
+          <div><dt>Força de uma frase gerada</dt><dd>Cerca de 88 bits</dd></div>
+          <div><dt>Palavras na sua própria frase</dt><dd>De 6 a 9</dd></div>
+        </dl>
+
+        <h2 id="strength">Quão forte são 88 bits perto de um padrão ou um PIN?</h2>
+        <p>Muito mais forte. Os números são aritmética simples.</p>
         <ul>
-          <li><strong>O seu padrão</strong> não pode ser mostrado, enviado nem mandado por e-mail para você, porque não fica guardado em lugar nenhum.</li>
-          <li><strong>A sua frase de recuperação</strong> é a cópia que você anotou na configuração. Trate esse papel como o original.</li>
-          <li><strong>Ninguém mais consegue te dizer.</strong> Nem nós, nem a Apple. Se alguém diz que consegue, não consegue.</li>
+          <li><strong>8 palavras aleatórias:</strong> 2.048<sup>8</sup> = 2<sup>88</sup>, cerca de 3 × 10<sup>26</sup> frases possíveis.</li>
+          <li><strong>Um PIN de 6 dígitos:</strong> 10<sup>6</sup> = 1.000.000 de códigos, cerca de 20 bits.</li>
+          <li><strong>Um padrão do Noxium de 8 parafusos:</strong> no máximo 25 × 24 × 23 × 22 × 21 × 20 × 19 × 18 = 43.609.104.000 sequências, cerca de 35 bits, e na prática dá para desenhar menos (veja <a href="/pt-br/features/pattern-lock">bloqueio por padrão</a>).</li>
         </ul>
+        <p>Então uma frase gerada tem cerca de 3 × 10<sup>20</sup> vezes mais possibilidades do que um PIN de 6 dígitos, e cerca de 7 × 10<sup>15</sup> vezes o limite máximo dos padrões de 8 parafusos. Para traduzir 2<sup>88</sup> em tempo: a um ritmo hipotético de um bilhão de tentativas por segundo, testar todas as frases levaria cerca de 10 bilhões de anos. O Argon2id, com 64 MiB por tentativa, deixa qualquer ritmo real muito mais lento do que isso.</p>
+        <p>Essas contas só valem para escolhas aleatórias, e é por isso que a frase gerada é o padrão. Para ver como o tamanho muda o tempo para adivinhar, experimente a <a href="/free-tools/passcode-crack-time">calculadora de tempo para quebrar um código</a> (em inglês).</p>
+
+        <h2 id="own">Dá para escolher a sua própria frase?</h2>
+        <p>Sim. Escolha “Sua Própria” na tela de configuração, ou mais tarde <span class="path">Ajustes › Frase de Recuperação › Escolher Minha Própria Frase</span>. As regras, segundo o código do app:</p>
+        <ul>
+          <li><strong>De 6 a 9 palavras.</strong> Menos ou mais é recusado (“Use pelo menos 6 palavras.” ou “Use no máximo 9 palavras.”).</li>
+          <li><strong>Pelo menos 20 caracteres no total</strong>, contando os espaços simples entre as palavras. Palavras curtas mostram “Use palavras mais longas: pelo menos 20 caracteres no total.”</li>
+          <li><strong>Maiúsculas e espaços não importam</strong>, assim como numa frase gerada.</li>
+          <li><strong>Ela não pode ser igual à frase de outro cofre</strong> no mesmo iPhone.</li>
+        </ul>
+        <p>Uma frase que você inventa é mais fraca do que 8 palavras aleatórias, mesmo quando parece longa. As pessoas escolhem letras de música, citações, nomes e palavras que combinam entre si, e os atacantes testam isso primeiro. O NIST pede que os serviços confiram as senhas novas com uma lista de bloqueio de valores “comumente usados, esperados ou comprometidos” exatamente por esse motivo (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>). Uma frase famosa quase não tem força nenhuma. Se você quer as suas próprias palavras, deixe um gerador escolher: o nosso <a href="/free-tools/password-generator">gerador de senhas e frases-senha</a> gratuito (em inglês) roda no seu navegador, e o <a href="/free-tools/password-strength-checker">verificador de força de senha</a> (em inglês) mostra por que frases previsíveis têm nota baixa.</p>
+
+        <h2 id="setup">Como configurar, e dá para pular?</h2>
+        <p>Você salva uma frase como última etapa da configuração, e pode criar uma nova a qualquer momento em Ajustes.</p>
+        <h3>Na configuração</h3>
+        <ol class="steps">
+          <li><strong>Na tela Frase de Recuperação</strong> (etapa 5 de 5, depois do padrão, do Face ID e do backup do iCloud), mantenha “Gerada” ou mude para “Sua Própria”.</li>
+          <li><strong>Anote as palavras no papel.</strong> “Copiar” e “Salvar no Arquivos” também estão lá (veja as observações sobre onde guardar abaixo).</li>
+          <li><strong>Toque em “Já Salvei”.</strong> Para uma frase gerada, vem em seguida uma verificação rápida.</li>
+        </ol>
+        <h3>A verificação rápida</h3>
+        <p>Para uma frase gerada, o Noxium pergunta “Qual é a palavra 3 da sua frase?” e depois a palavra 7. Cada pergunta mostra quatro palavras: a certa e outras três da lista que não estão na sua frase. Uma escolha errada mostra “Quase. Confira a frase novamente.”, e “Mostrar Minha Frase” leva você de volta às palavras. A frase só é salva depois que as duas respostas estão certas. Você não digita a frase inteira de novo, e uma frase que você mesmo digitou não passa por verificação, então releia com atenção antes de tocar em “Já Salvei”.</p>
+        <h3>Dá para pular a etapa?</h3>
+        <p>As telas de configuração não têm botão Ignorar nem Voltar nesta etapa, e “Já Salvei” fica acinzentado até a frase ser válida. Existe uma brecha: o seu cofre é criado antes, na configuração, quando você desenha o padrão. Se o app for fechado antes de a frase ser salva, o cofre abre com o padrão da próxima vez e fica sem frase. Nesse caso, adicione uma em Ajustes na mesma hora.</p>
+        <h3>Criar uma nova depois</h3>
+        <ol class="steps">
+          <li><strong>Abra o cofre</strong> com o seu padrão ou com o Face ID.</li>
+          <li><strong>Vá em</strong> <span class="path">Ajustes › Frase de Recuperação</span>.</li>
+          <li><strong>Toque em “Criar Nova Frase de Recuperação”</strong> para 8 palavras aleatórias novas (com a mesma verificação rápida), ou em <strong>“Escolher Minha Própria Frase”</strong>.</li>
+          <li><strong>Salve.</strong> O Noxium confirma: “Nova frase de recuperação salva. A antiga não funciona mais.”</li>
+        </ol>
+        <p>Uma frase nova substitui a antiga. Ajustes define a frase do cofre que está aberto no momento.</p>
 
         <h2 id="store">Onde guardar a sua frase de recuperação?</h2>
-        <p>No papel, num lugar seguro, longe do celular.</p>
+        <p>No papel, em um lugar seguro, longe do celular.</p>
         <ul>
-          <li><strong>Onde você guardaria um passaporte.</strong> Uma gaveta ou uma pasta de documentos em casa, não a carteira nem a capinha do celular.</li>
-          <li><strong>Um gerenciador de senhas, se você já usa um direito.</strong> Ele é criptografado e tem backup. Não coloque a frase numa nota comum, num e-mail para você mesmo nem numa foto.</li>
-          <li><strong>Não dentro do cofre.</strong> A frase é para quando você não consegue entrar.</li>
-          <li><strong>Nunca compartilhe.</strong> Quem tiver a frase consegue abrir o seu cofre sem o seu padrão.</li>
-          <li><strong>Nada de captura de tela.</strong> Uma captura de tela fica salva na sua fototeca, fora do cofre, exatamente onde você não quer a frase.</li>
+          <li><strong>No papel, onde você guardaria um passaporte.</strong> Uma gaveta ou pasta de documentos em casa, não a carteira nem a capinha do celular.</li>
+          <li><strong>Nada de captura de tela.</strong> Uma captura de tela vai parar na sua fototeca, fora do cofre, e sincroniza para onde suas fotos sincronizam.</li>
+          <li><strong>Nem nas Notas do iCloud nem num e-mail para você mesmo.</strong> Uma nota ou e-mail comum pode ser lido por qualquer pessoa que entre nessa conta, e essa é a mesma conta de que um atacante precisaria para o seu backup.</li>
+          <li><strong>Um gerenciador de senhas, para algumas pessoas.</strong> Se você já usa um bem, com uma senha mestra forte, é um lugar razoável: ele é criptografado e tem backup.</li>
+          <li><strong>Nunca dentro do cofre.</strong> A frase é para quando você não consegue entrar.</li>
         </ul>
+        <p>“Copiar”, na tela de configuração, coloca a frase só na área de transferência deste iPhone, e o app a remove depois de 2 minutos. “Salvar no Arquivos” grava um arquivo de texto comum, sem criptografia. Se usar qualquer um dos dois, passe as palavras para o papel e apague a cópia.</p>
+
+        <div class="callout is-warn"><span class="callout-title">Guarde a frase em segurança, e em segredo</span><p>Se você esquecer o padrão e perder a frase, ninguém consegue abrir o seu cofre: nem nós, nem a Apple. O Noxium armazena só a chave embrulhada, não as palavras, então não consegue mostrar a frase de novo. E qualquer pessoa que ler a frase consegue abrir o seu cofre principal sem o seu padrão. Trate o papel como a chave de casa.</p></div>
+
+        <h2 id="can">O que a frase de recuperação faz, e o que não faz?</h2>
+        <h3>Ela abre o seu cofre principal</h3>
+        <p>Na tela bloqueada, toque em “Esqueceu o padrão?” e digite a frase na janela “Use a frase de recuperação”. O campo esconde o que você digita. Frases erradas contam para as mesmas esperas por tentativas erradas que os padrões errados: 30 segundos depois de 5, cinco minutos depois de 10, trinta minutos depois de 15.</p>
+        <h3>Ela restaura do iCloud em um iPhone novo</h3>
+        <p>Na tela de restauração, toque em “Usar Frase de Recuperação”. A frase desembrulha a chave do cofre a partir do cabeçalho do seu backup criptografado no iCloud, e os itens são baixados, as miniaturas primeiro. Veja <a href="/pt-br/features/encrypted-icloud-backup">backup criptografado no iCloud</a>.</p>
+        <h3>Ela não abre cofres isca nem álbuns bloqueados</h3>
+        <p>A frase que você salva na configuração embrulha só a chave do cofre principal. Um <a href="/pt-br/features/decoy-vault">cofre isca</a> abre com o próprio padrão, e um álbum com padrão próprio tem uma chave própria que a chave do cofre não abre. Memorize esses padrões separadamente. Para saber por que o Noxium nunca lista os cofres, veja <a href="/features/hidden-vaults">cofres ocultos</a> (em inglês).</p>
+        <h3>Ninguém mais consegue recuperá-la</h3>
+        <p>O Noxium não tem contas e não guarda nenhuma cópia das suas palavras nem do seu padrão, nem no iPhone, nem no iCloud, nem com a gente. Não existe redefinição por e-mail: um app que redefine por e-mail mantém um caminho para os seus dados, e quem controla esse e-mail também.</p>
+        <h3>Quem encontrá-la consegue abrir o seu cofre principal</h3>
+        <p>A frase é uma chave completa, não uma dica. Ela não precisa de padrão nem de Face ID.</p>
+
+        <h2 id="when">Quando usar</h2>
+        <h3>Você esqueceu o padrão</h3>
+        <p>Use a frase e depois defina um padrão novo em <span class="path">Ajustes › Alterar Padrão</span>, mantendo a mesma frase. Trocar o padrão só reembrulha a chave do cofre.</p>
+        <h3>Você trocou de iPhone</h3>
+        <p>Desenhe o seu padrão na tela de restauração, ou use a frase. O nosso guia sobre <a href="/pt-br/guides/move-photo-vault-to-new-iphone">como passar um cofre de fotos para um iPhone novo</a> cobre o resto.</p>
+        <h3>O Face ID parou de abrir o cofre</h3>
+        <p>Adicionar um rosto ou um dedo novo ao iPhone desativa a chave do Face ID do Noxium, então o padrão volta a ser necessário. Se você não lembrar dele, a frase funciona.</p>
+        <h3>Você ficou trancado fora de outro app de cofre</h3>
+        <p>A recuperação depende desse app. O nosso guia <a href="/pt-br/guides/forgot-photo-vault-password">esqueceu a senha do cofre de fotos</a> passa pelos casos mais comuns. O álbum Itens Ocultos da Apple não tem uma senha separada: ele fica bloqueado por padrão e pede autenticação no app Fotos (<a href="https://support.apple.com/pt-br/104987" rel="noopener">Suporte da Apple</a>).</p>
 
         <h2 id="limits">Contra o que a frase de recuperação não protege?</h2>
         <ul>
-          <li><strong>Perder os dois.</strong> Se você esquecer o padrão e perder a frase, ninguém consegue abrir o cofre: nem nós, nem a Apple. É o preço de um cofre que ninguém mais consegue abrir.</li>
-          <li><strong>Uma frase que alguém encontra.</strong> Uma frase no papel é tão segura quanto o lugar onde ela fica.</li>
-          <li><strong>Um cofre isca.</strong> Um <a href="/pt-br/guides/what-is-a-decoy-vault">cofre isca</a> abre com um segundo padrão, só dele. Lembre-se desse padrão separadamente.</li>
-          <li><strong>Um app apagado sem backup.</strong> A frase abre um cofre que ainda existe. Se o app foi apagado e não há backup criptografado no iCloud, não sobra nada para abrir.</li>
+          <li><strong>Perder os dois.</strong> Sem padrão e sem frase, não há cofre. Esse é o preço de um cofre que ninguém mais consegue abrir.</li>
+          <li><strong>Uma frase que alguém encontra.</strong> O papel só é tão seguro quanto o lugar onde você o guarda.</li>
+          <li><strong>Alguém dentro da sua conta do iCloud.</strong> A chave embrulhada da frase e o salt ficam no seu backup do iCloud, então quem entrasse na conta poderia testar frases offline. Contra 8 palavras aleatórias, não há chance. Contra uma letra de música, talvez haja.</li>
+          <li><strong>Um cofre que ficou sem frase.</strong> Se a configuração foi interrompida, não há frase até você criar uma em Ajustes.</li>
+          <li><strong>Um app apagado sem backup.</strong> A frase abre um cofre que ainda existe no iPhone ou no iCloud. Se os dois sumiram, não há nada para abrir.</li>
         </ul>
 
         <h2 id="plans">A frase de recuperação é grátis ou Pro?</h2>
-        <p>Em todos os planos, grátis e Pro, você anota uma na configuração. O plano grátis inclui 150 fotos, 10 vídeos, notas ilimitadas, 1 cofre isca e backup e restauração completos no iCloud.</p>
+        <p>Grátis, em todos os planos. A frase faz parte da configuração para todo mundo, e <span class="path">Ajustes › Frase de Recuperação</span> não tem bloqueio Pro no código do app. O plano grátis inclui 150 fotos, 10 vídeos, notas ilimitadas, 1 cofre isca, e backup e restauração completos no iCloud.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">Nunca trancado fora, nunca redefinido por outra pessoa</p>
@@ -308,34 +405,41 @@
         <h2 id="faq">Perguntas frequentes</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Esqueci a senha do meu cofre. O que posso fazer?</span></span></summary>
-            <div class="faq-body"><p>No Noxium, use a frase de recuperação que você anotou na configuração; ela abre o seu cofre. Em outro app de cofre, veja nas páginas de ajuda dele qual é o método de recuperação. O álbum Itens Ocultos da Apple abre com Face ID ou Touch ID.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Esqueci o meu padrão. Como volto a entrar no Noxium?</span></span></summary>
+            <div class="faq-body"><p>Na tela bloqueada, toque em “Esqueceu o padrão?” e digite a sua frase de recuperação. Ela abre o seu cofre principal.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Dá para redefinir a senha de um cofre?</span></span></summary>
-            <div class="faq-body"><p>No Noxium, não. Ninguém consegue redefinir um padrão: nem o desenvolvedor, nem a Apple. Apps que oferecem redefinição, muitas vezes por e-mail, também podem deixar entrar quem controla esse e-mail.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>O desenvolvedor consegue redefinir o meu padrão ou me dizer a minha frase?</span></span></summary>
+            <div class="faq-body"><p>Não. O Noxium não tem contas, e nem o seu padrão nem a sua frase ficam armazenados em lugar nenhum. Ninguém consegue redefinir um padrão: nem o desenvolvedor, nem a Apple.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Como descubro a senha do meu cofre?</span></span></summary>
-            <div class="faq-body"><p>Não dá para consultar. O Noxium nunca armazena o seu padrão, então ninguém consegue mostrar para você. Use a sua frase de recuperação.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>A frase de recuperação do Noxium é a mesma coisa que uma frase-semente de cripto?</span></span></summary>
+            <div class="faq-body"><p>Ela usa a mesma lista BIP-39 em inglês de 2.048 palavras, mas não é a semente de uma carteira. As 8 palavras são todas aleatórias, sem palavra de checksum, e passam pelo Argon2id para desbloquear a chave do seu cofre.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>O desenvolvedor do Noxium consegue recuperar meu cofre?</span></span></summary>
-            <div class="faq-body"><p>Não. O Noxium não tem contas e não coleta dados, e o seu padrão nunca é armazenado. É por isso que a frase importa.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Posso pular a frase de recuperação na configuração?</span></span></summary>
+            <div class="faq-body"><p>A tela de configuração não tem botão Ignorar. Se o app foi fechado antes de você salvar uma, o seu cofre está sem frase: abra Ajustes › Frase de Recuperação e crie uma.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>O que é uma frase de recuperação num cofre de fotos?</span></span></summary>
-            <div class="faq-body"><p>Palavras que você anota na configuração e que podem abrir o cofre se você esquecer o código. Ao contrário de uma redefinição por e-mail, só quem tem as palavras consegue usá-las.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Posso ver a minha frase de recuperação de novo?</span></span></summary>
+            <div class="faq-body"><p>Não. O Noxium guarda só a chave embrulhada, não as palavras. Se você perdeu o papel mas ainda consegue abrir o cofre, crie uma frase nova em Ajustes › Frase de Recuperação. A antiga para de funcionar.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Maiúsculas ou espaços fazem diferença na hora de digitar?</span></span></summary>
+            <div class="faq-body"><p>Não. O Noxium passa a frase para minúsculas e une as palavras com espaços simples antes de usá-la, então uma frase copiada do papel com uma letra maiúscula ou um espaço a mais continua funcionando. As palavras e a ordem delas precisam bater.</p></div>
           </details>
         </div>
 
         <h2 id="sources">Fontes</h2>
         <ul>
-          <li><a href="https://support.apple.com/pt-br/104987">Suporte da Apple: Ocultar fotos com o álbum Itens Ocultos</a>: o álbum Itens Ocultos fica bloqueado por padrão e abre com Face ID ou Touch ID no iPhone e no iPad. Verificado em 29 de novembro de 2026.</li>
-          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a> (em inglês): códigos de recuperação salvos, guardados pelo usuário para quando outra forma de entrar se perde. Verificado em 29 de novembro de 2026.</li>
+          <li><a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki">BIP-39: Mnemonic code for generating deterministic keys</a> (em inglês): 11 bits por palavra como índice em uma lista de 2.048 palavras, e por que palavras são mais fáceis de anotar ou ler em voz alta do que binário. Verificado em 6 de dezembro de 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106: Argon2 memory-hard function</a> (em inglês): a função Argon2id que o Noxium usa para transformar a frase em uma chave. Verificado em 6 de dezembro de 2026.</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium: password hashing (crypto_pwhash)</a> (em inglês): Argon2id versão 1.3, opslimit e memlimit, e um salt aleatório obrigatório. Verificado em 6 de dezembro de 2026.</li>
+          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a> (em inglês): “look-up secrets”, como códigos de recuperação salvos, guardados para quando outra forma de entrar se perde, e listas de bloqueio de senhas comumente usadas, esperadas ou comprometidas. Verificado em 6 de dezembro de 2026.</li>
+          <li><a href="https://support.apple.com/pt-br/104987">Suporte da Apple: Ocultar fotos com o álbum Itens Ocultos</a>: o álbum Itens Ocultos fica bloqueado por padrão e exige autenticação para ser desbloqueado no app Fotos. Verificado em 6 de dezembro de 2026.</li>
         </ul>
 
-        <p class="how-made"><em>Como este guia foi feito: escrito com ajuda de IA e depois conferido com as fontes acima pela Inertia Projects, que faz o Noxium.</em></p>
+        <p class="how-made"><em>Como esta página foi feita: escrita com ajuda de IA e depois conferida com o código do app e as fontes acima pela Inertia Projects, que faz o Noxium.</em></p>
         <p><em>Viu um erro ou algo desatualizado? Escreva para <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> e a gente corrige.</em></p>
       </article>
 
@@ -343,11 +447,16 @@
         <nav class="toc" aria-label="Sumário">
           <p class="toc-title">Nesta página</p>
           <ol>
-            <li><a href="#forgot">Esqueceu a senha do cofre</a></li>
-            <li><a href="#how">Como a frase funciona</a></li>
-            <li><a href="#know">Dá para consultar?</a></li>
+            <li><a href="#what">O que é uma frase de recuperação</a></li>
+            <li><a href="#how">Como funciona por dentro</a></li>
+            <li><a href="#strength">88 bits contra padrão ou PIN</a></li>
+            <li><a href="#own">Escolher a sua própria frase</a></li>
+            <li><a href="#setup">Configurar</a></li>
             <li><a href="#store">Onde guardar</a></li>
-            <li><a href="#limits">O que ela não protege</a></li>
+            <li><a href="#can">O que ela faz e o que não faz</a></li>
+            <li><a href="#when">Quando usar</a></li>
+            <li><a href="#limits">Contra o que não protege</a></li>
+            <li><a href="#plans">Grátis ou Pro</a></li>
             <li><a href="#faq">Perguntas frequentes</a></li>
             <li><a href="#sources">Fontes</a></li>
           </ol>

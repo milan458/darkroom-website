@@ -41,7 +41,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="fr_CA">
   <meta property="article:published_time" content="2026-11-22">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-08">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Coffre photo à verrou par schéma : le 5×5 de Noxium">
   <meta name="twitter:description" content="Noxium s’ouvre avec un schéma passant par 6 de ses 25 boulons ou plus. Comment il devient votre clé, combien il y en a et comment en choisir un solide.">
@@ -90,7 +90,7 @@
         "mainEntityOfPage": "https://getnoxium.app/fr/features/pattern-lock",
         "image": "https://getnoxium.app/assets/guides/noxium-lock.jpg",
         "datePublished": "2026-11-22",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-08",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -137,7 +137,7 @@
             "name": "Un verrou par schéma est-il plus sûr qu’un NIP?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Il peut l’être, si le schéma est long et irrégulier. Six boulons dans l’ordre parmi 25 permettent au plus 127 512 000 séquences, contre 10 000 pour un NIP à 4 chiffres. Mais les études montrent que les gens choisissent des schémas prévisibles, et un schéma prévisible est plus faible qu’un NIP aléatoire."
+              "text": "Il peut l’être, s’il est long et irrégulier. La plaque de Noxium permet 19 174 112 schémas traçables de 6 boulons, contre 10 000 codes pour un NIP à 4 chiffres. Mais les gens choisissent des schémas prévisibles, et ceux-ci sont plus faibles qu’un NIP aléatoire."
             }
           },
           {
@@ -145,7 +145,7 @@
             "name": "Mon schéma est-il enregistré sur le téléphone?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Non. Noxium n’enregistre jamais votre schéma. Chaque fois que vous le tracez, il le transforme en clés avec Argon2id, et seul le bon schéma donne des clés qui déchiffrent le coffre."
+              "text": "Non. Noxium n’enregistre jamais votre schéma. Chaque fois que vous le tracez, Argon2id le transforme en clé, et seule la bonne clé déverrouille une clé de coffre."
             }
           },
           {
@@ -153,7 +153,15 @@
             "name": "Et si j’oublie mon schéma?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Utilisez la phrase de récupération notée à la configuration; elle ouvre votre coffre. Personne ne peut réinitialiser un schéma : ni nous, ni Apple. Pour les autres apps, consultez mot de passe de coffre photo oublié ."
+              "text": "Touchez Schéma oublié ? sur l’écran de verrouillage et tapez la phrase de récupération notée à la configuration; elle ouvre votre coffre principal. Personne ne peut réinitialiser un schéma : ni nous, ni Apple. Pour les autres apps, consultez mot de passe de coffre photo oublié ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Changer de schéma rechiffre-t-il mes photos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non. Réglages › Verrouillage › Changer de schéma enveloppe de nouveau la clé du coffre sous votre nouveau schéma. Les fichiers et leurs clés restent tels quels."
             }
           },
           {
@@ -161,7 +169,7 @@
             "name": "Puis-je utiliser Face ID au lieu d’un schéma?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pour le coffre principal, oui : Face ID peut l’ouvrir. Il vous faut quand même un schéma, car c’est de lui que viennent vos clés, et un coffre leurre s’ouvre avec son propre schéma."
+              "text": "Pour le coffre principal, oui : Face ID peut l’ouvrir. Il vous faut quand même un schéma, car c’est de lui que viennent vos clés, et un coffre leurre ne s’ouvre qu’avec son propre schéma."
             }
           },
           {
@@ -169,7 +177,7 @@
             "name": "Faut-il le même schéma sur un nouvel iPhone?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Oui. Noxium sauvegarde une copie chiffrée de votre coffre dans votre propre iCloud. Sur un nouvel iPhone, vous tracez votre schéma et le coffre se restaure."
+              "text": "Oui. Sur un nouvel iPhone, tracez votre schéma, ou tapez votre phrase de récupération, et votre sauvegarde iCloud chiffrée se restaure."
             }
           }
         ]
@@ -233,37 +241,71 @@
           </ol>
         </nav>
         <!-- /build:breadcrumbs -->
-        <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Fonction</p>
-        <h1>Verrou par schéma : Noxium s’ouvre avec une forme, pas un NIP</h1>
+        <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Fonctionnalité</p>
+        <h1>Verrou par schéma : Noxium s’ouvre avec une forme, pas un NIP</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Par <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publié le <time datetime="2026-11-22">22 novembre 2026</time></span><span aria-hidden="true">·</span><span>Mis à jour le <time datetime="2026-12-03">3 décembre 2026</time></span></p>
+        <p class="byline"><span>Par <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publié le <time datetime="2026-11-22">22 novembre 2026</time></span><span aria-hidden="true">·</span><span>Mis à jour le <time datetime="2026-12-08">8 décembre 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">En bref</span>
-          <p>Noxium s’ouvre quand vous tracez un schéma passant par au moins 6 boulons sur une plaque de 5×5 boulons, soit 25 boulons. Le schéma n’est pas un simple écran posé devant vos photos : Noxium le transforme, avec Argon2id, en clés qui les déchiffrent, et le schéma lui-même n’est jamais enregistré. Face ID peut ouvrir le coffre principal. Un schéma n’est solide que s’il est imprévisible : utilisez plus de 6 boulons et évitez les lettres et les formes simples.</p>
+          <p>Noxium s’ouvre quand vous tracez un schéma passant par au moins 6 boulons sur une plaque de 5×5 boulons, soit 25 boulons. Le schéma n’est pas un simple écran posé devant vos photos : Argon2id le transforme en une clé qui déverrouille la clé de votre coffre, et le schéma lui-même n’est jamais enregistré. Un mauvais schéma n’ouvre rien. Face ID peut ouvrir le coffre principal. Un schéma n’est solide que s’il est imprévisible : utilisez 8 boulons ou plus et évitez les lettres et les formes simples.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Un coffre photo à verrou par schéma s’ouvre quand vous tracez une forme au lieu de taper un NIP. Dans Noxium, le coffre photo que nous faisons, cette forme passe par au moins 6 des 25 boulons, et elle est transformée en clés de chiffrement pour votre coffre au lieu d’être comparée à une copie enregistrée. Cette page s’adresse à toute personne qui se demande si un schéma est assez sûr pour des photos privées : comment fonctionne le verrou de Noxium, comment choisir un schéma solide et ce qu’un schéma ne peut pas protéger.</p>
+        <p>Un coffre photo à verrou par schéma s’ouvre quand vous tracez une forme au lieu de taper un NIP. Dans Noxium, le coffre photo que nous faisons, cette forme passe par au moins 6 des 25 boulons, et elle ne déverrouille pas un écran : elle devient la clé de chiffrement qui ouvre votre coffre. Cette page s’adresse à toute personne qui se demande si un schéma est assez sûr pour des photos privées : comment il fonctionne, combien de schémas existent et ce qu’il ne peut pas protéger.</p>
 
-        <h2 id="how">Comment fonctionne le verrou par schéma de Noxium?</h2>
-        <p>Votre schéma devient une clé sur l’iPhone, et cette clé déchiffre le coffre. Noxium n’enregistre jamais le schéma : il n’existe donc aucune copie à comparer ni à voler.</p>
-        <ol class="steps">
-          <li><strong>Vous tracez.</strong> La plaque compte 25 boulons, en 5 rangées de 5. Un schéma doit passer par au moins 6 d’entre eux.</li>
-          <li><strong>Le schéma devient une clé.</strong> Noxium le fait passer par Argon2id, avec la bibliothèque libsodium. Argon2id est une fonction de hachage de mots de passe conçue pour être lente et gourmande en mémoire : chaque essai coûte du temps et du matériel bien réels à un attaquant (<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>). libsodium décrit cette même fonction comme un moyen de dériver une clé d’une entrée à faible entropie, comme un mot de passe (<a href="https://doc.libsodium.org/password_hashing/default_phf" rel="noopener">documentation de libsodium</a>).</li>
-          <li><strong>La clé ouvre vos fichiers.</strong> Tout ce qui est dans le coffre est scellé en AES-256-GCM avec CryptoKit d’Apple. Avec la bonne clé, vos photos s’ouvrent. Avec la mauvaise, rien ne se déchiffre.</li>
-        </ol>
-        <p>C’est la différence avec un écran de verrouillage qui ne fait que cacher des fichiers ordinaires : une copie des données de Noxium ne sert à rien sans la clé que produit votre schéma. Pour comprendre les idées derrière tout ça en termes simples, lisez <a href="/fr/guides/how-encrypted-photo-vaults-work">comment fonctionnent les coffres photo chiffrés</a>.</p>
+        <h2 id="what">Qu’est-ce que le chiffrement par schéma?</h2>
+        <p>Le chiffrement par schéma veut dire que le schéma que vous tracez est le secret dont sont tirées les clés de chiffrement, et non un mot de passe vérifié par l’app. Sans le bon schéma, les données restent du texte chiffré, même pour quelqu’un qui copie chaque fichier.</p>
+        <p>Beaucoup d’écrans de verrouillage conservent plutôt un NIP enregistré, ou une empreinte (hash) de celui-ci, et comparent ce que vous entrez à cette copie. Une correspondance révèle des fichiers qui étaient lisibles depuis le début : quelqu’un qui les lit dans une sauvegarde n’a donc jamais besoin du NIP. Avec le chiffrement par schéma, il n’y a aucune copie à comparer et rien de lisible derrière l’écran.</p>
+        <p>C’est ainsi que fait Noxium : votre schéma passe par Argon2id, une fonction volontairement lente et gourmande en mémoire, et le résultat déverrouille une clé de coffre aléatoire qui déchiffre vos photos. Le schéma lui-même n’est jamais enregistré. Pour toute la chaîne, du schéma à la photo, lisez <a href="/features/security-architecture">l’architecture de sécurité de Noxium</a>.</p>
+
+        <h2 id="how">Comment ça fonctionne sous le capot</h2>
+        <p>Cinq étapes s’exécutent chaque fois que vous tracez. La plus lente, Argon2id, prend environ une demi-seconde sur un iPhone 12, selon la mesure du développeur.</p>
+
+        <h3>Étape 1 : vous tracez sur une plaque 5×5</h3>
+        <p>La plaque compte 25 boulons en 5 rangées de 5, numérotés de 0 à 24, rangée par rangée à partir du coin supérieur gauche. Un schéma doit passer par au moins 6 boulons, et aucun boulon ne peut servir deux fois. Si votre trait passe exactement sur un boulon que vous n’avez pas encore utilisé, Noxium l’ajoute pour vous, comme le font les verrous par schéma d’Android. Un trait du coin supérieur gauche au coin supérieur droit donne 5 boulons, pas 2. Un saut sans boulon exactement sur la ligne, par exemple deux vers la droite et un vers le bas, n’ajoute rien.</p>
         <figure class="shot">
-          <img src="/assets/guides/noxium-lock.jpg" alt="L’écran de verrouillage de Noxium : une plaque de 5×5 boulons sur laquelle un schéma de 6 boulons est tracé en rouge" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>L’écran de verrouillage : tracez un schéma passant par au moins 6 des 25 boulons. Cette capture d’écran date d’avant le changement de nom de l’app, qui s’appelait Darkroom.</figcaption>
+          <img src="/assets/guides/noxium-lock.jpg" alt="Écran de verrouillage de Noxium : une plaque de 5×5 boulons sur laquelle un schéma de 6 boulons est tracé en rouge" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>L’écran de verrouillage : tracez un schéma passant par au moins 6 des 25 boulons. Cette capture d’écran date d’avant le changement de nom de l’app, de Darkroom à Noxium.</figcaption>
         </figure>
 
-        <h2 id="strength">Combien de schémas existe-t-il?</h2>
-        <p>Plus qu’un NIP à 4 chiffres ne peut en offrir, en théorie. Choisir 6 boulons différents dans un ordre donné parmi 25 donne 25 × 24 × 23 × 22 × 21 × 20 = 127 512 000 séquences. Toutes ne peuvent pas être tracées d’un seul trait : le nombre réel de schémas à 6 boulons est donc inférieur à ce plafond. Chaque boulon de plus multiplie encore le plafond :</p>
+        <h3>Étape 2 : le schéma devient une liste ordonnée</h3>
+        <p>Noxium écrit le schéma sous la forme des numéros de boulons dans l’ordre où vous les avez touchés, précédés d’une étiquette de version, par exemple <code>v1:20-16-11-7-8-4</code>. Les mêmes boulons dans un autre ordre forment un autre schéma et une autre clé. Les schémas d’album et les phrases tapées ont leurs propres préfixes : ils ne peuvent donc jamais produire la même entrée qu’un schéma.</p>
+
+        <h3>Étape 3 : Argon2id l’étire en une clé</h3>
+        <p>Le schéma encodé passe par Argon2id, avec <code>argon2id13</code> de libsodium (Argon2id version 1.3). Noxium l’exécute avec 3 passes sur 64 Mio de mémoire, un sel aléatoire de 16 octets et une sortie de 32 octets. Argon2id exige beaucoup de mémoire (memory-hard) : chaque essai doit remplir cette mémoire, donc deviner coûte du temps et du matériel à un attaquant (<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>). Le nombre de passes, la mémoire, la longueur du sel et celle de la sortie correspondent à la deuxième option que recommande la RFC 9106 pour les environnements à mémoire limitée; l’option de la RFC prévoit aussi 4 voies parallèles.</p>
+        <p>Le sel est créé une fois par installation et conservé dans la base de données de l’app et dans votre sauvegarde iCloud. Le même schéma donne une clé différente sur l’iPhone d’une autre personne : personne ne peut donc précalculer les clés des schémas courants. Un <a href="/features/shared-vaults">coffre partagé</a> a son propre sel. Les paramètres sont enregistrés avec chaque coffre pour pouvoir être relevés plus tard.</p>
+
+        <h3>Étape 4 : la clé déverrouille la clé du coffre</h3>
+        <p>La sortie d’Argon2id, la clé du schéma, ne déchiffre pas directement les photos. Chaque coffre a une clé de coffre aléatoire de 256 bits, et la clé du schéma l’« enveloppe » : la clé du coffre est chiffrée avec AES-256-GCM sous la clé du schéma, avec un nonce de 12 octets et une étiquette d’authentification de 16 octets. Une étiquette indiquant le rôle de la clé est liée comme donnée associée : une clé de coffre enveloppée ne peut donc pas passer pour une clé de fichier ou une clé d’album. GCM est un chiffrement authentifié (<a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" rel="noopener">NIST SP 800-38D</a>) : avec la mauvaise clé du schéma, la vérification de l’étiquette échoue. Aucune empreinte enregistrée n’est nécessaire pour distinguer le bon du mauvais.</p>
+        <p>La clé du coffre déverrouille ensuite la clé de fichier propre à chaque élément, qui déchiffre la photo.</p>
+
+        <h3>Étape 5 : Noxium essaie chaque coffre de l’appareil</h3>
+        <p>Noxium dérive la clé une seule fois et l’essaie sur chaque en-tête de coffre de l’iPhone. Il continue d’essayer les autres même après une correspondance, pour que la durée du déverrouillage ne révèle ni quel coffre s’est ouvert ni combien il y en a. L’app n’affiche jamais la liste des coffres. Un mauvais schéma n’ouvre rien et ajoute un au compteur d’essais erronés. C’est ce qui permet aux <a href="/features/hidden-vaults">coffres cachés</a> de ne laisser aucune trace sur l’écran de verrouillage.</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>Tracer</strong><span>6 boulons ou plus sur 25, boulons intermédiaires ajoutés</span></li>
+            <li><strong>Encoder</strong><span>Numéros de boulons dans l’ordre, comme v1:20-16-11-7-8-4</span></li>
+            <li><strong>Argon2id</strong><span>3 passes, 64 Mio, sel d’installation de 16 octets, clé de 32 octets</span></li>
+            <li><strong>Déverrouiller</strong><span>AES-256-GCM ouvre la clé de coffre aléatoire, ou échoue</span></li>
+            <li><strong>Ouvrir</strong><span>Essayée sur chaque coffre; la correspondance s’ouvre, rien d’autre n’est affiché</span></li>
+          </ol>
+          <figcaption>De votre doigt à vos photos. Le schéma et la clé du schéma ne sont jamais enregistrés.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>Boulons sur la plaque</dt><dd>25</dd></div>
+          <div><dt>Boulons minimum par schéma</dt><dd>6</dd></div>
+          <div><dt>Mémoire par essai</dt><dd>64 Mio</dd></div>
+          <div><dt>Passes d’Argon2id</dt><dd>3</dd></div>
+        </dl>
+
+        <h2 id="strength">Combien de schémas pouvez-vous tracer?</h2>
+        <p>Bien plus qu’un NIP n’en offre, mais moins que le simple calcul le laisse croire. Choisir 6 boulons différents dans l’ordre parmi 25 donne 25 × 24 × 23 × 22 × 21 × 20 = 127 512 000 séquences. C’est une limite supérieure, et chaque boulon de plus la multiplie encore :</p>
         <!-- build:chart-patterns -->
         <figure class="chart" id="chart-patterns">
           <table class="chart-table">
@@ -280,41 +322,80 @@
           <figcaption>Simple calcul; les lignes de schéma sont des maximums, car toutes les suites ne se tracent pas d’un seul trait. Les barres suivent une échelle logarithmique : chaque cran vers la droite, c’est dix fois plus de codes.</figcaption>
         </figure>
         <!-- /build:chart-patterns -->
-        <p>Ces chiffres comptent ce qui est possible, pas ce que les gens choisissent. Une étude sur le verrou par schéma 3×3 d’Android a montré que, pour la moitié des schémas recueillis, les vrais schémas des gens étaient à peu près aussi faciles à casser qu’un NIP aléatoire à 3 chiffres, et que le coin supérieur gauche était un point de départ fréquent (<a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf" rel="noopener">Aviv, Maguire et Luning Prak, USEC 2016</a>). La plaque de Noxium est plus grande, mais les gens restent les mêmes. Une forme prévisible est devinée bien avant que les grands nombres comptent.</p>
+        <p>La règle des boulons intermédiaires de l’étape 1 fait baisser le nombre réel. Une séquence qui saute directement par-dessus un boulon inutilisé ne peut pas être tracée, puisque Noxium ajoute ce boulon. Nous avons compté chaque schéma que la règle permet : 19 174 112 schémas d’exactement 6 boulons, environ 15 % du plafond; 261 248 096 de 7 boulons, environ 11 %; et 3 428 210 784 de 8 boulons, environ 8 %. Appliqué à la grille 3×3 d’Android, avec 4 à 9 points, le même calcul donne 389 112. C’est tout de même 19 fois le 1 000 000 de codes d’un NIP à 6 chiffres.</p>
+        <p>Ces chiffres comptent ce qui est possible, pas ce que les gens choisissent. Une étude sur le verrou par schéma 3×3 d’Android a montré que, pour la moitié des schémas recueillis, les vrais schémas des gens étaient à peu près aussi faciles à casser qu’un NIP aléatoire à 3 chiffres, et que le coin supérieur gauche était un point de départ fréquent (<a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf" rel="noopener">Aviv, Maguire et Luning Prak, USEC 2016</a>). Une plaque plus grande ne change pas les gens : une forme prévisible tombe bien avant que les grands nombres comptent.</p>
+
+        <h2 id="stored">Ce qui est enregistré, et ce qui ne l’est pas</h2>
+        <p>Le schéma n’est enregistré nulle part. Ce qui est enregistré suffit pour tester un essai, et c’est pourquoi le schéma doit être difficile à deviner.</p>
+        <h3>Votre schéma et la clé du schéma</h3>
+        <p>Ni l’un ni l’autre n’est écrit sur le stockage, dans le trousseau ou dans iCloud.</p>
+        <h3>Sur cet iPhone</h3>
+        <p>La base de données de l’app contient le sel, les paramètres d’Argon2id, la clé enveloppée de chaque coffre et le compteur d’essais erronés. Le fichier de la base de données utilise la classe de protection des données d’iOS « Complete Until First User Authentication » (protégé jusqu’à la première authentification de l’utilisateur).</p>
+        <h3>Dans votre iCloud</h3>
+        <p>Avec la sauvegarde activée (le réglage par défaut), votre iCloud privé contient le sel, les paramètres et la clé enveloppée de chaque coffre, pour qu’un nouvel iPhone puisse restaurer avec votre schéma. Consultez <a href="/fr/features/encrypted-icloud-backup">la sauvegarde iCloud chiffrée</a> pour tout ce qui est téléversé.</p>
+        <h3>Dans le trousseau, seulement avec Face ID activé</h3>
+        <p>La clé du coffre principal, liée à cet appareil et à votre Face ID actuel. Plus de détails ci-dessous.</p>
+
+        <h2 id="backoff">Que se passe-t-il après de mauvais schémas?</h2>
+        <p>Noxium ralentit les mauvais schémas répétés sur l’écran de verrouillage. À partir du 5<sup>e</sup> mauvais schéma, chaque mauvais schéma bloque la plaque pendant 30 secondes. À partir du 10<sup>e</sup>, l’attente est de 5 minutes. À partir du 15<sup>e</sup>, elle est de 30 minutes. L’écran de verrouillage affiche « Trop de tentatives » et le temps d’attente. Les mauvais schémas pendant une restauration depuis iCloud comptent aussi. Ouvrir le coffre, par schéma ou par Face ID, remet le compteur à zéro.</p>
+        <div class="callout is-warn">
+          <span class="callout-title">Ce délai protège l’écran de verrouillage, pas une copie de vos données</span>
+          <p>Le compteur d’essais erronés se trouve dans l’app. Une personne qui a une copie du sel et d’une clé enveloppée, par exemple tirée d’un compte iCloud dans lequel elle est entrée, exécute Argon2id sur son propre matériel, sans compteur. Face à cela, seules deux choses aident : le coût qu’Argon2id impose à chaque essai, et l’imprévisibilité de votre schéma. À la demi-seconde par essai mesurée par le développeur, essayer les 19 174 112 schémas de 6 boulons sur un seul iPhone 12 prendrait environ 111 jours; un attaquant avec beaucoup de machines travaille en parallèle, alors voyez cela comme une illustration, pas comme une promesse. Essayez notre <a href="/free-tools/passcode-crack-time">calculateur du temps de cassage d’un code</a> pour voir comment le rythme des essais change le résultat.</p>
+        </div>
 
         <h2 id="choose">Comment choisir un schéma solide?</h2>
-        <p>Utilisez plus de 6 boulons, changez de direction et évitez tout ce qu’une personne qui vous connaît pourrait deviner.</p>
+        <p>Utilisez plus de 6 boulons, changez souvent de direction et évitez tout ce qu’une personne qui vous connaît pourrait deviner.</p>
         <ul>
-          <li><strong>Allez jusqu’à 8 boulons ou plus.</strong> Chaque boulon de plus multiplie le nombre de schémas possibles.</li>
+          <li><strong>Allez jusqu’à 8 boulons ou plus.</strong> Les schémas traçables de 8 boulons sont environ 179 fois plus nombreux que ceux de 6.</li>
+          <li><strong>Ne comptez pas sur les boulons ajoutés automatiquement.</strong> Une ligne droite sur une rangée donne 5 boulons, mais c’est un seul trait évident.</li>
+          <li><strong>Faites des sauts sans boulon sur la ligne.</strong> Deux vers la droite et un vers le bas, comme le cavalier aux échecs, est permis et n’ajoute que le boulon choisi.</li>
           <li><strong>Ne commencez pas dans le coin supérieur gauche.</strong> C’est un point de départ fréquent dans les études sur les verrous par schéma.</li>
-          <li><strong>Changez de direction et croisez votre propre trait.</strong> Les lignes droites de gauche à droite et de haut en bas sont les premières choses qu’on essaie.</li>
-          <li><strong>Oubliez les lettres, les initiales et les contours.</strong> Un L, un Z, un carré ou votre initiale sont des essais évidents. Les lignes directrices du NIST sur les mots de passe disent la même chose pour les mots de passe textuels : il faut refuser les valeurs courantes et attendues (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</li>
-          <li><strong>Utilisez un schéma différent pour chaque coffre.</strong> Un <a href="/fr/guides/what-is-a-decoy-vault">coffre leurre</a> s’ouvre avec un deuxième schéma : faites en sorte que les deux ne se ressemblent en rien.</li>
+          <li><strong>Oubliez les lettres, les initiales et les contours.</strong> Un L, un Z, un carré ou votre initiale font partie des premiers essais. Le NIST dit la même chose des mots de passe textuels : il faut refuser les valeurs courantes et attendues (<a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>).</li>
           <li><strong>Ne reprenez pas la forme du code de votre iPhone.</strong> Si quelqu’un découvre l’un, il ne doit pas découvrir l’autre.</li>
         </ul>
 
-        <h2 id="setup">Comment le configurer, et quel rôle joue Face ID?</h2>
-        <p>Vous choisissez votre schéma en configurant Noxium, et la configuration se termine par une phrase de récupération que vous notez.</p>
+        <h2 id="when">Quand un schéma est le bon verrou</h2>
+        <h3>L’ouvrir là où l’on peut vous voir</h3>
+        <p>Un schéma se suit facilement par-dessus l’épaule. En public, utilisez Face ID; notre guide pour <a href="/fr/guides/lock-photos-iphone-face-id">verrouiller des photos avec Face ID</a> couvre le côté iPhone.</p>
+        <h3>Avoir plus d’un coffre</h3>
+        <p>Chaque coffre s’ouvre avec son propre schéma, et Noxium refuse un schéma qui ouvre déjà un autre coffre de l’iPhone. C’est ainsi que fonctionne un leurre : lisez <a href="/fr/guides/what-is-a-decoy-vault">ce qu’est un coffre leurre</a>, et donnez-lui un schéma qui ne ressemble en rien au vrai.</p>
+        <h3>Verrouiller un seul album</h3>
+        <p>Un <a href="/features/album-patterns">schéma de l’album</a> (Pro) place un deuxième schéma sur un album. Il passe par les mêmes réglages d’Argon2id et enveloppe la clé propre à cet album.</p>
+
+        <h2 id="setup">Comment le configurer?</h2>
+        <p>Vous choisissez votre schéma la première fois que vous ouvrez Noxium, et la configuration se termine par une phrase de récupération.</p>
         <ol class="steps">
-          <li><strong>Tracez votre schéma.</strong> Passez par au moins 6 boulons. Plus il est long, mieux c’est.</li>
-          <li><strong>Notez votre phrase de récupération.</strong> Si vous oubliez un jour votre schéma, la <a href="/fr/features/recovery-phrase">phrase de récupération</a> ouvre votre coffre. Personne ne peut réinitialiser un schéma : ni nous, ni Apple.</li>
-          <li><strong>Décidez pour Face ID.</strong> Face ID peut ouvrir le coffre principal : vous n’avez pas à tracer votre schéma chaque fois que quelqu’un pourrait regarder.</li>
+          <li><strong>Définissez votre schéma.</strong> Tracez au moins 6 boulons (« Étape 1 sur 2 »), puis tracez de nouveau le même schéma (« Étape 2 sur 2 »).</li>
+          <li><strong>Décidez pour Face ID.</strong> Noxium demande « Utiliser Face ID ? ». Touchez Utiliser Face ID ou Plus tard; vous pourrez changer ce choix dans <span class="path">Réglages › Verrouillage › Face ID</span>.</li>
+          <li><strong>Notez votre phrase de récupération.</strong> La <a href="/fr/features/recovery-phrase">phrase de récupération</a> est une deuxième clé de votre coffre principal, pour le jour où vous oubliez votre schéma.</li>
         </ol>
-        <p>Face ID est une commodité, pas un remplacement du schéma. Selon Apple, les données Face ID ne quittent pas l’appareil et ne sont jamais sauvegardées dans iCloud. Apple énumère aussi les cas où l’iPhone demande plutôt le code, par exemple après un redémarrage, après 48 heures sans déverrouillage ou après 5 échecs de reconnaissance du visage (<a href="https://support.apple.com/fr-ca/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>). Votre schéma reste la clé derrière le coffre : choisissez-le comme si Face ID n’existait pas. Un coffre leurre s’ouvre avec son propre schéma.</p>
+        <h3>Changer votre schéma</h3>
+        <p>Ouvrez le coffre, allez dans <span class="path">Réglages › Verrouillage › Changer de schéma</span> et tracez le nouveau schéma deux fois. Noxium enveloppe de nouveau la clé du coffre sous la nouvelle clé du schéma. Les fichiers ne sont pas chiffrés de nouveau, car la clé du coffre ne change pas; c’est aussi pour ça que Face ID continue de fonctionner. Avec la sauvegarde activée, l’en-tête du coffre avec la nouvelle clé enveloppée est mis en file pour le téléversement : un nouvel iPhone se restaure donc avec le nouveau schéma.</p>
+        <h3>Si tracer vous est difficile</h3>
+        <p>Le bouton <span class="path">Schéma oublié ?</span> de l’écran de verrouillage vous permet de taper votre phrase de récupération au lieu de tracer. Elle ouvre le coffre principal et compte dans la même limite d’essais erronés.</p>
+
+        <div class="callout is-warn">
+          <span class="callout-title">Personne ne peut réinitialiser un schéma</span>
+          <p>Il n’y a aucun schéma enregistré à réinitialiser et aucune copie de votre clé sur un serveur : ni chez nous, ni chez Apple. Si vous oubliez votre schéma et perdez votre phrase de récupération, le coffre ne peut pas être ouvert.</p>
+        </div>
+
+        <h2 id="faceid">Quelle place pour Face ID?</h2>
+        <p>Face ID est un raccourci vers le coffre principal, pas un remplacement du schéma. L’activer place la clé du coffre principal dans le trousseau d’iOS, sous forme d’élément « cet appareil seulement » qui exige qu’un code soit défini, avec une règle d’accès liée à votre enregistrement Face ID actuel. Selon Apple, ces éléments ne se synchronisent pas avec le trousseau iCloud, ne sont pas sauvegardés et sont supprimés si le code est retiré, et une règle liée à l’enregistrement empêche quelqu’un d’ajouter ses propres données biométriques pour atteindre un élément (<a href="https://support.apple.com/guide/security/keychain-data-protection-secb0694df1a/web" rel="noopener">Apple Platform Security</a>). Comme le dit Noxium à la configuration : « Si quelqu’un ajoute un visage à cet iPhone, votre schéma vous sera de nouveau demandé. »</p>
+        <p>Face ID n’ouvre que le coffre principal, jamais un leurre. Le commutateur apparaît dans les réglages de chaque coffre pour qu’aucun coffre n’ait l’air différent, mais seul le coffre principal enregistre une clé. Selon Apple, les données Face ID ne quittent jamais l’appareil, et l’iPhone demande son code après un redémarrage ou après 5 échecs de reconnaissance du visage (<a href="https://support.apple.com/fr-ca/102381" rel="noopener">Assistance Apple</a>).</p>
 
         <h2 id="limits">Contre quoi le verrou par schéma ne protège-t-il pas?</h2>
-        <p>Un schéma n’est privé que dans la mesure où le moment où vous le tracez l’est. Voici ses limites :</p>
+        <p>Un schéma n’est privé que dans la mesure où le moment où vous le tracez l’est, et n’est solide que s’il est imprévisible.</p>
         <ul>
-          <li><strong>Quelqu’un qui regarde.</strong> Un schéma se suit plus facilement par-dessus l’épaule qu’un NIP. Inclinez l’écran pour le cacher, ou utilisez Face ID en public.</li>
-          <li><strong>Les traces de doigts.</strong> Les empreintes sur l’écran peuvent trahir ce que vous entrez. Le catalogue des menaces mobiles du NIST décrit cette attaque et conseille de nettoyer l’écran souvent (<a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html" rel="noopener">NIST Mobile Threat Catalogue, AUT-4</a>).</li>
-          <li><strong>Un schéma court ou évident.</strong> Argon2id ralentit chaque essai, mais un Z reste l’un des premiers essais.</li>
-          <li><strong>Être forcé de l’ouvrir.</strong> Aucun verrou n’arrête quelqu’un qui vous oblige à tracer votre schéma. C’est à ça que sert un coffre leurre.</li>
-          <li><strong>Un coffre ouvert.</strong> Tant que le coffre est déverrouillé, quiconque tient le téléphone voit ce que vous voyez. Ne prêtez pas votre téléphone avec le coffre ouvert.</li>
+          <li><strong>Quelqu’un qui regarde.</strong> Un schéma se suit plus facilement par-dessus l’épaule qu’un NIP.</li>
+          <li><strong>Les traces de doigts.</strong> Les empreintes sur l’écran peuvent trahir ce que vous tracez; le NIST conseille de nettoyer l’écran souvent (<a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html" rel="noopener">NIST Mobile Threat Catalogue, AUT-4</a>).</li>
+          <li><strong>Les essais hors ligne.</strong> Avec un accès à votre compte iCloud, quelqu’un peut tester des schémas contre la sauvegarde, sans aucun délai. Argon2id rend chaque essai coûteux; un schéma court ou évident tombe quand même en premier.</li>
+          <li><strong>Votre phrase de récupération.</strong> C’est une deuxième clé du coffre principal. Quiconque la trouve n’a pas besoin de votre schéma.</li>
+          <li><strong>Être forcé de l’ouvrir.</strong> Aucun verrou n’arrête quelqu’un qui vous oblige à tracer votre schéma. C’est à ça que servent un coffre leurre ou l’<a href="/fr/features/emergency-erase">effacement d’urgence</a>.</li>
           <li><strong>Les copies hors du coffre.</strong> Les originaux restés dans l’app Photos, les captures d’écran et les fichiers exportés ne sont pas protégés par votre schéma.</li>
         </ul>
 
         <h2 id="plans">Le verrou par schéma est-il gratuit ou Pro?</h2>
-        <p>Chaque coffre Noxium s’ouvre avec un schéma, dans l’offre gratuite comme avec Pro. L’offre gratuite comprend 150 photos, 10 vidéos, des notes illimitées, 1 coffre leurre et la sauvegarde et la restauration iCloud complètes. Noxium Pro ajoute les éléments illimités et les schémas d’album, qui placent un schéma distinct sur un seul album, ainsi que le schéma d’effacement d’urgence, la synchronisation iPhone et iPad, les icônes d’app personnalisées et les coffres partagés.</p>
+        <p>Chaque coffre Noxium s’ouvre avec un schéma, dans l’offre gratuite comme avec Pro. L’offre gratuite comprend 150 photos, 10 vidéos, des notes illimitées, 1 coffre leurre et la sauvegarde et la restauration iCloud complètes. Noxium Pro ajoute les éléments illimités et les schémas d’album, ainsi que l’effacement d’urgence, la synchronisation iPhone et iPad, les icônes d’app personnalisées et les coffres partagés.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">Un verrou qui est aussi la clé</p>
@@ -329,36 +410,43 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Un verrou par schéma est-il plus sûr qu’un NIP?</span></span></summary>
-            <div class="faq-body"><p>Il peut l’être, si le schéma est long et irrégulier. Six boulons dans l’ordre parmi 25 permettent au plus 127 512 000 séquences, contre 10 000 pour un NIP à 4 chiffres. Mais les études montrent que les gens choisissent des schémas prévisibles, et un schéma prévisible est plus faible qu’un NIP aléatoire.</p></div>
+            <div class="faq-body"><p>Il peut l’être, s’il est long et irrégulier. La plaque de Noxium permet 19 174 112 schémas traçables de 6 boulons, contre 10 000 codes pour un NIP à 4 chiffres. Mais les gens choisissent des schémas prévisibles, et ceux-ci sont plus faibles qu’un NIP aléatoire.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Mon schéma est-il enregistré sur le téléphone?</span></span></summary>
-            <div class="faq-body"><p>Non. Noxium n’enregistre jamais votre schéma. Chaque fois que vous le tracez, il le transforme en clés avec Argon2id, et seul le bon schéma donne des clés qui déchiffrent le coffre.</p></div>
+            <div class="faq-body"><p>Non. Noxium n’enregistre jamais votre schéma. Chaque fois que vous le tracez, Argon2id le transforme en clé, et seule la bonne clé déverrouille une clé de coffre.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Et si j’oublie mon schéma?</span></span></summary>
-            <div class="faq-body"><p>Utilisez la phrase de récupération notée à la configuration; elle ouvre votre coffre. Personne ne peut réinitialiser un schéma : ni nous, ni Apple. Pour les autres apps, consultez <a href="/fr/guides/forgot-photo-vault-password">mot de passe de coffre photo oublié</a>.</p></div>
+            <div class="faq-body"><p>Touchez Schéma oublié ? sur l’écran de verrouillage et tapez la phrase de récupération notée à la configuration; elle ouvre votre coffre principal. Personne ne peut réinitialiser un schéma : ni nous, ni Apple. Pour les autres apps, consultez <a href="/fr/guides/forgot-photo-vault-password">mot de passe de coffre photo oublié</a>.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Changer de schéma rechiffre-t-il mes photos?</span></span></summary>
+            <div class="faq-body"><p>Non. Réglages › Verrouillage › Changer de schéma enveloppe de nouveau la clé du coffre sous votre nouveau schéma. Les fichiers et leurs clés restent tels quels.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Puis-je utiliser Face ID au lieu d’un schéma?</span></span></summary>
-            <div class="faq-body"><p>Pour le coffre principal, oui : Face ID peut l’ouvrir. Il vous faut quand même un schéma, car c’est de lui que viennent vos clés, et un coffre leurre s’ouvre avec son propre schéma.</p></div>
+            <div class="faq-body"><p>Pour le coffre principal, oui : Face ID peut l’ouvrir. Il vous faut quand même un schéma, car c’est de lui que viennent vos clés, et un coffre leurre ne s’ouvre qu’avec son propre schéma.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Faut-il le même schéma sur un nouvel iPhone?</span></span></summary>
-            <div class="faq-body"><p>Oui. Noxium sauvegarde une copie chiffrée de votre coffre dans votre propre iCloud. Sur un nouvel iPhone, vous tracez votre schéma et le coffre se restaure.</p></div>
+            <div class="faq-body"><p>Oui. Sur un nouvel iPhone, tracez votre schéma, ou tapez votre phrase de récupération, et votre sauvegarde iCloud chiffrée se restaure.</p></div>
           </details>
         </div>
 
         <h2 id="sources">Sources</h2>
         <ul>
-          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a> : Argon2id exige beaucoup de mémoire (memory-hard) et vise à rendre les essais par force brute plus coûteux. Relevé le 29 novembre 2026.</li>
-          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium documentation, the pwhash API</a> : Argon2id est la fonction par défaut de libsodium et dérive une clé d’une entrée à faible entropie. Relevé le 29 novembre 2026.</li>
-          <li><a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf">Aviv, Maguire and Luning Prak, "Analyzing the Impact of Collection Methods and Demographics for Android's Pattern Unlock", USEC 2016</a> : pour la moitié des données, les schémas choisis par les utilisateurs sont à peu près aussi solides qu’un NIP aléatoire à 3 chiffres; les départs dans le coin supérieur gauche sont fréquents. Relevé le 29 novembre 2026.</li>
-          <li><a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html">NIST Mobile Threat Catalogue, AUT-4</a> et <a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a> : attaques par traces de doigts et nettoyage de l’écran; refus des secrets courants et attendus. Relevé le 29 novembre 2026.</li>
-          <li><a href="https://support.apple.com/fr-ca/102381">Apple Support: About Face ID advanced technology</a> : les données Face ID restent sur l’appareil, et les cas où l’iPhone demande plutôt le code. Relevé le 29 novembre 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a> : Argon2id exige beaucoup de mémoire (memory-hard); longueur de sel recommandée et options de paramètres. Relevé le 6 décembre 2026.</li>
+          <li><a href="https://doc.libsodium.org/password_hashing/default_phf">libsodium documentation, the pwhash API</a> : dérivation de clé à partir d’une entrée à faible entropie; <code>argon2id13</code> est Argon2id version 1.3. Relevé le 6 décembre 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D</a> : GCM est un chiffrement authentifié avec données associées. Relevé le 6 décembre 2026.</li>
+          <li><a href="https://support.apple.com/guide/security/keychain-data-protection-secb0694df1a/web">Apple Platform Security, Keychain data protection</a> : éléments « cet appareil seulement » et accès lié à l’enregistrement biométrique. Relevé le 6 décembre 2026.</li>
+          <li><a href="https://support.apple.com/fr-ca/102381">Apple Support: About Face ID advanced technology</a> : les données Face ID restent sur l’appareil; quand le code est exigé. Relevé le 6 décembre 2026.</li>
+          <li><a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/analyzing-the-impact-of-collections-methods-and-demographics-for-androids-pattern-unlock.pdf">Aviv, Maguire and Luning Prak, "Analyzing the Impact of Collection Methods and Demographics for Android's Pattern Unlock", USEC 2016</a> : à quel point les vrais schémas sont prévisibles. Relevé le 29 novembre 2026.</li>
+          <li><a href="https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-4.html">NIST Mobile Threat Catalogue, AUT-4</a> et <a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST SP 800-63B</a> : attaques par traces de doigts; refus des secrets courants. Relevé le 29 novembre 2026.</li>
+          <li>Nombre de schémas : notre propre décompte de chaque séquence que permet la règle des boulons intermédiaires de Noxium, vérifié sur une grille 3×3. 6 décembre 2026.</li>
         </ul>
 
-        <p class="how-made"><em>Comment ce guide a été fait : rédigé avec l’aide de l’IA, puis vérifié à partir des sources ci-dessus par Inertia Projects, qui fait Noxium.</em></p>
+        <p class="how-made"><em>Comment cette page a été faite : rédigée avec l’aide de l’IA, puis vérifiée à partir du code de l’app et des sources ci-dessus par Inertia Projects, qui fait Noxium.</em></p>
         <p><em>Une erreur ou une information dépassée? Écrivez à <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> et nous la corrigerons.</em></p>
       </article>
 
@@ -366,10 +454,15 @@
         <nav class="toc" aria-label="Table des matières">
           <p class="toc-title">Sur cette page</p>
           <ol>
+            <li><a href="#what">Le chiffrement par schéma</a></li>
             <li><a href="#how">Fonctionnement</a></li>
             <li><a href="#strength">Combien de schémas</a></li>
+            <li><a href="#stored">Ce qui est enregistré</a></li>
+            <li><a href="#backoff">Mauvais schémas</a></li>
             <li><a href="#choose">Choisir un schéma solide</a></li>
-            <li><a href="#setup">Configuration et Face ID</a></li>
+            <li><a href="#when">Quand l’utiliser</a></li>
+            <li><a href="#setup">Configurer et changer</a></li>
+            <li><a href="#faceid">Face ID</a></li>
             <li><a href="#limits">Ce qu’il ne protège pas</a></li>
             <li><a href="#plans">Gratuit ou Pro</a></li>
             <li><a href="#faq">Questions fréquentes</a></li>
