@@ -35,6 +35,8 @@ Prism is the look of the Noxium app from version 2.0, and of getnoxium.app. A ne
 - Tiles: `.card`, FAQ rows, tables and step lists are white rounded tiles on the page, with no shadows.
 - `.disc`: a flat circle placed with `--x`, `--y`, `--s` and `--c`. Keep discs behind glass panels, not under headings or body text.
 - `.mpad` / `.pad`: the 5×5 plate. `.gem`: one coloured bead used as a mark.
+- Subpages (`pages.css`): each section has a colour, set by the build as `body[data-section]`: features blue, guides green, comparisons orange, free tools purple, scenarios teal, everything else indigo. The page header is a field of that colour with three flat circles, and the Short answer sits on glass over it (beside the title from 1100 px). Below it the reading column stays on the page: contents and Related on glass on the left, steps, callouts, tables, charts and stats on white tiles, step numbers and list marks as spectrum beads. The CTA card is an indigo field with the plate on glass. Free tools sit on a glass panel over an indigo field (`tools.css`).
+- Charts: grey bars; Noxium's rows take the section colour.
 
 ## Rules
 - Mobile-first: test at 375 px, no horizontal page scroll; wide tables scroll inside their tile.
