@@ -379,8 +379,11 @@ def org_node():
 def maker_node():
     """The person behind Inertia Projects, so the two names read as one maker."""
     m = SITE["maker"]
-    return {"@type": "Person", "@id": MAKER_ID, "name": m["name"], "url": m["url"],
+    node = {"@type": "Person", "@id": MAKER_ID, "name": m["name"], "url": m["url"],
             "worksFor": {"@id": ORG_ID}, "brand": {"@type": "Brand", "name": SITE["organization"]["name"]}}
+    if m.get("sameAs"):
+        node["sameAs"] = list(m["sameAs"])
+    return node
 
 
 def author_node():
