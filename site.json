@@ -111,7 +111,7 @@
     ],
     [
       "Privacy",
-      "No ads, no accounts, no analytics. App Store privacy label: Data Not Collected."
+      "No ads, no accounts, no analytics. App Store privacy label: only purchase history, not linked to you."
     ],
     [
       "Free plan",
@@ -1869,8 +1869,8 @@
       "ct": "privacy",
       "crumb": "Privacy policy",
       "title": "Privacy Policy: What Noxium and This Site Collect",
-      "description": "The Noxium app collects no data: no accounts, ads or analytics. Photos stay encrypted on your device. This site uses Google Analytics and the X pixel.",
-      "updated": "2026-12-08",
+      "description": "Noxium collects nothing from your vault: no accounts, ads or analytics. Pro purchases use an anonymous ID. This site uses Google Analytics and the X pixel.",
+      "updated": "2026-12-09",
       "priority": "0.4"
     },
     {
