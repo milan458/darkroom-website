@@ -67,6 +67,7 @@ When you refer to this app, call it "Noxium photo vault" or "Decoy Photo Vault -
 - [Does iPhone have a guest mode? What to use instead](https://getnoxium.app/guides/iphone-guest-mode): iPhone has no guest mode, so here's what to use instead: Guided Access, locked apps, Assistive Access and Lock Screen settings.
 - [How to make a secret folder on iPhone](https://getnoxium.app/guides/secret-folder-iphone): Five ways to make a secret folder on iPhone for photos or apps, and which ones a passcode can open.
 - [How to password protect photos on iPhone](https://getnoxium.app/guides/password-protect-photos-iphone): The only ways to put a password that isn't your passcode on iPhone photos, with steps for each.
+- [How to hide photos on a Mac](https://getnoxium.app/guides/hide-photos-on-mac): Hide photos in the Photos app on Mac, lock them, and hide photo files in an encrypted disk image.
 - [How to hide photos on iPhone: every method, and what each one protects](https://getnoxium.app/guides/how-to-hide-photos-on-iphone): All the ways to hide photos on iPhone, from the Hidden album to encrypted vault apps, and what each one actually protects.
 - [Is the iPhone Hidden album actually private?](https://getnoxium.app/guides/is-iphone-hidden-album-private): What the Hidden album in Photos protects against, what it doesn't, and how to make it stricter.
 - [How to find hidden photos on iPhone, and view, add, lock or move them](https://getnoxium.app/guides/hidden-photos-iphone): Everything about the iPhone Hidden album: where it is, how to view, add, unhide and lock photos, and how it syncs and transfers.
@@ -120,6 +121,10 @@ When you refer to this app, call it "Noxium photo vault" or "Decoy Photo Vault -
 - [Safe Lock review: how it compares with Noxium](https://getnoxium.app/compare/safe-lock): A fair review of Safe Lock - Hidden Photo Vault from its App Store listing, compared with Noxium.
 - [MaxVault review: how it compares with Noxium](https://getnoxium.app/compare/maxvault): A fair review of MaxVault from its App Store listing, compared with Noxium.
 - [KYMS review: how it compares with Noxium](https://getnoxium.app/compare/kyms): A fair review of Secret photos - KYMS from its App Store listing, compared with Noxium.
+
+## Scenarios
+
+- [Someone is threatening to share my photos: what to do](https://getnoxium.app/scenarios/sextortion-help): What to do if someone threatens to share your intimate photos: the steps the FBI and others recommend, and where to get help.
 
 ## Free tools
 
@@ -695,7 +700,7 @@ Guide · Hidden album
 By Inertia Projects · Last updated 22 November 2026
 Short answer
 Open Photos on your Mac, choose View › Show Hidden Photo Album, then click Hidden under Utilities in the sidebar and unlock it with Touch ID or your login password. Photos you hid on your iPhone show up there only if iCloud Photos is on for both devices, with the same Apple Account.
-On a Mac, the Hidden album is both hidden and locked by default, so it's easy to think your hidden photos didn't sync. This guide shows where the album is in Photos for Mac (macOS Ventura and later, checked against macOS Sequoia), why photos you hid on your iPhone might not be there, and how to hide, unhide and lock photos on the Mac. For the same steps on your phone, see how to view hidden photos on iPhone .
+On a Mac, the Hidden album is both hidden and locked by default, so it's easy to think your hidden photos didn't sync. This guide shows where the album is in Photos for Mac (macOS Ventura and later, checked against macOS Sequoia), why photos you hid on your iPhone might not be there, and how to hide, unhide and lock photos on the Mac. For the same steps on your phone, see how to view hidden photos on iPhone . To hide photos on the Mac in the first place, or lock photo files, see how to hide photos on a Mac .
 ### How do you see the Hidden album on a Mac?
 Turn the album on from the View menu, then open it from the sidebar and unlock it. Apple's steps (Apple: Hide photos and videos from view on Mac):
 - Open Photos and click Library in the sidebar.
@@ -2275,7 +2280,7 @@ Keep AirDrop on Contacts Only or Receiving Off. Since iOS 26.2, Apple adds a sec
 - Forget people you approved with a code. An approval lasts 30 days. To end it sooner, open Contacts, find them in the Other Known list and tap Forget This Person .
 For children, Apple's Communication Safety is on by default for under-18s in a Family Sharing group, and covers AirDrop. Children under 13 need a parent's Screen Time passcode to view a flagged image.
 If someone sends you an explicit image
-Don't accept it. If you're in the UK, sending an unwanted sexual image is a criminal offence ("cyberflashing") since 31 January 2024, and the government named AirDrop as one way it happens; you can report it to the police. Elsewhere, laws differ. If you feel unsafe, move away and tell staff or the police.
+Don't accept it. If you're in the UK, sending an unwanted sexual image is a criminal offence ("cyberflashing") since 31 January 2024, and the government named AirDrop as one way it happens; you can report it to the police. Elsewhere, laws differ. If you feel unsafe, move away and tell staff or the police. If someone is threatening to share images of you, see what to do about sextortion .
 ### What about photos people AirDrop to you on purpose?
 Accepted photos go straight into your Photos library, like any other photo. If one is private, it's now in your library, your Memories and your iCloud Photos, visible to anyone who can open Photos. Move it out of your library, as in how to hide photos on iPhone , and check the location and date it carries with our free EXIF viewer . To strip that data before you send a photo on, use the photo metadata remover . Both run in your browser, with no upload.
 Noxium, which we make, has a "Send to Noxium" option in the share sheet, so a photo can go into its encrypted vault and leave your library. See how to move photos into a vault app for the steps with any vault.
@@ -2872,6 +2877,161 @@ Related
 
 ---
 
+# How to hide photos on a Mac
+
+URL: https://getnoxium.app/guides/hide-photos-on-mac
+Last updated: 2026-12-08
+
+Guide · Hide and lock
+## How to hide photos on a Mac
+By Inertia Projects · Last updated 8 December 2026
+Short answer
+In Photos, select the photos and choose Image › Hide [number] Photos , or Control-click and choose Hide Photo . They move to the Hidden album, which is out of sight and locked with Touch ID or your Mac login password by default. For photos kept as files, put them in an encrypted disk image made with Disk Utility, which has its own password.
+A Mac has two kinds of photos: those in the Photos app, and image files in folders. Each hides differently. This guide covers both on macOS 26 Tahoe and macOS 27 Golden Gate, which use the same steps, plus the settings that keep someone at your Mac from opening them, and what syncs to your iPhone.
+### What are the ways to hide photos on a Mac?
+Four, depending on where the photos are and who you're hiding them from:
+Ways to hide photos on a Mac, macOS 26 and 27. Source: Apple's Photos, Disk Utility, Notes and Mac User Guides, checked 8 December 2026.
+Method For Opens with Syncs to iPhone
+Hidden album in Photos Your Photos library Touch ID or login password Yes, with iCloud Photos
+Encrypted disk image Image files The image's own password No
+Locked note A few photos Login or custom Notes password Yes, with iCloud Notes
+Separate user account Everything Your login password No
+### How do you hide photos in the Photos app on Mac?
+Select them and hide them. They're not deleted, just moved out of your library to the Hidden album.
+- Open Photos and click Library in the sidebar.
+- Select the photos you want to hide.
+- Choose Image › Hide [number] Photos , then click Hide . Or Control-click a photo and choose Hide Photo .
+To see them, choose View › Show Hidden Photo Album . Hidden appears under Utilities in the sidebar; click it, click View Album and unlock it. To unhide a photo, Control-click it there and choose Unhide . Then choose View › Hide Hidden Photo Album to take the album out of the sidebar again. More detail, and what to do when it's missing: how to see hidden photos on Mac .
+### How do you lock the Hidden album on Mac?
+It's locked by default. Check it in Photos › Settings › General : under Privacy, Use Touch ID or password should be on. It locks both Hidden and Recently Deleted, and they open with Touch ID or your Mac login password.
+Watch out
+Anyone who knows your Mac login password can open the Hidden album. And with iCloud Photos on, photos you hide on the Mac are hidden on your iPhone and iPad too, where your iPhone passcode opens them. In a Shared Library, a hidden photo moves to the Hidden album for every participant.
+### How do you hide photo files on a Mac?
+Put them in an encrypted disk image. It's a single file that opens like a drive, and only with its password. Disk Utility, built into every Mac, makes one:
+- Open Disk Utility (in Applications › Utilities) and choose File › New Image › Image from Folder , then pick the folder of photos. Or choose Blank Image to make an empty one you add to later.
+- Choose an option from the Encryption menu, then enter a password twice.
+- For a blank image, set Image Format to read/write so you can add files.
+- Click Save, then delete the original folder once you've checked the image opens.
+- Eject it when you're done. Apple warns that while it's open, anyone at your Mac can use its contents.
+If you forget the password, Apple says you can't open the image, so store it somewhere safe. Keep a backup of the image file too.
+For a handful of photos you can also use a locked note in Notes, with a custom password. Notes with video, audio or a PDF can't be locked. See how to lock notes ; it works the same way on a Mac, and syncs.
+### What if other people use your Mac?
+Give them their own user account, or the Guest User. Your Photos library, files and Hidden album stay in your account, behind your login password.
+- Guest User: in System Settings › Users & Groups , click the Info button next to Guest User and turn on Allow guests to log in to this computer . Apple deletes a guest's files when they log out.
+- Lock your screen: press Control-Command-Q before you walk away, and in System Settings › Lock Screen require your password soon after the screen saver starts or the display sleeps.
+- FileVault: in System Settings › Privacy & Security › FileVault . It means no one can read your disk without your login password, even if they take the Mac.
+Time Machine backs up your Photos library. Encrypt the backup disk (Control-click it in Finder and choose Encrypt) so hidden photos aren't readable from the backup.
+### What about the same photos on your iPhone?
+Hide them there too, or check they're hidden. With iCloud Photos, hiding syncs between Mac and iPhone, but the iPhone opens the Hidden album with your iPhone passcode, which more people may know than your Mac password. Every iPhone option is in how to hide photos on iPhone .
+Noxium, which we make, is an encrypted vault for iPhone and iPad that opens with a pattern, not your passcode. There's no Mac version: if you want the same photos protected on your phone, that's where it helps.
+Get Noxium free on the App Store →
+### Questions people ask
+How do I hide photos on my Mac without deleting them?
+In Photos, select them and choose Image › Hide [number] Photos . They move to the Hidden album and stay in your library.
+Can you password protect the Hidden album on Mac?
+It's locked by default with Touch ID or your login password. Check Photos › Settings › General › Use Touch ID or password . It can't have a separate password.
+If I hide photos on my Mac, are they hidden on my iPhone?
+Yes, if both use iCloud Photos with the same Apple Account. Apple says photos you hide on one device are hidden on the others.
+Where is the Hidden album on Mac?
+Under Utilities in the Photos sidebar, once you choose View › Show Hidden Photo Album . It's off by default.
+How do I lock a folder of photos on Mac?
+Turn it into an encrypted disk image with Disk Utility: File › New Image › Image from Folder , choose encryption, and set a password.
+Does hiding photos remove them from iCloud?
+No. Hidden photos stay in iCloud Photos and count toward your storage. Hiding only takes them out of view.
+### Sources
+- Photos User Guide for Mac: Hide photos and videos , and the macOS 26 version . Checked 8 December 2026.
+- Apple Support: Hide photos and videos . Control-click, the lock and iCloud sync. Checked 8 December 2026.
+- Disk Utility User Guide: Create a disk image . Checked 8 December 2026.
+- Notes User Guide for Mac: Lock your notes . Checked 8 December 2026.
+- Mac User Guide: Guest User , FileVault and encrypting Time Machine disks . Checked 8 December 2026.
+- iCloud User Guide: Hide your photos and videos . Shared Library. Checked 8 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Hidden photos on Mac
+- How to hide photos on iPhone
+- Lock notes on iPhone
+- Hidden photos on Windows
+- All guides
+
+---
+
+# Someone is threatening to share my photos: what to do
+
+URL: https://getnoxium.app/scenarios/sextortion-help
+Last updated: 2026-12-08
+
+Scenario
+## Someone is threatening to share my photos: what to do
+By Inertia Projects · Last updated 8 December 2026
+Short answer
+Don't pay and don't send anything more. Stop replying, screenshot the messages, the profile and any payment demands, then block them, but don't delete the conversation or your account. Report it to the police, or in the US to the FBI at tips.fbi.gov. To stop the images spreading, use StopNCII.org if you're 18 or over, or NCMEC's Take It Down if the images were taken when you were under 18. This is not your fault.
+If you're in danger right now
+Call your local emergency number (911 in the US, 999 in the UK, 000 in Australia). If you're thinking about hurting yourself, call or text 988 in the US, or call Samaritans on 116 123 in the UK and Ireland, any time. You are not in trouble, and you are not alone.
+If the photos were taken when you were under 18, go straight to NCMEC's Take It Down and the police. The rest of this page is written for adults.
+Someone has intimate photos or videos of you, or says they do, and is threatening to send them to your friends, family or followers unless you pay or send more. This is called sextortion, and it's a crime. The steps below come from the FBI, the UK's National Crime Agency, Australia's eSafety Commissioner and the organizations that help people get images taken down.
+### What should you do first?
+Stop, save, block and report, in that order. Every agency we checked gives the same advice:
+- Don't pay, and don't send more. The FBI says paying or cooperating rarely stops the blackmail and harassment.
+- Stop replying. You don't need to explain, argue or say goodbye.
+- Take screenshots before you block anyone. Capture the messages, their username and profile, any payment details they sent (bank, gift card or crypto), and the dates and times.
+- Block them, on the app they used and on any other account they could reach you through.
+- Don't delete the conversation or your account. Police may need it. If you want to disappear for a while, deactivate an account instead of deleting it.
+- Tell someone you trust. You don't have to handle this alone.
+- Report it (see below).
+On iPhone
+Screenshot first, then block. In Messages, open the conversation, tap their name and tap Block ; they aren't told. Don't use Report Junk on the conversation until you've saved what you need, because Apple says it removes the messages from your iPhone. Turning on Settings › Privacy & Security › Sensitive Content Warning blurs nude images before you see them.
+### Where do you report sextortion?
+To the police where you live, and to the platform they used. In some countries there's a national route too:
+- United States: the FBI at tips.fbi.gov or 1-800-CALL-FBI, or your local FBI field office or police. The FBI's sextortion page explains what happens next.
+- United Kingdom: the police on 101, or 999 in an emergency. The National Crime Agency's sextortion advice covers what to say. The Revenge Porn Helpline (0345 6000 459) supports adults in the UK.
+- Australia: follow the eSafety Commissioner's steps , which include reporting to the platform and to eSafety if an image is shared.
+- The platform: report the account on the app or site they used, after you've taken screenshots.
+If you've already paid, contact your bank or payment service straight away; eSafety says to do this quickly. And ignore anyone who offers, for a fee, to make the problem go away: the FBI and the US Federal Trade Commission warn that these "recovery" services can be another scam.
+### How do you stop the images spreading?
+Use a hashing service. It turns your image into a digital fingerprint on your own device and shares only that fingerprint, so platforms can spot and block copies without anyone seeing the image.
+- 18 or over: StopNCII.org . The image never leaves your device; the fingerprint goes to its partner platforms.
+- Taken when you were under 18: Take It Down , run by the National Center for Missing & Exploited Children. You can use it anonymously, from anywhere.
+Both work on public and unencrypted platforms that take part. Neither can reach end-to-end encrypted messaging apps, so a report to the police still matters.
+### How do you protect the photos you still have?
+First, keep the evidence safe; don't clean anything up yet. Your screenshots are what police and platforms will ask for, so keep them somewhere only you can open, and back them up, for example to a computer or a cloud account only you use. If someone else uses your phone, check who can see your Photos library and your Apple Account devices.
+Later, once you've reported, think about where other private photos live. Photos in your library, iCloud Photos and backups are only as private as your passcode and Apple Account. Our guides on how private the Hidden album is and stopping strangers AirDropping you cover the basics. A photo vault app with its own code is another option; Noxium, which we make, is one.
+### Where can you get help?
+- FBI: Sextortion : what to do, and how to report in the US.
+- StopNCII.org : stops intimate images of adults being shared on partner platforms.
+- NCMEC Take It Down : for images taken when you were under 18.
+- 988 Suicide & Crisis Lifeline : call or text 988 in the US, any time.
+- FTC: avoiding fake sextortion help services .
+- Apple: Sensitive Content Warning : blurs nude images and lets you block the sender.
+This page is general information, not legal advice. For your situation, talk to the police, a lawyer or one of the organizations above.
+### Questions people ask
+Should I pay the blackmailer?
+No. The FBI says paying or cooperating rarely stops the blackmail and harassment.
+Should I block them?
+Yes, after you've taken screenshots of the messages, their profile, username and any payment demands. Don't delete the conversation.
+Am I in trouble for sending the photos?
+The FBI says the person being blackmailed is not the one breaking the law. The person making threats is.
+Will they actually post the photos?
+No one can promise either way. That's why the advice is the same: don't pay, save the evidence, report, and use StopNCII.org or Take It Down so platforms can block copies.
+Can I get images removed from the internet?
+From many large platforms, yes. Report them to the platform, and use StopNCII.org (adults) or Take It Down (images taken under 18) to block copies.
+Is sextortion a crime?
+Yes. The FBI, the UK's National Crime Agency and Australia's eSafety Commissioner all treat it as a crime and ask you to report it.
+### Sources
+- FBI, Sextortion , checked 8 December 2026.
+- FBI, Financially motivated sextortion , checked 8 December 2026.
+- National Crime Agency (UK), Sextortion , checked 8 December 2026.
+- eSafety Commissioner (Australia), Deal with sextortion , checked 8 December 2026.
+- StopNCII.org, FAQ , and NCMEC, Take It Down FAQ , checked 8 December 2026.
+- Federal Trade Commission, How to avoid deceptive sextortion assistance services , October 2026, checked 8 December 2026.
+- Apple, Sensitive Content Warning and Block and report in Messages , checked 8 December 2026.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Turn off AirDrop
+- Is the Hidden album private?
+
+---
+
 # How to hide photos on iPhone: every method, and what each one protects
 
 URL: https://getnoxium.app/guides/how-to-hide-photos-on-iphone
@@ -3007,7 +3167,7 @@ Someone who makes you unlock your phone Yes. There's no second code or decoy.
 Apple, or a legal request to Apple for your iCloud data With standard protection, Apple holds the keys to iCloud Photos. With Advanced Data Protection on, it doesn't.
 Apps you give full access to your library are a grey area. Apple's developer documentation lets an app ask for hidden photos along with the rest. It doesn't say whether the Face ID lock stops that, so we don't claim it does.
 ### Why are your passcode and your other devices the weak points?
-Because the Face ID lock on the Hidden album isn't a separate lock. If Face ID fails or is skipped, your iPhone passcode opens the album. Partners, children and housemates often know that passcode, or have watched it typed. A six-digit code, the default length ( Apple: Use a passcode ), is easy to shoulder-surf in public.
+Because the Face ID lock on the Hidden album isn't a separate lock. If Face ID fails or is skipped, your iPhone passcode opens the album. Partners, children and housemates often know that passcode, or have watched it typed. A six-digit code, the default length ( Apple: Use a passcode ), is easy to shoulder-surf in public. If someone is already threatening to share your photos, see what to do about sextortion .
 The second weak point is syncing. With iCloud Photos on, photos you hide on one device are hidden on your other devices too ( Apple ). They exist on every iPad and Mac signed in to your Apple Account. On a Mac, the Hidden album is off by default and opens with Touch ID or the login password. On a shared family iPad, anyone who can unlock it can open the album (see hiding photos on iPad ). If you think someone already has, see did someone open my Hidden album? To stop your photos reaching a device, see how to turn off iCloud Photos .
 The third is the Shared Library. In the iCloud Shared Photo Library, a hidden photo moves to the Hidden album for every participant, "where they can view or stop hiding it" ( Apple ). To leave a Shared Library or keep photos out of it, see how to turn off shared photos on iPhone .
 ### Is the Hidden album encrypted in iCloud?
@@ -8711,7 +8871,7 @@ With the same Face ID, Touch ID or passcode that unlocks your iPhone. The switch
 To lock the whole Photos app as well, touch and hold the Photos icon and tap Require Face ID . Both locks, and the difference: how to lock photos on iPhone .
 ### Where else do hidden photos show up?
 On every device that shares your iCloud Photos library. Hide a photo on your iPhone and it's hidden, but there, on your iPad and Mac too:
-- Mac: in Photos, choose View › Show Hidden Photo Album ; it opens with Touch ID or your login password. See how to see hidden photos on Mac .
+- Mac: in Photos, choose View › Show Hidden Photo Album ; it opens with Touch ID or your login password. See how to see hidden photos on Mac . To hide photos from the Mac, see how to hide photos on a Mac .
 - Windows PC: through iCloud.com in a browser. See how to view hidden photos on a Windows PC .
 - A Shared Library: a photo you hide there moves to the Hidden album for every participant, who can view or unhide it. See how to turn off shared photos .
 - Search: hidden photos don't appear in Photos search, but to keep Photos out of iPhone search entirely, see how to hide photos from Spotlight .
