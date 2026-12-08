@@ -25,8 +25,9 @@ Static marketing site for Noxium, an encrypted iPhone/iPad photo vault (app repo
 - After publishing: the IndexNow GitHub Action pings Bing and the other IndexNow engines for changed pages once Cloudflare has deployed them. `python3 tools/indexnow.py <path>` does it by hand.
 
 ## Design
-- Follow `design-system/vault/MASTER.md` (Vault: a white or black page, one typeface, and the phone as the only object with colour). Tokens live in `styles.css` (`:root` is Dark, `@media (prefers-color-scheme: light)` is Light; there is no theme toggle). Subpage components are in `pages.css` and use only those tokens. No cards, shadows or uppercase kickers: sections are separated by space and hairlines.
-- DM Sans (self-hosted, variable 400–600) for everything, titles at weight 400 with tight tracking, never italic; DM Mono only for recovery words, cipher text and code; Instrument Serif only for the app's wordmark inside phone mock-ups.
+- Follow `design-system/prism/MASTER.md` (Prism: a near-white page, bold flat colour in discs and colour fields, and glass on top; the same look as the app from 2.0). Tokens and shared components (header, footer, buttons, tables, FAQ) live in `styles.css` (`:root` is Light, `@media (prefers-color-scheme: dark)` is Dark; there is no theme toggle). The home page's sections are in `home.css`; subpage components are in `pages.css`. All of them use only those tokens.
+- Glass: `.glass` blurs and is limited to a few large panels per page; `.glass-flat` and `.glass-white` only tint. A section with a flat spectrum background takes `.on-color`. No gradients, glows or uppercase kickers, and no phone frames or app screenshots on the home page.
+- System SF Pro first, self-hosted DM Sans as the fallback; titles at weight 700 with tight tracking, never italic; mono only for recovery words, cipher text and code.
 - Mobile-first: test at 375 px, no horizontal page scroll; wide tables scroll inside `.data-table-wrap`.
 - Inline SVG icons with `aria-hidden="true"`, never emoji as icons. One `<h1>` per page, no skipped heading levels.
 
