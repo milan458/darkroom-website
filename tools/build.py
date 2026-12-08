@@ -354,6 +354,7 @@ def render_meta(page):
 # ---------- JSON-LD ----------
 
 ORG_ID = ORIGIN + "/#org"
+MAKER_ID = ORIGIN + "/#maker"
 SITE_ID = ORIGIN + "/#website"
 APP_ID = ORIGIN + "/#app"
 
@@ -368,9 +369,18 @@ def org_node():
         "email": o["email"], "logo": {"@type": "ImageObject", "url": o["logo"]},
         "brand": {"@type": "Brand", "name": SITE["siteName"]},
     }
+    if SITE.get("maker"):
+        node["founder"] = {"@id": MAKER_ID}
     if same:
         node["sameAs"] = same
     return node
+
+
+def maker_node():
+    """The person behind Inertia Projects, so the two names read as one maker."""
+    m = SITE["maker"]
+    return {"@type": "Person", "@id": MAKER_ID, "name": m["name"], "url": m["url"],
+            "worksFor": {"@id": ORG_ID}, "brand": {"@type": "Brand", "name": SITE["organization"]["name"]}}
 
 
 def author_node():
@@ -406,7 +416,8 @@ def app_node():
         "featureList": [f"{k}: {v}" for k, v in SITE["facts"][1:14]],
         "offers": offers,
         "publisher": {"@id": ORG_ID},
-        "author": {"@id": ORG_ID},
+        "author": {"@id": MAKER_ID} if SITE.get("maker") else {"@id": ORG_ID},
+        "brand": {"@type": "Brand", "name": SITE["organization"]["name"]},
         "url": ORIGIN + "/",
     }
     same = list(a.get("sameAs", []))
@@ -448,6 +459,8 @@ def render_jsonld(page, text):
     url = absolute(page["path"])
     in_lang = LOCALES[lang_of(page)].get("inLanguage", LOCALES[lang_of(page)]["hreflang"])
     graph = [org_node()]
+    if SITE.get("maker"):
+        graph.append(maker_node())
     if page["type"] == "home":
         graph.append({"@type": "WebSite", "@id": SITE_ID, "url": ORIGIN + "/", "name": SITE["siteName"],
                       "alternateName": SITE["entityPhrase"], "publisher": {"@id": ORG_ID}, "inLanguage": in_lang})
