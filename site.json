@@ -22,6 +22,10 @@
     "logo": "https://getnoxium.app/assets/noxium-icon-512.png",
     "sameAs": []
   },
+  "maker": {
+    "name": "Milan Sharma",
+    "url": "https://getnoxium.app/about"
+  },
   "author": {
     "type": "Organization",
     "name": "Inertia Projects",
@@ -125,7 +129,7 @@
     ],
     [
       "Made by",
-      "Inertia Projects, an independent developer. Contact: business@inertiaprojects.info."
+      "Milan Sharma, an independent developer who publishes as Inertia Projects. Contact: business@inertiaprojects.info."
     ]
   ],
   "locales": {
@@ -1842,7 +1846,7 @@
       "crumb": "About",
       "title": "About Noxium and Inertia Projects",
       "description": "Who makes the Noxium photo vault, how it is built, how this site's guides are made and checked, and how to report an error or reach us.",
-      "updated": "2026-11-29",
+      "updated": "2026-12-08",
       "priority": "0.6"
     },
     {
