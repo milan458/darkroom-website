@@ -736,6 +736,10 @@ def build_page(page):
             r'href="(/[^"]*)"', lambda h: f'href="{localize_href(h.group(1), lang_of(page))}"', m.group(0)), out, flags=re.S)
     html_lang = LOCALES[lang_of(page)]["hreflang"]
     out = re.sub(r'<html lang="[^"]*"', f'<html lang="{html_lang}"', out, count=1)
+    # The section colour in pages.css: a content type, or the type a hub lists.
+    section = page["type"] if page["type"] in CONTENT_TYPES else page.get("listType", page["type"])
+    out = re.sub(r"<body\b([^>]*)>", lambda m: "<body" + re.sub(r'\s*data-section="[^"]*"', "", m.group(1))
+                 + f' data-section="{section}">', out, count=1)
     out = rewrite_ctas(out, page)
     out = toggle_release(out)
     if "<!-- build:meta -->" not in out:
