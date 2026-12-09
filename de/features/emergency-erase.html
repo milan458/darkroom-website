@@ -49,7 +49,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="de_DE">
   <meta property="article:published_time" content="2026-12-07">
-  <meta property="article:modified_time" content="2026-12-07">
+  <meta property="article:modified_time" content="2026-12-09">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Foto-Tresor mit Notlöschung: Noxiums Notlöschmuster">
   <meta name="twitter:description" content="Zeichne Noxiums Notlöschmuster: Ein leerer Tresor öffnet sich, die anderen werden gelöscht. Was gelöscht wird, deine iCloud-Wahl und wann du es lässt.">
@@ -118,7 +118,7 @@
         "mainEntityOfPage": "https://getnoxium.app/de/features/emergency-erase",
         "image": "https://getnoxium.app/assets/og/noxium-og.png",
         "datePublished": "2026-12-07",
-        "dateModified": "2026-12-07",
+        "dateModified": "2026-12-09",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -165,7 +165,7 @@
             "name": "Was ist eine Panik-Löschung in einem Foto-Tresor?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Ein Code oder Muster, das den Inhalt des Tresors löscht, statt ihn zu öffnen. In Noxium öffnet es einen leeren Tresor und löscht alle anderen Tresore auf dem iPhone."
+              "text": "Ein Zwangscode oder -muster, das den Inhalt des Tresors löscht, statt ihn zu öffnen. In Noxium öffnet es einen leeren Tresor und löscht alle anderen Tresore auf dem iPhone, ohne Meldung."
             }
           },
           {
@@ -173,7 +173,7 @@
             "name": "Löscht die Notlöschung mein iCloud-Backup?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nur wenn du bei der Einrichtung „Dieses iPhone und iCloud-Backups“ gewählt hast. Die empfohlene Wahl, „Nur dieses iPhone“, behält deine Backups, damit du später wiederherstellen kannst."
+              "text": "Nur wenn du bei der Einrichtung „Dieses iPhone und iCloud-Backups“ gewählt hast. Die empfohlene Wahl, „Nur dieses iPhone“, behält deine Backups, damit du später mit deinem normalen Muster wiederherstellen kannst."
             }
           },
           {
@@ -181,7 +181,15 @@
             "name": "Zeigt Noxium etwas an, wenn das Löschmuster gezeichnet wird?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nein. Es öffnet einen ganz normal aussehenden leeren Tresor, ohne Meldung, Countdown oder Bestätigung."
+              "text": "Nein. Es zeigt denselben Bildschirm „Wird entsperrt …“ wie bei jedem Tresor und dann einen leeren Tresor, ohne Meldung, Countdown oder Bestätigung."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kann ich vorher Fotos in den Notfalltresor legen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nein. Genau das Öffnen des Notfalltresors löst die Löschung aus, deshalb ist er beim ersten Öffnen immer leer. Für einen Tresor mit harmlosen Fotos nimm einen Tarntresor."
             }
           },
           {
@@ -189,7 +197,7 @@
             "name": "Kann ich eine Notlöschung rückgängig machen?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nicht auf dem iPhone. Wenn deine iCloud-Backups erhalten geblieben und aktuell waren, stellt dein normales Muster sie wieder her. Wenn nicht, sind die Tresore für immer weg."
+              "text": "Nicht auf dem iPhone. Wenn deine iCloud-Backups erhalten geblieben und aktuell waren, stellt dein normales Muster sie wieder her; wenn nicht, sind die Tresore für immer weg."
             }
           },
           {
@@ -197,7 +205,7 @@
             "name": "Sollte ich sie an einer Grenze verwenden?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sei vorsichtig. In vielen Ländern kann es eine Straftat sein, Daten zu löschen, nachdem Beamte sie verlangt haben. Informiere dich vor der Reise über die Regeln an deinem Ziel, und überleg dir, heikle Fotos lieber gar nicht erst auf dem iPhone mitzunehmen."
+              "text": "Sei vorsichtig. In vielen Ländern kann es eine Straftat sein, Daten zu löschen, nachdem Beamte sie verlangt haben. Informiere dich vor der Reise über die Regeln an deinem Ziel, und überleg dir, heikle Fotos lieber gar nicht erst auf dem Telefon mitzunehmen."
             }
           }
         ]
@@ -264,7 +272,7 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Funktion</p>
         <h1>Notlöschung: ein Muster, das deine Tresore löscht</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Von <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Zuletzt aktualisiert am <time datetime="2026-12-07">7. Dezember 2026</time></span></p>
+        <p class="byline"><span>Von <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Veröffentlicht am <time datetime="2026-12-07">7. Dezember 2026</time></span><span aria-hidden="true">·</span><span>Zuletzt aktualisiert am <time datetime="2026-12-09">9. Dezember 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Kurz gesagt</span>
@@ -275,53 +283,132 @@
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Die meisten Foto-Tresore nennen so etwas Panikknopf oder Zwangsmodus. In Noxium, dem Foto-Tresor, den wir entwickeln, ist es ein Muster. Es zu benutzen sieht also genauso aus wie das Öffnen der App. Diese Seite erklärt, was gelöscht wird, wie du die Notlöschung sicher einrichtest und wann du sie besser nicht verwendest. Sie ist der letzte Ausweg, und sie ist bewusst so gebaut: Es gibt kein Rückgängig, keinen Papierkorb und keinen Bestätigungsbildschirm.</p>
+        <p>Die meisten Foto-Tresore schützen davor, dass ein Fremder den Code errät. Schwieriger ist der Fall, dass jemand neben dir steht und verlangt, dass du die App öffnest. Noxium, der Foto-Tresor, den wir entwickeln, hat für diesen Moment ein eigenes Notlöschmuster. Du zeichnest es auf dem normalen Sperrbildschirm; Noxium öffnet einen frischen, leeren Tresor und löscht im selben Schritt alle anderen Tresore auf dem iPhone. Diese Seite erklärt die Idee, was die App dabei intern tut, was sie entfernt und was zurückbleibt und wann du die Funktion besser nicht verwendest.</p>
 
-        <h2 id="how">Was passiert, wenn du das Notlöschmuster zeichnest?</h2>
-        <p>Noxium öffnet einen leeren Tresor, der ganz normal aussieht, und löscht im selben Moment alle anderen Tresore auf dem iPhone.</p>
-        <ol class="steps">
-          <li><strong>Du zeichnest es auf dem normalen Sperrbildschirm.</strong> Es ist ein Muster auf derselben 5×5-Platte mit Bolzen. Wer zusieht, sieht also weder einen besonderen Knopf noch eine Warnung.</li>
-          <li><strong>Ein neuer, leerer Tresor öffnet sich.</strong> Er sieht aus wie ein ganz normales Noxium, und nichts deutet darauf hin, dass es ein Löschmuster war.</li>
-          <li><strong>Alle anderen Tresore werden gelöscht.</strong> Dein Haupttresor und jeder <a href="/de/features/decoy-vault">Tarntresor</a> auf dem iPhone: ihre Dateien, ihre Einträge in Noxiums Datenbank und der Face ID-Schlüssel für den Haupttresor. Noxiums eigene Tests prüfen, dass in seinen Dateien keine Spur der gelöschten Tresore zurückbleibt.</li>
-          <li><strong>Alte Muster funktionieren nicht mehr.</strong> Danach öffnet dein Hauptmuster nichts mehr.</li>
-          <li><strong>iCloud richtet sich nach deiner Wahl bei der Einrichtung.</strong> Standardmäßig bleiben deine iCloud-Backups erhalten. Wenn du es so gewählt hast, werden auch sie gelöscht.</li>
-        </ol>
-        <p>Weil die Tresore verschlüsselt sind, waren die gelöschten Dateien ohne dein Muster ohnehin nicht lesbar. Das Löschen entfernt sie ganz. Wie das funktioniert, steht unter <a href="/de/features/on-device-encryption">Verschlüsselung auf dem Gerät</a>.</p>
+        <h2 id="what">Was ist ein Zwangspasswort?</h2>
+        <p>Ein Zwangspasswort ist ein zweites Geheimnis, das für jeden Zuschauer wie ein normales Entsperren aussieht, aber unbemerkt etwas anderes tut. In der IT-Sicherheit heißt es auch Nötigungscode oder Panikpasswort. Es gibt es für genau eine Bedrohung: körperlichen Zwang, bei dem dich jemand dazu bringen kann, ein Gerät zu entsperren, und dir dabei zusieht.</p>
+        <p>Die Idee ist alt. Alarmanlagen bieten seit Langem einen Bedrohungscode: Er schaltet den Alarm wie gewohnt aus und meldet der Notrufzentrale dabei still, dass etwas nicht stimmt. In einer Tresor-App ist die versteckte Aktion meist, stattdessen etwas Harmloses zu zeigen oder den echten Inhalt zu zerstören.</p>
+        <p>Ein <a href="/de/features/decoy-vault">Tarntresor</a> zeigt harmlose Fotos und lässt deinen echten Tresor unangetastet. Eine Zwangslöschung zerstört den echten Tresor, sodass nichts mehr übrig ist, das man zeigen könnte. Noxium bietet beides, als getrennte Muster; die Notlöschung ist die zerstörerische Variante.</p>
+        <p>Sie ist auch keine Einstellung nach dem Motto „Nach zu vielen Fehlversuchen löschen“. Noxium löscht nie wegen falscher Versuche; es lässt dich warten (30 Sekunden nach 5 falschen Mustern, fünf Minuten nach 10, dreißig Minuten nach 15). Nur du kannst eine Löschung auslösen.</p>
 
-        <h2 id="setup">Wie richtest du die Notlöschung ein?</h2>
-        <p>Öffne deinen Haupttresor, geh zu <span class="path">Einstellungen › Tresore › Notlöschmuster</span>, wähle, was gelöscht wird, und zeichne ein neues Muster.</p>
-        <ol class="steps">
-          <li><strong>Öffne deinen Haupttresor</strong> und tippe auf <span class="path">Einstellungen</span>. Tippe unter <span class="path">Tresore</span> auf <span class="path">Notlöschmuster</span>. Dafür brauchst du Pro.</li>
-          <li><strong>Wähle, was gelöscht wird:</strong>
-            <ul>
-              <li><span class="path">Nur dieses iPhone</span>, als empfohlen markiert. Deine iCloud-Backups bleiben erhalten, sodass du später mit deinem normalen Muster wiederherstellen kannst.</li>
-              <li><span class="path">Dieses iPhone und iCloud-Backups</span>. Löscht zusätzlich die iCloud-Backups der anderen Tresore. Nichts kann sie zurückholen.</li>
-            </ul>
-          </li>
-          <li><strong>Bestätige,</strong> dass dir klar ist, dass das Muster deine anderen Tresore endgültig löscht, und tippe dann auf <span class="path">Notlöschmuster zeichnen</span>.</li>
-          <li><strong>Zeichne ein Muster</strong> über mindestens 6 Bolzen, das du für keinen anderen Tresor verwendest.</li>
-          <li><strong>Teste es nicht.</strong> Wer es zeichnet, löscht deine Tresore wirklich. Übe die Form woanders, zum Beispiel auf Papier.</li>
-        </ol>
-        <p>Wenn du „Nur dieses iPhone“ gewählt hast, sorg dafür, dass dein <a href="/de/features/encrypted-icloud-backup">iCloud-Backup</a> unter <span class="path">Einstellungen › iCloud-Backup</span> auf dem neuesten Stand ist. Über dieses Backup bekommst du deine Fotos später zurück.</p>
+        <h2 id="how">So funktioniert die Notlöschung intern</h2>
+        <p>Die Löschung läuft über den normalen Entsperrweg, also sieht das Zeichnen aus wie jedes andere Entsperren. Vier Dinge passieren, in dieser Reihenfolge.</p>
 
-        <h2 id="restore">Bekommst du deine Fotos danach zurück?</h2>
-        <p>Nur wenn du „Nur dieses iPhone“ gewählt hast und dein Backup aktuell war. Dann liegen deine Tresore noch in deiner iCloud, und dein normales Muster stellt sie wieder her.</p>
-        <p>Wenn du „Dieses iPhone und iCloud-Backups“ gewählt hast, kann sie niemand zurückholen: nicht wir und nicht Apple. Genau dafür ist diese Option da, und deshalb zeigt Noxium eine Warnung und bittet dich um Bestätigung, bevor du sie festlegst.</p>
+        <h3>Schritt 1: Du zeichnest es auf dem normalen Sperrbildschirm</h3>
+        <p>Es gibt keinen besonderen Knopf, keine Geste und keinen zweiten Bildschirm. Das Notlöschmuster ist ein gewöhnliches Muster auf derselben 5×5-Platte mit 25 Bolzen, über mindestens 6 Bolzen, wie jedes <a href="/de/features/pattern-lock">Noxium-Muster</a>. Wer zusieht, kann es von deinem echten nicht unterscheiden, abgesehen von der Form selbst.</p>
 
-        <h2 id="limits">Wovor schützt die Notlöschung nicht?</h2>
-        <p>Sie löscht, was in Noxium auf diesem iPhone liegt. Alles andere erreicht sie nicht, und sie kann nicht ändern, was jemand bereits weiß.</p>
+        <h3>Schritt 2: Das Entsperren findet den Notfalltresor wie jeden anderen</h3>
+        <p>Noxium führt keine Liste, welches Muster welchen Tresor öffnet. Es schickt, was du gezeichnet hast, durch Argon2id (3 Durchläufe, 64 MiB Speicher, ein zufälliges 16-Byte-Salt pro Installation) und erhält einen 32-Byte-Schlüssel. Diesen probiert es an jedem Tresor-Header auf dem iPhone aus und macht auch nach einem Treffer weiter, damit die Zeit nicht verrät, welcher Tresor sich geöffnet hat oder wie viele es gibt. Der Notfalltresor wird genauso gefunden wie dein Haupttresor oder ein Tarntresor, mit demselben Argon2id-Aufwand (etwa eine halbe Sekunde auf einem iPhone 12, nach Messung des Entwicklers). Jedes erfolgreiche Entsperren zeigt denselben Bildschirm „Wird entsperrt …“ für mindestens eine volle Runde seiner Irisblenden-Animation, im Code 2,4 Sekunden. Die Seite <a href="/features/hidden-vaults">Versteckte Tresore</a> (Englisch) erklärt, warum es keine Tresorliste gibt, die man finden könnte.</p>
+
+        <h3>Schritt 3: Alle anderen Tresore werden gelöscht</h3>
+        <p>Weil der passende Tresor der Notfalltresor ist, löscht Noxium alle anderen Tresore auf dem Gerät, bevor es irgendetwas anzeigt: deinen Haupttresor, jeden Tarntresor und jede Kopie eines geteilten Tresors auf diesem iPhone. Es löscht ihre Datenbankzeilen und Ordner mit verschlüsselten Dateien und räumt danach übrig gebliebene Ordner abgebrochener Importe, den gespeicherten Zustand der iCloud-Synchronisierung und den temporären Ordner für entschlüsselte Kopien auf. Zum Schluss schreibt es das Write-Ahead-Log von SQLite zurück (Checkpoint), führt VACUUM aus, um die Datenbankdatei neu aufzubauen, und macht noch einen Checkpoint. SQLites secure_delete ist für jede Verbindung eingeschaltet, sodass gelöschte Zeilen mit Nullen überschrieben werden, statt in freien Seiten liegen zu bleiben. All das läuft hinter demselben Bildschirm „Wird entsperrt …“; bei einem sehr großen Tresor kann das Löschen Tausender Dateien ihn etwas länger als üblich stehen lassen.</p>
+
+        <h3>Schritt 4: Der Notfalltresor wird dein Haupttresor</h3>
+        <p>Danach wird der Notfalltresor zu einem gewöhnlichen Haupttresor umgeschrieben. Sein Löschumfang wird auf „Nur dieses iPhone“ zurückgesetzt, und Face ID ist für ihn aus. Noxium löscht außerdem den Face ID-Schlüssel, den es für den gelöschten Haupttresor im iOS-Schlüsselbund aufbewahrt hat. Ab jetzt öffnet dasselbe Muster einfach diesen Tresor: Es löscht nichts mehr, weil nichts anderes übrig ist. Dein altes Hauptmuster, deine Tarnmuster und deine alte Wiederherstellungsphrase öffnen auf diesem iPhone nichts mehr.</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>Zeichnen</strong><span>Das Notlöschmuster, auf dem üblichen Sperrbildschirm.</span></li>
+            <li><strong>Finden</strong><span>Der Argon2id-Schlüssel wird an jedem Tresor-Header probiert; der Notfalltresor passt.</span></li>
+            <li><strong>Löschen</strong><span>Zeilen, Dateien, Ordner, Sync-Zustand und temporäre Dateien der anderen Tresore werden gelöscht.</span></li>
+            <li><strong>Verdichten</strong><span>Checkpoint und VACUUM für die Datenbank, mit secure_delete an.</span></li>
+            <li><strong>Öffnen</strong><span>Der Notfalltresor öffnet sich als gewöhnlicher Haupttresor, Face ID aus.</span></li>
+          </ol>
+          <figcaption>Was Noxium 1.3 tut, wenn das Notlöschmuster gezeichnet wird, in der Reihenfolge seines Codes.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>Bestätigungsdialoge beim Zeichnen</dt><dd>0</dd></div>
+          <div><dt>Wählbare Löschumfänge</dt><dd>2</dd></div>
+          <div><dt>Bolzen im kürzesten Muster</dt><dd>6</dd></div>
+          <div><dt>Plan</dt><dd>Pro</dd></div>
+        </dl>
+
+        <h2 id="shows">Was die stille Oberfläche zeigt und was nicht</h2>
+
+        <h3>Kein Bestätigungsdialog, kein Countdown, keine Meldung</h3>
+        <p>Es gibt kein „Bist du sicher?“, keinen Fortschrittsbalken und keinen Hinweis „Tresore gelöscht“. Ein Dialog würde der Person, die zusieht, verraten, was du gerade getan hast, und ihr die Chance geben, es zu stoppen. Sie sieht die übliche Ladeanzeige „Wird entsperrt …“ und dann einen Tresor.</p>
+
+        <h3>Aber der Tresor ist leer, und das kann seltsam wirken</h3>
+        <p>Der Notfalltresor öffnet sich leer. Du kannst ihn vorher nicht füllen, denn genau das Öffnen löst die Löschung aus. Wer Fotos erwartet hat, glaubt einem leeren, scheinbar neuen Tresor vielleicht nicht. Wenn du das für wahrscheinlich hältst, ist ein <a href="/de/features/decoy-vault">Tarntresor</a> mit harmlosen Fotos oft die bessere erste Antwort; unser Ratgeber <a href="/de/guides/what-is-a-decoy-vault">Was ist ein Tarntresor?</a> erklärt, warum.</p>
+
+        <h3>Die Größe der App im iPhone-Speicher sinkt</h3>
+        <p>Deine verschlüsselten Dateien werden gelöscht, also sinkt der Platz, den Noxium unter <span class="path">Einstellungen › Allgemein › iPhone-Speicher</span> belegt. Wer ungefähr wusste, wie groß Noxium war, oder vorher und nachher vergleicht, kann sehen, dass gerade viele Daten verschwunden sind. Die Löschung verbirgt, was da war. Sie verbirgt nicht, dass etwas entfernt wurde.</p>
+
+        <h2 id="removed">Was genau entfernt wird</h2>
+        <p>Alles, was zu den anderen Tresoren auf diesem iPhone gehörte, und nur wenn du es so gewählt hast, ihre iCloud-Backups.</p>
+
+        <h3>Datenbankzeilen</h3>
+        <p>Jede Zeile jedes anderen Tresors: Objekte (Fotos, Videos, Live Photos, Notizen und Dokumente, auch „Zuletzt gelöscht“), Alben, Löschprotokolle und die Tresorzeile mit dem umhüllten Tresorschlüssel und der Umhüllung für die Wiederherstellungsphrase. Noxiums Test <code>duressErasesEverythingElse</code> füllt einen Haupttresor und einen Tarntresor, zeichnet das Notlöschmuster und prüft, dass nur die Zeilen und der Ordner des Notfalltresors übrig bleiben und dass die Datenbankdateien (Hauptdatei, Write-Ahead-Log, Shared Memory) die IDs der gelöschten Tresore nicht mehr enthalten.</p>
+
+        <h3>Verschlüsselte Dateien, Ordner und temporäre Kopien</h3>
+        <p>Der Ordner jedes Tresors mit verschlüsselten Originalen und Vorschaubildern verschwindet, zusammen mit Ordnern abgebrochener Importe und dem temporären Ordner für entschlüsselte Kopien. Ihre Namen waren ohnehin zufällige Zeichenfolgen aus 32 Zeichen, nie deine Dateinamen.</p>
+
+        <h3>Sync-Zustand und iCloud-Zonen</h3>
+        <p>Der gespeicherte Zustand der Synchronisierung wird bei jeder Löschung geleert. Noxium sichert jeden Tresor in eine eigene Zone deiner privaten iCloud-Datenbank. Diese Zonen werden nur gelöscht, wenn du bei der Einrichtung „Dieses iPhone und iCloud-Backups“ gewählt hast. Die Löschung geht über Apples CloudKit an iCloud, braucht also eine Netzwerkverbindung. Ist das iPhone in diesem Moment offline, bleiben die Backups mindestens so lange in iCloud, bis es wieder verbunden ist.</p>
+
+        <h3>Die forensische Realität</h3>
+        <p>Eine Datei auf Flash-Speicher zu löschen, garantiert nicht, dass jede alte physische Kopie überschrieben wird; Flash verschiebt Daten intern, und eine App kann das nicht steuern. Noxiums Schutz hängt nicht vom Überschreiben ab. Jede Datei war AES-256-GCM-Chiffretext unter einem eigenen zufälligen Dateischlüssel, umhüllt mit dem Tresorschlüssel. Jeden Tresorschlüssel gab es auf dem iPhone nur umhüllt mit dem Muster dieses Tresors (und beim Haupttresor mit deiner Wiederherstellungsphrase), dazu die Schlüsselbund-Kopie des Haupttresors, falls Face ID an war. Die Löschung entfernt diese Zeilen und die Schlüsselbund-Kopie, sodass übrig gebliebene Flash-Blöcke Chiffretext sind, für den es auf dem Gerät keinen Schlüssel mehr gibt. NIST SP 800-88 Rev. 1 nennt das Bereinigen durch Vernichten der Schlüssel „Cryptographic Erase“. Selbst ein alter Tresor-Header, der im Flash überlebt, enthielte nur den umhüllten Schlüssel, und der braucht weiterhin dein Muster.</p>
+
+        <h3>Was bleibt: die iCloud-Kopie, wenn du sie behalten hast</h3>
+        <p>Mit „Nur dieses iPhone“ bleibt dein <a href="/de/features/encrypted-icloud-backup">verschlüsseltes iCloud-Backup</a> unberührt: Es enthält weiterhin den umhüllten Schlüssel jedes Tresors, die Umhüllung für die Phrase und das Salt, sodass dein normales Muster oder deine <a href="/de/features/recovery-phrase">Wiederherstellungsphrase</a> es wiederherstellt. Genau das ist der Sinn dieser Wahl, und es heißt auch, dass die Daten nicht vernichtet sind. Jemand in deinem iCloud-Account, der dein Muster erfährt, könnte es ebenfalls wiederherstellen, und die Header des Backups zeigen ohne Öffnen einfache Angaben (Anzahl der Objekte und Alben, Gesamtgröße, Gerätename, ein Datum).</p>
+
+        <h2 id="when">Wann du sie verwendest und wann nicht</h2>
+        <p>Die Notlöschung ist für eine einzige Situation gedacht. In den meisten anderen ist sie das falsche Werkzeug.</p>
+
+        <h3>Jemand zwingt dich körperlich, Noxium zu öffnen</h3>
+        <p>Dafür ist sie da: eine Person ohne jedes Recht auf deine Fotos, direkt neben dir, die dich zum Entsperren der App bringen und zusehen kann. Sie sieht einen leeren Tresor, und die Tresore, die sie sehen wollte, gibt es auf dem Telefon nicht mehr.</p>
+
+        <h3>Nicht bei Verlust oder Diebstahl</h3>
+        <p>Das Muster wirkt nur, wenn es auf dem Telefon selbst gezeichnet wird. Ein Dieb kennt dein Muster trotzdem nicht, und Noxium sperrt sich, sobald es den Bildschirm verlässt (die Standardeinstellung). Ein verlorenes iPhone löschst du aus der Ferne mit Apples eigenen Werkzeugen. Du verkaufst ein Telefon? Siehe <a href="/guides/wipe-iphone-before-selling">So löschst du ein iPhone vor dem Verkauf</a> (Englisch).</p>
+
+        <h3>Nicht an der Grenze oder bei der Polizei</h3>
+        <p>In vielen Ländern kann es selbst eine Straftat sein, Daten zu löschen, nachdem Polizei oder Grenzbeamte sie verlangt haben. Die Notlöschung ist für Zwang durch Menschen gedacht, die kein Recht auf deine Fotos haben, nicht dafür, eine rechtmäßige Anordnung zu missachten. Informiere dich vor der Reise über die Regeln, und überleg dir, heikle Fotos gar nicht erst auf dem Telefon mitzunehmen. Diese Seite ist eine allgemeine Information, keine Rechtsberatung.</p>
+
+        <h3>Wann ein Tarntresor die bessere Antwort ist</h3>
+        <p>Wenn die Person wahrscheinlich wiederkommt oder einem leeren Tresor nicht glaubt, behält ein Tarntresor mit glaubwürdigen Fotos deinen echten Tresor und gibt ihr etwas zu sehen. Du kannst beides einrichten: einen Tarntresor für alltäglichen Druck, das Notlöschmuster für den schlimmsten Fall.</p>
+
+        <h2 id="setup">So richtest du sie ein</h2>
+        <p>Öffne deinen Haupttresor und geh zu <span class="path">Einstellungen › Tresore › Notlöschmuster</span>. Dafür brauchst du Noxium Pro. In der Zeile steht „Öffnet einen harmlosen Tresor und löscht die anderen“.</p>
+
+        <h3>Schritt 1: Lies das Blatt</h3>
+        <p>Das Blatt beginnt mit: „Wenn dich jemand zwingt, Noxium zu öffnen, zeichne stattdessen dieses Muster. Es öffnet einen neuen, leeren Tresor und löscht unbemerkt alle Tresore auf diesem iPhone, auch den, in dem du gerade bist. Das kann nicht widerrufen werden.“</p>
+
+        <h3>Schritt 2: Wähle, was gelöscht wird</h3>
+        <p>Wähle unter „Was gelöscht wird“ eine Option:</p>
         <ul>
-          <li><strong>Kopien außerhalb von Noxium.</strong> Fotos, die noch in deiner Mediathek, in „Zuletzt gelöscht“, in iCloud-Fotos, in einem Computer-Backup oder in einer Chat-App liegen, bleiben unberührt.</li>
-          <li><strong>iCloud-Backups, standardmäßig.</strong> Mit „Nur dieses iPhone“ bleiben verschlüsselte Backups in deiner iCloud. Ohne dein Muster sind sie nicht lesbar, aber es gibt sie.</li>
-          <li><strong>Ein leerer Tresor kann seltsam wirken.</strong> Wer Fotos erwartet hat, glaubt einem leeren Noxium vielleicht nicht. Ein <a href="/de/features/decoy-vault">Tarntresor</a> mit harmlosen Fotos ist oft die bessere erste Antwort.</li>
-          <li><strong>Jemand, der die Funktion kennt.</strong> Die Notlöschung von Noxium ist öffentlich bekannt, auch durch diese Seite.</li>
-          <li><strong>Alles, was schon kopiert wurde.</strong> Wenn jemand vorher Dateien kopiert oder deinen Bildschirm fotografiert hat, macht das Löschen jetzt das nicht rückgängig.</li>
-          <li><strong>Das Gesetz.</strong> In vielen Ländern kann es selbst eine Straftat sein, Daten zu löschen, nachdem Polizei oder Grenzbeamte sie verlangt haben. Die Notlöschung ist für Zwang durch Menschen gedacht, die kein Recht auf deine Fotos haben, nicht dafür, eine rechtliche Anordnung zu missachten. Diese Seite ist eine allgemeine Information, keine Rechtsberatung.</li>
+          <li><span class="path">Nur dieses iPhone</span>: „Empfohlen. Deine iCloud-Backups bleiben erhalten, sodass du später mit deinem normalen Muster wiederherstellen kannst.“ Das ist die Standardeinstellung.</li>
+          <li><span class="path">Dieses iPhone und iCloud-Backups</span>: „Löscht auch die iCloud-Backups der anderen Tresore. Nichts kann sie zurückholen.“ Wenn du das wählst, erscheint eine Warnung: „Achtung: Mit dieser Wahl löscht das Notlöschmuster deine Fotos endgültig und überall.“</li>
         </ul>
 
+        <h3>Schritt 3: Bestätigen und zeichnen</h3>
+        <p>Schalte „Mir ist klar, dass das Notlöschmuster meine anderen Tresore endgültig löscht“ ein. Erst dann wird <span class="path">Notlöschmuster zeichnen</span> verfügbar. Zeichne ein Muster über mindestens 6 Bolzen. Ein Muster, das schon einen anderen Tresor auf diesem iPhone öffnet, wird abgelehnt. Ist es gespeichert, zeigt Noxium „Notlöschmuster festgelegt“.</p>
+
+        <h3>Schritt 4: Pass den Rest deiner Einrichtung an</h3>
+        <p>Wenn du „Nur dieses iPhone“ gewählt hast, prüf unter <span class="path">Einstellungen › iCloud-Backup</span>, ob dein Backup aktuell ist, denn über dieses Backup bekommst du deine Fotos zurück. Denk dann an Face ID. Ist Face ID an, fragt Noxium danach, sobald der Sperrbildschirm erscheint, und Face ID öffnet immer nur den Haupttresor. Wer dir das Telefon vors Gesicht hält, kann deinen echten Tresor öffnen, bevor du irgendetwas zeichnest. Wenn die Notlöschung Teil deines Plans ist, schalte den Face ID-Schalter unter <span class="path">Einstellungen › Sperren</span> besser aus.</p>
+
+        <div class="callout is-warn">
+          <span class="callout-title">Es gibt kein Rückgängig</span>
+          <p>Teste es nicht. Wer das Notlöschmuster zeichnet, löscht deine Tresore wirklich, ohne Bestätigung und ohne Papierkorb. Übe die Form stattdessen auf Papier. Wenn du deine iCloud-Backups behalten hast und sie aktuell waren, bekommst du deine Tresore zurück: Geh im verbliebenen Tresor zu <span class="path">Einstellungen › iCloud-Backup › Aus iCloud wiederherstellen</span> und zeichne das Muster des Tresors, den du zurückholen willst, oder tippe auf „Wiederherstellungsphrase verwenden“. Wenn du „Dieses iPhone und iCloud-Backups“ gewählt hast, kann sie nichts zurückholen: nicht wir und nicht Apple.</p>
+        </div>
+        <p>Nach einer Löschung hat der verbliebene Tresor keine eigene Wiederherstellungsphrase. Wenn du ihn weiter nutzt, erstelle eine unter <span class="path">Einstellungen › Wiederherstellungsphrase</span>.</p>
+
+        <h2 id="limits">Wovor schützt die Notlöschung nicht?</h2>
+        <p>Sie löscht, was in Noxium auf diesem iPhone liegt, sonst nichts.</p>
+        <ul>
+          <li><strong>Kopien außerhalb von Noxium.</strong> Fotos in deiner Mediathek, in iCloud-Fotos, in einem Computer-Backup oder in einer Chat-App bleiben unberührt.</li>
+          <li><strong>iCloud-Backups, standardmäßig.</strong> Mit „Nur dieses iPhone“ bleiben verschlüsselte Backups in deiner iCloud und lassen sich mit deinem Muster oder deiner Phrase wiederherstellen.</li>
+          <li><strong>Face ID.</strong> Ist Face ID an, öffnet ein Gesichtsscan den Haupttresor, nie den Notfalltresor.</li>
+          <li><strong>Jemand, der die Funktion kennt.</strong> Die Notlöschung ist öffentlich bekannt, auch durch diese Seite. Eine entschlossene Person fragt vielleicht nach „dem anderen Muster“.</li>
+          <li><strong>Alles, was schon kopiert wurde.</strong> Wenn jemand vorher ein Abbild des Telefons gezogen, Dateien kopiert oder deinen Bildschirm fotografiert hat, macht das Löschen jetzt das nicht rückgängig.</li>
+          <li><strong>Dass Noxium installiert ist.</strong> Die App bleibt auf dem Telefon und öffnet sich weiterhin zu einem Tresor.</li>
+          <li><strong>Das Gesetz.</strong> Daten zu löschen, die Behörden verlangt haben, kann eine Straftat sein. Siehe <a href="#when">wann du sie nicht verwendest</a>.</li>
+        </ul>
+        <p>Was jede Schicht speichert, zeigt im Ganzen Noxiums <a href="/features/security-architecture">Sicherheitsarchitektur</a> (Englisch).</p>
+
         <h2 id="plans">Ist sie kostenlos oder Pro?</h2>
-        <p>Die Notlöschung gehört zu Noxium Pro. Der kostenlose Plan enthält 1 Tarntresor, der in vielen ähnlichen Situationen hilft.</p>
-        <p>Pro bringt außerdem unbegrenzt viele Objekte, iPhone- und iPad-Synchronisierung, eigene App-Symbole, Albummuster und <a href="/features/shared-vaults">geteilte Tresore</a>. Siehe <a href="/#pricing">Preise</a>.</p>
+        <p>Die Notlöschung gehört zu Noxium Pro: 2,99 € pro Woche, 19,99 € im Jahr (1,66 € im Monat) oder einmalig 44,99 €. Der kostenlose Plan enthält 1 Tarntresor, der in vielen ähnlichen Situationen hilft.</p>
+        <p>Pro bringt außerdem unbegrenzt viele Objekte, iPhone- und iPad-Synchronisierung, eigene App-Symbole, Albummuster und <a href="/features/shared-vaults">geteilte Tresore</a> (Englisch). Siehe <a href="/#pricing">Preise</a>.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">Ein letzter Ausweg, den du hoffentlich nie brauchst</p>
@@ -336,25 +423,41 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Was ist eine Panik-Löschung in einem Foto-Tresor?</span></span></summary>
-            <div class="faq-body"><p>Ein Code oder Muster, das den Inhalt des Tresors löscht, statt ihn zu öffnen. In Noxium öffnet es einen leeren Tresor und löscht alle anderen Tresore auf dem iPhone.</p></div>
+            <div class="faq-body"><p>Ein Zwangscode oder -muster, das den Inhalt des Tresors löscht, statt ihn zu öffnen. In Noxium öffnet es einen leeren Tresor und löscht alle anderen Tresore auf dem iPhone, ohne Meldung.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Löscht die Notlöschung mein iCloud-Backup?</span></span></summary>
-            <div class="faq-body"><p>Nur wenn du bei der Einrichtung „Dieses iPhone und iCloud-Backups“ gewählt hast. Die empfohlene Wahl, „Nur dieses iPhone“, behält deine Backups, damit du später wiederherstellen kannst.</p></div>
+            <div class="faq-body"><p>Nur wenn du bei der Einrichtung „Dieses iPhone und iCloud-Backups“ gewählt hast. Die empfohlene Wahl, „Nur dieses iPhone“, behält deine Backups, damit du später mit deinem normalen Muster wiederherstellen kannst.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Zeigt Noxium etwas an, wenn das Löschmuster gezeichnet wird?</span></span></summary>
-            <div class="faq-body"><p>Nein. Es öffnet einen ganz normal aussehenden leeren Tresor, ohne Meldung, Countdown oder Bestätigung.</p></div>
+            <div class="faq-body"><p>Nein. Es zeigt denselben Bildschirm „Wird entsperrt …“ wie bei jedem Tresor und dann einen leeren Tresor, ohne Meldung, Countdown oder Bestätigung.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Kann ich vorher Fotos in den Notfalltresor legen?</span></span></summary>
+            <div class="faq-body"><p>Nein. Genau das Öffnen des Notfalltresors löst die Löschung aus, deshalb ist er beim ersten Öffnen immer leer. Für einen Tresor mit harmlosen Fotos nimm einen Tarntresor.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Kann ich eine Notlöschung rückgängig machen?</span></span></summary>
-            <div class="faq-body"><p>Nicht auf dem iPhone. Wenn deine iCloud-Backups erhalten geblieben und aktuell waren, stellt dein normales Muster sie wieder her. Wenn nicht, sind die Tresore für immer weg.</p></div>
+            <div class="faq-body"><p>Nicht auf dem iPhone. Wenn deine iCloud-Backups erhalten geblieben und aktuell waren, stellt dein normales Muster sie wieder her; wenn nicht, sind die Tresore für immer weg.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Sollte ich sie an einer Grenze verwenden?</span></span></summary>
-            <div class="faq-body"><p>Sei vorsichtig. In vielen Ländern kann es eine Straftat sein, Daten zu löschen, nachdem Beamte sie verlangt haben. Informiere dich vor der Reise über die Regeln an deinem Ziel, und überleg dir, heikle Fotos lieber gar nicht erst auf dem iPhone mitzunehmen.</p></div>
+            <div class="faq-body"><p>Sei vorsichtig. In vielen Ländern kann es eine Straftat sein, Daten zu löschen, nachdem Beamte sie verlangt haben. Informiere dich vor der Reise über die Regeln an deinem Ziel, und überleg dir, heikle Fotos lieber gar nicht erst auf dem Telefon mitzunehmen.</p></div>
           </details>
         </div>
+
+        <h2 id="sources">Quellen</h2>
+        <ul>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/88/r1/final">NIST SP 800-88 Rev. 1, Guidelines for Media Sanitization</a>: beschreibt Cryptographic Erase, das Bereinigen verschlüsselter Datenträger durch Vernichten ihrer Schlüssel. Am 26. September 2025 zurückgezogen und durch Rev. 2 ersetzt. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://www.sqlite.org/pragma.html#pragma_secure_delete">SQLite, PRAGMA secure_delete</a>: Ist es an, überschreibt SQLite gelöschte Inhalte mit Nullen; VACUUM ist der andere Weg, forensische Spuren zu vermeiden. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/fips/197/final">FIPS 197, Advanced Encryption Standard (AES)</a>: die AES-Chiffre, mit der Noxiums Dateien verschlüsselt werden. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D, Galois/Counter Mode (GCM)</a>: der authentifizierte Modus für Dateien und Schlüsselumhüllungen. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2</a>: die speicherintensive Funktion, die aus einem Muster einen Schlüssel macht. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web">Apple Platform Security, Data Protection classes</a>: was die Schutzklassen „Complete Protection“ und „Protected Until First User Authentication“ bedeuten, die für Noxiums Dateien und Datenbank verwendet werden. Geprüft am 6. Dezember 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>So ist diese Seite entstanden: mit KI-Hilfe entworfen und dann von Inertia Projects, dem Entwickler von Noxium, anhand des Codes der App und der obigen Quellen geprüft.</em></p>
 
         <p><em>Etwas falsch oder veraltet? Schreib an <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>, dann korrigieren wir es.</em></p>
       </article>
@@ -363,12 +466,16 @@
         <nav class="toc" aria-label="Inhaltsverzeichnis">
           <p class="toc-title">Auf dieser Seite</p>
           <ol>
+            <li><a href="#what">Was ein Zwangspasswort ist</a></li>
             <li><a href="#how">So funktioniert es</a></li>
+            <li><a href="#shows">Was angezeigt wird</a></li>
+            <li><a href="#removed">Was entfernt wird</a></li>
+            <li><a href="#when">Wann du sie verwendest</a></li>
             <li><a href="#setup">Einrichten</a></li>
-            <li><a href="#restore">Fotos zurückbekommen</a></li>
             <li><a href="#limits">Wovor sie nicht schützt</a></li>
             <li><a href="#plans">Kostenlos oder Pro</a></li>
             <li><a href="#faq">Häufige Fragen</a></li>
+            <li><a href="#sources">Quellen</a></li>
           </ol>
         </nav>
         <!-- build:related -->
