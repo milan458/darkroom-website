@@ -57,7 +57,7 @@ The site moved to **https://getnoxium.app** when Darkroom was renamed Noxium (Oc
 ### Google Search Console
 1. https://search.google.com/search-console → Add property → **Domain** → `getnoxium.app`.
 2. Verify with the DNS TXT record in Cloudflare (DNS → Records → Add TXT on `@`).
-3. Sitemaps → submit `https://getnoxium.app/sitemap.xml`.
+3. Sitemaps → submit `https://getnoxium.app/sitemap.xml` (the index) and each child: `sitemap-pages.xml`, `sitemap-guides.xml`, `sitemap-features.xml`, `sitemap-compare.xml`, `sitemap-free-tools.xml` (and `sitemap-scenarios.xml` once that hub is live). Indexing → Pages can then be filtered by sitemap, one template at a time.
 4. URL Inspection → request indexing for `/`, `/best-photo-vault-apps-iphone`, `/guides/`, `/about`.
 
 ### Bing Webmaster Tools (ChatGPT search leans on Bing)

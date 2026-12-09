@@ -798,24 +798,58 @@ def write(name, content):
     (ROOT / name).write_text(content, encoding="utf-8")
 
 
+# One sitemap per template, listed in a sitemap index at /sitemap.xml (the URL already submitted to
+# Search Console and named in robots.txt). Search Console's Pages report filters by sitemap, so each
+# template's indexed share shows on its own instead of one blended number. Translations go in their
+# English page's sitemap. Pages outside the section folders (home, about, privacy...) are "pages".
+SITEMAP_GROUPS = {"guides": "guides", "features": "features", "compare": "compare",
+                  "scenarios": "scenarios", "free-tools": "free-tools"}
+
+
+def sitemap_group(page):
+    first = page["_src"].strip("/").split("/")[0]
+    return SITEMAP_GROUPS.get(first, "pages")
+
+
 def build_sitemap(public):
     alternates = {p["path"]: versions(p, indexed=True) for p in public}
-    multilingual = any(len(a) > 1 for a in alternates.values())
-    xhtml = ' xmlns:xhtml="http://www.w3.org/1999/xhtml"' if multilingual else ""
-    out = ['<?xml version="1.0" encoding="UTF-8"?>',
-           f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"{xhtml}>']
+    groups = {}
     for p in public:
-        out += ["  <url>", f"    <loc>{absolute(p['path'])}</loc>", f"    <lastmod>{p['updated']}</lastmod>",
-                f"    <priority>{p.get('priority', '0.5')}</priority>"]
-        alts = alternates[p["path"]]
-        if len(alts) > 1:
-            for lang, v in alts.items():
-                out.append(f'    <xhtml:link rel="alternate" hreflang="{LOCALES[lang]["hreflang"]}" href="{absolute(v["path"])}"/>')
-            if DEFAULT_LANG in alts:
-                out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{absolute(alts[DEFAULT_LANG]["path"])}"/>')
-        out.append("  </url>")
-    out.append("</urlset>")
-    write("sitemap.xml", "\n".join(out) + "\n")
+        groups.setdefault(sitemap_group(p), []).append(p)
+    index = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    written = set()
+    for name in ["pages", *SITEMAP_GROUPS.values()]:
+        pages = groups.get(name)
+        if not pages:
+            continue
+        multilingual = any(len(alternates[p["path"]]) > 1 for p in pages)
+        xhtml = ' xmlns:xhtml="http://www.w3.org/1999/xhtml"' if multilingual else ""
+        out = ['<?xml version="1.0" encoding="UTF-8"?>',
+               f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"{xhtml}>']
+        # lastmod is the page's own "updated" date, never the build date: Google only trusts lastmod
+        # that changes when the page does. No priority or changefreq: Google ignores both.
+        for p in pages:
+            out += ["  <url>", f"    <loc>{absolute(p['path'])}</loc>", f"    <lastmod>{p['updated']}</lastmod>"]
+            alts = alternates[p["path"]]
+            if len(alts) > 1:
+                for lang, v in alts.items():
+                    out.append(f'    <xhtml:link rel="alternate" hreflang="{LOCALES[lang]["hreflang"]}" href="{absolute(v["path"])}"/>')
+                if DEFAULT_LANG in alts:
+                    out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{absolute(alts[DEFAULT_LANG]["path"])}"/>')
+            out.append("  </url>")
+        out.append("</urlset>")
+        file = f"sitemap-{name}.xml"
+        write(file, "\n".join(out) + "\n")
+        written.add(file)
+        index += ["  <sitemap>", f"    <loc>{absolute('/' + file)}</loc>",
+                  f"    <lastmod>{max(p['updated'] for p in pages)}</lastmod>", "  </sitemap>"]
+    index.append("</sitemapindex>")
+    write("sitemap.xml", "\n".join(index) + "\n")
+    if not CHECK_ONLY:
+        for old in ROOT.glob("sitemap-*.xml"):
+            if old.name not in written:
+                old.unlink()
 
 
 def build_llms(public, rendered):

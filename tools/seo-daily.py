@@ -116,7 +116,11 @@ def sitemap_urls(url):
     p = subprocess.run(["curl", "-fsSL", "-m", "30", url], capture_output=True, text=True)
     if p.returncode != 0:
         raise GumError(f"could not fetch {url}: {p.stderr.strip()}")
-    return re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", p.stdout)
+    locs = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", p.stdout)
+    if "<sitemapindex" in p.stdout:
+        # /sitemap.xml is an index of one sitemap per template; read each child.
+        return [u for child in locs for u in sitemap_urls(child)]
+    return locs
 
 
 # ---------- analysis ----------
