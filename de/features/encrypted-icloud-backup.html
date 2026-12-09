@@ -49,7 +49,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="de_DE">
   <meta property="article:published_time" content="2026-11-23">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-09">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Foto-Tresor mit iCloud-Backup, verschlüsselt: so bei Noxium">
   <meta name="twitter:description" content="Noxium sichert eine verschlüsselte Kopie deines Tresors in deiner eigenen iCloud. Was hochgeladen wird, wie du wiederherstellst, was das Backup nicht kann.">
@@ -118,7 +118,7 @@
         "mainEntityOfPage": "https://getnoxium.app/de/features/encrypted-icloud-backup",
         "image": "https://getnoxium.app/assets/guides/noxium-backup.jpg",
         "datePublished": "2026-11-23",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-09",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -165,7 +165,7 @@
             "name": "Sichern Foto-Tresor-Apps in iCloud?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Manche ja, manche nutzen eine eigene Cloud, und manche behalten Fotos nur auf dem Handy. Prüf die Einstellungen und Hilfeseiten der App, bevor du dich darauf verlässt. Noxium sichert in deiner eigenen iCloud, vorher auf dem iPhone verschlüsselt."
+              "text": "Manche ja, manche nutzen eine eigene Cloud, und manche behalten Fotos nur auf dem Handy. Prüf das, bevor du dich darauf verlässt. Noxium sichert in deiner eigenen iCloud, vorher auf dem iPhone verschlüsselt."
             }
           },
           {
@@ -173,7 +173,7 @@
             "name": "Tauchen meine Tresorfotos in iCloud-Fotos auf?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nein. Das Backup von Noxium wird über CloudKit gespeichert, getrennt von iCloud-Fotos, und es ist verschlüsselt. Apples Album „Ausgeblendet“ ist ein anderer Fall: siehe Ist das Album „Ausgeblendet“ auf dem iPhone wirklich privat?"
+              "text": "Nein. Das Backup von Noxium wird über CloudKit gespeichert, getrennt von deiner iCloud-Fotomediathek, und es ist verschlüsselt. Apples Album „Ausgeblendet“ ist ein anderer Fall: siehe Ist das Album „Ausgeblendet“ auf dem iPhone wirklich privat?"
             }
           },
           {
@@ -181,7 +181,7 @@
             "name": "Belegt das Backup meinen iCloud-Speicher?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Ja. Laut Apples CloudKit-Dokumentation zählen Daten in der privaten Datenbank einer App zu deinem iCloud-Speicherkontingent."
+              "text": "Ja. Laut Apples CloudKit-Dokumentation zählen Daten in der privaten Datenbank einer App zu deinem iCloud-Speicherkontingent. Unter Einstellungen › iCloud-Backup siehst du, wie viel Noxium belegt."
             }
           },
           {
@@ -189,7 +189,7 @@
             "name": "Kann ich mit einem anderen Apple Account wiederherstellen?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nein. Das Backup liegt in der privaten iCloud des Apple Account, der es erstellt hat, also muss das neue iPhone mit diesem Account angemeldet sein."
+              "text": "Nein. Das Backup liegt in der privaten iCloud des Apple Accounts, der es erstellt hat, also muss das neue iPhone mit diesem Account angemeldet sein."
             }
           },
           {
@@ -198,6 +198,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Nicht für das Backup von Noxium, das so oder so vor dem Hochladen verschlüsselt wird. Für den Rest deiner iCloud, etwa Fotos und Geräte-Backups, lohnt es sich trotzdem, ihn einzuschalten."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kann jemand mit meinem Apple-Account-Passwort meinen Tresor sehen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nicht direkt. Er fände verschlüsselte Datensätze und einen eingepackten Schlüssel. Er könnte offline Muster an diesem Schlüssel ausprobieren, und Argon2id macht jeden Versuch langsam; was ihn draußen hält, ist also ein langes, unregelmäßiges Muster. Schütze den Account mit der Zwei-Faktor-Authentifizierung."
             }
           }
         ]
@@ -264,80 +272,144 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Funktion</p>
         <h1>Verschlüsseltes iCloud-Backup: dein Tresor, in deiner iCloud, für alle anderen unlesbar</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Von <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Veröffentlicht am <time datetime="2026-11-23">23. November 2026</time></span><span aria-hidden="true">·</span><span>Zuletzt aktualisiert am <time datetime="2026-12-03">3. Dezember 2026</time></span></p>
+        <p class="byline"><span>Von <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Veröffentlicht am <time datetime="2026-11-23">23. November 2026</time></span><span aria-hidden="true">·</span><span>Zuletzt aktualisiert am <time datetime="2026-12-09">9. Dezember 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Kurz gesagt</span>
-          <p>Ja, Noxium sichert in iCloud: Eine verschlüsselte Kopie deines Tresors landet in deiner eigenen privaten iCloud (CloudKit), und nur verschlüsselte Daten verlassen das iPhone. Auf einem neuen iPhone zeichnest du dein Muster, und der Tresor wird wiederhergestellt. Backup und Wiederherstellen gehören zum kostenlosen Plan. Vergisst du dein Muster und verlierst deine Wiederherstellungsphrase, kann niemand das Backup öffnen.</p>
+          <p>Ja, Noxium sichert in iCloud, und zwar verschlüsselt alles schon auf dem iPhone, bevor es hochgeladen wird. Dateien werden mit AES-256-GCM versiegelt, der Tresorschlüssel reist nur eingepackt in einen Schlüssel aus deinem Muster, und die Kopie liegt über Apples CloudKit in deiner eigenen privaten iCloud-Datenbank. Auf einem neuen iPhone zeichnest du dein Muster oder tippst deine Wiederherstellungsphrase ein, und der Tresor wird wiederhergestellt. Backup und Wiederherstellen gehören zum kostenlosen Plan. Verlierst du Muster und Wiederherstellungsphrase, kann niemand das Backup öffnen.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Noxium, der Foto-Tresor, den wir entwickeln, sichert eine verschlüsselte Kopie deines Tresors in deiner eigenen privaten iCloud, und nur verschlüsselte Daten verlassen jemals dein iPhone. Diese Seite ist für alle, die einen Foto-Tresor mit einem iCloud-Backup wollen, das privat bleibt: was hochgeladen wird, worin es sich von Apples eigenem iCloud-Backup unterscheidet, wie du auf einem neuen iPhone wiederherstellst und was das Backup nicht kann.</p>
+        <p>Noxium, der Foto-Tresor, den wir entwickeln, sichert eine verschlüsselte Kopie deines Tresors in deiner eigenen privaten iCloud. Dein iPhone verlassen nur verschlüsselte Daten und eine kurze Liste unverschlüsselter Verwaltungsfelder, und diese Seite nennt beides. Sie ist für alle, die ein iCloud-Backup wollen, das privat bleibt, und nachprüfen möchten, wie: was hochgeladen wird, wer es trotzdem angreifen könnte und wie du auf einem neuen iPhone wiederherstellst.</p>
 
-        <h2 id="how">Wie funktioniert das verschlüsselte Backup von Noxium?</h2>
-        <p>Noxium verschlüsselt zuerst alles auf dem iPhone und legt diese verschlüsselten Daten dann über Apples CloudKit in deiner eigenen iCloud ab. Es gibt kein Noxium-Konto und keinen Noxium-Server dazwischen.</p>
-        <ol class="steps">
-          <li><strong>Erst verschlüsseln.</strong> Fotos, Videos und Notizen sowie ihre Namen, Datumsangaben und Orte werden auf dem Gerät mit AES-256-GCM verschlüsselt, mit Schlüsseln, die aus deinem Muster entstehen (siehe <a href="/de/features/on-device-encryption">Verschlüsselung auf dem Gerät</a>).</li>
-          <li><strong>In deine private iCloud hochladen.</strong> Die verschlüsselten Daten gehen an CloudKit. Laut Apples Dokumentation gehört die private Datenbank einer App zu einem einzigen iCloud-Account, und standardmäßig kann nur dieser Nutzer darauf zugreifen; der Entwickler der App kann diese Daten in Apples Entwicklerwerkzeugen nicht sehen (<a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase" rel="noopener">CloudKit privateCloudDatabase</a>).</li>
-          <li><strong>Mit deinem Muster wiederherstellen.</strong> Auf einem neuen iPhone zeichnest du dein Muster, und der Tresor wird wiederhergestellt. Dein Muster wird nie gespeichert, also gelangt es auch nie in iCloud.</li>
-        </ol>
-        <p>Das Backup ist also doppelt geschützt: durch Apples eigenen Schutz deines iCloud-Accounts und durch die Verschlüsselung von Noxium, für die Apple keinen Schlüssel hat. Die zweite Schicht ist die, die deine Fotos sogar vor Apple privat hält.</p>
-        <figure class="shot">
-          <img src="/assets/guides/noxium-backup.jpg" alt="Einrichtungsbildschirm von Noxium für das iCloud-Backup: Fotos, Videos, Notizen und Alben als gesichert markiert, mit der Zeile „Auf deinem iPhone verschlüsselt und dann privat in deiner eigenen iCloud gesichert.“" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>Nur verschlüsselte Daten verlassen das iPhone. Sie landen in deiner eigenen privaten iCloud.</figcaption>
+        <h2 id="what-is">Was bedeutet „verschlüsselt, bevor es in iCloud landet“?</h2>
+        <p>Es bedeutet, dass die App deine Daten auf dem Gerät verschlüsselt, mit einem Schlüssel, den der Cloud-Anbieter nie bekommt, und zwar bevor irgendetwas hochgeladen wird. „In iCloud verschlüsselt“ ist ein anderes, schwächeres Versprechen: Die Daten sind verschlüsselt, aber der Anbieter hat womöglich den Schlüssel.</p>
+        <p>Apples Übersicht zur Datensicherheit in iCloud beschreibt drei Stufen (<a href="https://support.apple.com/de-de/102651" rel="noopener">Apple Support 102651</a>):</p>
+        <h3>Standard-Datenschutz</h3>
+        <p>Die Voreinstellung. Daten sind bei der Übertragung und auf Apples Servern verschlüsselt, und für iCloud-Backup und Fotos liegen die Schlüssel in Apples Rechenzentren. Apple kann dir also beim Wiederherstellen helfen und könnte die Daten auch entschlüsseln. Daten von Drittanbieter-Apps sind bei der Übertragung und auf dem Server immer verschlüsselt.</p>
+        <h3>Erweiterter Datenschutz</h3>
+        <p>Schaltest du den Erweiterten Datenschutz ein, deckt die Ende-zu-Ende-Verschlüsselung 25 Datenkategorien ab, darunter iCloud-Backup und Fotos, und die Schlüssel liegen nur auf deinen vertrauenswürdigen Geräten. Laut Apple sind damit auch die verschlüsselten Felder und Assets von Drittanbieter-Apps in CloudKit Ende-zu-Ende-verschlüsselt.</p>
+        <h3>Vor dem Hochladen verschlüsselt</h3>
+        <p>Eine App kann Daten auch selbst verschlüsseln, bevor CloudKit sie sieht. Dann hängt der Schutz nicht davon ab, welche iCloud-Einstellung du gewählt hast. So macht es Noxium: Deine Fotos werden auf dem iPhone mit Schlüsseln versiegelt, die aus deinem Muster entstehen. Apple bekommt also Daten, für die es keinen Schlüssel hat, mit oder ohne Erweiterten Datenschutz.</p>
+        <p>Das ist der Unterschied zu iCloud-Backup und iCloud-Fotos: Beim Standard-Datenschutz hat Apple deren Schlüssel, aber keinen Schlüssel zum Backup von Noxium. Den Erweiterten Datenschutz einzuschalten, lohnt sich trotzdem für den Rest deiner iCloud. Wie andere Tresor-Apps abschneiden: <a href="/guides/do-photo-vault-apps-back-up-to-icloud">Sichern Foto-Tresor-Apps in iCloud?</a> (Englisch)</p>
+
+        <h2 id="how">So funktioniert es unter der Haube</h2>
+        <p>Vier Bausteine ergeben das Backup: verschlüsselte Dateien, eine private CloudKit-Datenbank, ein eingepackter Tresorschlüssel und ein Schlüsselring-Datensatz. Den ganzen Aufbau zeigt die Seite zur <a href="/features/security-architecture">Sicherheitsarchitektur</a> (Englisch).</p>
+
+        <h3>Schritt 1: Jede Datei wird auf dem iPhone verschlüsselt</h3>
+        <p>Jedes Foto, jedes Video, jedes Live Photo, jede Notiz und jedes Dokument bekommt einen eigenen zufälligen Dateischlüssel. Die Datei wird mit AES-256-GCM über Apples CryptoKit verschlüsselt, in Blöcken von 1 MiB. Jeder Block hat eine eigene Nonce und ein eigenes 16-Byte-Tag, in die seine Position und eine Markierung für den letzten Block eingebunden sind. So lassen sich Blöcke nicht unbemerkt vertauschen, weglassen oder abschneiden. Vorschaubilder nutzen einen Schlüssel, der per HKDF-SHA256 aus dem Dateischlüssel abgeleitet wird. Der Dateischlüssel liegt, eingepackt mit dem Tresorschlüssel, in den verschlüsselten Details des Objekts, neben Name, Datum und Ort. Mehr dazu: <a href="/de/features/on-device-encryption">Verschlüsselung auf dem Gerät</a>.</p>
+
+        <h3>Schritt 2: Verschlüsselte Datensätze gehen in deine private CloudKit-Datenbank</h3>
+        <p>Noxium lädt über Apples CloudKit in die private Datenbank deines iCloud-Accounts hoch. Laut Apples Dokumentation kann standardmäßig nur der Nutzer selbst auf seine private Datenbank zugreifen, ihre Daten sind im Entwicklerportal nicht sichtbar, und sie zählen zu deinem iCloud-Speicher (<a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase" rel="noopener">Apple CloudKit-Dokumentation</a>). Jeder Tresor bekommt eine eigene CloudKit-Zone mit einem Kopfdatensatz, einem Datensatz pro Album und einem pro Objekt; die verschlüsselte Datei und das Vorschaubild hängen als Assets daran. Dazwischen gibt es kein Noxium-Konto und keinen Noxium-Server, und weil das Backup nur Chiffretext anfasst, laufen anstehende Uploads auch weiter, wenn der Tresor gesperrt ist.</p>
+
+        <h3>Schritt 3: Der Tresorschlüssel reist nur eingepackt</h3>
+        <p>Jeder Tresor hat einen zufälligen 256-Bit-Tresorschlüssel. Dein Muster läuft durch Argon2id (libsodium) mit 3 Durchläufen, 64 MiB Speicher und einem zufälligen 16-Byte-Salt; heraus kommt ein 32-Byte-Musterschlüssel. Dieser Musterschlüssel packt den Tresorschlüssel mit AES-256-GCM ein, und nur diese eingepackte Kopie kommt in den Kopfdatensatz des Tresors. Der Kopf des Haupttresors enthält außerdem eine zweite Verpackung desselben Schlüssels, erzeugt aus deiner <a href="/de/features/recovery-phrase">Wiederherstellungsphrase</a> mit denselben Argon2id-Einstellungen. Jede Verpackung ist an ihren Zweck gebunden, sodass sich ein eingepackter Schlüssel nicht in eine andere Rolle schieben lässt. Dein Muster und deine Phrase werden nie gespeichert, weder auf dem iPhone noch in iCloud.</p>
+
+        <h3>Schritt 4: Mit dem Schlüsselring baut ein neues iPhone den Schlüssel neu</h3>
+        <p>Argon2id braucht dasselbe Salt und dieselben Einstellungen, um denselben Schlüssel zu liefern. Deshalb legt Noxium einen kleinen Schlüsselring-Datensatz in iCloud ab, mit dem Salt dieser Installation, den Argon2id-Einstellungen und einer Formatversion; auch jeder Tresorkopf enthält sein Salt und seine Einstellungen. Auf einem neuen iPhone liest Noxium sie, lässt dein Muster erneut durch Argon2id laufen und probiert das Ergebnis an jedem Kopf in deiner iCloud aus. Der Kopf, dessen Verpackung sich öffnet, gehört zu dem Tresor, der wiederhergestellt wird.</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>Auf dem iPhone verschlüsseln</strong><span>AES-256-GCM in Blöcken von 1 MiB, ein zufälliger Schlüssel pro Objekt</span></li>
+            <li><strong>Tresorschlüssel einpacken</strong><span>Argon2id-Schlüssel aus deinem Muster; eine zweite Verpackung aus deiner Wiederherstellungsphrase</span></li>
+            <li><strong>In CloudKit hochladen</strong><span>Deine private iCloud-Datenbank, eine Zone pro Tresor</span></li>
+            <li><strong>Wiederherstellen</strong><span>Salt aus dem Schlüsselring plus dein Muster ergeben den Schlüssel und öffnen den Kopf</span></li>
+          </ol>
+          <figcaption>Was zwischen deinem Foto und deiner iCloud passiert. Hochgeladen werden nur Chiffretext, eingepackte Schlüssel und die unten genannten Verwaltungsfelder.</figcaption>
         </figure>
 
-        <h2 id="what">Was landet in iCloud, und was nicht?</h2>
-        <p>Nur verschlüsselte Daten gehen hoch. Das heißt im Einzelnen:</p>
+        <dl class="stats">
+          <div><dt>Dateiverschlüsselung</dt><dd>AES-256-GCM</dd></div>
+          <div><dt>Blockgröße</dt><dd>1 MiB</dd></div>
+          <div><dt>Argon2id-Speicher pro Versuch</dt><dd>64 MiB</dd></div>
+          <div><dt>Unverpackt hochgeladene Schlüssel</dt><dd>0</dd></div>
+        </dl>
+
+        <figure class="shot">
+          <img src="/assets/guides/noxium-backup.jpg" alt="Der Einrichtungsbildschirm von Noxium für das iCloud-Backup: Fotos, Videos, Notizen und Alben als gesichert markiert, mit der Zeile „Auf deinem iPhone verschlüsselt und dann privat in deiner eigenen iCloud gesichert.“" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>Das Backup wird bei der Einrichtung angeboten und ist eingeschaltet, solange du es nicht ausschaltest.</figcaption>
+        </figure>
+
+        <h2 id="uploaded">Was landet in iCloud, und was nicht?</h2>
+        <p>Deine Inhalte und alles, was sie beschreibt, sind verschlüsselt. Ein paar Felder sind es nicht, weil die App sie braucht, um Datensätze ohne deinen Schlüssel zu sortieren, ihre Größe zu kennen und sie abzugleichen.</p>
         <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="up-caption">
           <table class="data-table">
             <caption id="up-caption">Was das Backup von Noxium in deine private iCloud legt</caption>
             <thead><tr><th scope="col">Daten</th><th scope="col">In iCloud?</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Fotos, Videos und Notizen</th><td>Ja, vorher auf dem iPhone verschlüsselt</td></tr>
-              <tr><th scope="row">Namen, Datumsangaben und Orte</th><td>Ja, vorher auf dem iPhone verschlüsselt</td></tr>
-              <tr><th scope="row">Alles Unverschlüsselte</th><td>Nein. Nur verschlüsselte Daten verlassen das Gerät</td></tr>
-              <tr><th scope="row">Dein Muster</th><td>Nein. Es wird nirgends gespeichert</td></tr>
-              <tr><th scope="row">Deine Gesichtsdaten (Face ID)</th><td>Nein. Laut Apple verlassen sie nie das Gerät</td></tr>
+              <tr><th scope="row">Fotos, Videos, Live Photos, Dokumente, Vorschaubilder</th><td>Ja, vorher auf dem iPhone verschlüsselt</td></tr>
+              <tr><th scope="row">Namen, Datumsangaben, Orte, Albumnamen, Notiztext</th><td>Ja, verschlüsselt</td></tr>
+              <tr><th scope="row">Ob ein Tresor dein Haupttresor oder ein Tarntresor ist</th><td>Ja, verschlüsselt in den Details des Tresors</td></tr>
+              <tr><th scope="row">Tresorschlüssel</th><td>Ja, nur eingepackt mit dem Schlüssel deines Musters (und mit dem deiner Wiederherstellungsphrase)</td></tr>
+              <tr><th scope="row">Salt und Argon2id-Einstellungen</th><td>Ja, unverschlüsselt (zum Wiederherstellen nötig)</td></tr>
+              <tr><th scope="row">Art des Objekts, Größe in Byte, Position, Änderungs- und Löschzeitpunkt</th><td>Ja, unverschlüsselt</td></tr>
+              <tr><th scope="row">Pro Tresor: Anzahl der Objekte, Alben und Bytes insgesamt</th><td>Ja, unverschlüsselt</td></tr>
+              <tr><th scope="row">Gerätename</th><td>Ja, unverschlüsselt</td></tr>
+              <tr><th scope="row">Dein Muster und deine Wiederherstellungsphrase</th><td>Nein. Nirgends gespeichert</td></tr>
+              <tr><th scope="row">Face-ID-Schlüssel und Gesichtsdaten</th><td>Nein</td></tr>
             </tbody>
           </table>
         </div>
-        <p>Die Face-ID-Zeile ist Apples Regel, nicht unsere: Laut Apple verlassen Face-ID-Daten dein Gerät nicht und werden nie in iCloud oder anderswo gesichert (<a href="https://support.apple.com/de-de/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>).</p>
+        <h3>Die unverschlüsselten Felder im Einzelnen</h3>
+        <p>Jeder Objekt-Datensatz enthält seine Art (Foto, Video, Live Photo, Notiz oder Dokument), seine Größe in Byte, seine Sortierposition, eine zufällige ID des Albums, in dem es liegt, und Zeitstempel für die letzte Änderung und, falls es in „Zuletzt gelöscht“ liegt, für die Löschung. Album-Datensätze enthalten eine zufällige ID des übergeordneten Albums und eine Position. Jeder Tresorkopf enthält die Anzahl der Objekte (ohne Notizen), die Anzahl der Alben, die Bytes insgesamt, einen Zeitstempel und den Gerätenamen. Der Gerätename ist der allgemeine, den iOS Apps seit iOS 16 gibt, etwa „iPhone“, weil Noxium nicht die Berechtigung von Apple hat, den Namen zu lesen, den du deinem Handy gegeben hast (<a href="https://developer.apple.com/documentation/uikit/uidevice/name" rel="noopener">Apple UIDevice name</a>).</p>
+        <h3>Was die unverschlüsselten Felder verraten können</h3>
+        <p>Wer die rohen Datensätze liest, könnte grob erfahren, wie viel du speicherst, wie viele Videos im Vergleich zu Fotos und wann du etwas hinzugefügt hast. Weil jeder Tresor seine eigene Zone hat, ließen sich die gesicherten Tresore zählen, aber nicht erkennen, welcher ein Tarntresor ist, und weder ein Name noch ein Datum noch ein einziges Pixel lesen. Der Wiederherstellungsbildschirm von Noxium selbst zeigt nur Gesamtwerte und verrät die Anzahl daher nicht. Wenn es dir wichtig ist zu verbergen, dass es einen zweiten Tresor gibt, lies zuerst <a href="/features/hidden-vaults">versteckte Tresore</a> (Englisch).</p>
+        <h3>Was auf dem iPhone bleibt</h3>
+        <p>Mit eingeschaltetem Face ID liegt der Schlüssel des Haupttresors als Objekt „nur dieses Gerät“ im iOS-Schlüsselbund, wird also nie mit iCloud synchronisiert. Die Face-ID-Daten selbst verlassen das Gerät nie (<a href="https://support.apple.com/de-de/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>).</p>
 
-        <h2 id="icloud">Worin unterscheidet sich das von iCloud-Backup und iCloud-Fotos?</h2>
-        <p>Zum gewöhnlichen iCloud-Backup und zu iCloud-Fotos hat Apple die Schlüssel. Zum Backup von Noxium hat Apple keinen Schlüssel.</p>
-        <p>Laut Apples Übersicht zur Datensicherheit in iCloud sind iCloud-Backup und Fotos beim Standard-Datenschutz bei der Übertragung und auf Apples Servern verschlüsselt, aber mit Schlüsseln, die Apple aufbewahrt. Ende-zu-Ende-verschlüsselt werden sie erst, wenn du den Erweiterten Datenschutz einschaltest. Dieselbe Seite sagt, dass Daten von Drittanbieter-Apps in CloudKit bei der Übertragung und auf dem Server verschlüsselt sind und dass mit dem Erweiterten Datenschutz die verschlüsselten Felder und Assets von CloudKit Ende-zu-Ende-verschlüsselt sind (<a href="https://support.apple.com/de-de/102651" rel="noopener">Apple Support: Sicherheitsübersicht zu iCloud-Daten</a>).</p>
-        <p>Noxium hängt von keiner der beiden Einstellungen ab. Weil die Daten auf deinem iPhone verschlüsselt werden, bevor sie hochgeladen werden, bekommt Apple immer nur Daten, die es nicht lesen kann, mit oder ohne Erweiterten Datenschutz. Für den Rest deiner iCloud lohnt es sich trotzdem, den Erweiterten Datenschutz einzuschalten.</p>
+        <h2 id="apple">Warum kann Apple es nicht entschlüsseln, und wer könnte es versuchen?</h2>
+        <p>Weil die Schlüssel Apple nie in brauchbarer Form erreichen. Jeder Dateischlüssel ist mit dem Tresorschlüssel eingepackt, und der Tresorschlüssel wird nur eingepackt hochgeladen, mit einem Schlüssel, der nur existiert, während du dein Muster zeichnest.</p>
+        <h3>Die ehrliche Kehrseite: Raten offline</h3>
+        <p>Der eingepackte Tresorschlüssel, das Salt und die Argon2id-Einstellungen liegen alle in iCloud, weil ein neues iPhone sie braucht. Wer an diese rohen Datensätze kommt, zum Beispiel über deinen Apple Account, könnte also auf seinem eigenen Computer Muster am eingepackten Schlüssel ausprobieren. Die Wartezeiten in der App (30 Sekunden nach 5 falschen Mustern, 5 Minuten nach 10, 30 Minuten nach 15) gelten dort nicht. Was weiterhin gilt, ist Argon2id: Jeder einzelne Versuch kostet 3 Durchläufe über 64 MiB Speicher, und der Argon2-Standard beschreibt das als speicherintensive Funktion (<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>).</p>
+        <h3>Warum die Länge des Musters zählt</h3>
+        <p>Argon2id bremst jeden Versuch; ein erratbares Muster macht es nicht sicher. Ein L, ein Z oder dein Anfangsbuchstabe kommen früh dran. Nimm mehr als die mindestens 6 Bolzen und wechsle die Richtung. Die <a href="/de/features/pattern-lock">Mustersperre</a> erklärt, wie Muster gezählt werden, und der <a href="/free-tools/passcode-crack-time">Rechner für die Knackzeit von Codes</a> (Englisch) zeigt, wie schnell kurze Codes fallen. Und schütze deinen Apple Account mit der Zwei-Faktor-Authentifizierung: Er ist die Tür zu den Datensätzen.</p>
+
+        <h2 id="when">Wann es darauf ankommt</h2>
+        <h3>Dein iPhone geht verloren, wird gestohlen oder geht kaputt</h3>
+        <p>Ein Tresor, der nur auf einem iPhone lebt, stirbt mit ihm. Mit eingeschaltetem Backup stellt ein Ersatz-iPhone alles wieder her, was fertig hochgeladen war. Unter <span class="path">Einstellungen › iCloud-Backup</span> siehst du, wann das letzte Backup abgeschlossen wurde.</p>
+        <h3>Dein iPhone hat wenig Speicher frei</h3>
+        <p><span class="path">Einstellungen › iCloud-Backup › Speicher freigeben</span> entfernt Kopien in voller Größe von bereits gesicherten Objekten vom iPhone. Die Vorschauen bleiben, und jedes Original wird wieder geladen, wenn du es öffnest. Danach ist die Kopie in iCloud die einzige in voller Größe, also lass das Backup eingeschaltet.</p>
 
         <h2 id="restore">Wie stellst du deinen Tresor auf einem neuen iPhone wieder her?</h2>
-        <p>Melde dich mit demselben Apple Account an, installiere Noxium und zeichne dein Muster. Der Tresor wird aus deiner iCloud wiederhergestellt.</p>
-        <ol class="steps">
-          <li><strong>Denselben Apple Account verwenden.</strong> Eine private CloudKit-Datenbank gehört zu einem einzigen iCloud-Account, also muss das neue iPhone mit dem Account angemeldet sein, der das Backup erstellt hat.</li>
-          <li><strong>Noxium installieren.</strong> Dafür brauchst du iOS 17 oder neuer.</li>
-          <li><strong>Dein Muster zeichnen.</strong> Dasselbe wie auf dem alten iPhone. Der Tresor wird wiederhergestellt.</li>
-          <li><strong>Muster vergessen?</strong> Die <a href="/de/features/recovery-phrase">Wiederherstellungsphrase</a>, die du bei der Einrichtung aufgeschrieben hast, öffnet deinen Tresor. Ein Muster kann niemand zurücksetzen: weder wir noch Apple.</li>
-        </ol>
-        <p>Die vollständige Checkliste, auch was du tun solltest, bevor du das alte Handy löschst, steht unter <a href="/de/guides/move-photo-vault-to-new-iphone">Foto-Tresor auf ein neues iPhone umziehen</a>.</p>
+        <p>Installiere Noxium auf einem iPhone, das mit demselben Apple Account angemeldet ist, und zeichne dann dein Muster. Eine private CloudKit-Datenbank gehört zu einem einzigen iCloud-Account, ein anderer Account findet das Backup also nicht. Noxium braucht iOS 17 oder neuer. Die vollständige Umzugs-Checkliste steht unter <a href="/de/guides/move-photo-vault-to-new-iphone">Foto-Tresor auf ein neues iPhone umziehen</a>.</p>
+        <h3>Schritt 1: Noxium öffnen und das Backup finden lassen</h3>
+        <p>Beim ersten Start sucht Noxium in deiner iCloud nach einem Schlüsselring und zeigt „Backup gefunden“ mit dem Gerätenamen, der Zeit des letzten Backups und der Gesamtzahl von Alben, Objekten und Größe. Vorschaubilder erscheinen keine: Sie bleiben verschlüsselt, bis du dein Muster zeichnest.</p>
+        <h3>Schritt 2: Muster zeichnen oder Wiederherstellungsphrase eintippen</h3>
+        <p>Zeichne das Muster von deinem alten iPhone, oder tippe auf „Wiederherstellungsphrase verwenden“ und gib sie ein. Noxium probiert den neu berechneten Schlüssel an jedem Tresorkopf aus und stellt den Tresor wieder her, den er öffnet. Andere Tresore bleiben in iCloud, bis du ihre Muster unter <span class="path">Einstellungen › iCloud-Backup › Aus iCloud wiederherstellen</span> zeichnest.</p>
+        <h3>Schritt 3: Erst die Vorschaubilder, dann die Originale</h3>
+        <p>Alben, verschlüsselte Details und Vorschaubilder werden zuerst geladen, sodass deine Mediathek schnell erscheint. Unter „Fotos in voller Größe laden“ holt „Jetzt“ (die Voreinstellung) alle Originale im Hintergrund; „Beim Öffnen“ holt jedes erst bei Bedarf. „Stattdessen neues Noxium starten“ lässt das Backup für später unangetastet.</p>
 
-        <h2 id="check">Wie prüfst du dein Backup, bevor du das Handy wechselst?</h2>
-        <p>Stell sicher, dass die Wiederherstellung klappt, bevor du irgendetwas löschst.</p>
+        <h2 id="setup">So richtest du das Backup ein und prüfst es</h2>
+        <p>Das Backup ist standardmäßig an: Bei der Einrichtung ist „In iCloud sichern“ schon eingeschaltet.</p>
         <ol class="steps">
-          <li><strong>Sorg für Platz in iCloud.</strong> Laut Apples Dokumentation zählen Daten in der privaten CloudKit-Datenbank einer App zu deinem iCloud-Speicherkontingent. Deinen Speicher siehst du unter <span class="path">Einstellungen › [dein Name] › iCloud</span> (<a href="https://support.apple.com/de-de/108922" rel="noopener">Apple Support: Manage your iCloud storage</a>). Wird es knapp, lies <a href="/guides/photo-vault-storage-space">warum ein Foto-Tresor Speicherplatz belegt</a>.</li>
-          <li><strong>Lass das alte iPhone, wie es ist,</strong> bis das neue deinen Tresor hat.</li>
-          <li><strong>Stell auf dem neuen iPhone wieder her</strong> und öffne ein paar Fotos, ein Video und eine Notiz.</li>
-          <li><strong>Lösch erst dann das alte iPhone,</strong> wenn du gesehen hast, dass sich deine Objekte auf dem neuen öffnen.</li>
+          <li><strong>Öffne <span class="path">Einstellungen › iCloud-Backup</span>.</strong> Die Zeile steht unter „Backup“. Die Seite zeigt das letzte Backup, wie viele Objekte warten und wie viel Speicher noch fehlt, wenn iCloud voll ist.</li>
+          <li><strong>Wähle, was gesichert wird.</strong> „Diesen Tresor sichern“ ist ein Schalter für den gerade geöffneten Tresor, also hat jeder Tresor, Tarntresore eingeschlossen, seinen eigenen.</li>
+          <li><strong>Entscheide dich bei mobilen Daten.</strong> „Videos nur über WLAN“ ist standardmäßig an: Videos über 50 MiB warten auf WLAN, solange das iPhone mobile Daten nutzt. Schalte es aus, um sie sofort zu senden.</li>
+          <li><strong>Sichere vor einem Wechsel.</strong> Tippe auf „Jetzt sichern“ und warte, bis nichts mehr wartet.</li>
+          <li><strong>Prüfe deinen iCloud-Speicher.</strong> „In iCloud belegt“ zeigt den Anteil von Noxium; die Gesamtsumme steht unter <span class="path">Einstellungen › [dein Name] › iCloud</span> (<a href="https://support.apple.com/de-de/108922" rel="noopener">Apple Support</a>).</li>
+          <li><strong>Teste es, bevor du etwas löschst.</strong> Stell auf dem neuen iPhone wieder her, öffne ein paar Fotos, ein Video und eine Notiz, und lösch erst dann das alte iPhone.</li>
         </ol>
+
+        <div class="callout is-warn">
+          <span class="callout-title">Bewahre deine Wiederherstellungsphrase sicher auf</span>
+          <p>Das Backup öffnet sich mit deinem Muster oder deiner Wiederherstellungsphrase, mit nichts anderem. Ein Muster kann niemand zurücksetzen: weder wir noch Apple. Vergisst du das Muster und verlierst die Phrase, ist das Backup für immer unlesbar. Unter <span class="path">Einstellungen › Wiederherstellungsphrase</span> kannst du eine neue Phrase erstellen; sie ersetzt die alte.</p>
+        </div>
+
+        <h2 id="sync">Ist es ein Backup oder eine Synchronisierung?</h2>
+        <p>Ein Backup: eine verschlüsselte Kopie, aus der du wiederherstellst. Ein iPhone und ein iPad auf demselben Stand zu halten, ist eine eigene Pro-Funktion, die <a href="/features/iphone-ipad-sync">iPhone- und iPad-Synchronisierung</a> (Englisch). Wird das Backup in iCloud gelöscht oder meldest du dich von iCloud ab, bleiben die Objekte auf deinem iPhone erhalten.</p>
 
         <h2 id="limits">Wovor schützt das Backup nicht?</h2>
         <ul>
-          <li><strong>Beide Schlüssel vergessen.</strong> Verlierst du dein Muster und deine Wiederherstellungsphrase, kann niemand das Backup öffnen: weder wir noch Apple.</li>
-          <li><strong>Jemand in deinem Apple Account mit Zeit zum Raten.</strong> Das Backup ist mit Schlüsseln aus deinem Muster verschlüsselt, also ist es gegen Raten nur so stark wie dein Muster. Argon2id macht jeden Versuch langsam, aber ein kurzes oder offensichtliches Muster kann trotzdem fallen. Schütze deinen Apple Account mit einem starken Passwort und der Zwei-Faktor-Authentifizierung.</li>
-          <li><strong>Den Apple Account verlieren.</strong> Das Backup liegt in deiner iCloud. Verlierst du den Account oder werden die Daten dort gelöscht, ist auch das Backup weg.</li>
+          <li><strong>Beide Schlüssel vergessen.</strong> Kein Muster und keine Wiederherstellungsphrase heißt: kein Backup, für niemanden.</li>
+          <li><strong>Ein schwaches Muster gegen Raten offline.</strong> Wer deine iCloud-Datensätze hat, kann ohne die Wartezeiten der App raten. Argon2id bremst, nur ein weniger offensichtliches Muster hält auf.</li>
+          <li><strong>Die unverschlüsselten Felder.</strong> Anzahlen, Größen, Arten, Zeitstempel und die Zahl der gesicherten Tresore kann jeder lesen, der die rohen Datensätze liest.</li>
+          <li><strong>Den Apple Account verlieren.</strong> Verlierst du den Account oder löschst du die Daten von Noxium in iCloud, ist das Backup mit weg.</li>
           <li><strong>Kopien außerhalb des Tresors.</strong> Originale, die in iCloud-Fotos geblieben sind, Bildschirmfotos und Exporte unterliegen Apples Einstellungen, nicht Noxium.</li>
-          <li><strong>Live-Synchronisierung.</strong> Das Backup stellt einen Tresor wieder her. Ein iPhone und ein iPad auf demselben Stand zu halten, ist eine eigene Pro-Funktion: die iPhone- und iPad-Synchronisierung.</li>
+          <li><strong>Eine Löschung, die iCloud einschließt.</strong> Ist dein <a href="/de/features/emergency-erase">Notlöschmuster</a> auf „Dieses iPhone und iCloud-Backups“ gestellt, löscht es beim Zeichnen auch die iCloud-Backups der anderen Tresore.</li>
+          <li><strong>Unfertige Uploads.</strong> Objekte, die noch warten, etwa Videos, die auf WLAN warten, sind noch nicht in iCloud.</li>
         </ul>
 
         <h2 id="plans">Ist das iCloud-Backup kostenlos oder Pro?</h2>
@@ -356,35 +428,43 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Sichern Foto-Tresor-Apps in iCloud?</span></span></summary>
-            <div class="faq-body"><p>Manche ja, manche nutzen eine eigene Cloud, und manche behalten Fotos nur auf dem Handy. Prüf die Einstellungen und Hilfeseiten der App, bevor du dich darauf verlässt. Noxium sichert in deiner eigenen iCloud, vorher auf dem iPhone verschlüsselt.</p></div>
+            <div class="faq-body"><p>Manche ja, manche nutzen eine eigene Cloud, und manche behalten Fotos nur auf dem Handy. Prüf das, bevor du dich darauf verlässt. Noxium sichert in deiner eigenen iCloud, vorher auf dem iPhone verschlüsselt.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Tauchen meine Tresorfotos in iCloud-Fotos auf?</span></span></summary>
-            <div class="faq-body"><p>Nein. Das Backup von Noxium wird über CloudKit gespeichert, getrennt von iCloud-Fotos, und es ist verschlüsselt. Apples Album „Ausgeblendet“ ist ein anderer Fall: siehe <a href="/de/guides/is-iphone-hidden-album-private">Ist das Album „Ausgeblendet“ auf dem iPhone wirklich privat?</a></p></div>
+            <div class="faq-body"><p>Nein. Das Backup von Noxium wird über CloudKit gespeichert, getrennt von deiner iCloud-Fotomediathek, und es ist verschlüsselt. Apples Album „Ausgeblendet“ ist ein anderer Fall: siehe <a href="/de/guides/is-iphone-hidden-album-private">Ist das Album „Ausgeblendet“ auf dem iPhone wirklich privat?</a></p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Belegt das Backup meinen iCloud-Speicher?</span></span></summary>
-            <div class="faq-body"><p>Ja. Laut Apples CloudKit-Dokumentation zählen Daten in der privaten Datenbank einer App zu deinem iCloud-Speicherkontingent.</p></div>
+            <div class="faq-body"><p>Ja. Laut Apples CloudKit-Dokumentation zählen Daten in der privaten Datenbank einer App zu deinem iCloud-Speicherkontingent. Unter <span class="path">Einstellungen › iCloud-Backup</span> siehst du, wie viel Noxium belegt.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Kann ich mit einem anderen Apple Account wiederherstellen?</span></span></summary>
-            <div class="faq-body"><p>Nein. Das Backup liegt in der privaten iCloud des Apple Account, der es erstellt hat, also muss das neue iPhone mit diesem Account angemeldet sein.</p></div>
+            <div class="faq-body"><p>Nein. Das Backup liegt in der privaten iCloud des Apple Accounts, der es erstellt hat, also muss das neue iPhone mit diesem Account angemeldet sein.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Brauche ich den Erweiterten Datenschutz?</span></span></summary>
             <div class="faq-body"><p>Nicht für das Backup von Noxium, das so oder so vor dem Hochladen verschlüsselt wird. Für den Rest deiner iCloud, etwa Fotos und Geräte-Backups, lohnt es sich trotzdem, ihn einzuschalten.</p></div>
           </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Kann jemand mit meinem Apple-Account-Passwort meinen Tresor sehen?</span></span></summary>
+            <div class="faq-body"><p>Nicht direkt. Er fände verschlüsselte Datensätze und einen eingepackten Schlüssel. Er könnte offline Muster an diesem Schlüssel ausprobieren, und Argon2id macht jeden Versuch langsam; was ihn draußen hält, ist also ein langes, unregelmäßiges Muster. Schütze den Account mit der Zwei-Faktor-Authentifizierung.</p></div>
+          </details>
         </div>
 
         <h2 id="sources">Quellen</h2>
         <ul>
-          <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple Developer: CloudKit privateCloudDatabase</a>: Standardmäßig kann nur der Nutzer auf seine private Datenbank zugreifen, sie ist im Entwicklerportal nicht sichtbar, und sie zählt zum iCloud-Speicherkontingent des Nutzers. Geprüft am 29. November 2026.</li>
-          <li><a href="https://support.apple.com/de-de/102651">Apple Support: Sicherheitsübersicht zu iCloud-Daten</a>: wer bei iCloud-Backup, Fotos und CloudKit-Daten von Drittanbieter-Apps die Schlüssel hat, mit und ohne Erweiterten Datenschutz. Geprüft am 29. November 2026.</li>
-          <li><a href="https://support.apple.com/de-de/102381">Apple Support: About Face ID advanced technology</a>: Face-ID-Daten verlassen nie das Gerät und gelangen nicht in iCloud. Geprüft am 29. November 2026.</li>
-          <li><a href="https://support.apple.com/de-de/108922">Apple Support: Manage your iCloud storage</a>: wo du deinen iCloud-Speicher auf dem iPhone siehst. Geprüft am 29. November 2026.</li>
+          <li><a href="https://support.apple.com/de-de/102651">Apple Support: Sicherheitsübersicht zu iCloud-Daten</a>: wer beim Standard-Datenschutz und beim Erweiterten Datenschutz die Schlüssel hat, auch für CloudKit-Daten von Drittanbieter-Apps. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple CloudKit documentation: privateCloudDatabase</a>: standardmäßig privat, für Entwickler nicht sichtbar, zählt zum iCloud-Speicher. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/fips/197/final">NIST FIPS 197</a>: die AES-Chiffre mit 256-Bit-Schlüsseln. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D</a>: Galois/Counter Mode (GCM), der authentifizierte Modus, der für jeden Block und jede Schlüsselverpackung verwendet wird. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>: Argon2 und seine Variante Argon2id. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://developer.apple.com/documentation/uikit/uidevice/name">Apple UIKit documentation: UIDevice name</a>: der allgemeine Gerätename, den Apps seit iOS 16 bekommen. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://support.apple.com/de-de/102381">Apple Support: About Face ID advanced technology</a>: Face-ID-Daten verlassen das Gerät nie. Geprüft am 6. Dezember 2026.</li>
+          <li><a href="https://support.apple.com/de-de/108922">Apple Support: Manage your iCloud storage</a>: wo du deinen iCloud-Speicher auf dem iPhone siehst. Geprüft am 6. Dezember 2026.</li>
         </ul>
 
-        <p class="how-made"><em>So ist dieser Ratgeber entstanden: mit KI-Hilfe entworfen und dann von Inertia Projects, dem Entwickler von Noxium, anhand der obigen Quellen geprüft.</em></p>
+        <p class="how-made"><em>So ist diese Seite entstanden: mit KI-Hilfe entworfen und dann von Inertia Projects, dem Entwickler von Noxium, anhand des Codes der App und der obigen Quellen geprüft.</em></p>
         <p><em>Etwas falsch oder veraltet? Schreib an <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>, dann korrigieren wir es.</em></p>
       </article>
 
@@ -392,12 +472,16 @@
         <nav class="toc" aria-label="Inhaltsverzeichnis">
           <p class="toc-title">Auf dieser Seite</p>
           <ol>
-            <li><a href="#how">So funktioniert es</a></li>
-            <li><a href="#what">Was in iCloud landet</a></li>
-            <li><a href="#icloud">Vergleich mit iCloud-Backup</a></li>
+            <li><a href="#what-is">Vor iCloud verschlüsselt</a></li>
+            <li><a href="#how">Unter der Haube</a></li>
+            <li><a href="#uploaded">Was in iCloud landet</a></li>
+            <li><a href="#apple">Wer es öffnen könnte</a></li>
+            <li><a href="#when">Wann es darauf ankommt</a></li>
             <li><a href="#restore">Auf neuem iPhone wiederherstellen</a></li>
-            <li><a href="#check">Vor dem Wechsel prüfen</a></li>
-            <li><a href="#limits">Was es nicht schützt</a></li>
+            <li><a href="#setup">Einrichten und prüfen</a></li>
+            <li><a href="#sync">Backup, keine Synchronisierung</a></li>
+            <li><a href="#limits">Wovor es nicht schützt</a></li>
+            <li><a href="#plans">Kostenlos oder Pro</a></li>
             <li><a href="#faq">Häufige Fragen</a></li>
             <li><a href="#sources">Quellen</a></li>
           </ol>

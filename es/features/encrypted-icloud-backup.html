@@ -49,7 +49,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="es_ES">
   <meta property="article:published_time" content="2026-11-23">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-09">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Caja fuerte de fotos con copia cifrada en iCloud: Noxium">
   <meta name="twitter:description" content="Noxium guarda una copia cifrada de tu caja fuerte en tu propio iCloud. Qué se sube, cómo restaurarla en un iPhone nuevo y lo que la copia no puede hacer.">
@@ -118,7 +118,7 @@
         "mainEntityOfPage": "https://getnoxium.app/es/features/encrypted-icloud-backup",
         "image": "https://getnoxium.app/assets/guides/noxium-backup.jpg",
         "datePublished": "2026-11-23",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-09",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -165,7 +165,7 @@
             "name": "¿Las apps de caja fuerte de fotos hacen copia en iCloud?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Algunas sí, otras usan su propia nube y otras guardan las fotos solo en el móvil. Revisa los ajustes y las páginas de ayuda de la app antes de confiar en ella. Noxium hace la copia en tu propio iCloud, cifrada antes en el iPhone."
+              "text": "Algunas sí, otras usan su propia nube y otras guardan las fotos solo en el móvil. Compruébalo antes de confiar en ello. Noxium hace la copia en tu propio iCloud, cifrada antes en el iPhone."
             }
           },
           {
@@ -173,15 +173,15 @@
             "name": "¿Aparecerán las fotos de mi caja fuerte en Fotos en iCloud?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. La copia de Noxium se guarda mediante CloudKit, separada de Fotos en iCloud, y está cifrada. El álbum Oculto de Apple es otro caso: consulta ¿es realmente privado el álbum Oculto del iPhone?"
+              "text": "No. La copia de Noxium se guarda mediante CloudKit, separada de tu fototeca de Fotos en iCloud, y está cifrada. El álbum Oculto de Apple es otro caso: consulta ¿es realmente privado el álbum Oculto del iPhone?"
             }
           },
           {
             "@type": "Question",
-            "name": "¿La copia usa mi almacenamiento de iCloud?",
+            "name": "¿La copia ocupa mi almacenamiento de iCloud?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sí. La documentación de CloudKit de Apple dice que los datos de la base de datos privada de una app cuentan para tu cuota de almacenamiento de iCloud."
+              "text": "Sí. La documentación de CloudKit de Apple dice que los datos de la base de datos privada de una app cuentan para tu cuota de almacenamiento de iCloud. Ajustes › Copia en iCloud muestra cuánto usa Noxium."
             }
           },
           {
@@ -189,7 +189,7 @@
             "name": "¿Puedo restaurar con otra cuenta de Apple?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. La copia está en el iCloud privado de la cuenta de Apple que la hizo, así que el iPhone nuevo debe tener la sesión iniciada en esa cuenta."
+              "text": "No. La copia está en el iCloud privado de la cuenta de Apple que la hizo, así que el iPhone nuevo tiene que tener la sesión iniciada en esa cuenta."
             }
           },
           {
@@ -197,7 +197,15 @@
             "name": "¿Necesito la Protección de datos avanzada?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No para la copia de Noxium, que se cifra antes de subirse en cualquier caso. Aun así, merece la pena activarla para el resto de tu iCloud, como Fotos y las copias de seguridad de los dispositivos."
+              "text": "No para la copia de Noxium, que se cifra antes de subirse en cualquier caso. Aun así, merece la pena activarla para el resto de tu iCloud, como Fotos y las copias de seguridad del dispositivo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Alguien con la contraseña de mi cuenta de Apple puede ver mi caja fuerte?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No directamente. Encontraría registros cifrados y una clave envuelta. Podría probar patrones contra esa clave sin conexión, y Argon2id hace que cada intento sea lento, así que lo que le cierra el paso es un patrón largo e irregular. Protege la cuenta con la autenticación de doble factor."
             }
           }
         ]
@@ -264,80 +272,144 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Función</p>
         <h1>Copia cifrada en iCloud: tu caja fuerte, en tu iCloud, ilegible para cualquier otra persona</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Por <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publicado el <time datetime="2026-11-23">23 de noviembre de 2026</time></span><span aria-hidden="true">·</span><span>Última actualización: <time datetime="2026-12-03">3 de diciembre de 2026</time></span></p>
+        <p class="byline"><span>Por <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publicado el <time datetime="2026-11-23">23 de noviembre de 2026</time></span><span aria-hidden="true">·</span><span>Última actualización: <time datetime="2026-12-09">9 de diciembre de 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Respuesta corta</span>
-          <p>Sí, Noxium hace copia en iCloud: una copia cifrada de tu caja fuerte va a tu propio iCloud privado (CloudKit), y del iPhone solo salen datos cifrados. En un iPhone nuevo, dibujas tu patrón y la caja fuerte se restaura. La copia y la restauración forman parte del plan gratuito. Si olvidas tu patrón y pierdes tu frase de recuperación, nadie puede abrir la copia.</p>
+          <p>Sí, Noxium hace copia en iCloud, y lo cifra todo en el iPhone antes de subirlo. Los archivos se sellan con AES-256-GCM, la clave de la caja fuerte solo viaja envuelta por una clave que sale de tu patrón, y la copia queda en tu propia base de datos privada de iCloud mediante CloudKit, de Apple. En un iPhone nuevo, dibuja tu patrón o escribe tu frase de recuperación y la caja fuerte se restaura. La copia y la restauración forman parte del plan gratuito. Si pierdes tanto el patrón como la frase de recuperación, nadie puede abrir la copia.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Noxium, la caja fuerte de fotos que hacemos, guarda una copia cifrada de tu caja fuerte en tu propio iCloud privado, y de tu iPhone solo salen datos cifrados. Esta página es para quien quiera una caja fuerte de fotos con una copia en iCloud que siga siendo privada: qué se sube, en qué se diferencia de la copia de seguridad de iCloud de Apple, cómo restaurarla en un iPhone nuevo y qué no puede hacer la copia.</p>
+        <p>Noxium, la caja fuerte de fotos que hacemos, guarda una copia cifrada de tu caja fuerte en tu propio iCloud privado. De tu iPhone solo salen datos cifrados y una lista corta de campos de gestión sin cifrar, y esta página detalla ambos. Es para quien quiera una copia en iCloud que siga siendo privada y quiera comprobar cómo: qué se sube, quién podría atacarla aun así y cómo restaurarla en un iPhone nuevo.</p>
 
-        <h2 id="how">¿Cómo funciona la copia cifrada de Noxium?</h2>
-        <p>Noxium primero lo cifra todo en el iPhone y después guarda esos datos cifrados en tu propio iCloud mediante CloudKit, de Apple. No hay cuenta de Noxium ni servidor de Noxium de por medio.</p>
-        <ol class="steps">
-          <li><strong>Primero, cifrar.</strong> Las fotos, los vídeos y las notas, con sus nombres, fechas y lugares, se cifran en el dispositivo con AES-256-GCM, usando claves que salen de tu patrón (consulta <a href="/es/features/on-device-encryption">cifrado en el dispositivo</a>).</li>
-          <li><strong>Subir a tu iCloud privado.</strong> Los datos cifrados van a CloudKit. Según la documentación de Apple, la base de datos privada de una app pertenece a una sola cuenta de iCloud y, por defecto, solo ese usuario puede acceder a ella; el desarrollador de la app no puede ver esos datos en las herramientas para desarrolladores de Apple (<a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase" rel="noopener">CloudKit privateCloudDatabase</a>).</li>
-          <li><strong>Restaurar con tu patrón.</strong> En un iPhone nuevo, dibujas tu patrón y la caja fuerte se restaura. Tu patrón nunca se guarda, así que tampoco va nunca a iCloud.</li>
-        </ol>
-        <p>Así que la copia tiene dos capas de protección: la que Apple da a tu cuenta de iCloud y el cifrado de Noxium, del que Apple no tiene la clave. La segunda capa es la que mantiene tus fotos en privado incluso frente a Apple.</p>
-        <figure class="shot">
-          <img src="/assets/guides/noxium-backup.jpg" alt="Pantalla de configuración de Noxium para la copia en iCloud: fotos, vídeos, notas y álbumes marcados como copiados, con la frase «Se cifra en tu iPhone y después se guarda una copia privada en tu propio iCloud.»" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>Del iPhone solo salen datos cifrados. Van a tu propio iCloud privado.</figcaption>
+        <h2 id="what-is">¿Qué significa «cifrado antes de llegar a iCloud»?</h2>
+        <p>Significa que la app cifra tus datos en el dispositivo, con una clave que el proveedor de la nube nunca recibe, antes de subir nada. «Cifrado en iCloud» es una promesa distinta y más débil: los datos están cifrados, pero puede que el proveedor tenga la clave.</p>
+        <p>La descripción general de la seguridad de los datos de iCloud de Apple describe tres niveles (<a href="https://support.apple.com/es-es/102651" rel="noopener">Soporte de Apple 102651</a>):</p>
+        <h3>Protección de datos estándar</h3>
+        <p>La opción por defecto. Los datos están cifrados en tránsito y en los servidores de Apple, y para la copia de seguridad de iCloud y Fotos las claves se guardan en los centros de datos de Apple, así que Apple puede ayudarte a recuperar los datos y también podría descifrarlos. Los datos de apps de terceros siempre están cifrados en tránsito y en el servidor.</p>
+        <h3>Protección de datos avanzada</h3>
+        <p>Cuando activas la Protección de datos avanzada, el cifrado de extremo a extremo cubre 25 categorías de datos, entre ellas la copia de seguridad de iCloud y Fotos, y las claves solo están en tus dispositivos de confianza. Apple dice que, con ella activada, los campos y recursos cifrados de CloudKit de las apps de terceros también tienen cifrado de extremo a extremo.</p>
+        <h3>Cifrado antes de subir</h3>
+        <p>Una app también puede cifrar los datos por su cuenta, antes de que CloudKit los vea. Así, la protección no depende del ajuste de iCloud que hayas elegido. Es lo que hace Noxium: tus fotos se sellan en el iPhone con claves que salen de tu patrón, así que Apple recibe datos de los que no tiene ninguna clave, con o sin Protección de datos avanzada.</p>
+        <p>Esa es la diferencia con la copia de seguridad de iCloud y Fotos en iCloud: con la protección de datos estándar, Apple tiene sus claves, pero ninguna clave de la copia de Noxium. Aun así, merece la pena activar la Protección de datos avanzada para el resto de tu iCloud. Cómo se comparan otras apps de caja fuerte: <a href="/guides/do-photo-vault-apps-back-up-to-icloud">¿hacen copia en iCloud las apps de caja fuerte de fotos?</a> (en inglés)</p>
+
+        <h2 id="how">Cómo funciona por dentro</h2>
+        <p>La copia se compone de cuatro piezas: archivos cifrados, una base de datos privada de CloudKit, una clave de la caja fuerte envuelta y un registro de claves. Todo el conjunto está en la página sobre <a href="/features/security-architecture">la arquitectura de seguridad de Noxium</a> (en inglés).</p>
+
+        <h3>Paso 1: cada archivo se cifra en el iPhone</h3>
+        <p>Cada foto, vídeo, Live Photo, nota y documento recibe su propia clave de archivo aleatoria. El archivo se cifra con AES-256-GCM mediante CryptoKit, de Apple, en bloques de 1 MiB. Cada bloque tiene su propio nonce y su propia etiqueta de 16 bytes, con su posición y una marca de último bloque vinculadas, así que no se pueden reordenar, quitar ni cortar bloques sin que se note. Las miniaturas usan una clave derivada de la clave del archivo con HKDF-SHA256. La clave del archivo va envuelta con la clave de la caja fuerte dentro de los detalles cifrados del elemento, junto a su nombre, fecha y lugar. Más información: <a href="/es/features/on-device-encryption">cifrado en el dispositivo</a>.</p>
+
+        <h3>Paso 2: los registros cifrados van a tu base de datos privada de CloudKit</h3>
+        <p>Noxium sube los datos mediante CloudKit, de Apple, a la base de datos privada de tu cuenta de iCloud. La documentación de Apple dice que, por defecto, solo el usuario puede acceder a su base de datos privada, que sus datos no se ven en el portal para desarrolladores y que cuentan para tu almacenamiento de iCloud (<a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase" rel="noopener">documentación de CloudKit de Apple</a>). Cada caja fuerte tiene su propia zona de CloudKit con un registro de cabecera, un registro por álbum y uno por elemento, con el archivo cifrado y la miniatura adjuntos como recursos. No hay cuenta de Noxium ni servidor de Noxium de por medio y, como la copia solo maneja texto cifrado, las subidas pendientes siguen adelante aunque la caja fuerte se bloquee.</p>
+
+        <h3>Paso 3: la clave de la caja fuerte solo viaja envuelta</h3>
+        <p>Cada caja fuerte tiene una clave aleatoria de 256 bits. Tu patrón pasa por Argon2id (libsodium) con 3 pasadas, 64 MiB de memoria y una sal aleatoria de 16 bytes, lo que da una clave del patrón de 32 bytes. Esa clave del patrón envuelve la clave de la caja fuerte con AES-256-GCM, y solo esa copia envuelta va al registro de cabecera de la caja fuerte. La cabecera de la caja fuerte principal guarda además un segundo envoltorio de la misma clave, hecho a partir de tu <a href="/es/features/recovery-phrase">frase de recuperación</a> con los mismos ajustes de Argon2id. Cada envoltorio está ligado a su finalidad, así que una clave envuelta no se puede colar en otro papel. Tu patrón y tu frase nunca se guardan, ni en el iPhone ni en iCloud.</p>
+
+        <h3>Paso 4: el registro de claves permite a un iPhone nuevo reconstruir la clave</h3>
+        <p>Argon2id necesita la misma sal y los mismos ajustes para dar la misma clave. Por eso Noxium guarda en iCloud un pequeño registro de claves con la sal de esta instalación, los ajustes de Argon2id y una versión de formato, y cada cabecera de caja fuerte lleva también su sal y sus ajustes. En un iPhone nuevo, Noxium los lee, vuelve a pasar tu patrón por Argon2id y prueba el resultado con cada cabecera de tu iCloud. La cabecera cuyo envoltorio se abre es la de la caja fuerte que se restaura.</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>Cifrar en el iPhone</strong><span>AES-256-GCM en bloques de 1 MiB, una clave aleatoria por elemento</span></li>
+            <li><strong>Envolver la clave de la caja fuerte</strong><span>Clave Argon2id a partir de tu patrón; un segundo envoltorio a partir de tu frase de recuperación</span></li>
+            <li><strong>Subir a CloudKit</strong><span>Tu base de datos privada de iCloud, una zona por caja fuerte</span></li>
+            <li><strong>Restaurar</strong><span>La sal del registro de claves más tu patrón reconstruyen la clave y abren la cabecera</span></li>
+          </ol>
+          <figcaption>Lo que pasa entre tu foto y tu iCloud. Solo se suben texto cifrado, claves envueltas y los campos de gestión que se indican abajo.</figcaption>
         </figure>
 
-        <h2 id="what">¿Qué va a iCloud y qué no?</h2>
-        <p>Solo se suben datos cifrados. Esto es lo que significa, elemento por elemento:</p>
+        <dl class="stats">
+          <div><dt>Cifrado de archivos</dt><dd>AES-256-GCM</dd></div>
+          <div><dt>Tamaño de bloque</dt><dd>1 MiB</dd></div>
+          <div><dt>Memoria de Argon2id por intento</dt><dd>64 MiB</dd></div>
+          <div><dt>Claves subidas sin envolver</dt><dd>0</dd></div>
+        </dl>
+
+        <figure class="shot">
+          <img src="/assets/guides/noxium-backup.jpg" alt="La pantalla de configuración de la copia en iCloud de Noxium: fotos, vídeos, notas y álbumes marcados como copiados, con la línea «Se cifra en tu iPhone y después se guarda una copia privada en tu propio iCloud.»" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>La copia se ofrece durante la configuración y está activada salvo que la desactives.</figcaption>
+        </figure>
+
+        <h2 id="uploaded">¿Qué va a iCloud y qué no?</h2>
+        <p>Tu contenido y todo lo que lo describe va cifrado. Unos pocos campos no, porque la app los necesita para ordenar, medir y sincronizar los registros sin tu clave.</p>
         <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="up-caption">
           <table class="data-table">
             <caption id="up-caption">Lo que la copia de Noxium guarda en tu iCloud privado</caption>
             <thead><tr><th scope="col">Datos</th><th scope="col">¿En iCloud?</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Fotos, vídeos y notas</th><td>Sí, cifrados antes en el iPhone</td></tr>
-              <tr><th scope="row">Nombres, fechas y lugares</th><td>Sí, cifrados antes en el iPhone</td></tr>
-              <tr><th scope="row">Cualquier cosa sin cifrar</th><td>No. Del dispositivo solo salen datos cifrados</td></tr>
-              <tr><th scope="row">Tu patrón</th><td>No. No se guarda en ningún sitio</td></tr>
-              <tr><th scope="row">Tus datos faciales (Face ID)</th><td>No. Apple dice que nunca salen del dispositivo</td></tr>
+              <tr><th scope="row">Fotos, vídeos, Live Photos, documentos, miniaturas</th><td>Sí, cifrados antes en el iPhone</td></tr>
+              <tr><th scope="row">Nombres, fechas, lugares, nombres de álbumes, texto de las notas</th><td>Sí, cifrados</td></tr>
+              <tr><th scope="row">Si una caja fuerte es la principal o una caja señuelo</th><td>Sí, cifrado dentro de los detalles de la caja fuerte</td></tr>
+              <tr><th scope="row">Clave de la caja fuerte</th><td>Sí, solo envuelta por la clave de tu patrón (y por la de tu frase de recuperación)</td></tr>
+              <tr><th scope="row">Sal y ajustes de Argon2id</th><td>Sí, sin cifrar (hacen falta para restaurar)</td></tr>
+              <tr><th scope="row">Tipo de elemento, tamaño en bytes, posición, momentos de cambio y de borrado</th><td>Sí, sin cifrar</td></tr>
+              <tr><th scope="row">Por caja fuerte: número de elementos, de álbumes y total de bytes</th><td>Sí, sin cifrar</td></tr>
+              <tr><th scope="row">Nombre del dispositivo</th><td>Sí, sin cifrar</td></tr>
+              <tr><th scope="row">Tu patrón y tu frase de recuperación</th><td>No. No se guardan en ningún sitio</td></tr>
+              <tr><th scope="row">Clave de Face ID y datos faciales</th><td>No</td></tr>
             </tbody>
           </table>
         </div>
-        <p>La fila de Face ID es una regla de Apple, no nuestra: Apple dice que los datos de Face ID no salen de tu dispositivo y nunca se copian en iCloud ni en ningún otro sitio (<a href="https://support.apple.com/es-es/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>).</p>
+        <h3>Los campos sin cifrar, en detalle</h3>
+        <p>Cada registro de elemento lleva su tipo (foto, vídeo, Live Photo, nota o documento), su tamaño en bytes, su posición de orden, un identificador aleatorio del álbum en el que está y marcas de tiempo de su último cambio y, si está en Eliminado, de su borrado. Los registros de álbum llevan un identificador aleatorio del álbum superior y una posición. Cada cabecera de caja fuerte lleva el número de elementos (sin contar las notas), el número de álbumes, el total de bytes, una marca de tiempo y el nombre del dispositivo. Ese nombre es el genérico que iOS da a las apps desde iOS 16, como «iPhone», porque Noxium no tiene el permiso de Apple para leer el nombre que le has puesto a tu teléfono (<a href="https://developer.apple.com/documentation/uikit/uidevice/name" rel="noopener">Apple UIDevice name</a>).</p>
+        <h3>Lo que pueden revelar los campos sin cifrar</h3>
+        <p>Alguien que leyera los registros en bruto podría saber más o menos cuánto guardas, cuántos vídeos frente a fotos y cuándo añadiste cosas. Como cada caja fuerte tiene su propia zona, podría contar las cajas fuertes copiadas, pero no saber cuál es una caja señuelo, ni leer un nombre o una fecha, ni ver un solo píxel. La propia pantalla de restauración de Noxium solo muestra totales combinados, así que no revela ese número. Si te importa ocultar que existe una segunda caja fuerte, lee antes <a href="/features/hidden-vaults">cajas fuertes ocultas</a> (en inglés).</p>
+        <h3>Lo que se queda en el iPhone</h3>
+        <p>Con Face ID activado, la clave de la caja fuerte principal está en el llavero de iOS como elemento «solo este dispositivo», así que nunca se sincroniza con iCloud. Los datos de Face ID nunca salen del dispositivo (<a href="https://support.apple.com/es-es/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>).</p>
 
-        <h2 id="icloud">¿En qué se diferencia de la copia de seguridad de iCloud y de Fotos en iCloud?</h2>
-        <p>Con la protección estándar, Apple tiene las claves de la copia de seguridad de iCloud y de Fotos en iCloud. No tiene ninguna clave de la copia de Noxium.</p>
-        <p>Según la descripción general de la seguridad de los datos de iCloud de Apple, con la protección de datos estándar, la copia de seguridad de iCloud y Fotos están cifradas en tránsito y en los servidores de Apple, pero con claves que guarda Apple. Solo pasan a tener cifrado de extremo a extremo si activas la Protección de datos avanzada. La misma página dice que los datos de apps de terceros en CloudKit están cifrados en tránsito y en el servidor, y que con la Protección de datos avanzada los campos y recursos cifrados de CloudKit tienen cifrado de extremo a extremo (<a href="https://support.apple.com/es-es/102651" rel="noopener">Soporte de Apple: información general sobre la seguridad de los datos de iCloud</a>).</p>
-        <p>Noxium no depende de ninguno de los dos ajustes. Como los datos se cifran en tu iPhone antes de subirse, Apple solo recibe datos que no puede leer, con o sin Protección de datos avanzada. Aun así, merece la pena activarla para el resto de tu iCloud.</p>
+        <h2 id="apple">¿Por qué Apple no puede descifrarla y quién podría intentarlo?</h2>
+        <p>Porque las claves nunca llegan a Apple en una forma utilizable. Cada clave de archivo va envuelta por la clave de la caja fuerte, y la clave de la caja fuerte solo se sube envuelta por una clave que solo existe mientras dibujas tu patrón.</p>
+        <h3>La otra cara, con honestidad: probar sin conexión</h3>
+        <p>La clave envuelta de la caja fuerte, la sal y los ajustes de Argon2id están todos en iCloud, porque un iPhone nuevo los necesita. Así que cualquiera que consiga esos registros en bruto, por ejemplo entrando en tu cuenta de Apple, podría probar patrones contra la clave envuelta en su propio ordenador. Las esperas de la app (30 segundos tras 5 patrones incorrectos, 5 minutos tras 10, 30 minutos tras 15) no se aplican ahí. Lo que sigue aplicándose es Argon2id: cada intento cuesta 3 pasadas sobre 64 MiB de memoria, lo que el estándar Argon2 describe como una función de memoria intensiva (<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>).</p>
+        <h3>Por qué importa la longitud del patrón</h3>
+        <p>Argon2id frena cada intento; no hace seguro un patrón fácil de adivinar. Una L, una Z o tu inicial se prueban pronto. Usa más pernos que el mínimo de 6 y cambia de dirección. El <a href="/es/features/pattern-lock">bloqueo con patrón</a> explica cómo se cuentan los patrones, y la <a href="/free-tools/passcode-crack-time">calculadora del tiempo para descifrar un código</a> (en inglés) muestra lo rápido que caen los códigos cortos. Y protege tu cuenta de Apple con la autenticación de doble factor: es la puerta a los registros.</p>
+
+        <h2 id="when">Cuándo importa</h2>
+        <h3>Pierdes el iPhone, te lo roban o se rompe</h3>
+        <p>Una caja fuerte que vive en un solo iPhone muere con él. Con la copia activada, un iPhone de sustitución restaura todo lo que terminó de subirse. <span class="path">Ajustes › Copia en iCloud</span> muestra cuándo se completó la última copia.</p>
+        <h3>Tu iPhone se queda sin espacio</h3>
+        <p><span class="path">Ajustes › Copia en iCloud › Liberar espacio</span> quita del iPhone las copias a tamaño completo de los elementos ya copiados. Las vistas previas se quedan, y cada original se vuelve a descargar cuando lo abres. A partir de ahí, la copia de iCloud es la única a tamaño completo, así que mantén la copia activada.</p>
 
         <h2 id="restore">¿Cómo se restaura la caja fuerte en un iPhone nuevo?</h2>
-        <p>Inicia sesión con la misma cuenta de Apple, instala Noxium y dibuja tu patrón. La caja fuerte se restaura desde tu iCloud.</p>
-        <ol class="steps">
-          <li><strong>Usa la misma cuenta de Apple.</strong> Una base de datos privada de CloudKit pertenece a una sola cuenta de iCloud, así que el iPhone nuevo tiene que tener la sesión iniciada en la cuenta que hizo la copia.</li>
-          <li><strong>Instala Noxium.</strong> Necesita iOS 17 o posterior.</li>
-          <li><strong>Dibuja tu patrón.</strong> El mismo que usabas en el iPhone anterior. La caja fuerte se restaura.</li>
-          <li><strong>¿Has olvidado el patrón?</strong> La <a href="/es/features/recovery-phrase">frase de recuperación</a> que anotaste al configurarla abre tu caja fuerte. Nadie puede restablecer un patrón: ni nosotros ni Apple.</li>
-        </ol>
-        <p>La lista completa, incluido qué hacer antes de borrar el móvil anterior, está en <a href="/es/guides/move-photo-vault-to-new-iphone">cómo pasar una caja fuerte de fotos a un iPhone nuevo</a>.</p>
+        <p>Instala Noxium en un iPhone con la sesión iniciada en la misma cuenta de Apple y dibuja tu patrón. Una base de datos privada de CloudKit pertenece a una sola cuenta de iCloud, así que otra cuenta no encontrará la copia. Noxium necesita iOS 17 o posterior. La lista completa para cambiar de móvil está en <a href="/es/guides/move-photo-vault-to-new-iphone">cómo pasar una caja fuerte de fotos a un iPhone nuevo</a>.</p>
+        <h3>Paso 1: abre Noxium y deja que encuentre la copia</h3>
+        <p>La primera vez que se abre, Noxium busca un registro de claves en tu iCloud y muestra «Copia encontrada» con el nombre del dispositivo, la hora de la última copia y el total de álbumes, elementos y tamaño. No se muestran miniaturas: siguen cifradas hasta que dibujas tu patrón.</p>
+        <h3>Paso 2: dibuja tu patrón o escribe tu frase de recuperación</h3>
+        <p>Dibuja el patrón de tu iPhone anterior, o toca «Usar frase de recuperación» y escríbela. Noxium prueba la clave reconstruida con cada cabecera de caja fuerte y restaura la que abre. Las demás cajas fuertes se quedan en iCloud hasta que dibujes sus patrones en <span class="path">Ajustes › Copia en iCloud › Restaurar desde iCloud</span>.</p>
+        <h3>Paso 3: primero las miniaturas, después los originales</h3>
+        <p>Los álbumes, los detalles cifrados y las miniaturas se descargan primero, así que tu fototeca aparece enseguida. En «Descargar fotos a tamaño completo», «Ahora» (la opción por defecto) descarga todos los originales en segundo plano; «Al abrirlas» descarga cada una cuando la necesitas. «Empezar un nuevo Noxium» deja la copia intacta para más adelante.</p>
 
-        <h2 id="check">¿Cómo compruebas la copia antes de cambiar de móvil?</h2>
-        <p>Comprueba que la restauración funciona antes de borrar nada.</p>
+        <h2 id="setup">Cómo configurar y comprobar la copia</h2>
+        <p>La copia está activada por defecto: la configuración muestra «Copia de seguridad en iCloud» ya activado.</p>
         <ol class="steps">
-          <li><strong>Asegúrate de que hay espacio en iCloud.</strong> Según la documentación de Apple, los datos de la base de datos privada de CloudKit de una app cuentan para tu cuota de almacenamiento de iCloud. Para ver tu almacenamiento, abre <span class="path">Ajustes › [tu nombre] › iCloud</span> (<a href="https://support.apple.com/es-es/108922" rel="noopener">Apple Support: Manage your iCloud storage</a>). Si vas justo, consulta <a href="/guides/photo-vault-storage-space">por qué una caja fuerte de fotos ocupa espacio</a>.</li>
-          <li><strong>Deja el iPhone anterior tal como está</strong> hasta que el nuevo tenga tu caja fuerte.</li>
-          <li><strong>Restaura en el iPhone nuevo</strong> y abre unas cuantas fotos, un vídeo y una nota.</li>
-          <li><strong>Después, borra el iPhone anterior,</strong> cuando hayas visto que tus elementos se abren en el nuevo.</li>
+          <li><strong>Abre <span class="path">Ajustes › Copia en iCloud</span>.</strong> La fila está bajo «Copia de seguridad». La página muestra la última copia, cuántos elementos esperan y cuánto almacenamiento más hace falta si iCloud está lleno.</li>
+          <li><strong>Elige qué se copia.</strong> «Hacer copia de esta caja fuerte» es un interruptor para la caja fuerte que está abierta, así que cada caja fuerte, incluidas las cajas señuelo, tiene el suyo.</li>
+          <li><strong>Decide qué hacer con los datos móviles.</strong> «Vídeos solo con Wi‑Fi» está activado por defecto: los vídeos de más de 50 MiB esperan al Wi-Fi mientras el iPhone usa datos móviles. Desactívalo para enviarlos enseguida.</li>
+          <li><strong>Haz una copia antes de cambiar de móvil.</strong> Toca «Hacer copia ahora» y espera a que no quede nada pendiente.</li>
+          <li><strong>Comprueba tu almacenamiento de iCloud.</strong> «Usado en iCloud» muestra lo que ocupa Noxium; el total está en <span class="path">Ajustes › [tu nombre] › iCloud</span> (<a href="https://support.apple.com/es-es/108922" rel="noopener">Soporte de Apple</a>).</li>
+          <li><strong>Compruébalo antes de borrar nada.</strong> Restaura en el iPhone nuevo, abre unas cuantas fotos, un vídeo y una nota, y después borra el iPhone anterior.</li>
         </ol>
+
+        <div class="callout is-warn">
+          <span class="callout-title">Guarda tu frase de recuperación en un lugar seguro</span>
+          <p>La copia se abre con tu patrón o con tu frase de recuperación, y con nada más. Nadie puede restablecer un patrón: ni nosotros ni Apple. Si olvidas el patrón y pierdes la frase, la copia queda ilegible para siempre. Puedes crear una frase nueva en <span class="path">Ajustes › Frase de recuperación</span>; sustituye a la anterior.</p>
+        </div>
+
+        <h2 id="sync">¿Es una copia de seguridad o una sincronización?</h2>
+        <p>Una copia de seguridad: una copia cifrada desde la que restauras. Mantener al día un iPhone y un iPad a la vez es otra función Pro, la <a href="/features/iphone-ipad-sync">sincronización con iPhone y iPad</a> (en inglés). Si se borra la copia en iCloud, o cierras la sesión de iCloud, los elementos de tu iPhone se quedan.</p>
 
         <h2 id="limits">¿De qué no protege la copia?</h2>
         <ul>
-          <li><strong>Olvidar las dos llaves.</strong> Si pierdes tu patrón y tu frase de recuperación, nadie puede abrir la copia: ni nosotros ni Apple.</li>
-          <li><strong>Alguien dentro de tu cuenta de Apple con tiempo para adivinar.</strong> La copia está cifrada con claves que salen de tu patrón, así que frente a los intentos de adivinarlo es tan fuerte como tu patrón y no más. Argon2id hace que cada intento sea lento, pero un patrón corto u obvio puede caer igualmente. Protege tu cuenta de Apple con una contraseña segura y la autenticación de doble factor.</li>
-          <li><strong>Perder la cuenta de Apple.</strong> La copia está en tu iCloud. Si pierdes la cuenta, o se borran los datos que hay en ella, la copia se pierde con ellos.</li>
+          <li><strong>Olvidar las dos llaves.</strong> Sin patrón y sin frase de recuperación no hay copia, para nadie.</li>
+          <li><strong>Un patrón débil frente a los intentos sin conexión.</strong> Quien tenga tus registros de iCloud puede adivinar sin las esperas de la app. Argon2id lo frena; solo un patrón menos obvio lo detiene.</li>
+          <li><strong>Los campos sin cifrar.</strong> Los recuentos, tamaños, tipos, marcas de tiempo y el número de cajas fuertes copiadas los puede leer cualquiera que lea los registros en bruto.</li>
+          <li><strong>Perder la cuenta de Apple.</strong> Si pierdes la cuenta, o borras los datos de Noxium en iCloud, la copia se va con ellos.</li>
           <li><strong>Copias fuera de la caja fuerte.</strong> Los originales que quedan en Fotos en iCloud, las capturas de pantalla y las exportaciones dependen de los ajustes de Apple, no de Noxium.</li>
-          <li><strong>Sincronización en directo.</strong> La copia restaura una caja fuerte. Mantener al día un iPhone y un iPad a la vez es otra función Pro: la sincronización con iPhone y iPad.</li>
+          <li><strong>Un borrado que incluye iCloud.</strong> Si tu <a href="/es/features/emergency-erase">patrón de borrado de emergencia</a> está configurado como «Este iPhone y las copias de iCloud», al dibujarlo también borra las copias en iCloud de las demás cajas fuertes.</li>
+          <li><strong>Subidas sin terminar.</strong> Los elementos que aún esperan, como los vídeos retenidos hasta tener Wi-Fi, todavía no están en iCloud.</li>
         </ul>
 
         <h2 id="plans">¿La copia en iCloud es gratis o de Pro?</h2>
@@ -356,48 +428,60 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>¿Las apps de caja fuerte de fotos hacen copia en iCloud?</span></span></summary>
-            <div class="faq-body"><p>Algunas sí, otras usan su propia nube y otras guardan las fotos solo en el móvil. Revisa los ajustes y las páginas de ayuda de la app antes de confiar en ella. Noxium hace la copia en tu propio iCloud, cifrada antes en el iPhone.</p></div>
+            <div class="faq-body"><p>Algunas sí, otras usan su propia nube y otras guardan las fotos solo en el móvil. Compruébalo antes de confiar en ello. Noxium hace la copia en tu propio iCloud, cifrada antes en el iPhone.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>¿Aparecerán las fotos de mi caja fuerte en Fotos en iCloud?</span></span></summary>
-            <div class="faq-body"><p>No. La copia de Noxium se guarda mediante CloudKit, separada de Fotos en iCloud, y está cifrada. El álbum Oculto de Apple es otro caso: consulta <a href="/es/guides/is-iphone-hidden-album-private">¿es realmente privado el álbum Oculto del iPhone?</a></p></div>
+            <div class="faq-body"><p>No. La copia de Noxium se guarda mediante CloudKit, separada de tu fototeca de Fotos en iCloud, y está cifrada. El álbum Oculto de Apple es otro caso: consulta <a href="/es/guides/is-iphone-hidden-album-private">¿es realmente privado el álbum Oculto del iPhone?</a></p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>¿La copia usa mi almacenamiento de iCloud?</span></span></summary>
-            <div class="faq-body"><p>Sí. La documentación de CloudKit de Apple dice que los datos de la base de datos privada de una app cuentan para tu cuota de almacenamiento de iCloud.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>¿La copia ocupa mi almacenamiento de iCloud?</span></span></summary>
+            <div class="faq-body"><p>Sí. La documentación de CloudKit de Apple dice que los datos de la base de datos privada de una app cuentan para tu cuota de almacenamiento de iCloud. <span class="path">Ajustes › Copia en iCloud</span> muestra cuánto usa Noxium.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>¿Puedo restaurar con otra cuenta de Apple?</span></span></summary>
-            <div class="faq-body"><p>No. La copia está en el iCloud privado de la cuenta de Apple que la hizo, así que el iPhone nuevo debe tener la sesión iniciada en esa cuenta.</p></div>
+            <div class="faq-body"><p>No. La copia está en el iCloud privado de la cuenta de Apple que la hizo, así que el iPhone nuevo tiene que tener la sesión iniciada en esa cuenta.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>¿Necesito la Protección de datos avanzada?</span></span></summary>
-            <div class="faq-body"><p>No para la copia de Noxium, que se cifra antes de subirse en cualquier caso. Aun así, merece la pena activarla para el resto de tu iCloud, como Fotos y las copias de seguridad de los dispositivos.</p></div>
+            <div class="faq-body"><p>No para la copia de Noxium, que se cifra antes de subirse en cualquier caso. Aun así, merece la pena activarla para el resto de tu iCloud, como Fotos y las copias de seguridad del dispositivo.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Alguien con la contraseña de mi cuenta de Apple puede ver mi caja fuerte?</span></span></summary>
+            <div class="faq-body"><p>No directamente. Encontraría registros cifrados y una clave envuelta. Podría probar patrones contra esa clave sin conexión, y Argon2id hace que cada intento sea lento, así que lo que le cierra el paso es un patrón largo e irregular. Protege la cuenta con la autenticación de doble factor.</p></div>
           </details>
         </div>
 
         <h2 id="sources">Fuentes</h2>
         <ul>
-          <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple Developer: CloudKit privateCloudDatabase</a>: por defecto, solo el usuario puede acceder a su base de datos privada, no es visible en el portal para desarrolladores y cuenta para la cuota de almacenamiento de iCloud del usuario. Comprobado el 29 de noviembre de 2026.</li>
-          <li><a href="https://support.apple.com/es-es/102651">Soporte de Apple: información general sobre la seguridad de los datos de iCloud</a>: quién tiene las claves de la copia de seguridad de iCloud, Fotos y los datos de CloudKit de apps de terceros, con y sin Protección de datos avanzada. Comprobado el 29 de noviembre de 2026.</li>
-          <li><a href="https://support.apple.com/es-es/102381">Apple Support: About Face ID advanced technology</a>: los datos de Face ID nunca salen del dispositivo ni van a iCloud. Comprobado el 29 de noviembre de 2026.</li>
-          <li><a href="https://support.apple.com/es-es/108922">Apple Support: Manage your iCloud storage</a>: dónde ver tu almacenamiento de iCloud en el iPhone. Comprobado el 29 de noviembre de 2026.</li>
+          <li><a href="https://support.apple.com/es-es/102651">Soporte de Apple: información general sobre la seguridad de los datos de iCloud</a>: quién tiene las claves con la protección de datos estándar y con la Protección de datos avanzada, también para los datos de CloudKit de apps de terceros. Comprobado el 6 de diciembre de 2026.</li>
+          <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple CloudKit documentation: privateCloudDatabase</a>: privada por defecto, no visible para los desarrolladores, cuenta para el almacenamiento de iCloud. Comprobado el 6 de diciembre de 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/fips/197/final">NIST FIPS 197</a>: el cifrado AES con claves de 256 bits. Comprobado el 6 de diciembre de 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D</a>: el modo Galois/Counter (GCM), el modo autenticado que se usa en cada bloque y cada envoltorio de clave. Comprobado el 6 de diciembre de 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>: Argon2 y su variante Argon2id. Comprobado el 6 de diciembre de 2026.</li>
+          <li><a href="https://developer.apple.com/documentation/uikit/uidevice/name">Apple UIKit documentation: UIDevice name</a>: el nombre genérico del dispositivo que reciben las apps desde iOS 16. Comprobado el 6 de diciembre de 2026.</li>
+          <li><a href="https://support.apple.com/es-es/102381">Apple Support: About Face ID advanced technology</a>: los datos de Face ID nunca salen del dispositivo. Comprobado el 6 de diciembre de 2026.</li>
+          <li><a href="https://support.apple.com/es-es/108922">Apple Support: Manage your iCloud storage</a>: dónde ver tu almacenamiento de iCloud en el iPhone. Comprobado el 6 de diciembre de 2026.</li>
         </ul>
 
-        <p class="how-made"><em>Cómo se hizo esta guía: redactada con ayuda de IA y revisada después con las fuentes anteriores por Inertia Projects, que hace Noxium.</em></p>
-        <p><em>¿Has visto un error o algo desactualizado? Escribe a <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> y lo corregiremos.</em></p>
+        <p class="how-made"><em>Cómo se hizo esta página: redactada con ayuda de IA y revisada después con el código de la app y las fuentes anteriores por Inertia Projects, que hace Noxium.</em></p>
+        <p><em>¿Algo incorrecto o desactualizado? Escribe a <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> y lo corregiremos.</em></p>
       </article>
 
       <aside class="article-aside" aria-label="En esta página">
         <nav class="toc" aria-label="Índice">
           <p class="toc-title">En esta página</p>
           <ol>
-            <li><a href="#how">Cómo funciona</a></li>
-            <li><a href="#what">Qué va a iCloud</a></li>
-            <li><a href="#icloud">Frente a la copia de iCloud</a></li>
+            <li><a href="#what-is">Cifrado antes de iCloud</a></li>
+            <li><a href="#how">Por dentro</a></li>
+            <li><a href="#uploaded">Qué va a iCloud</a></li>
+            <li><a href="#apple">Quién podría intentar abrirla</a></li>
+            <li><a href="#when">Cuándo importa</a></li>
             <li><a href="#restore">Restaurar en un iPhone nuevo</a></li>
-            <li><a href="#check">Comprobar antes de cambiar</a></li>
-            <li><a href="#limits">Lo que no protege</a></li>
+            <li><a href="#setup">Configurar y comprobar</a></li>
+            <li><a href="#sync">Copia, no sincronización</a></li>
+            <li><a href="#limits">De qué no protege</a></li>
+            <li><a href="#plans">Gratis o Pro</a></li>
             <li><a href="#faq">Preguntas frecuentes</a></li>
             <li><a href="#sources">Fuentes</a></li>
           </ol>

@@ -49,7 +49,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="fr_CA">
   <meta property="article:published_time" content="2026-11-23">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-09">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Coffre photo avec sauvegarde iCloud chiffrée : Noxium">
   <meta name="twitter:description" content="Noxium sauvegarde une copie chiffrée de votre coffre dans votre propre iCloud. Ce qui est téléversé, comment restaurer sur un nouvel iPhone, ses limites.">
@@ -118,7 +118,7 @@
         "mainEntityOfPage": "https://getnoxium.app/fr/features/encrypted-icloud-backup",
         "image": "https://getnoxium.app/assets/guides/noxium-backup.jpg",
         "datePublished": "2026-11-23",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-09",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -165,7 +165,7 @@
             "name": "Les apps de coffre photo sauvegardent-elles dans iCloud?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Certaines oui, d’autres utilisent leur propre nuage, et d’autres gardent les photos seulement sur le téléphone. Vérifiez les réglages et les pages d’aide de l’app avant de vous y fier. Noxium sauvegarde dans votre propre iCloud, après un chiffrement sur l’iPhone."
+              "text": "Certaines oui, d’autres utilisent leur propre nuage, et d’autres gardent les photos seulement sur le téléphone. Vérifiez avant de vous y fier. Noxium sauvegarde dans votre propre iCloud, après un chiffrement sur l’iPhone."
             }
           },
           {
@@ -173,7 +173,7 @@
             "name": "Les photos de mon coffre apparaîtront-elles dans Photos iCloud?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Non. La sauvegarde de Noxium est stockée au moyen de CloudKit, à part de Photos iCloud, et elle est chiffrée. L’album Masquées d’Apple, c’est autre chose : voyez l’album Masquées de l’iPhone est-il vraiment privé?"
+              "text": "Non. La sauvegarde de Noxium est stockée au moyen de CloudKit, à part de votre photothèque Photos iCloud, et elle est chiffrée. L’album Masquées d’Apple, c’est autre chose : voyez l’album Masquées de l’iPhone est-il vraiment privé?"
             }
           },
           {
@@ -181,7 +181,7 @@
             "name": "La sauvegarde utilise-t-elle mon stockage iCloud?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Oui. Selon la documentation CloudKit d’Apple, les données de la base de données privée d’une app comptent dans votre quota de stockage iCloud."
+              "text": "Oui. La documentation CloudKit d’Apple indique que les données de la base de données privée d’une app comptent dans votre quota de stockage iCloud. Réglages › Sauvegarde iCloud montre combien Noxium en utilise."
             }
           },
           {
@@ -189,7 +189,7 @@
             "name": "Puis-je restaurer avec un autre compte Apple?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Non. La sauvegarde est dans l’iCloud privé du compte Apple qui l’a faite : le nouvel iPhone doit donc être connecté à ce compte."
+              "text": "Non. La sauvegarde se trouve dans l’iCloud privé du compte Apple qui l’a faite : le nouvel iPhone doit donc être connecté à ce compte."
             }
           },
           {
@@ -197,7 +197,15 @@
             "name": "Ai-je besoin de la Protection avancée des données?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pas pour la sauvegarde de Noxium, qui est chiffrée avant le téléversement de toute façon. Elle vaut quand même la peine pour le reste de votre iCloud, comme Photos et les sauvegardes d’appareils."
+              "text": "Pas pour la sauvegarde de Noxium, qui est chiffrée avant le téléversement dans tous les cas. Elle vaut quand même la peine d’être activée pour le reste de votre iCloud, comme Photos et les sauvegardes d’appareils."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quelqu’un qui a le mot de passe de mon compte Apple peut-il voir mon coffre?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pas directement. Il trouverait des enregistrements chiffrés et une clé enveloppée. Il pourrait essayer des schémas sur cette clé hors ligne, et Argon2id rend chaque essai lent : c’est donc un schéma long et irrégulier qui le tient à l’écart. Protégez le compte avec l’authentification à deux facteurs."
             }
           }
         ]
@@ -261,83 +269,147 @@
           </ol>
         </nav>
         <!-- /build:breadcrumbs -->
-        <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Fonction</p>
+        <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Fonctionnalité</p>
         <h1>Sauvegarde iCloud chiffrée : votre coffre, dans votre iCloud, illisible pour tous les autres</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Par <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publié le <time datetime="2026-11-23">23 novembre 2026</time></span><span aria-hidden="true">·</span><span>Mis à jour le <time datetime="2026-12-03">3 décembre 2026</time></span></p>
+        <p class="byline"><span>Par <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publié le <time datetime="2026-11-23">23 novembre 2026</time></span><span aria-hidden="true">·</span><span>Mis à jour le <time datetime="2026-12-09">9 décembre 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">En bref</span>
-          <p>Oui, Noxium sauvegarde dans iCloud : une copie chiffrée de votre coffre va dans votre propre iCloud privé (CloudKit), et seules des données chiffrées quittent l’iPhone. Sur un nouvel iPhone, vous tracez votre schéma et le coffre est restauré. La sauvegarde et la restauration font partie du forfait gratuit. Si vous oubliez votre schéma et perdez votre phrase de récupération, personne ne peut ouvrir la sauvegarde.</p>
+          <p>Oui, Noxium sauvegarde dans iCloud, et il chiffre tout sur l’iPhone avant le téléversement. Les fichiers sont scellés en AES-256-GCM, la clé du coffre ne voyage qu’enveloppée par une clé issue de votre schéma, et la copie se trouve dans votre propre base de données iCloud privée, au moyen de CloudKit, d’Apple. Sur un nouvel iPhone, tracez votre schéma ou tapez votre phrase de récupération, et le coffre se restaure. La sauvegarde et la restauration font partie du forfait gratuit. Si vous perdez à la fois votre schéma et votre phrase de récupération, personne ne peut ouvrir la sauvegarde.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>Noxium, le coffre photo que nous faisons, sauvegarde une copie chiffrée de votre coffre dans votre propre iCloud privé, et seules des données chiffrées quittent votre iPhone. Cette page s’adresse à quiconque veut un coffre photo avec une sauvegarde iCloud qui reste privée : ce qui est téléversé, en quoi elle diffère de la sauvegarde iCloud d’Apple, comment restaurer sur un nouvel iPhone et ce que la sauvegarde ne peut pas faire.</p>
+        <p>Noxium, le coffre photo que nous faisons, sauvegarde une copie chiffrée de votre coffre dans votre propre iCloud privé. Seules des données chiffrées et une courte liste de champs de gestion non chiffrés quittent votre iPhone, et cette page énumère les deux. Elle s’adresse à quiconque veut une sauvegarde iCloud qui reste privée et veut vérifier comment : ce qui est téléversé, qui pourrait quand même s’y attaquer, et comment restaurer sur un nouvel iPhone.</p>
 
-        <h2 id="how">Comment fonctionne la sauvegarde chiffrée de Noxium?</h2>
-        <p>Noxium chiffre d’abord tout sur l’iPhone, puis place ces données chiffrées dans votre propre iCloud au moyen de CloudKit, d’Apple. Il n’y a ni compte Noxium ni serveur Noxium entre les deux.</p>
-        <ol class="steps">
-          <li><strong>Chiffrer d’abord.</strong> Les photos, vidéos et notes, ainsi que leurs noms, dates et lieux, sont chiffrés sur l’appareil en AES-256-GCM, avec des clés issues de votre schéma (voir <a href="/fr/features/on-device-encryption">chiffrement sur l’appareil</a>).</li>
-          <li><strong>Téléverser dans votre iCloud privé.</strong> Les données chiffrées vont dans CloudKit. Selon la documentation d’Apple, la base de données privée d’une app appartient à un seul compte iCloud, et par défaut seul cet utilisateur peut y accéder; le développeur de l’app ne peut pas voir ces données dans les outils de développement d’Apple (<a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase" rel="noopener">CloudKit privateCloudDatabase</a>).</li>
-          <li><strong>Restaurer avec votre schéma.</strong> Sur un nouvel iPhone, vous tracez votre schéma et le coffre est restauré. Votre schéma n’est jamais stocké, donc il ne va jamais dans iCloud non plus.</li>
-        </ol>
-        <p>La sauvegarde a donc deux couches de protection : la protection qu’Apple applique à votre compte iCloud, et le chiffrement de Noxium, dont Apple n’a pas la clé. C’est la seconde couche qui garde vos photos privées, même face à Apple.</p>
-        <figure class="shot">
-          <img src="/assets/guides/noxium-backup.jpg" alt="Écran de configuration de Noxium pour la sauvegarde iCloud : photos, vidéos, notes et albums indiqués comme sauvegardés, avec la ligne « Chiffré sur votre iPhone, puis sauvegardé en privé sur votre propre iCloud. »" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>Seules des données chiffrées quittent l’iPhone. Elles vont dans votre propre iCloud privé.</figcaption>
+        <h2 id="what-is">Que veut dire « chiffré avant iCloud »?</h2>
+        <p>Cela veut dire que l’app chiffre vos données sur l’appareil, avec une clé que le fournisseur infonuagique ne reçoit jamais, avant que quoi que ce soit soit téléversé. « Chiffré dans iCloud » est une promesse différente et plus faible : les données sont chiffrées, mais le fournisseur peut détenir la clé.</p>
+        <p>La vue d’ensemble de la sécurité des données iCloud publiée par Apple décrit trois niveaux (<a href="https://support.apple.com/fr-ca/102651" rel="noopener">Assistance Apple 102651</a>) :</p>
+        <h3>Protection des données standard</h3>
+        <p>Le réglage par défaut. Les données sont chiffrées en transit et sur les serveurs d’Apple, et pour la sauvegarde iCloud et Photos, les clés sont conservées dans les centres de données d’Apple : Apple peut donc vous aider à récupérer vos données, et pourrait aussi les déchiffrer. Les données des apps tierces sont toujours chiffrées en transit et sur le serveur.</p>
+        <h3>Protection avancée des données</h3>
+        <p>Quand vous activez la Protection avancée des données, le chiffrement de bout en bout couvre 25 catégories de données, dont la sauvegarde iCloud et Photos, et les clés se trouvent uniquement sur vos appareils de confiance. Apple indique qu’une fois cette protection activée, les champs et ressources chiffrés CloudKit des apps tierces sont aussi chiffrés de bout en bout.</p>
+        <h3>Chiffré avant le téléversement</h3>
+        <p>Une app peut aussi chiffrer elle-même les données, avant que CloudKit ne les voie. La protection ne dépend alors plus du réglage iCloud que vous avez choisi. C’est ce que fait Noxium : vos photos sont scellées sur l’iPhone avec des clés issues de votre schéma, si bien qu’Apple reçoit des données pour lesquelles elle n’a aucune clé, avec ou sans la Protection avancée des données.</p>
+        <p>C’est la différence avec la sauvegarde iCloud et Photos iCloud : avec la protection des données standard, Apple détient leurs clés, mais aucune clé de la sauvegarde de Noxium. La Protection avancée des données vaut quand même la peine d’être activée pour le reste de votre iCloud. Comment se situent les autres apps de coffre : <a href="/guides/do-photo-vault-apps-back-up-to-icloud">les apps de coffre photo sauvegardent-elles sur iCloud?</a> (en anglais)</p>
+
+        <h2 id="how">Comment ça fonctionne sous le capot</h2>
+        <p>Quatre éléments composent la sauvegarde : des fichiers chiffrés, une base de données CloudKit privée, une clé de coffre enveloppée et un enregistrement de porte-clés. L’ensemble est décrit sur la page sur <a href="/features/security-architecture">l’architecture de sécurité de Noxium</a> (en anglais).</p>
+
+        <h3>Étape 1 : chaque fichier est chiffré sur l’iPhone</h3>
+        <p>Chaque photo, vidéo, Live Photo, note et document reçoit sa propre clé de fichier aléatoire. Le fichier est chiffré en AES-256-GCM avec CryptoKit, d’Apple, par blocs de 1 Mio. Chaque bloc a son propre nonce et son propre tag de 16 octets, auxquels sont liés sa position et un indicateur de dernier bloc : on ne peut donc pas réordonner, retirer ou tronquer des blocs sans que ça se voie. Les vignettes utilisent une clé dérivée de la clé du fichier avec HKDF-SHA256. La clé du fichier est enveloppée sous la clé du coffre, à l’intérieur des détails chiffrés de l’élément, à côté de son nom, de sa date et de son lieu. Pour en savoir plus : <a href="/fr/features/on-device-encryption">chiffrement sur l’appareil</a>.</p>
+
+        <h3>Étape 2 : des enregistrements chiffrés vont dans votre base de données CloudKit privée</h3>
+        <p>Noxium téléverse, au moyen de CloudKit, d’Apple, dans la base de données privée de votre compte iCloud. La documentation d’Apple indique que, par défaut, seul l’utilisateur peut accéder à sa base de données privée, que ses données ne sont pas visibles dans le portail des développeurs et qu’elles comptent dans votre stockage iCloud (<a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase" rel="noopener">documentation CloudKit d’Apple</a>). Chaque coffre a sa propre zone CloudKit, qui contient un enregistrement d’en-tête, un enregistrement par album et un par élément, avec le fichier chiffré et la vignette joints comme ressources. Il n’y a ni compte Noxium ni serveur Noxium entre les deux, et comme la sauvegarde ne manipule que du texte chiffré, les téléversements en file d’attente continuent après le verrouillage du coffre.</p>
+
+        <h3>Étape 3 : la clé du coffre ne voyage qu’enveloppée</h3>
+        <p>Chaque coffre a une clé de coffre aléatoire de 256 bits. Votre schéma passe par Argon2id (libsodium) avec 3 passes, 64 Mio de mémoire et un sel aléatoire de 16 octets, ce qui donne une clé de schéma de 32 octets. Cette clé de schéma enveloppe la clé du coffre en AES-256-GCM, et seule cette copie enveloppée va dans l’enregistrement d’en-tête du coffre. L’en-tête du coffre principal contient aussi une deuxième enveloppe de la même clé, faite à partir de votre <a href="/fr/features/recovery-phrase">phrase de récupération</a> avec les mêmes réglages Argon2id. Chaque enveloppe est liée à son usage : une clé enveloppée ne peut donc pas être substituée dans un autre rôle. Votre schéma et votre phrase ne sont jamais stockés, ni sur l’iPhone ni dans iCloud.</p>
+
+        <h3>Étape 4 : le porte-clés permet à un nouvel iPhone de reconstruire la clé</h3>
+        <p>Argon2id a besoin du même sel et des mêmes réglages pour donner la même clé. Noxium stocke donc dans iCloud un petit enregistrement de porte-clés avec le sel de cette installation, les réglages Argon2id et une version de format, et chaque en-tête de coffre porte aussi son sel et ses réglages. Sur un nouvel iPhone, Noxium les lit, repasse votre schéma dans Argon2id et essaie le résultat sur chaque en-tête de votre iCloud. L’en-tête dont l’enveloppe s’ouvre est celui du coffre qui se restaure.</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>Chiffrer sur l’iPhone</strong><span>AES-256-GCM par blocs de 1 Mio, une clé aléatoire par élément</span></li>
+            <li><strong>Envelopper la clé du coffre</strong><span>Clé Argon2id issue de votre schéma; une deuxième enveloppe issue de votre phrase de récupération</span></li>
+            <li><strong>Téléverser dans CloudKit</strong><span>Votre base de données iCloud privée, une zone par coffre</span></li>
+            <li><strong>Restaurer</strong><span>Le sel du porte-clés et votre schéma reconstruisent la clé et ouvrent l’en-tête</span></li>
+          </ol>
+          <figcaption>Ce qui se passe entre votre photo et votre iCloud. Seuls du texte chiffré, des clés enveloppées et les champs de gestion ci-dessous sont téléversés.</figcaption>
         </figure>
 
-        <h2 id="what">Qu’est-ce qui va dans iCloud, et qu’est-ce qui n’y va pas?</h2>
-        <p>Seules des données chiffrées sont téléversées. Voici ce que cela veut dire, élément par élément :</p>
+        <dl class="stats">
+          <div><dt>Chiffrement des fichiers</dt><dd>AES-256-GCM</dd></div>
+          <div><dt>Taille des blocs</dt><dd>1 Mio</dd></div>
+          <div><dt>Mémoire Argon2id par essai</dt><dd>64 Mio</dd></div>
+          <div><dt>Clés téléversées sans enveloppe</dt><dd>0</dd></div>
+        </dl>
+
+        <figure class="shot">
+          <img src="/assets/guides/noxium-backup.jpg" alt="L’écran de configuration de la sauvegarde iCloud de Noxium : photos, vidéos, notes et albums indiqués comme sauvegardés, avec la ligne « Chiffré sur votre iPhone, puis sauvegardé en privé sur votre propre iCloud. »" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>La sauvegarde est proposée pendant la configuration et reste activée à moins que vous ne la désactiviez.</figcaption>
+        </figure>
+
+        <h2 id="uploaded">Qu’est-ce qui va dans iCloud, et qu’est-ce qui n’y va pas?</h2>
+        <p>Votre contenu, et tout ce qui le décrit, est chiffré. Quelques champs ne le sont pas, parce que l’app en a besoin pour trier les enregistrements, connaître leur taille et les synchroniser sans votre clé.</p>
         <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="up-caption">
           <table class="data-table">
             <caption id="up-caption">Ce que la sauvegarde de Noxium met dans votre iCloud privé</caption>
             <thead><tr><th scope="col">Données</th><th scope="col">Dans iCloud?</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Photos, vidéos et notes</th><td>Oui, chiffrées d’abord sur l’iPhone</td></tr>
-              <tr><th scope="row">Noms, dates et lieux</th><td>Oui, chiffrés d’abord sur l’iPhone</td></tr>
-              <tr><th scope="row">Tout ce qui n’est pas chiffré</th><td>Non. Seules des données chiffrées quittent l’appareil</td></tr>
-              <tr><th scope="row">Votre schéma</th><td>Non. Il n’est stocké nulle part</td></tr>
-              <tr><th scope="row">Vos données faciales (Face ID)</th><td>Non. Selon Apple, elles ne quittent jamais l’appareil</td></tr>
+              <tr><th scope="row">Photos, vidéos, Live Photos, documents, vignettes</th><td>Oui, chiffrés d’abord sur l’iPhone</td></tr>
+              <tr><th scope="row">Noms, dates, lieux, noms d’albums, texte des notes</th><td>Oui, chiffrés</td></tr>
+              <tr><th scope="row">Si un coffre est votre coffre principal ou un coffre leurre</th><td>Oui, chiffré dans les détails du coffre</td></tr>
+              <tr><th scope="row">Clé du coffre</th><td>Oui, seulement enveloppée par la clé de votre schéma (et par celle de votre phrase de récupération)</td></tr>
+              <tr><th scope="row">Sel et réglages Argon2id</th><td>Oui, en clair (nécessaires pour restaurer)</td></tr>
+              <tr><th scope="row">Type d’élément, taille en octets, position, moments de modification et de suppression</th><td>Oui, en clair</td></tr>
+              <tr><th scope="row">Par coffre : nombre d’éléments, d’albums et total d’octets</th><td>Oui, en clair</td></tr>
+              <tr><th scope="row">Nom de l’appareil</th><td>Oui, en clair</td></tr>
+              <tr><th scope="row">Votre schéma et votre phrase de récupération</th><td>Non. Jamais stockés nulle part</td></tr>
+              <tr><th scope="row">Clé Face ID et données faciales</th><td>Non</td></tr>
             </tbody>
           </table>
         </div>
-        <p>La ligne Face ID est une règle d’Apple, pas la nôtre : Apple indique que les données Face ID ne quittent pas votre appareil et ne sont jamais sauvegardées dans iCloud ni ailleurs (<a href="https://support.apple.com/fr-ca/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>).</p>
+        <h3>Les champs en clair, en détail</h3>
+        <p>Chaque enregistrement d’élément porte son type (photo, vidéo, Live Photo, note ou document), sa taille en octets, sa position de tri, un identifiant aléatoire de l’album où il se trouve, et des horodatages pour sa dernière modification et, s’il est dans Suppressions récentes, pour sa suppression. Les enregistrements d’album portent un identifiant aléatoire de l’album parent et une position. Chaque en-tête de coffre porte le nombre d’éléments (notes non comprises), le nombre d’albums, le total d’octets, un horodatage et le nom de l’appareil. Ce nom est le nom générique qu’iOS donne aux apps depuis iOS 16, comme « iPhone », parce que Noxium n’a pas l’autorisation d’Apple pour lire le nom que vous avez donné à votre téléphone (<a href="https://developer.apple.com/documentation/uikit/uidevice/name" rel="noopener">Apple UIDevice name</a>).</p>
+        <h3>Ce que les champs en clair peuvent révéler</h3>
+        <p>Quelqu’un qui lit les enregistrements bruts pourrait apprendre à peu près combien vous stockez, combien de vidéos par rapport aux photos, et quand vous avez ajouté des éléments. Comme chaque coffre a sa propre zone, il pourrait compter les coffres sauvegardés, mais pas savoir lequel est un leurre, ni lire un nom ou une date, ni voir un seul pixel. L’écran de restauration de Noxium n’affiche que des totaux combinés : il ne révèle donc pas ce nombre. Si cacher l’existence d’un deuxième coffre compte pour vous, lisez d’abord la page sur les <a href="/features/hidden-vaults">coffres cachés</a> (en anglais).</p>
+        <h3>Ce qui reste sur l’iPhone</h3>
+        <p>Avec Face ID activé, la clé du coffre principal se trouve dans le trousseau d’iOS sous forme d’élément « cet appareil seulement » : elle ne se synchronise donc jamais avec iCloud. Les données Face ID elles-mêmes ne quittent jamais l’appareil (<a href="https://support.apple.com/fr-ca/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>).</p>
 
-        <h2 id="icloud">En quoi est-ce différent de la sauvegarde iCloud et de Photos iCloud?</h2>
-        <p>Avec la protection standard, Apple détient les clés de la sauvegarde iCloud et de Photos iCloud. Elle n’a aucune clé pour la sauvegarde de Noxium.</p>
-        <p>Selon la vue d’ensemble de la sécurité des données iCloud publiée par Apple, avec la protection des données standard, la sauvegarde iCloud et Photos sont chiffrées en transit et sur les serveurs d’Apple, mais avec des clés qu’Apple conserve. Elles ne sont chiffrées de bout en bout que si vous activez la Protection avancée des données. La même page indique que les données des apps tierces dans CloudKit sont chiffrées en transit et sur le serveur, et qu’avec la Protection avancée des données, les champs et ressources chiffrés de CloudKit sont chiffrés de bout en bout (<a href="https://support.apple.com/fr-ca/102651" rel="noopener">Assistance Apple : Vue d’ensemble de la sécurité des données iCloud</a>).</p>
-        <p>Noxium ne dépend ni de l’un ni de l’autre réglage. Comme les données sont chiffrées sur votre iPhone avant d’être téléversées, Apple ne reçoit jamais que des données qu’elle ne peut pas lire, avec ou sans la Protection avancée des données. Celle-ci vaut quand même la peine d’être activée pour le reste de votre iCloud.</p>
+        <h2 id="apple">Pourquoi Apple ne peut-elle pas la déchiffrer, et qui pourrait essayer?</h2>
+        <p>Parce que les clés n’arrivent jamais chez Apple sous une forme utilisable. Chaque clé de fichier est enveloppée par la clé du coffre, et la clé du coffre n’est téléversée qu’enveloppée par une clé qui n’existe que pendant que vous tracez votre schéma.</p>
+        <h3>Le revers honnête : les essais hors ligne</h3>
+        <p>La clé du coffre enveloppée, le sel et les réglages Argon2id sont tous dans iCloud, parce qu’un nouvel iPhone en a besoin. Quiconque obtient ces enregistrements bruts, par exemple en entrant dans votre compte Apple, pourrait donc essayer des schémas sur la clé enveloppée avec son propre ordinateur. Les délais d’attente de l’app (30 secondes après 5 mauvais schémas, 5 minutes après 10, 30 minutes après 15) ne s’appliquent pas là. Ce qui s’applique toujours, c’est Argon2id : chaque essai coûte 3 passes sur 64 Mio de mémoire, ce que la norme Argon2 décrit comme une fonction à forte consommation de mémoire (<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>).</p>
+        <h3>Pourquoi la longueur du schéma compte</h3>
+        <p>Argon2id ralentit chaque essai; il ne rend pas sûr un schéma facile à deviner. Un L, un Z ou votre initiale sont essayés tôt. Utilisez plus que le minimum de 6 boulons et changez de direction. La page <a href="/fr/features/pattern-lock">Verrou par schéma</a> explique comment les schémas sont comptés, et le <a href="/free-tools/passcode-crack-time">calculateur de temps de craquage d’un code</a> (en anglais) montre à quelle vitesse les codes courts tombent. Et protégez votre compte Apple avec l’authentification à deux facteurs : c’est la porte qui mène aux enregistrements.</p>
+
+        <h2 id="when">Quand ça compte</h2>
+        <h3>Votre iPhone est perdu, volé ou brisé</h3>
+        <p>Un coffre qui vit sur un seul iPhone meurt avec lui. Avec la sauvegarde activée, un iPhone de remplacement restaure tout ce qui avait fini d’être téléversé. <span class="path">Réglages › Sauvegarde iCloud</span> indique quand la dernière sauvegarde s’est terminée.</p>
+        <h3>Votre iPhone manque d’espace</h3>
+        <p><span class="path">Réglages › Sauvegarde iCloud › Libérer de l’espace</span> retire de l’iPhone les copies en taille réelle des éléments déjà sauvegardés. Les aperçus restent, et chaque original se télécharge de nouveau quand vous l’ouvrez. Après ça, la copie dans iCloud est la seule copie en taille réelle : gardez donc la sauvegarde activée.</p>
 
         <h2 id="restore">Comment restaurer votre coffre sur un nouvel iPhone?</h2>
-        <p>Connectez-vous au même compte Apple, installez Noxium et tracez votre schéma. Le coffre est restauré à partir de votre iCloud.</p>
-        <ol class="steps">
-          <li><strong>Utilisez le même compte Apple.</strong> Une base de données CloudKit privée appartient à un seul compte iCloud : le nouvel iPhone doit donc être connecté au compte qui a fait la sauvegarde.</li>
-          <li><strong>Installez Noxium.</strong> Il faut iOS 17 ou une version ultérieure.</li>
-          <li><strong>Tracez votre schéma.</strong> Le même que sur l’ancien iPhone. Le coffre est restauré.</li>
-          <li><strong>Schéma oublié?</strong> La <a href="/fr/features/recovery-phrase">phrase de récupération</a> notée lors de la configuration ouvre votre coffre. Personne ne peut réinitialiser un schéma : ni nous, ni Apple.</li>
-        </ol>
-        <p>La liste complète, y compris quoi faire avant d’effacer l’ancien téléphone, se trouve dans <a href="/fr/guides/move-photo-vault-to-new-iphone">comment transférer un coffre photo vers un nouvel iPhone</a>.</p>
+        <p>Installez Noxium sur un iPhone connecté au même compte Apple, puis tracez votre schéma. Une base de données CloudKit privée appartient à un seul compte iCloud : un autre compte ne trouvera donc pas la sauvegarde. Noxium exige iOS 17 ou une version ultérieure. La liste complète pour changer de téléphone se trouve dans <a href="/fr/guides/move-photo-vault-to-new-iphone">comment transférer un coffre photo vers un nouvel iPhone</a>.</p>
+        <h3>Étape 1 : ouvrez Noxium et laissez-le trouver la sauvegarde</h3>
+        <p>Au premier lancement, Noxium cherche un porte-clés dans votre iCloud et affiche « Sauvegarde trouvée » avec le nom de l’appareil, l’heure de la dernière sauvegarde et le total des albums, des éléments et de la taille. Aucune vignette ne s’affiche : elles restent chiffrées jusqu’à ce que vous traciez votre schéma.</p>
+        <h3>Étape 2 : tracez votre schéma, ou tapez votre phrase de récupération</h3>
+        <p>Tracez le schéma de votre ancien iPhone, ou touchez « Utiliser la phrase de récupération » et tapez-la. Noxium essaie la clé reconstruite sur chaque en-tête de coffre et restaure celui qu’elle ouvre. Les autres coffres restent dans iCloud jusqu’à ce que vous traciez leur schéma dans <span class="path">Réglages › Sauvegarde iCloud › Restaurer depuis iCloud</span>.</p>
+        <h3>Étape 3 : les vignettes d’abord, les originaux ensuite</h3>
+        <p>Les albums, les détails chiffrés et les vignettes se téléchargent en premier, pour que votre bibliothèque apparaisse vite. Sous « Télécharger les photos en taille réelle », « Maintenant » (le réglage par défaut) récupère tous les originaux en arrière-plan; « À l’ouverture » récupère chacun au besoin. « Démarrer plutôt un nouveau Noxium » laisse la sauvegarde intacte pour plus tard.</p>
 
-        <h2 id="check">Comment vérifier votre sauvegarde avant de changer de téléphone?</h2>
-        <p>Assurez-vous que la restauration fonctionne avant d’effacer quoi que ce soit.</p>
+        <h2 id="setup">Comment configurer et vérifier la sauvegarde</h2>
+        <p>La sauvegarde est activée par défaut : la configuration affiche « Sauvegarder sur iCloud » déjà activé.</p>
         <ol class="steps">
-          <li><strong>Vérifiez qu’iCloud a de la place.</strong> Selon la documentation d’Apple, les données de la base de données CloudKit privée d’une app comptent dans votre quota de stockage iCloud. Pour voir votre stockage, ouvrez <span class="path">Réglages › [votre nom] › iCloud</span> (<a href="https://support.apple.com/fr-ca/108922" rel="noopener">Apple Support: Manage your iCloud storage</a>). Si c’est serré, voyez <a href="/guides/photo-vault-storage-space">pourquoi un coffre photo prend de l’espace</a>.</li>
-          <li><strong>Gardez l’ancien iPhone tel quel</strong> jusqu’à ce que le nouveau ait votre coffre.</li>
-          <li><strong>Restaurez sur le nouvel iPhone</strong> et ouvrez quelques photos, une vidéo et une note.</li>
-          <li><strong>Effacez ensuite l’ancien iPhone,</strong> une fois que vous avez vu vos éléments s’ouvrir sur le nouveau.</li>
+          <li><strong>Ouvrez <span class="path">Réglages › Sauvegarde iCloud</span>.</strong> La ligne se trouve sous « Sauvegarde ». La page affiche la dernière sauvegarde, le nombre d’éléments en attente et combien d’espace il manque si iCloud est plein.</li>
+          <li><strong>Choisissez ce qui est sauvegardé.</strong> « Sauvegarder ce coffre » est un interrupteur pour le coffre ouvert : chaque coffre, coffres leurres compris, a donc le sien.</li>
+          <li><strong>Décidez pour les données cellulaires.</strong> « Wi-Fi uniquement pour les vidéos » est activé par défaut : les vidéos de plus de 50 Mio attendent le Wi-Fi tant que l’iPhone utilise les données cellulaires. Désactivez-le pour les envoyer tout de suite.</li>
+          <li><strong>Sauvegardez avant un changement de téléphone.</strong> Touchez « Sauvegarder maintenant » et attendez qu’il n’y ait plus rien en attente.</li>
+          <li><strong>Vérifiez votre stockage iCloud.</strong> « Utilisé sur iCloud » montre la part de Noxium; le total se trouve dans <span class="path">Réglages › [votre nom] › iCloud</span> (<a href="https://support.apple.com/fr-ca/108922" rel="noopener">Assistance Apple</a>).</li>
+          <li><strong>Faites la preuve avant d’effacer quoi que ce soit.</strong> Restaurez sur le nouvel iPhone, ouvrez quelques photos, une vidéo et une note, puis effacez l’ancien iPhone.</li>
         </ol>
+
+        <div class="callout is-warn">
+          <span class="callout-title">Gardez votre phrase de récupération en lieu sûr</span>
+          <p>La sauvegarde s’ouvre avec votre schéma ou votre phrase de récupération, et rien d’autre. Personne ne peut réinitialiser un schéma : ni nous, ni Apple. Si vous oubliez le schéma et perdez la phrase, la sauvegarde est illisible pour toujours. Vous pouvez créer une nouvelle phrase dans <span class="path">Réglages › Phrase de récupération</span>; elle remplace l’ancienne.</p>
+        </div>
+
+        <h2 id="sync">Est-ce une sauvegarde ou une synchronisation?</h2>
+        <p>Une sauvegarde : une copie chiffrée à partir de laquelle vous restaurez. Garder un iPhone et un iPad à jour ensemble est une fonction Pro distincte, la <a href="/features/iphone-ipad-sync">synchronisation iPhone et iPad</a> (en anglais). Si la sauvegarde est supprimée dans iCloud, ou si vous vous déconnectez d’iCloud, les éléments sur votre iPhone restent.</p>
 
         <h2 id="limits">Contre quoi la sauvegarde ne protège-t-elle pas?</h2>
         <ul>
-          <li><strong>Oublier les deux clés.</strong> Si vous perdez votre schéma et votre phrase de récupération, personne ne peut ouvrir la sauvegarde : ni nous, ni Apple.</li>
-          <li><strong>Quelqu’un dans votre compte Apple qui a le temps de deviner.</strong> La sauvegarde est chiffrée avec des clés issues de votre schéma : face aux tentatives, elle n’est donc pas plus solide que votre schéma. Argon2id ralentit chaque essai, mais un schéma court ou évident peut quand même tomber. Protégez votre compte Apple avec un mot de passe solide et l’authentification à deux facteurs.</li>
-          <li><strong>Perdre le compte Apple.</strong> La sauvegarde est dans votre iCloud. Si vous perdez le compte, ou si les données qui s’y trouvent sont supprimées, la sauvegarde disparaît avec.</li>
+          <li><strong>Oublier les deux clés.</strong> Sans schéma ni phrase de récupération, pas de sauvegarde, pour personne.</li>
+          <li><strong>Un schéma faible face aux essais hors ligne.</strong> Quelqu’un qui a vos enregistrements iCloud peut deviner sans les délais d’attente de l’app. Argon2id le ralentit; seul un schéma moins évident l’arrête.</li>
+          <li><strong>Les champs en clair.</strong> Les nombres, tailles, types, horodatages et le nombre de coffres sauvegardés sont lisibles par quiconque lit les enregistrements bruts.</li>
+          <li><strong>Perdre le compte Apple.</strong> Si vous perdez le compte, ou supprimez les données de Noxium dans iCloud, la sauvegarde disparaît avec.</li>
           <li><strong>Les copies hors du coffre.</strong> Les originaux laissés dans Photos iCloud, les captures d’écran et les exportations relèvent des réglages d’Apple, pas de Noxium.</li>
-          <li><strong>La synchronisation en direct.</strong> La sauvegarde restaure un coffre. Garder un iPhone et un iPad à jour ensemble est une fonction Pro distincte : la synchronisation iPhone et iPad.</li>
+          <li><strong>Un effacement qui inclut iCloud.</strong> Si votre <a href="/fr/features/emergency-erase">schéma d’effacement d’urgence</a> est réglé sur « Cet iPhone et les sauvegardes iCloud », le tracer supprime aussi les sauvegardes iCloud des autres coffres.</li>
+          <li><strong>Les téléversements inachevés.</strong> Les éléments encore en attente, comme les vidéos retenues pour le Wi-Fi, ne sont pas encore dans iCloud.</li>
         </ul>
 
         <h2 id="plans">La sauvegarde iCloud est-elle gratuite ou Pro?</h2>
@@ -345,7 +417,7 @@
 
         <div class="cta-card">
           <p class="cta-card-title">Nouveau téléphone? Tout revient.</p>
-          <p>Une sauvegarde chiffrée va dans votre propre iCloud privé. Sur un nouvel iPhone, tracez votre schéma et votre coffre est restauré.</p>
+          <p>Une sauvegarde chiffrée va dans votre propre iCloud privé. Sur un nouvel iPhone, tracez votre schéma et votre coffre se restaure.</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="Rejoindre la bêta" data-label-live="Télécharger sur l’App Store">Télécharger sur l’App Store</a>
           <!-- build:status -->
           <span class="release-status">Disponible sur l’App Store pour iPhone et iPad (sauf en France).</span>
@@ -356,48 +428,60 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Les apps de coffre photo sauvegardent-elles dans iCloud?</span></span></summary>
-            <div class="faq-body"><p>Certaines oui, d’autres utilisent leur propre nuage, et d’autres gardent les photos seulement sur le téléphone. Vérifiez les réglages et les pages d’aide de l’app avant de vous y fier. Noxium sauvegarde dans votre propre iCloud, après un chiffrement sur l’iPhone.</p></div>
+            <div class="faq-body"><p>Certaines oui, d’autres utilisent leur propre nuage, et d’autres gardent les photos seulement sur le téléphone. Vérifiez avant de vous y fier. Noxium sauvegarde dans votre propre iCloud, après un chiffrement sur l’iPhone.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Les photos de mon coffre apparaîtront-elles dans Photos iCloud?</span></span></summary>
-            <div class="faq-body"><p>Non. La sauvegarde de Noxium est stockée au moyen de CloudKit, à part de Photos iCloud, et elle est chiffrée. L’album Masquées d’Apple, c’est autre chose : voyez <a href="/fr/guides/is-iphone-hidden-album-private">l’album Masquées de l’iPhone est-il vraiment privé?</a></p></div>
+            <div class="faq-body"><p>Non. La sauvegarde de Noxium est stockée au moyen de CloudKit, à part de votre photothèque Photos iCloud, et elle est chiffrée. L’album Masquées d’Apple, c’est autre chose : voyez <a href="/fr/guides/is-iphone-hidden-album-private">l’album Masquées de l’iPhone est-il vraiment privé?</a></p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>La sauvegarde utilise-t-elle mon stockage iCloud?</span></span></summary>
-            <div class="faq-body"><p>Oui. Selon la documentation CloudKit d’Apple, les données de la base de données privée d’une app comptent dans votre quota de stockage iCloud.</p></div>
+            <div class="faq-body"><p>Oui. La documentation CloudKit d’Apple indique que les données de la base de données privée d’une app comptent dans votre quota de stockage iCloud. <span class="path">Réglages › Sauvegarde iCloud</span> montre combien Noxium en utilise.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Puis-je restaurer avec un autre compte Apple?</span></span></summary>
-            <div class="faq-body"><p>Non. La sauvegarde est dans l’iCloud privé du compte Apple qui l’a faite : le nouvel iPhone doit donc être connecté à ce compte.</p></div>
+            <div class="faq-body"><p>Non. La sauvegarde se trouve dans l’iCloud privé du compte Apple qui l’a faite : le nouvel iPhone doit donc être connecté à ce compte.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Ai-je besoin de la Protection avancée des données?</span></span></summary>
-            <div class="faq-body"><p>Pas pour la sauvegarde de Noxium, qui est chiffrée avant le téléversement de toute façon. Elle vaut quand même la peine pour le reste de votre iCloud, comme Photos et les sauvegardes d’appareils.</p></div>
+            <div class="faq-body"><p>Pas pour la sauvegarde de Noxium, qui est chiffrée avant le téléversement dans tous les cas. Elle vaut quand même la peine d’être activée pour le reste de votre iCloud, comme Photos et les sauvegardes d’appareils.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Quelqu’un qui a le mot de passe de mon compte Apple peut-il voir mon coffre?</span></span></summary>
+            <div class="faq-body"><p>Pas directement. Il trouverait des enregistrements chiffrés et une clé enveloppée. Il pourrait essayer des schémas sur cette clé hors ligne, et Argon2id rend chaque essai lent : c’est donc un schéma long et irrégulier qui le tient à l’écart. Protégez le compte avec l’authentification à deux facteurs.</p></div>
           </details>
         </div>
 
         <h2 id="sources">Sources</h2>
         <ul>
-          <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple Developer: CloudKit privateCloudDatabase</a> : par défaut, seul l’utilisateur peut accéder à sa base de données privée, elle n’est pas visible dans le portail des développeurs, et elle compte dans le quota de stockage iCloud de l’utilisateur. Vérifié le 29 novembre 2026.</li>
-          <li><a href="https://support.apple.com/fr-ca/102651">Assistance Apple : Vue d’ensemble de la sécurité des données iCloud</a> : qui détient les clés de la sauvegarde iCloud, de Photos et des données CloudKit des apps tierces, avec et sans la Protection avancée des données. Vérifié le 29 novembre 2026.</li>
-          <li><a href="https://support.apple.com/fr-ca/102381">Apple Support: About Face ID advanced technology</a> : les données Face ID ne quittent jamais l’appareil et ne vont pas dans iCloud. Vérifié le 29 novembre 2026.</li>
-          <li><a href="https://support.apple.com/fr-ca/108922">Apple Support: Manage your iCloud storage</a> : où voir votre stockage iCloud sur l’iPhone. Vérifié le 29 novembre 2026.</li>
+          <li><a href="https://support.apple.com/fr-ca/102651">Assistance Apple : Vue d’ensemble de la sécurité des données iCloud</a> : qui détient les clés avec la protection des données standard et avec la Protection avancée des données, y compris pour les données CloudKit des apps tierces. Vérifié le 6 décembre 2026.</li>
+          <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple CloudKit documentation: privateCloudDatabase</a> : privée par défaut, invisible pour les développeurs, compte dans le stockage iCloud. Vérifié le 6 décembre 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/fips/197/final">NIST FIPS 197</a> : le chiffrement AES avec des clés de 256 bits. Vérifié le 6 décembre 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D</a> : le mode Galois/Counter (GCM), le mode authentifié utilisé pour chaque bloc et chaque enveloppe de clé. Vérifié le 6 décembre 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a> : Argon2 et sa variante Argon2id. Vérifié le 6 décembre 2026.</li>
+          <li><a href="https://developer.apple.com/documentation/uikit/uidevice/name">Apple UIKit documentation: UIDevice name</a> : le nom d’appareil générique que les apps reçoivent depuis iOS 16. Vérifié le 6 décembre 2026.</li>
+          <li><a href="https://support.apple.com/fr-ca/102381">Apple Support: About Face ID advanced technology</a> : les données Face ID ne quittent jamais l’appareil. Vérifié le 6 décembre 2026.</li>
+          <li><a href="https://support.apple.com/fr-ca/108922">Apple Support: Manage your iCloud storage</a> : où voir votre stockage iCloud sur l’iPhone. Vérifié le 6 décembre 2026.</li>
         </ul>
 
-        <p class="how-made"><em>Comment ce guide a été fait : rédigé avec l’aide de l’IA, puis vérifié à partir des sources ci-dessus par Inertia Projects, qui fait Noxium.</em></p>
-        <p><em>Une erreur ou une info périmée? Écrivez à <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> et nous corrigerons.</em></p>
+        <p class="how-made"><em>Comment cette page a été faite : rédigée avec l’aide de l’IA, puis vérifiée à partir du code de l’app et des sources ci-dessus par Inertia Projects, qui fait Noxium.</em></p>
+        <p><em>Une erreur ou une information dépassée? Écrivez à <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> et nous la corrigerons.</em></p>
       </article>
 
       <aside class="article-aside" aria-label="Sur cette page">
         <nav class="toc" aria-label="Table des matières">
           <p class="toc-title">Sur cette page</p>
           <ol>
-            <li><a href="#how">Comment ça marche</a></li>
-            <li><a href="#what">Ce qui va dans iCloud</a></li>
-            <li><a href="#icloud">Par rapport à la sauvegarde iCloud</a></li>
+            <li><a href="#what-is">Chiffré avant iCloud</a></li>
+            <li><a href="#how">Sous le capot</a></li>
+            <li><a href="#uploaded">Ce qui va dans iCloud</a></li>
+            <li><a href="#apple">Qui pourrait tenter de l’ouvrir</a></li>
+            <li><a href="#when">Quand ça compte</a></li>
             <li><a href="#restore">Restaurer sur un nouvel iPhone</a></li>
-            <li><a href="#check">Vérifier avant de changer</a></li>
+            <li><a href="#setup">Configurer et vérifier</a></li>
+            <li><a href="#sync">Sauvegarde, pas synchronisation</a></li>
             <li><a href="#limits">Ce qu’elle ne protège pas</a></li>
+            <li><a href="#plans">Gratuit ou Pro</a></li>
             <li><a href="#faq">Questions fréquentes</a></li>
             <li><a href="#sources">Sources</a></li>
           </ol>
