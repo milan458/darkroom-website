@@ -132,7 +132,7 @@
     ],
     [
       "隱私",
-      "無廣告、無帳號、無分析。App Store 隱私標籤：未收集資料。"
+      "無廣告、無帳號、無分析。App Store 隱私標籤：僅購買記錄（未與你連結）。"
     ],
     [
       "免費版",
@@ -341,7 +341,7 @@
       "updated": "2026-12-03"
     },
     "/features/encrypted-icloud-backup": {
-      "source": "2026-11-29",
+      "source": "2026-12-07",
       "title": "照片保險庫加密 iCloud 備份：Noxium",
       "description": "Noxium 把保險庫的加密副本備份到你自己的 iCloud。會上傳什麼、怎麼在新 iPhone 回復，以及做不到的事。",
       "headline": "加密 iCloud 備份：你的保險庫存在你的 iCloud，其他人都讀不到",
@@ -349,7 +349,7 @@
       "crumb": "加密 iCloud 備份",
       "keyword": "照片保險庫 icloud 備份",
       "published": "2026-11-23",
-      "updated": "2026-12-03"
+      "updated": "2026-12-09"
     },
     "/features/": {
       "source": "2026-11-29",
@@ -517,9 +517,9 @@
       "summary": "Noxium 緊急清除圖形會清除什麼、如何設定、iCloud 備份如何處理，以及它的限制。",
       "crumb": "緊急清除",
       "keyword": "照片保險庫 緊急清除",
-      "source": "2026-11-16",
+      "source": "2026-12-07",
       "published": "2026-12-07",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     "/compare/secret-photo-vault": {
       "title": "Secret Photo Vault 評價與 Noxium 比較",

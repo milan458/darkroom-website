@@ -275,7 +275,7 @@
       "updated": "2026-12-03"
     },
     "/features/encrypted-icloud-backup": {
-      "source": "2026-11-29",
+      "source": "2026-12-07",
       "title": "Caja fuerte de fotos con copia cifrada en iCloud: Noxium",
       "description": "Noxium guarda una copia cifrada de tu caja fuerte en tu propio iCloud. Qué se sube, cómo restaurarla en un iPhone nuevo y lo que la copia no puede hacer.",
       "headline": "Copia cifrada en iCloud: tu caja fuerte, en tu iCloud, ilegible para cualquier otra persona",
@@ -283,7 +283,7 @@
       "crumb": "Copia cifrada en iCloud",
       "keyword": "caja fuerte fotos copia icloud",
       "published": "2026-11-23",
-      "updated": "2026-12-03"
+      "updated": "2026-12-09"
     },
     "/features/": {
       "source": "2026-11-29",
@@ -451,9 +451,9 @@
       "summary": "Qué borra el patrón de borrado de emergencia de Noxium, cómo configurarlo, qué pasa con las copias de iCloud y sus límites.",
       "crumb": "Borrado de emergencia",
       "keyword": "caja fuerte de fotos borrado de emergencia",
-      "source": "2026-11-16",
+      "source": "2026-12-07",
       "published": "2026-12-07",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     "/compare/secret-photo-vault": {
       "title": "Secret Photo Vault: opiniones (2026) vs Noxium",
@@ -510,7 +510,7 @@
     ],
     [
       "Privacidad",
-      "Sin anuncios, sin cuentas, sin analíticas. Etiqueta de privacidad del App Store: No se recopilan datos."
+      "Sin anuncios, sin cuentas, sin analíticas. Etiqueta de privacidad del App Store: solo el historial de compras, no vinculado contigo."
     ],
     [
       "Plan gratuito",

@@ -275,7 +275,7 @@
       "updated": "2026-12-03"
     },
     "/features/encrypted-icloud-backup": {
-      "source": "2026-11-29",
+      "source": "2026-12-07",
       "title": "Cofre de fotos com backup criptografado no iCloud: Noxium",
       "description": "O Noxium faz backup de uma cópia criptografada do seu cofre no seu próprio iCloud. O que é enviado, como restaurar num iPhone novo e o que ele não faz.",
       "headline": "Backup criptografado no iCloud: seu cofre, no seu iCloud, ilegível para qualquer outra pessoa",
@@ -283,7 +283,7 @@
       "crumb": "Backup criptografado no iCloud",
       "keyword": "cofre de fotos backup icloud",
       "published": "2026-11-23",
-      "updated": "2026-12-03"
+      "updated": "2026-12-09"
     },
     "/features/": {
       "source": "2026-11-29",
@@ -451,9 +451,9 @@
       "summary": "O que o padrão de apagamento de emergência do Noxium apaga, como configurá-lo, o que acontece com os backups do iCloud e seus limites.",
       "crumb": "Apagamento de emergência",
       "keyword": "cofre de fotos apagamento de emergência",
-      "source": "2026-11-16",
+      "source": "2026-12-07",
       "published": "2026-12-07",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     "/compare/secret-photo-vault": {
       "title": "Secret Photo Vault vale a pena? Comparação (2026)",
@@ -510,7 +510,7 @@
     ],
     [
       "Privacidade",
-      "Sem anúncios, sem conta, sem análises. Rótulo de privacidade da App Store: Dados não coletados."
+      "Sem anúncios, sem conta, sem análises. Rótulo de privacidade da App Store: apenas o histórico de compras, não vinculado a você."
     ],
     [
       "Plano gratuito",

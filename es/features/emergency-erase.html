@@ -49,7 +49,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="es_ES">
   <meta property="article:published_time" content="2026-12-07">
-  <meta property="article:modified_time" content="2026-12-07">
+  <meta property="article:modified_time" content="2026-12-09">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Caja fuerte de fotos con borrado de emergencia: Noxium">
   <meta name="twitter:description" content="Dibuja el patrón de borrado de emergencia de Noxium: se abre una caja vacía y se borran las demás. Qué borra, tu elección de iCloud y cuándo no usarlo.">
@@ -118,7 +118,7 @@
         "mainEntityOfPage": "https://getnoxium.app/es/features/emergency-erase",
         "image": "https://getnoxium.app/assets/og/noxium-og.png",
         "datePublished": "2026-12-07",
-        "dateModified": "2026-12-07",
+        "dateModified": "2026-12-09",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -165,7 +165,7 @@
             "name": "¿Qué es un borrado de pánico en una caja fuerte de fotos?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Un código o patrón que elimina el contenido de la caja en lugar de abrirlo. En Noxium abre una caja vacía y borra todas las demás cajas del iPhone."
+              "text": "Un código o patrón de coacción que elimina el contenido de la caja en lugar de abrirlo. En Noxium abre una caja vacía y borra todas las demás cajas del iPhone, sin ningún mensaje."
             }
           },
           {
@@ -173,7 +173,7 @@
             "name": "¿El borrado de emergencia elimina mi copia de iCloud?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Solo si elegiste «Este iPhone y las copias de iCloud» al configurarlo. La opción recomendada, «Solo este iPhone», conserva tus copias para que puedas restaurar más tarde."
+              "text": "Solo si elegiste «Este iPhone y las copias de iCloud» al configurarlo. La opción recomendada, «Solo este iPhone», conserva tus copias para que puedas restaurar más tarde con tu patrón habitual."
             }
           },
           {
@@ -181,7 +181,15 @@
             "name": "¿Noxium muestra algo cuando se dibuja el patrón de borrado?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Abre una caja vacía de aspecto normal, sin mensajes, cuentas atrás ni confirmaciones."
+              "text": "No. Muestra la misma pantalla «Desbloqueando…» que con cualquier caja y luego una caja vacía, sin mensaje, cuenta atrás ni confirmación."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo poner fotos antes en la caja de emergencia?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Abrir la caja de emergencia es lo que activa el borrado, así que siempre está vacía la primera vez que se abre. Para una caja con fotos inofensivas, usa una caja señuelo."
             }
           },
           {
@@ -197,7 +205,7 @@
             "name": "¿Debería usarlo en una frontera?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Ten cuidado. En muchos países, borrar datos después de que los agentes los hayan pedido puede ser un delito. Infórmate de las normas de tu destino antes de viajar y plantéate, mejor, no llevar fotos delicadas en el teléfono."
+              "text": "Ten cuidado. En muchos países, borrar datos después de que los agentes los pidan puede ser un delito. Lee las normas de tu destino antes de viajar y plantéate, mejor, no llevar fotos delicadas en el teléfono."
             }
           }
         ]
@@ -264,68 +272,147 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Función</p>
         <h1>Borrado de emergencia: un patrón que borra tus cajas fuertes</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Por <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Última actualización: <time datetime="2026-12-07">7 de diciembre de 2026</time></span></p>
+        <p class="byline"><span>Por <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publicado el <time datetime="2026-12-07">7 de diciembre de 2026</time></span><span aria-hidden="true">·</span><span>Última actualización: <time datetime="2026-12-09">9 de diciembre de 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">Respuesta corta</span>
-          <p>El patrón de borrado de emergencia es un patrón aparte que configuras en Noxium Pro. Si alguien te obliga a abrir la app, dibújalo en lugar de tu patrón real: Noxium abre una caja fuerte nueva y vacía y borra discretamente todas las demás cajas del iPhone. Durante la configuración eliges si se conservan tus copias de iCloud. No se puede deshacer.</p>
+          <p>El borrado de emergencia es un patrón aparte que configuras en Noxium Pro. Si alguien te obliga a abrir la app, dibújalo en lugar de tu patrón real: Noxium abre una caja fuerte nueva y vacía y borra discretamente todas las demás cajas fuertes del iPhone. Al configurarlo eliges si se conservan tus copias de iCloud. No se puede deshacer.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>La mayoría de las cajas fuertes de fotos lo llaman botón de pánico o modo de coacción. En Noxium, la caja fuerte de fotos que hacemos, es un patrón, así que usarlo se ve exactamente igual que abrir la app. Esta página explica qué borra, cómo configurarlo con seguridad y cuándo no usarlo. Es un último recurso, y está hecho para serlo: no hay forma de deshacerlo, no hay papelera y no hay pantalla de confirmación.</p>
+        <p>La mayoría de las cajas fuertes de fotos protegen contra un desconocido que adivina el código. Un caso más difícil es el de alguien a tu lado que te exige abrir la app. Noxium, la caja fuerte de fotos que hacemos, tiene un patrón de borrado de emergencia aparte para ese momento. Lo dibujas en la pantalla de bloqueo normal; Noxium abre una caja nueva y vacía y, en el mismo paso, borra todas las demás cajas fuertes del iPhone. Esta página explica la idea, lo que hace la app por dentro, lo que elimina y lo que deja, y cuándo no usarlo.</p>
 
-        <h2 id="how">¿Qué pasa cuando dibujas el patrón de borrado de emergencia?</h2>
-        <p>Noxium abre una caja vacía de aspecto normal y, en ese mismo momento, borra todas las demás cajas del iPhone.</p>
-        <ol class="steps">
-          <li><strong>Lo dibujas en la pantalla de bloqueo de siempre.</strong> Es un patrón sobre la misma placa de 5×5 pernos, así que quien mire no ve ningún botón especial ni ningún aviso.</li>
-          <li><strong>Se abre una caja nueva y vacía.</strong> Parece un Noxium normal, sin nada que indique que era un patrón de borrado.</li>
-          <li><strong>Todas las demás cajas se borran.</strong> Tu caja fuerte principal y cada <a href="/es/features/decoy-vault">caja señuelo</a> del iPhone: sus archivos, sus registros en la base de datos de Noxium y la clave de Face ID de la caja principal. Las propias pruebas de Noxium comprueban que no quede ningún rastro de las cajas borradas en sus archivos.</li>
-          <li><strong>Los patrones anteriores dejan de funcionar.</strong> Después, tu patrón principal no abre nada.</li>
-          <li><strong>iCloud sigue lo que elegiste al configurarlo.</strong> Por defecto, tus copias de iCloud se conservan; si así lo elegiste, también se eliminan.</li>
-        </ol>
-        <p>Como las cajas están cifradas, los archivos borrados ya eran ilegibles sin tu patrón. El borrado los elimina por completo. Consulta el <a href="/es/features/on-device-encryption">cifrado en el dispositivo</a> para ver cómo funciona.</p>
+        <h2 id="what">¿Qué es una contraseña de coacción?</h2>
+        <p>Una contraseña de coacción es un segundo secreto que, para quien mira, parece un desbloqueo normal, pero que en silencio hace otra cosa. En seguridad también se llama código de coacción o contraseña de pánico. Existe para una sola amenaza: la coacción física, cuando alguien puede obligarte a desbloquear un dispositivo y mirar cómo lo haces.</p>
+        <p>La idea es antigua. Las centralitas de alarma ofrecen desde hace mucho un código de coacción: desactiva la alarma como siempre mientras avisa en silencio a la central receptora de que algo va mal. En una app de caja fuerte, la acción oculta suele ser mostrar otra cosa inofensiva o destruir el contenido real.</p>
+        <p>Una <a href="/es/features/decoy-vault">caja señuelo</a> muestra fotos inofensivas y mantiene intacta tu caja fuerte real. Un borrado bajo coacción destruye la caja real para que no quede nada que mostrar. Noxium ofrece las dos cosas, como patrones separados; el borrado de emergencia es el destructivo.</p>
+        <p>Tampoco es un ajuste de «borrar tras demasiados intentos fallidos». Noxium nunca borra por intentos fallidos; te hace esperar (30 segundos tras 5 patrones incorrectos, cinco minutos tras 10, treinta minutos tras 15). Solo tú puedes provocar un borrado.</p>
 
-        <h2 id="setup">¿Cómo se configura el borrado de emergencia?</h2>
-        <p>Abre tu caja fuerte principal, ve a <span class="path">Ajustes › Cajas fuertes › Patrón de borrado de emergencia</span>, elige qué se borra y dibuja un patrón nuevo.</p>
-        <ol class="steps">
-          <li><strong>Abre tu caja fuerte principal</strong> y toca <span class="path">Ajustes</span>. En <span class="path">Cajas fuertes</span>, toca <span class="path">Patrón de borrado de emergencia</span>. Requiere Pro.</li>
-          <li><strong>Elige qué se borra:</strong>
-            <ul>
-              <li><span class="path">Solo este iPhone</span>, marcado como recomendado. Tus copias de iCloud se conservan, así que podrás restaurar más tarde con tu patrón habitual.</li>
-              <li><span class="path">Este iPhone y las copias de iCloud</span>. Elimina también las copias de iCloud de las demás cajas. Nada puede recuperarlas.</li>
-            </ul>
-          </li>
-          <li><strong>Confirma</strong> que entiendes que el patrón elimina definitivamente tus otras cajas y luego toca <span class="path">Dibujar patrón de borrado de emergencia</span>.</li>
-          <li><strong>Dibuja un patrón</strong> que pase por al menos 6 pernos y que no uses para ninguna otra caja.</li>
-          <li><strong>No lo pruebes.</strong> Dibujarlo borra tus cajas de verdad. Practica la forma en otro sitio, por ejemplo en papel.</li>
-        </ol>
-        <p>Si elegiste «Solo este iPhone», asegúrate de que tu <a href="/es/features/encrypted-icloud-backup">copia en iCloud</a> esté al día en <span class="path">Ajustes › Copia en iCloud</span>. Esa copia es la forma de recuperar tus fotos más adelante.</p>
+        <h2 id="how">Cómo funciona el borrado de emergencia por dentro</h2>
+        <p>El borrado va por el camino normal de desbloqueo, así que dibujarlo parece un desbloqueo cualquiera. Pasan cuatro cosas, en este orden.</p>
 
-        <h2 id="restore">¿Puedes recuperar tus fotos después?</h2>
-        <p>Solo si elegiste «Solo este iPhone» y tu copia estaba al día. En ese caso, tus cajas siguen en tu iCloud y tu patrón habitual las restaura.</p>
-        <p>Si elegiste «Este iPhone y las copias de iCloud», nada puede recuperarlas: ni nosotros ni Apple. Ese es el sentido de esa opción, y por eso Noxium muestra un aviso y te pide que confirmes antes de configurarla.</p>
+        <h3>Paso 1: lo dibujas en la pantalla de bloqueo normal</h3>
+        <p>No hay ningún botón especial, gesto ni segunda pantalla. El patrón de borrado de emergencia es un patrón corriente en la misma placa de 5×5 pernos (25 pernos), que pasa por al menos 6 pernos, como cualquier <a href="/es/features/pattern-lock">patrón de Noxium</a>. Nadie que mire puede distinguirlo del real, salvo por la forma.</p>
 
-        <h2 id="limits">¿De qué no protege el borrado de emergencia?</h2>
-        <p>Borra lo que está en Noxium en este iPhone. No llega a nada más y no puede cambiar lo que alguien ya sabe.</p>
+        <h3>Paso 2: el desbloqueo encuentra la caja de emergencia como cualquier otra</h3>
+        <p>Noxium no guarda ninguna lista de qué patrón abre qué caja. Pasa lo que dibujaste por Argon2id (3 pasadas, 64 MiB de memoria, una sal aleatoria de 16 bytes por instalación) para obtener una clave de 32 bytes, y luego prueba esa clave con el encabezado de cada caja fuerte del iPhone, y sigue probando después de una coincidencia, para que el tiempo no revele qué caja se abrió ni cuántas hay. La caja de emergencia se encuentra exactamente igual que tu caja principal o una caja señuelo, con el mismo trabajo de Argon2id (alrededor de medio segundo en un iPhone 12, según la medición del desarrollador). Cada desbloqueo correcto muestra la misma pantalla «Desbloqueando…» durante al menos una vuelta completa de su animación de iris, 2,4 segundos en el código. La página <a href="/features/hidden-vaults">cajas ocultas</a> (en inglés) explica por qué no hay ninguna lista de cajas que encontrar.</p>
+
+        <h3>Paso 3: se borran todas las demás cajas</h3>
+        <p>Como la caja que coincide es la de emergencia, Noxium borra todas las demás cajas del dispositivo antes de mostrar nada: tu caja principal, cada caja señuelo y cualquier copia de una caja compartida en este iPhone. Elimina sus filas de la base de datos y sus carpetas de archivos cifrados, y después limpia las carpetas sueltas de importaciones interrumpidas, el estado guardado del motor de sincronización de iCloud y la carpeta temporal de copias descifradas. Por último, hace un checkpoint del registro de escritura anticipada (WAL) de SQLite, ejecuta VACUUM para reconstruir el archivo de la base de datos y vuelve a hacer un checkpoint. La opción secure_delete de SQLite está activada en cada conexión, así que las filas eliminadas se sobrescriben con ceros en lugar de quedarse en páginas libres. Todo esto ocurre detrás de la misma pantalla «Desbloqueando…»; con una caja muy grande, borrar miles de archivos puede mantenerla un poco más de lo normal.</p>
+
+        <h3>Paso 4: la caja de emergencia pasa a ser tu caja principal</h3>
+        <p>Después, la caja de emergencia se reescribe como una caja principal corriente. Su alcance de borrado vuelve a «Solo este iPhone» y Face ID queda desactivado para ella. Noxium también elimina la clave de Face ID que guardaba en el llavero de iOS para la caja principal borrada. A partir de entonces, dibujar el mismo patrón simplemente abre esta caja: no borra nada, porque no queda nada más. Tu antiguo patrón principal, tus patrones de señuelo y tu antigua frase de recuperación ya no abren nada en este iPhone.</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>Dibujar</strong><span>El patrón de emergencia, en la pantalla de bloqueo de siempre.</span></li>
+            <li><strong>Encontrar</strong><span>La clave de Argon2id se prueba con cada encabezado; coincide la caja de emergencia.</span></li>
+            <li><strong>Borrar</strong><span>Se eliminan filas, archivos, carpetas, estado de sincronización y archivos temporales de las otras cajas.</span></li>
+            <li><strong>Compactar</strong><span>Checkpoint y VACUUM de la base de datos, con secure_delete activado.</span></li>
+            <li><strong>Abrir</strong><span>La caja de emergencia se abre como caja principal corriente, con Face ID desactivado.</span></li>
+          </ol>
+          <figcaption>Lo que hace Noxium 1.3 cuando se dibuja el patrón de borrado de emergencia, en el orden de su código.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>Diálogos de confirmación al dibujarlo</dt><dd>0</dd></div>
+          <div><dt>Alcances de borrado para elegir</dt><dd>2</dd></div>
+          <div><dt>Pernos del patrón más corto</dt><dd>6</dd></div>
+          <div><dt>Plan</dt><dd>Pro</dd></div>
+        </dl>
+
+        <h2 id="shows">Lo que muestra la interfaz silenciosa y lo que no</h2>
+
+        <h3>Sin diálogo de confirmación, sin cuenta atrás, sin mensaje</h3>
+        <p>No hay ningún «¿Seguro?», ninguna barra de progreso ni ningún aviso de «Cajas borradas». Un diálogo le diría a quien mira lo que acabas de hacer y le daría la ocasión de impedirlo. Ve la carga habitual «Desbloqueando…» y luego una caja fuerte.</p>
+
+        <h3>Pero la caja está vacía, y eso puede resultar raro</h3>
+        <p>La caja de emergencia se abre vacía. No puedes llenarla antes, porque abrirla es lo que activa el borrado. Alguien que esperaba ver fotos puede no creerse una caja vacía y aparentemente nueva. Si crees que es probable, una <a href="/es/features/decoy-vault">caja señuelo</a> con fotos inofensivas suele ser la mejor primera respuesta, y nuestra guía <a href="/es/guides/what-is-a-decoy-vault">qué es una caja señuelo</a> explica por qué.</p>
+
+        <h3>El tamaño de la app en Almacenamiento del iPhone baja</h3>
+        <p>Tus archivos cifrados se eliminan, así que el espacio que ocupa Noxium en <span class="path">Ajustes › General › Almacenamiento del iPhone</span> baja. Alguien que supiera más o menos cuánto ocupaba Noxium, o que compare el antes y el después, puede ver que acaban de desaparecer muchos datos. El borrado oculta lo que había. No oculta que se ha quitado algo.</p>
+
+        <h2 id="removed">Qué se elimina exactamente</h2>
+        <p>Todo lo que pertenecía a las demás cajas de este iPhone y, solo si lo elegiste, sus copias de iCloud.</p>
+
+        <h3>Filas de la base de datos</h3>
+        <p>Cada fila de cada una de las demás cajas: elementos (fotos, vídeos, Live Photos, notas y documentos, incluido Eliminado), álbumes, registros de eliminación y la fila de la caja con la clave de la caja envuelta y el envoltorio de la frase de recuperación. La prueba de Noxium <code>duressErasesEverythingElse</code> llena una caja principal y una caja señuelo, dibuja el patrón de emergencia y comprueba que solo quedan las filas y la carpeta de la caja de emergencia, y que los archivos de la base de datos (archivo principal, registro de escritura anticipada, memoria compartida) ya no contienen los identificadores de las cajas borradas.</p>
+
+        <h3>Archivos cifrados, carpetas y copias temporales</h3>
+        <p>Desaparece la carpeta de cada caja con sus originales cifrados y sus miniaturas, junto con las carpetas de importaciones interrumpidas y la carpeta temporal de copias descifradas. Sus nombres ya eran cadenas aleatorias de 32 caracteres, nunca los nombres de tus archivos.</p>
+
+        <h3>Estado de sincronización y zonas de iCloud</h3>
+        <p>El estado guardado del motor de sincronización se vacía en cada borrado. Noxium guarda una copia de cada caja en su propia zona de tu base de datos privada de iCloud. Esas zonas solo se eliminan si elegiste «Este iPhone y las copias de iCloud» al configurarlo. La eliminación llega a iCloud a través de CloudKit de Apple, así que necesita conexión a la red. Si el iPhone está sin conexión en ese momento, las copias siguen en iCloud al menos hasta que se vuelva a conectar.</p>
+
+        <h3>La realidad forense</h3>
+        <p>Eliminar un archivo en una memoria flash no garantiza que se sobrescriban todas las copias físicas antiguas; la memoria flash mueve los datos de sitio, y una app no puede controlarlo. La protección de Noxium no depende de la sobrescritura. Cada archivo era texto cifrado con AES-256-GCM bajo su propia clave de archivo aleatoria, envuelta con la clave de la caja. Cada clave de caja solo existía en el iPhone envuelta con el patrón de esa caja (y, en la caja principal, con tu frase de recuperación), más la copia de la caja principal en el llavero si Face ID estaba activado. El borrado elimina esas filas y la copia del llavero, así que los bloques de flash que sobrevivan son texto cifrado sin ninguna clave en el dispositivo para abrirlo. NIST SP 800-88 Rev. 1 llama borrado criptográfico a sanear destruyendo las claves. Incluso un encabezado antiguo que sobreviviera en la flash solo contendría la clave envuelta, que sigue necesitando tu patrón.</p>
+
+        <h3>Lo que queda: la copia de iCloud, si la conservaste</h3>
+        <p>Con «Solo este iPhone», tu <a href="/es/features/encrypted-icloud-backup">copia cifrada en iCloud</a> no se toca: sigue teniendo la clave envuelta de cada caja, el envoltorio de la frase y la sal, así que tu patrón habitual o tu <a href="/es/features/recovery-phrase">frase de recuperación</a> la restaura. Para eso sirve esa opción, y también significa que los datos no se destruyen. Alguien con acceso a tu cuenta de iCloud que conozca tu patrón también podría restaurarla, y los encabezados de la copia muestran recuentos en claro (elementos, álbumes, tamaño total, nombre del dispositivo, una fecha) sin abrir nada.</p>
+
+        <h2 id="when">Cuándo usarlo y cuándo no</h2>
+        <p>El borrado de emergencia es para una sola situación. En casi todas las demás es la herramienta equivocada.</p>
+
+        <h3>Alguien te obliga físicamente a abrir Noxium</h3>
+        <p>Para esto existe: una persona sin ningún derecho a tus fotos, a tu lado, que puede obligarte a desbloquear la app y mirar. Ve una caja vacía, y las cajas que quería ya no existen en el teléfono.</p>
+
+        <h3>No para un teléfono perdido o robado</h3>
+        <p>El patrón solo funciona si se dibuja en el propio teléfono. Un ladrón sigue sin conocer tu patrón, y Noxium se bloquea en cuanto sale de la pantalla (la opción por defecto). Para borrar a distancia un iPhone perdido, usa las herramientas de Apple. ¿Vas a vender un teléfono? Consulta <a href="/guides/wipe-iphone-before-selling">cómo borrar un iPhone antes de venderlo</a> (en inglés).</p>
+
+        <h3>No en una frontera ni ante la policía</h3>
+        <p>En muchos países, borrar datos después de que la policía o los agentes de frontera los hayan pedido puede ser un delito en sí mismo. El borrado de emergencia es para la coacción de personas que no tienen ningún derecho legal a tus fotos, no para desobedecer una orden legítima. Infórmate de las normas antes de viajar y plantéate no llevar fotos delicadas en el teléfono. Esta página es información general, no asesoramiento jurídico.</p>
+
+        <h3>Cuándo es mejor una caja señuelo</h3>
+        <p>Si es probable que la persona vuelva o que no se crea una caja vacía, una caja señuelo con fotos creíbles conserva tu caja real y le da algo que ver. Puedes configurar ambas: una caja señuelo para la presión del día a día y el patrón de emergencia para el peor caso.</p>
+
+        <h2 id="setup">Cómo configurarlo</h2>
+        <p>Abre tu caja principal y ve a <span class="path">Ajustes › Cajas fuertes › Patrón de borrado de emergencia</span>. Necesitas Noxium Pro. La fila dice «Abre una caja inofensiva y borra las demás».</p>
+
+        <h3>Paso 1: lee la hoja</h3>
+        <p>La hoja empieza así: «Si alguien te obliga a abrir Noxium, dibuja este patrón. Abre una caja fuerte nueva y vacía y borra discretamente todas las de este iPhone, incluida la que tienes abierta. No se puede deshacer.»</p>
+
+        <h3>Paso 2: elige qué se borra</h3>
+        <p>En «Qué se borra», elige una opción:</p>
         <ul>
-          <li><strong>Copias fuera de Noxium.</strong> Las fotos que siguen en tu carrete, en Eliminado, en Fotos en iCloud, en una copia de seguridad del ordenador o en una app de mensajería no se tocan.</li>
-          <li><strong>Las copias de iCloud, por defecto.</strong> Con «Solo este iPhone», las copias cifradas se quedan en tu iCloud. Son ilegibles sin tu patrón, pero existen.</li>
-          <li><strong>Una caja vacía puede resultar rara.</strong> Alguien que esperaba ver fotos quizá no se crea un Noxium vacío. Una <a href="/es/features/decoy-vault">caja señuelo</a> con fotos inofensivas suele ser la mejor primera respuesta.</li>
-          <li><strong>Alguien que conoce la función.</strong> El borrado de emergencia de Noxium es público, también en esta página.</li>
-          <li><strong>Lo que ya se haya copiado.</strong> Si alguien copió archivos o fotografió tu pantalla antes, borrar ahora no lo deshace.</li>
-          <li><strong>La ley.</strong> En muchos países, borrar datos después de que la policía o los agentes de frontera los hayan pedido puede ser un delito en sí mismo. El borrado de emergencia es para la coacción de personas que no tienen ningún derecho sobre tus fotos, no para desobedecer una orden legal. Esta página es información general, no asesoramiento legal.</li>
+          <li><span class="path">Solo este iPhone</span>: «Recomendado. Tus copias de iCloud se conservan, así que podrás restaurar más tarde con tu patrón habitual.» Es la opción por defecto.</li>
+          <li><span class="path">Este iPhone y las copias de iCloud</span>: «También elimina las copias de iCloud de las otras cajas fuertes. No se podrán recuperar.» Al elegirla aparece una advertencia: «Advertencia: Con esta opción, al dibujar el patrón de borrado de emergencia tus fotos se eliminan para siempre y en todas partes.»</li>
         </ul>
 
+        <h3>Paso 3: confirma y dibuja</h3>
+        <p>Activa «Entiendo que el patrón de borrado de emergencia elimina definitivamente mis otras cajas fuertes». Solo entonces se habilita <span class="path">Dibujar patrón de borrado de emergencia</span>. Dibuja un patrón que pase por al menos 6 pernos. Si el patrón ya abre otra caja de este iPhone, se rechaza. Cuando se guarda, Noxium muestra «Patrón de borrado de emergencia configurado».</p>
+
+        <h3>Paso 4: ajusta el resto de tu configuración</h3>
+        <p>Si elegiste «Solo este iPhone», comprueba en <span class="path">Ajustes › Copia en iCloud</span> que tu copia está al día, porque esa copia es la forma de recuperar tus fotos. Después piensa en Face ID. Con Face ID activado, Noxium lo pide en cuanto aparece la pantalla de bloqueo, y Face ID solo abre la caja principal. Alguien que te ponga el teléfono delante de la cara puede abrir tu caja real antes de que dibujes nada. Si el borrado de emergencia forma parte de tu plan, plantéate desactivar el interruptor de Face ID en <span class="path">Ajustes › Bloqueo</span>.</p>
+
+        <div class="callout is-warn">
+          <span class="callout-title">No se puede deshacer</span>
+          <p>No lo pruebes. Dibujar el patrón de emergencia borra tus cajas de verdad, sin confirmación y sin papelera. Practica la forma en papel. Si conservaste tus copias de iCloud y estaban al día, puedes recuperar tus cajas: en la caja que te queda, ve a <span class="path">Ajustes › Copia en iCloud › Restaurar desde iCloud</span> y dibuja el patrón de la caja que quieres recuperar, o toca «Usar frase de recuperación». Si elegiste «Este iPhone y las copias de iCloud», nada podrá recuperarlas: ni nosotros ni Apple.</p>
+        </div>
+        <p>Tras un borrado, la caja que te queda no tiene frase de recuperación propia. Si sigues usándola, crea una en <span class="path">Ajustes › Frase de recuperación</span>.</p>
+
+        <h2 id="limits">¿De qué no protege el borrado de emergencia?</h2>
+        <p>Borra lo que hay en Noxium en este iPhone, nada más.</p>
+        <ul>
+          <li><strong>Copias fuera de Noxium.</strong> Las fotos de tu carrete, de Fotos en iCloud, de una copia en el ordenador o de una app de mensajería no se tocan.</li>
+          <li><strong>Copias de iCloud, por defecto.</strong> Con «Solo este iPhone», las copias cifradas se quedan en tu iCloud y se pueden restaurar con tu patrón o tu frase.</li>
+          <li><strong>Face ID.</strong> Con Face ID activado, un escaneo de la cara abre la caja principal, nunca la de emergencia.</li>
+          <li><strong>Alguien que conoce la función.</strong> El borrado de emergencia es público, también en esta página. Una persona decidida puede pedirte «el otro patrón».</li>
+          <li><strong>Lo que ya se haya copiado.</strong> Si alguien hizo antes una imagen del teléfono, copió archivos o fotografió tu pantalla, borrar ahora no lo deshace.</li>
+          <li><strong>Que Noxium está instalada.</strong> La app sigue en el teléfono y sigue abriendo una caja.</li>
+          <li><strong>La ley.</strong> Borrar datos que las autoridades han pedido puede ser un delito. Consulta <a href="#when">cuándo no usarlo</a>.</li>
+        </ul>
+        <p>Para ver en conjunto qué guarda cada capa, consulta <a href="/features/security-architecture">la arquitectura de seguridad de Noxium</a> (en inglés).</p>
+
         <h2 id="plans">¿Es gratis o Pro?</h2>
-        <p>El borrado de emergencia forma parte de Noxium Pro. El plan gratuito incluye 1 caja señuelo, que ayuda en muchas de las mismas situaciones.</p>
-        <p>Pro también añade elementos ilimitados, sincronización con iPhone y iPad, iconos de app personalizados, patrones de álbum y <a href="/features/shared-vaults">cajas compartidas</a>. Consulta los <a href="/#pricing">precios</a>.</p>
+        <p>El borrado de emergencia forma parte de Noxium Pro: 2,99 € a la semana, 19,99 € al año (1,66 € al mes) o 44,99 € en un solo pago. El plan gratuito incluye 1 caja señuelo, que ayuda en muchas de las mismas situaciones.</p>
+        <p>Pro también añade elementos ilimitados, sincronización con iPhone y iPad, iconos de app personalizados, patrones por álbum y <a href="/features/shared-vaults">cajas compartidas</a> (en inglés). Consulta los <a href="/#pricing">precios</a>.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">Un último recurso que esperas no usar nunca</p>
-          <p>Un patrón abre una caja vacía y borra el resto. Tú eliges si tus copias de iCloud se conservan.</p>
+          <p>Un patrón abre una caja vacía y borra el resto. Tú eliges si tus copias de iCloud se quedan.</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="Únete a la beta" data-label-live="Descargar en el App Store">Descargar en el App Store</a>
           <!-- build:status -->
           <span class="release-status">Disponible en el App Store para iPhone y iPad.</span>
@@ -336,15 +423,19 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>¿Qué es un borrado de pánico en una caja fuerte de fotos?</span></span></summary>
-            <div class="faq-body"><p>Un código o patrón que elimina el contenido de la caja en lugar de abrirlo. En Noxium abre una caja vacía y borra todas las demás cajas del iPhone.</p></div>
+            <div class="faq-body"><p>Un código o patrón de coacción que elimina el contenido de la caja en lugar de abrirlo. En Noxium abre una caja vacía y borra todas las demás cajas del iPhone, sin ningún mensaje.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>¿El borrado de emergencia elimina mi copia de iCloud?</span></span></summary>
-            <div class="faq-body"><p>Solo si elegiste «Este iPhone y las copias de iCloud» al configurarlo. La opción recomendada, «Solo este iPhone», conserva tus copias para que puedas restaurar más tarde.</p></div>
+            <div class="faq-body"><p>Solo si elegiste «Este iPhone y las copias de iCloud» al configurarlo. La opción recomendada, «Solo este iPhone», conserva tus copias para que puedas restaurar más tarde con tu patrón habitual.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>¿Noxium muestra algo cuando se dibuja el patrón de borrado?</span></span></summary>
-            <div class="faq-body"><p>No. Abre una caja vacía de aspecto normal, sin mensajes, cuentas atrás ni confirmaciones.</p></div>
+            <div class="faq-body"><p>No. Muestra la misma pantalla «Desbloqueando…» que con cualquier caja y luego una caja vacía, sin mensaje, cuenta atrás ni confirmación.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>¿Puedo poner fotos antes en la caja de emergencia?</span></span></summary>
+            <div class="faq-body"><p>No. Abrir la caja de emergencia es lo que activa el borrado, así que siempre está vacía la primera vez que se abre. Para una caja con fotos inofensivas, usa una caja señuelo.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>¿Puedo deshacer un borrado de emergencia?</span></span></summary>
@@ -352,9 +443,21 @@
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>¿Debería usarlo en una frontera?</span></span></summary>
-            <div class="faq-body"><p>Ten cuidado. En muchos países, borrar datos después de que los agentes los hayan pedido puede ser un delito. Infórmate de las normas de tu destino antes de viajar y plantéate, mejor, no llevar fotos delicadas en el teléfono.</p></div>
+            <div class="faq-body"><p>Ten cuidado. En muchos países, borrar datos después de que los agentes los pidan puede ser un delito. Lee las normas de tu destino antes de viajar y plantéate, mejor, no llevar fotos delicadas en el teléfono.</p></div>
           </details>
         </div>
+
+        <h2 id="sources">Fuentes</h2>
+        <ul>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/88/r1/final">NIST SP 800-88 Rev. 1, Guidelines for Media Sanitization</a>: describe el borrado criptográfico, que sanea un soporte cifrado destruyendo sus claves. Retirado el 26 de septiembre de 2025 y sustituido por la Rev. 2. Consultado el 6 de diciembre de 2026.</li>
+          <li><a href="https://www.sqlite.org/pragma.html#pragma_secure_delete">SQLite, PRAGMA secure_delete</a>: activado, SQLite sobrescribe con ceros el contenido eliminado; VACUUM es la otra forma de evitar rastros forenses. Consultado el 6 de diciembre de 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/fips/197/final">FIPS 197, Advanced Encryption Standard (AES)</a>: el cifrado AES con el que se cifran los archivos de Noxium. Consultado el 6 de diciembre de 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D, Galois/Counter Mode (GCM)</a>: el modo autenticado que se usa para los archivos y para envolver las claves. Consultado el 6 de diciembre de 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2</a>: la función que necesita mucha memoria y convierte un patrón en una clave. Consultado el 6 de diciembre de 2026.</li>
+          <li><a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web">Apple Platform Security, Data Protection classes</a>: qué significan las clases «Complete Protection» y «Protected Until First User Authentication» que se usan para los archivos y la base de datos de Noxium. Consultado el 6 de diciembre de 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>Cómo se hizo esta página: redactada con ayuda de IA y revisada después con el código de la app y las fuentes anteriores por Inertia Projects, que hace Noxium.</em></p>
 
         <p><em>¿Algo incorrecto o desactualizado? Escribe a <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> y lo corregiremos.</em></p>
       </article>
@@ -363,12 +466,16 @@
         <nav class="toc" aria-label="Índice">
           <p class="toc-title">En esta página</p>
           <ol>
+            <li><a href="#what">Qué es una contraseña de coacción</a></li>
             <li><a href="#how">Cómo funciona</a></li>
+            <li><a href="#shows">Qué muestra</a></li>
+            <li><a href="#removed">Qué se elimina</a></li>
+            <li><a href="#when">Cuándo usarlo</a></li>
             <li><a href="#setup">Configurarlo</a></li>
-            <li><a href="#restore">Recuperar las fotos</a></li>
             <li><a href="#limits">De qué no protege</a></li>
             <li><a href="#plans">Gratis o Pro</a></li>
             <li><a href="#faq">Preguntas frecuentes</a></li>
+            <li><a href="#sources">Fuentes</a></li>
           </ol>
         </nav>
         <!-- build:related -->

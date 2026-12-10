@@ -49,7 +49,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="zh_TW">
   <meta property="article:published_time" content="2026-12-07">
-  <meta property="article:modified_time" content="2026-12-07">
+  <meta property="article:modified_time" content="2026-12-09">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="照片保險庫緊急清除：Noxium 的緊急清除圖形">
   <meta name="twitter:description" content="畫出 Noxium 的緊急清除圖形，會打開空保險庫並清除其他保險庫。會清除什麼、iCloud 選項，以及何時不該使用。">
@@ -118,7 +118,7 @@
         "mainEntityOfPage": "https://getnoxium.app/zh-hant/features/emergency-erase",
         "image": "https://getnoxium.app/assets/og/noxium-og.png",
         "datePublished": "2026-12-07",
-        "dateModified": "2026-12-07",
+        "dateModified": "2026-12-09",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -165,7 +165,7 @@
             "name": "照片保險庫的緊急清除是什麼？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "一組會刪除保險庫內容、而不是打開它的密碼或圖形。在 Noxium 中，它會打開一個空保險庫，並清除這部 iPhone 上的所有其他保險庫。"
+              "text": "一種脅迫用的代碼或圖形，會刪除保險庫的內容，而不是打開它。在 Noxium 中，它會打開一個空的保險庫，並清除這部 iPhone 上的其他所有保險庫，不顯示任何訊息。"
             }
           },
           {
@@ -173,31 +173,39 @@
             "name": "緊急清除會刪除我的 iCloud 備份嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "只有在你設定時選了「這部 iPhone 和 iCloud 備份」才會。建議的選項「僅限這部 iPhone」會保留你的備份，讓你之後可以回復。"
+              "text": "只有在設定時選了「這部 iPhone 和 iCloud 備份」才會。建議的選項「僅限這部 iPhone」會保留備份，讓你之後可以用平常的圖形回復。"
             }
           },
           {
             "@type": "Question",
-            "name": "畫出清除圖形時，Noxium 會顯示任何東西嗎？",
+            "name": "畫出清除圖形時，Noxium 會顯示什麼嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "不會。它只會打開一個看起來很普通的空保險庫，沒有訊息、倒數或確認畫面。"
+              "text": "不會。它會顯示和任何保險庫相同的「正在解鎖⋯」畫面，接著是一個空的保險庫，沒有訊息、倒數或確認。"
             }
           },
           {
             "@type": "Question",
-            "name": "緊急清除可以復原嗎？",
+            "name": "可以先在緊急保險庫裡放照片嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "在 iPhone 上無法復原。如果你的 iCloud 備份有保留而且是最新的，用平常的圖形就能回復；否則，那些保險庫就永遠消失了。"
+              "text": "不行。打開緊急保險庫這件事本身就會觸發清除，所以它第一次打開時一定是空的。如果想要一個放著無關緊要照片的保險庫，請使用偽裝保險庫。"
             }
           },
           {
             "@type": "Question",
-            "name": "過海關或邊境時應該使用嗎？",
+            "name": "緊急清除可以還原嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "請謹慎。在許多國家，在官員要求提供資料之後將其刪除，可能構成違法行為。出發前先了解目的地的規定，也可以考慮乾脆不把敏感照片留在手機上。"
+              "text": "在 iPhone 上不行。如果你的 iCloud 備份有保留而且是最新的，用平常的圖形就能回復；否則這些保險庫就永久消失了。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "在邊境應該使用嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "請務必小心。在許多國家，相關人員要求查看之後再刪除資料，可能構成犯罪。出發前請先了解目的地的規定，並考慮乾脆不要把敏感照片帶在手機裡。"
             }
           }
         ]
@@ -264,68 +272,147 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>功能</p>
         <h1>緊急清除：一個能抹除保險庫的圖形</h1>
         <!-- build:byline -->
-        <p class="byline"><span>作者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>最後更新：<time datetime="2026-12-07">2026年12月7日</time></span></p>
+        <p class="byline"><span>作者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>發表於<time datetime="2026-12-07">2026年12月7日</time></span><span aria-hidden="true">·</span><span>最後更新：<time datetime="2026-12-09">2026年12月9日</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">簡短回答</span>
-          <p>緊急清除圖形是你在 Noxium Pro 中另外設定的一個圖形。如果有人強迫你打開 App，就畫這個圖形，而不是你真正的圖形：Noxium 會打開一個新的空保險庫，並悄悄清除這部 iPhone 上的所有其他保險庫。iCloud 備份是否保留，由你在設定時選擇。此動作無法還原。</p>
+          <p>緊急清除是你在 Noxium Pro 裡另外設定的一個圖形。如果有人強迫你打開 App，就畫這個圖形，而不是你真正的圖形：Noxium 會打開一個新的空保險庫，並悄悄清除這部 iPhone 上的其他所有保險庫。iCloud 備份要不要保留，是你在設定時決定的。這個動作無法還原。</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>大多數照片保險庫 App 把這種功能叫做緊急按鈕或脅迫模式。在我們開發的照片保險庫 Noxium 裡，它是一個圖形，所以使用時看起來和平常打開 App 一模一樣。本頁說明它會清除哪些內容、如何安全地設定，以及什麼時候不該使用。它是最後手段，也刻意設計成最後手段：沒有復原、沒有垃圾桶，也沒有確認畫面。</p>
+        <p>大多數照片保險庫防的是陌生人猜中密碼。更棘手的情況，是有人就站在你旁邊，要你打開 App。我們開發的照片保險庫 Noxium，為這種時刻準備了一個獨立的緊急清除圖形。你在平常的鎖定畫面上畫出它，Noxium 就會打開一個全新的空保險庫，並在同一個步驟中清除這部 iPhone 上的其他所有保險庫。本頁說明這個概念、App 在背後做了什麼、會刪除什麼、會留下什麼，以及什麼時候不該使用。</p>
 
-        <h2 id="how">畫出緊急清除圖形時會發生什麼事？</h2>
-        <p>Noxium 會打開一個看起來很普通的空保險庫，並在同一時間清除這部 iPhone 上的所有其他保險庫。</p>
-        <ol class="steps">
-          <li><strong>你在平常的鎖定畫面上畫它。</strong>它是同一塊 5×5 螺栓板上的圖形，所以旁觀的人看不到任何特別的按鈕或警告。</li>
-          <li><strong>一個新的空保險庫會打開。</strong>它看起來就是普通的 Noxium，沒有任何跡象顯示剛才畫的是清除圖形。</li>
-          <li><strong>其他所有保險庫都會被清除。</strong>包括你的主要保險庫，以及這部 iPhone 上的每一個<a href="/zh-hant/features/decoy-vault">偽裝保險庫</a>：它們的檔案、在 Noxium 資料庫中的記錄，以及主要保險庫的 Face ID 金鑰。Noxium 自己的測試會檢查它的檔案中不留下被清除保險庫的任何痕跡。</li>
-          <li><strong>舊的圖形不再有效。</strong>清除之後，你的主要圖形什麼也打不開。</li>
-          <li><strong>iCloud 依照你設定時的選擇處理。</strong>預設會保留你的 iCloud 備份；如果你當初選擇刪除，備份也會一併刪除。</li>
-        </ol>
-        <p>由於保險庫都經過加密，被清除的檔案原本沒有你的圖形就無法讀取。清除則會讓它們徹底消失。運作原理請參閱<a href="/zh-hant/features/on-device-encryption">裝置端加密</a>。</p>
+        <h2 id="what">什麼是脅迫密碼？</h2>
+        <p>脅迫密碼（duress password）是第二組祕密，在旁人看來就像一般的解鎖，背後卻悄悄做了別的事。資安領域也稱它為脅迫代碼或緊急密碼。它只針對一種威脅：實體脅迫，也就是有人能逼你解鎖裝置，並在旁邊看著你操作。</p>
+        <p>這個概念由來已久。保全警報系統很早就提供脅迫代碼：它會像平常一樣解除警報，同時默默通知保全公司的監控中心出事了。在保險庫 App 裡，這個隱藏動作通常是改為顯示無關緊要的內容，或是銷毀真正的內容。</p>
+        <p><a href="/zh-hant/features/decoy-vault">偽裝保險庫</a>會顯示無關緊要的照片，你真正的保險庫則原封不動。脅迫清除則會銷毀真正的保險庫，讓對方沒有任何東西可看。Noxium 兩種都有，各自是獨立的圖形；緊急清除是會造成破壞的那一種。</p>
+        <p>它也不是「錯誤太多次就清除」之類的設定。Noxium 從不因為猜錯而清除資料，只會讓你等待（錯 5 次等 30 秒，錯 10 次等五分鐘，錯 15 次等三十分鐘）。只有你自己能觸發清除。</p>
 
-        <h2 id="setup">如何設定緊急清除？</h2>
-        <p>打開你的主要保險庫，前往<span class="path">設定 › 保險庫 › 緊急清除圖形</span>，選擇要清除的範圍，然後畫一個新的圖形。</p>
-        <ol class="steps">
-          <li><strong>打開你的主要保險庫</strong>，點一下<span class="path">設定</span>。在<span class="path">保險庫</span>下方，點一下<span class="path">緊急清除圖形</span>。此功能需要 Pro。</li>
-          <li><strong>選擇要清除的範圍：</strong>
-            <ul>
-              <li><span class="path">僅限這部 iPhone</span>，標示為建議選項。你的 iCloud 備份會保留，之後可以用平常的圖形回復。</li>
-              <li><span class="path">這部 iPhone 和 iCloud 備份</span>。同時刪除其他保險庫的 iCloud 備份。任何方法都無法找回。</li>
-            </ul>
-          </li>
-          <li><strong>確認</strong>你了解這個圖形會永久刪除你的其他保險庫，然後點一下<span class="path">繪製緊急清除圖形</span>。</li>
-          <li><strong>畫一個圖形</strong>，至少經過 6 顆螺栓，而且沒有用在任何其他保險庫上。</li>
-          <li><strong>不要測試它。</strong>畫出它就會真的清除你的保險庫。請在別的地方練習這個形狀，例如畫在紙上。</li>
-        </ol>
-        <p>如果你選了「僅限這部 iPhone」，請到<span class="path">設定 › iCloud 備份</span>確認你的 <a href="/zh-hant/features/encrypted-icloud-backup">iCloud 備份</a>是最新的。之後要拿回照片，靠的就是這份備份。</p>
+        <h2 id="how">緊急清除在背後如何運作</h2>
+        <p>清除走的是一般的解鎖流程，所以畫出它看起來就和任何一次解鎖一樣。依序會發生四件事。</p>
 
-        <h2 id="restore">之後還能拿回照片嗎？</h2>
-        <p>只有在你選了「僅限這部 iPhone」，而且備份是最新的情況下才行。這時你的保險庫仍在你的 iCloud 裡，用平常的圖形就能回復。</p>
-        <p>如果你選了「這部 iPhone 和 iCloud 備份」，任何方法都無法找回：我們不行，Apple 也不行。這正是這個選項的用意，也是 Noxium 在你設定前會顯示警告並要求你確認的原因。</p>
+        <h3>步驟 1：在平常的鎖定畫面上畫出它</h3>
+        <p>沒有特別的按鈕、手勢或第二個畫面。緊急清除圖形和每個 <a href="/zh-hant/features/pattern-lock">Noxium 圖形</a>一樣，是在同一塊由 25 顆螺栓組成的 5×5 螺栓板上、經過至少 6 顆螺栓的普通圖形。旁觀的人除了圖形本身的形狀之外，無法分辨它和你真正的圖形。</p>
 
-        <h2 id="limits">緊急清除無法防範哪些事？</h2>
-        <p>它清除的是這部 iPhone 上 Noxium 裡的內容。其他地方它碰不到，也無法改變別人已經知道的事。</p>
+        <h3>步驟 2：解鎖時像找其他保險庫一樣找到緊急保險庫</h3>
+        <p>Noxium 不保存「哪個圖形開哪個保險庫」的清單。它把你畫的圖形送進 Argon2id（3 次運算、64 MiB 記憶體、每次安裝專屬的隨機 16 位元組鹽值），得出 32 位元組的金鑰，再拿這把金鑰去試 iPhone 上每個保險庫的標頭；找到相符的之後也會繼續試，這樣花費的時間就不會透露開的是哪個保險庫，或總共有幾個。緊急保險庫的找法和主要保險庫或偽裝保險庫完全相同，Argon2id 的運算量也一樣（依開發者在 iPhone 12 上的測量，大約半秒）。每次解鎖成功，都會顯示同樣的「正在解鎖⋯」畫面，至少讓虹膜動畫轉完一整圈，程式碼裡是 2.4 秒。為什麼沒有保險庫清單可找，請見<a href="/features/hidden-vaults">隱藏保險庫</a>（英文）。</p>
+
+        <h3>步驟 3：其他所有保險庫都被清除</h3>
+        <p>因為相符的是緊急保險庫，Noxium 在顯示任何東西之前，會先清除裝置上的其他所有保險庫：你的主要保險庫、每個偽裝保險庫，以及這部 iPhone 上任何共享保險庫的拷貝。它會刪除這些保險庫的資料庫資料列和加密檔案資料夾，接著清掉中斷的加入作業留下的零散資料夾、iCloud 同步引擎儲存的狀態，以及放解密拷貝的暫存資料夾。最後，它會對 SQLite 的預寫式日誌（WAL）做檢查點，執行 VACUUM 重建資料庫檔案，再做一次檢查點。每個連線都開啟了 SQLite 的 secure_delete，所以被刪除的資料列會以零覆寫，而不是留在空白頁面裡。這一切都在同一個「正在解鎖⋯」畫面背後進行；如果保險庫非常大，刪除數千個檔案可能會讓這個畫面停留得比平常久一點。</p>
+
+        <h3>步驟 4：緊急保險庫變成你的主要保險庫</h3>
+        <p>接著，緊急保險庫會被改寫成一般的主要保險庫。它的清除範圍會重設為「僅限這部 iPhone」，Face ID 對它是關閉的。Noxium 也會刪除先前為已清除的主要保險庫存在 iOS 鑰匙圈裡的 Face ID 金鑰。從此之後，再畫一次同一個圖形，只會打開這個保險庫：它不會再清除任何東西，因為已經沒有其他東西了。你原本的主要圖形、偽裝圖形和舊的復原短語，在這部 iPhone 上都打不開任何東西了。</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>畫出</strong><span>在平常的鎖定畫面上畫出緊急圖形。</span></li>
+            <li><strong>找到</strong><span>用 Argon2id 金鑰去試每個保險庫標頭，緊急保險庫相符。</span></li>
+            <li><strong>清除</strong><span>刪除其他保險庫的資料列、檔案、資料夾、同步狀態和暫存檔。</span></li>
+            <li><strong>壓縮</strong><span>在開啟 secure_delete 的情況下，對資料庫做檢查點並執行 VACUUM。</span></li>
+            <li><strong>打開</strong><span>緊急保險庫以一般主要保險庫的身分打開，Face ID 關閉。</span></li>
+          </ol>
+          <figcaption>畫出緊急清除圖形時 Noxium 1.3 所做的事，依程式碼的順序排列。</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>畫出時的確認對話框</dt><dd>0</dd></div>
+          <div><dt>可選的清除範圍</dt><dd>2</dd></div>
+          <div><dt>最短圖形的螺栓數</dt><dd>6</dd></div>
+          <div><dt>方案</dt><dd>Pro</dd></div>
+        </dl>
+
+        <h2 id="shows">安靜的介面會顯示什麼、不會顯示什麼</h2>
+
+        <h3>沒有確認對話框、沒有倒數、沒有訊息</h3>
+        <p>不會出現「確定嗎？」，沒有進度列，也沒有「保險庫已清除」的通知。對話框會讓旁觀者知道你剛剛做了什麼，還給了對方阻止的機會。對方看到的只是平常的「正在解鎖⋯」載入畫面，接著是一個保險庫。</p>
+
+        <h3>但保險庫是空的，看起來可能有點怪</h3>
+        <p>緊急保險庫打開時是空的。你無法事先把東西放進去，因為打開它這件事本身就會觸發清除。原本預期會看到照片的人，可能不會相信一個空空的、看起來全新的保險庫。如果你覺得這很可能發生，裝滿無關緊要照片的<a href="/zh-hant/features/decoy-vault">偽裝保險庫</a>通常是更好的第一道防線，我們的指南<a href="/zh-hant/guides/what-is-a-decoy-vault">什麼是偽裝保險庫</a>會說明原因。</p>
+
+        <h3>App 在 iPhone 儲存空間中的大小會變小</h3>
+        <p>你的加密檔案被刪除了，所以 Noxium 在<span class="path">設定 › 一般 › iPhone 儲存空間</span>中佔用的空間會下降。知道 Noxium 大概有多大的人，或是前後比較的人，可以看出剛剛有大量資料消失。清除能藏住原本有什麼，卻藏不住有東西被刪除了這件事。</p>
+
+        <h2 id="removed">到底會刪除什麼</h2>
+        <p>這部 iPhone 上屬於其他保險庫的一切，以及只有在你選擇的情況下，它們的 iCloud 備份。</p>
+
+        <h3>資料庫資料列</h3>
+        <p>其他每個保險庫的每一列資料：項目（照片、影片、原況照片、備忘錄和文件，包括「最近刪除」裡的）、相簿、刪除紀錄，以及存放包起來的保險庫金鑰和復原短語包裝的保險庫資料列。Noxium 的測試 <code>duressErasesEverythingElse</code> 會先在主要保險庫和偽裝保險庫裡放入內容，畫出緊急圖形，再確認只剩下緊急保險庫的資料列和資料夾，而且資料庫檔案（主檔案、預寫式日誌、共用記憶體）裡已經不含被清除保險庫的 ID。</p>
+
+        <h3>加密檔案、資料夾和暫存拷貝</h3>
+        <p>每個保險庫存放加密原始檔和縮圖的資料夾都會消失，中斷的加入作業留下的資料夾、放解密拷貝的暫存資料夾也一樣。這些名稱本來就是 32 個字元的隨機字串，從來不是你的檔名。</p>
+
+        <h3>同步狀態和 iCloud 區域</h3>
+        <p>每次清除都會清空同步引擎儲存的狀態。Noxium 會把每個保險庫備份到你私人 iCloud 資料庫中各自的區域（zone）。只有在設定時選了「這部 iPhone 和 iCloud 備份」，這些區域才會被刪除。刪除指令是透過 Apple 的 CloudKit 送到 iCloud，所以需要網路連線。如果當下 iPhone 沒有連線，備份至少會在 iCloud 中留到它重新連線為止。</p>
+
+        <h3>鑑識上的現實</h3>
+        <p>在快閃記憶體上刪除檔案，並不保證每一份舊的實體拷貝都會被覆寫；快閃記憶體會搬移資料，而 App 無法控制這一點。Noxium 的保護並不依賴覆寫。每個檔案都是以各自隨機的檔案金鑰加密的 AES-256-GCM 密文，而檔案金鑰又用保險庫金鑰包起來。每把保險庫金鑰在 iPhone 上只以「用該保險庫圖形包起來」的形式存在（主要保險庫另外還有用你的復原短語包起來的一份），再加上 Face ID 開啟時主要保險庫在鑰匙圈裡的拷貝。清除會刪掉這些資料列和鑰匙圈裡的拷貝，所以就算有殘留的快閃記憶體區塊，也只是裝置上已經沒有金鑰能打開的密文。NIST SP 800-88 Rev. 1 把這種靠銷毀金鑰來清理資料的方式稱為「密碼學清除」（cryptographic erase）。即使有舊的保險庫標頭殘留在快閃記憶體裡，裡面也只有包起來的金鑰，仍然需要你的圖形才能打開。</p>
+
+        <h3>會留下的：你選擇保留的 iCloud 拷貝</h3>
+        <p>選擇「僅限這部 iPhone」時，你的<a href="/zh-hant/features/encrypted-icloud-backup">加密 iCloud 備份</a>不受影響：裡面仍有每個保險庫包起來的金鑰、短語的包裝和鹽值，所以用平常的圖形或<a href="/zh-hant/features/recovery-phrase">復原短語</a>就能回復。這正是這個選項的用意，但也表示資料並沒有被銷毀。能進入你 iCloud 帳號的人，如果得知你的圖形，也能回復這份備份；而且備份的標頭不用打開就能看到明文的統計資料（項目數、相簿數、總大小、裝置名稱、一個日期）。</p>
+
+        <h2 id="when">何時該用，何時不該用</h2>
+        <p>緊急清除只適用於一種情況。在其他大多數情況下，它都不是對的工具。</p>
+
+        <h3>有人以實際行動逼你打開 Noxium</h3>
+        <p>這就是它的用途：一個對你的照片毫無權利的人，就在你身邊，能逼你解鎖 App 並在旁看著。對方會看到一個空的保險庫，而他想看的那些保險庫已經不存在於手機上了。</p>
+
+        <h3>不適用於遺失或失竊的手機</h3>
+        <p>這個圖形只有在手機本身上畫出才有作用。小偷依然不知道你的圖形，而且 Noxium 一離開畫面就會鎖定（預設值）。要遠端清除遺失的 iPhone，請使用 Apple 自己的工具。要賣手機嗎？請見<a href="/guides/wipe-iphone-before-selling">出售前如何清除 iPhone</a>（英文）。</p>
+
+        <h3>不要在邊境或面對警方時使用</h3>
+        <p>在許多國家，警方或邊境人員要求查看資料之後再刪除資料，本身就可能構成犯罪。緊急清除是為了應付對你的照片沒有任何法定權利的人所施加的脅迫，不是用來違抗合法命令的。出國前請先了解當地規定，也可以考慮不要把敏感照片帶在手機裡。本頁為一般資訊，並非法律建議。</p>
+
+        <h3>偽裝保險庫比較適合的時候</h3>
+        <p>如果對方可能還會再來，或可能懷疑一個空的保險庫，放了可信照片的偽裝保險庫能保住你真正的保險庫，同時給對方一些東西看。兩者可以同時設定：偽裝保險庫應付日常的壓力，緊急圖形留給最壞的情況。</p>
+
+        <h2 id="setup">如何設定</h2>
+        <p>打開主要保險庫，前往<span class="path">設定 › 保險庫 › 緊急清除圖形</span>。這需要 Noxium Pro。這一列會寫著「打開一個無害的保險庫並清除其他保險庫」。</p>
+
+        <h3>步驟 1：閱讀說明頁</h3>
+        <p>說明頁開頭寫著：「如果有人強迫你打開 Noxium，請改為繪製此圖形。它會打開一個新的空保險庫，並悄悄清除這部 iPhone 上的所有保險庫，包括你目前所在的這一個。此動作無法還原。」</p>
+
+        <h3>步驟 2：選擇要清除的範圍</h3>
+        <p>在「會清除的內容」下選擇一項：</p>
         <ul>
-          <li><strong>Noxium 以外的拷貝。</strong>仍在相機膠卷、「最近刪除」、iCloud 照片、電腦備份或聊天 App 裡的照片都不受影響。</li>
-          <li><strong>預設情況下的 iCloud 備份。</strong>選擇「僅限這部 iPhone」時，加密的備份會留在你的 iCloud 中。沒有你的圖形無法讀取，但它們確實存在。</li>
-          <li><strong>空的保險庫可能顯得奇怪。</strong>原本以為會看到照片的人，可能不相信 Noxium 是空的。裝滿無害照片的<a href="/zh-hant/features/decoy-vault">偽裝保險庫</a>，往往是更好的第一道應對。</li>
-          <li><strong>知道這個功能的人。</strong>Noxium 的緊急清除是公開資訊，本頁也寫得很清楚。</li>
-          <li><strong>已經被複製的東西。</strong>如果有人先前已複製檔案或拍下你的螢幕，現在清除也無法挽回。</li>
-          <li><strong>法律。</strong>在許多國家，在警察或邊境人員要求提供資料之後將其刪除，這件事本身就可能構成犯罪。緊急清除是用來對付無權查看你照片的人所施加的脅迫，而不是用來違抗合法命令。本頁僅為一般資訊，不構成法律建議。</li>
+          <li><span class="path">僅限這部 iPhone</span>：「建議使用。你的 iCloud 備份會保留，之後可以用平常的圖形回復。」這是預設選項。</li>
+          <li><span class="path">這部 iPhone 和 iCloud 備份</span>：「也會刪除其他保險庫的 iCloud 備份，且無法復原。」選擇它時會出現警告：「警告：選擇此項目後，繪製緊急清除圖形會在所有位置永久刪除你的照片。」</li>
         </ul>
 
+        <h3>步驟 3：確認並畫出圖形</h3>
+        <p>開啟「我了解緊急清除圖形會永久刪除我的其他保險庫」。只有這樣，<span class="path">繪製緊急清除圖形</span>才能使用。畫一個經過至少 6 顆螺栓的圖形。如果這個圖形已經能打開這部 iPhone 上的另一個保險庫，就會被拒絕。儲存後，Noxium 會顯示「已設定緊急清除圖形」。</p>
+
+        <h3>步驟 4：讓其他設定一起配合</h3>
+        <p>如果你選了「僅限這部 iPhone」，請到<span class="path">設定 › iCloud 備份</span>確認備份是最新的，因為那份備份就是你取回照片的途徑。接著想想 Face ID。Face ID 開啟時，鎖定畫面一出現 Noxium 就會要求 Face ID，而 Face ID 永遠只會打開主要保險庫。有人把手機舉到你面前，就可能在你畫任何東西之前打開你真正的保險庫。如果緊急清除是你計畫的一部分，請考慮關閉<span class="path">設定 › 鎖定</span>中的 Face ID 開關。</p>
+
+        <div class="callout is-warn">
+          <span class="callout-title">沒有復原這回事</span>
+          <p>不要測試它。畫出緊急圖形會真的清除你的保險庫，沒有確認，也沒有垃圾桶。請改在紙上練習形狀。如果你保留了 iCloud 備份而且是最新的，就能取回保險庫：在剩下的保險庫中前往<span class="path">設定 › iCloud 備份 › 從 iCloud 回復</span>，畫出想取回的保險庫的圖形，或點一下「使用復原短語」。如果你選的是「這部 iPhone 和 iCloud 備份」，就沒有任何方法能取回：我們不行，Apple 也不行。</p>
+        </div>
+        <p>清除之後，剩下的保險庫沒有自己的復原短語。如果你會繼續使用它，請到<span class="path">設定 › 復原短語</span>建立一組。</p>
+
+        <h2 id="limits">緊急清除無法防範哪些事？</h2>
+        <p>它只清除這部 iPhone 上 Noxium 裡的內容，其他一概不碰。</p>
+        <ul>
+          <li><strong>Noxium 以外的拷貝。</strong>相機膠卷、iCloud 照片、電腦備份或聊天 App 裡的照片都不受影響。</li>
+          <li><strong>預設情況下的 iCloud 備份。</strong>選擇「僅限這部 iPhone」時，加密的備份會留在你的 iCloud 中，可以用你的圖形或短語回復。</li>
+          <li><strong>Face ID。</strong>Face ID 開啟時，臉部掃描打開的是主要保險庫，絕不會是緊急保險庫。</li>
+          <li><strong>知道這個功能的人。</strong>緊急清除是公開的，包括這一頁。鐵了心的人可能會要你畫「另一個圖形」。</li>
+          <li><strong>已經被拷貝的東西。</strong>如果有人先前已經製作了手機的映像檔、拷貝了檔案或拍下你的螢幕，現在清除也無法挽回。</li>
+          <li><strong>Noxium 已安裝這件事。</strong>App 仍在手機上，打開後依然會顯示一個保險庫。</li>
+          <li><strong>法律。</strong>刪除官方要求查看的資料可能構成犯罪。請見<a href="#when">何時不該使用</a>。</li>
+        </ul>
+        <p>想完整了解每一層儲存了什麼，請見 <a href="/features/security-architecture">Noxium 的安全架構</a>（英文）。</p>
+
         <h2 id="plans">免費還是 Pro？</h2>
-        <p>緊急清除屬於 Noxium Pro。免費方案包含 1 個偽裝保險庫，在許多相同的情況下也能派上用場。</p>
-        <p>Pro 還增加無限項目、iPhone 和 iPad 同步、自訂 App 圖像、相簿圖形和<a href="/features/shared-vaults">共享保險庫</a>。請參閱<a href="/#pricing">價格</a>。</p>
+        <p>緊急清除屬於 Noxium Pro：每週 NT$90、每年 NT$590（每月約 NT$49）或一次買斷 NT$1,290。免費版包含 1 個偽裝保險庫，在許多類似的情況下都派得上用場。</p>
+        <p>Pro 還提供無限項目、iPhone 和 iPad 同步、自訂 App 圖像、相簿圖形和<a href="/features/shared-vaults">共享保險庫</a>（英文）。請見<a href="/#pricing">價格</a>。</p>
 
         <div class="cta-card">
           <p class="cta-card-title">希望永遠用不到的最後手段</p>
-          <p>一個圖形打開空保險庫，並清除其餘的保險庫。iCloud 備份是否保留，由你決定。</p>
+          <p>一個圖形打開空的保險庫，清除其餘的一切。iCloud 備份要不要留，由你決定。</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="加入 Beta" data-label-live="在 App Store 下載">在 App Store 下載</a>
           <!-- build:status -->
           <span class="release-status">可在 App Store 下載，支援 iPhone 和 iPad。</span>
@@ -336,25 +423,41 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>照片保險庫的緊急清除是什麼？</span></span></summary>
-            <div class="faq-body"><p>一組會刪除保險庫內容、而不是打開它的密碼或圖形。在 Noxium 中，它會打開一個空保險庫，並清除這部 iPhone 上的所有其他保險庫。</p></div>
+            <div class="faq-body"><p>一種脅迫用的代碼或圖形，會刪除保險庫的內容，而不是打開它。在 Noxium 中，它會打開一個空的保險庫，並清除這部 iPhone 上的其他所有保險庫，不顯示任何訊息。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>緊急清除會刪除我的 iCloud 備份嗎？</span></span></summary>
-            <div class="faq-body"><p>只有在你設定時選了「這部 iPhone 和 iCloud 備份」才會。建議的選項「僅限這部 iPhone」會保留你的備份，讓你之後可以回復。</p></div>
+            <div class="faq-body"><p>只有在設定時選了「這部 iPhone 和 iCloud 備份」才會。建議的選項「僅限這部 iPhone」會保留備份，讓你之後可以用平常的圖形回復。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>畫出清除圖形時，Noxium 會顯示任何東西嗎？</span></span></summary>
-            <div class="faq-body"><p>不會。它只會打開一個看起來很普通的空保險庫，沒有訊息、倒數或確認畫面。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>畫出清除圖形時，Noxium 會顯示什麼嗎？</span></span></summary>
+            <div class="faq-body"><p>不會。它會顯示和任何保險庫相同的「正在解鎖⋯」畫面，接著是一個空的保險庫，沒有訊息、倒數或確認。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>緊急清除可以復原嗎？</span></span></summary>
-            <div class="faq-body"><p>在 iPhone 上無法復原。如果你的 iCloud 備份有保留而且是最新的，用平常的圖形就能回復；否則，那些保險庫就永遠消失了。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>可以先在緊急保險庫裡放照片嗎？</span></span></summary>
+            <div class="faq-body"><p>不行。打開緊急保險庫這件事本身就會觸發清除，所以它第一次打開時一定是空的。如果想要一個放著無關緊要照片的保險庫，請使用偽裝保險庫。</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>過海關或邊境時應該使用嗎？</span></span></summary>
-            <div class="faq-body"><p>請謹慎。在許多國家，在官員要求提供資料之後將其刪除，可能構成違法行為。出發前先了解目的地的規定，也可以考慮乾脆不把敏感照片留在手機上。</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>緊急清除可以還原嗎？</span></span></summary>
+            <div class="faq-body"><p>在 iPhone 上不行。如果你的 iCloud 備份有保留而且是最新的，用平常的圖形就能回復；否則這些保險庫就永久消失了。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>在邊境應該使用嗎？</span></span></summary>
+            <div class="faq-body"><p>請務必小心。在許多國家，相關人員要求查看之後再刪除資料，可能構成犯罪。出發前請先了解目的地的規定，並考慮乾脆不要把敏感照片帶在手機裡。</p></div>
           </details>
         </div>
+
+        <h2 id="sources">資料來源</h2>
+        <ul>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/88/r1/final">NIST SP 800-88 Rev. 1, Guidelines for Media Sanitization</a>：說明密碼學清除，也就是以銷毀金鑰的方式清理加密媒體。已於 2025 年 9 月 26 日撤回，由 Rev. 2 取代。2026 年 12 月 6 日查詢。</li>
+          <li><a href="https://www.sqlite.org/pragma.html#pragma_secure_delete">SQLite, PRAGMA secure_delete</a>：開啟後，SQLite 會以零覆寫被刪除的內容；VACUUM 是避免留下鑑識痕跡的另一種方式。2026 年 12 月 6 日查詢。</li>
+          <li><a href="https://csrc.nist.gov/pubs/fips/197/final">FIPS 197, Advanced Encryption Standard (AES)</a>：Noxium 用來加密檔案的 AES 加密演算法。2026 年 12 月 6 日查詢。</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D, Galois/Counter Mode (GCM)</a>：檔案和金鑰包裝所用的驗證模式。2026 年 12 月 6 日查詢。</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2</a>：把圖形轉成金鑰、需要大量記憶體的函式。2026 年 12 月 6 日查詢。</li>
+          <li><a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web">Apple Platform Security, Data Protection classes</a>：Noxium 的檔案和資料庫所用的「Complete Protection」和「Protected Until First User Authentication」類別是什麼意思。2026 年 12 月 6 日查詢。</li>
+        </ul>
+
+        <p class="how-made"><em>本頁的製作方式：在 AI 協助下起草，再由開發 Noxium 的 Inertia Projects 依 App 程式碼與上列資料來源查核。</em></p>
 
         <p><em>內容有誤或過時？請寫信到 <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>，我們會修正。</em></p>
       </article>
@@ -363,12 +466,16 @@
         <nav class="toc" aria-label="目錄">
           <p class="toc-title">本頁內容</p>
           <ol>
+            <li><a href="#what">什麼是脅迫密碼</a></li>
             <li><a href="#how">運作方式</a></li>
+            <li><a href="#shows">會顯示什麼</a></li>
+            <li><a href="#removed">會刪除什麼</a></li>
+            <li><a href="#when">何時使用</a></li>
             <li><a href="#setup">設定方式</a></li>
-            <li><a href="#restore">拿回照片</a></li>
             <li><a href="#limits">無法防範的事</a></li>
             <li><a href="#plans">免費還是 Pro</a></li>
             <li><a href="#faq">常見問題</a></li>
+            <li><a href="#sources">資料來源</a></li>
           </ol>
         </nav>
         <!-- build:related -->

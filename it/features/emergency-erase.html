@@ -49,7 +49,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="it_IT">
   <meta property="article:published_time" content="2026-12-07">
-  <meta property="article:modified_time" content="2026-12-07">
+  <meta property="article:modified_time" content="2026-12-09">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Cassaforte foto con cancellazione d’emergenza: Noxium">
   <meta name="twitter:description" content="Disegna la sequenza di cancellazione d’emergenza di Noxium: si apre una cassaforte vuota e le altre vengono cancellate. Cosa cancella, iCloud e limiti.">
@@ -118,7 +118,7 @@
         "mainEntityOfPage": "https://getnoxium.app/it/features/emergency-erase",
         "image": "https://getnoxium.app/assets/og/noxium-og.png",
         "datePublished": "2026-12-07",
-        "dateModified": "2026-12-07",
+        "dateModified": "2026-12-09",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -162,10 +162,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Cos’è una cancellazione antipanico in una cassaforte per foto?",
+            "name": "Che cos’è una cancellazione antipanico in una cassaforte per foto?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Un codice o una sequenza che elimina il contenuto della cassaforte invece di aprirlo. In Noxium apre una cassaforte vuota e cancella tutte le altre casseforti sull’iPhone."
+              "text": "Un codice o una sequenza di coercizione che elimina il contenuto della cassaforte invece di aprirlo. In Noxium apre una cassaforte vuota e cancella tutte le altre casseforti sull’iPhone, senza alcun messaggio."
             }
           },
           {
@@ -173,7 +173,7 @@
             "name": "La cancellazione d’emergenza elimina il mio backup iCloud?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Solo se durante la configurazione hai scelto «Questo iPhone e i backup iCloud». La scelta consigliata, «Solo questo iPhone», conserva i backup così potrai ripristinare in seguito."
+              "text": "Solo se in configurazione hai scelto “Questo iPhone e i backup iCloud”. La scelta consigliata, “Solo questo iPhone”, conserva i backup, così potrai ripristinare in seguito con la tua sequenza normale."
             }
           },
           {
@@ -181,7 +181,15 @@
             "name": "Noxium mostra qualcosa quando viene disegnata la sequenza di cancellazione?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Apre una cassaforte vuota dall’aspetto normale, senza messaggi, conti alla rovescia o conferme."
+              "text": "No. Mostra la stessa schermata “Sblocco…” di qualsiasi cassaforte, poi una cassaforte vuota, senza messaggi, conto alla rovescia o conferme."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Posso mettere prima delle foto nella cassaforte d’emergenza?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. È proprio l’apertura della cassaforte d’emergenza a far partire la cancellazione, quindi la prima volta che si apre è sempre vuota. Per una cassaforte con foto innocue, usa una cassaforte esca."
             }
           },
           {
@@ -194,10 +202,10 @@
           },
           {
             "@type": "Question",
-            "name": "Dovrei usarla a una frontiera?",
+            "name": "Dovrei usarla alla frontiera?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Fai attenzione. In molti paesi cancellare dati dopo che gli agenti li hanno richiesti può essere un reato. Informati sulle regole del luogo in cui vai prima di partire, e valuta piuttosto di non tenere foto delicate sul telefono."
+              "text": "Attenzione. In molti paesi, cancellare dati dopo che gli agenti li hanno chiesti può essere un reato. Leggi le regole del paese in cui vai prima di partire, e valuta piuttosto di lasciare le foto delicate fuori dal telefono."
             }
           }
         ]
@@ -264,68 +272,147 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Funzione</p>
         <h1>Cancellazione d’emergenza: una sequenza che cancella le tue casseforti</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Di <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Aggiornato il <time datetime="2026-12-07">7 dicembre 2026</time></span></p>
+        <p class="byline"><span>Di <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Pubblicato il <time datetime="2026-12-07">7 dicembre 2026</time></span><span aria-hidden="true">·</span><span>Aggiornato il <time datetime="2026-12-09">9 dicembre 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">In breve</span>
-          <p>La sequenza di cancellazione d’emergenza è una sequenza a parte che imposti in Noxium Pro. Se qualcuno ti costringe ad aprire l’app, disegnala al posto della tua sequenza vera: Noxium apre una nuova cassaforte vuota e cancella di nascosto tutte le altre casseforti sull’iPhone. Durante la configurazione scegli se conservare i backup iCloud. L’operazione non può essere annullata.</p>
+          <p>La cancellazione d’emergenza è una sequenza separata che imposti in Noxium Pro. Se qualcuno ti costringe ad aprire l’app, disegnala al posto della tua sequenza vera: Noxium apre una cassaforte nuova e vuota e cancella di nascosto tutte le altre casseforti sull’iPhone. Durante la configurazione scegli se conservare i backup iCloud. Non si può annullare.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>La maggior parte delle casseforti per foto lo chiama pulsante antipanico o modalità coercizione. In Noxium, la cassaforte per foto che sviluppiamo, è una sequenza: usarla sembra esattamente come aprire l’app. Questa pagina spiega cosa cancella, come configurarla in sicurezza e quando non usarla. È l’ultima risorsa, ed è fatta apposta per esserlo: niente annulla, niente cestino, nessuna schermata di conferma.</p>
+        <p>La maggior parte delle casseforti per foto protegge da uno sconosciuto che indovina il codice. Un caso più difficile è una persona accanto a te che pretende che tu apra l’app. Noxium, la cassaforte per foto che sviluppiamo, ha per quel momento una sequenza di cancellazione d’emergenza separata. La disegni nella normale schermata di blocco; Noxium apre una cassaforte nuova e vuota e, nello stesso passaggio, cancella tutte le altre casseforti sull’iPhone. Questa pagina spiega l’idea, cosa fa l’app dietro le quinte, cosa rimuove e cosa lascia, e quando non usarla.</p>
 
-        <h2 id="how">Cosa succede quando disegni la sequenza di cancellazione d’emergenza?</h2>
-        <p>Noxium apre una cassaforte vuota dall’aspetto normale e, nello stesso istante, cancella tutte le altre casseforti sull’iPhone.</p>
-        <ol class="steps">
-          <li><strong>La disegni sulla solita schermata di blocco.</strong> È una sequenza sulla stessa piastra di 5×5 bulloni, quindi chi guarda non vede nessun pulsante speciale né alcun avviso.</li>
-          <li><strong>Si apre una nuova cassaforte vuota.</strong> Sembra un normale Noxium, senza nulla che riveli che era una sequenza di cancellazione.</li>
-          <li><strong>Tutte le altre casseforti vengono cancellate.</strong> La tua cassaforte principale e ogni <a href="/it/features/decoy-vault">cassaforte esca</a> sull’iPhone: i loro file, i loro record nel database di Noxium e la chiave Face ID della cassaforte principale. I test di Noxium verificano che nei suoi file non resti alcuna traccia delle casseforti cancellate.</li>
-          <li><strong>Le vecchie sequenze smettono di funzionare.</strong> Dopo, la tua sequenza principale non apre più nulla.</li>
-          <li><strong>iCloud segue la scelta fatta durante la configurazione.</strong> Per impostazione predefinita i backup iCloud vengono conservati; se l’hai scelto, vengono eliminati anche loro.</li>
-        </ol>
-        <p>Dato che le casseforti sono cifrate, i file cancellati erano comunque illeggibili senza la tua sequenza. La cancellazione li elimina del tutto. Per capire come funziona, leggi la pagina sulla <a href="/it/features/on-device-encryption">cifratura sul dispositivo</a>.</p>
+        <h2 id="what">Che cos’è una password di coercizione?</h2>
+        <p>Una password di coercizione è un secondo segreto che, per chi guarda, sembra un normale sblocco ma intanto fa di nascosto qualcos’altro. Nel mondo della sicurezza si chiama anche codice di coercizione o password antipanico. Esiste per una sola minaccia: la coercizione fisica, quando qualcuno può costringerti a sbloccare un dispositivo e guardarti mentre lo fai.</p>
+        <p>L’idea è vecchia. Le centrali d’allarme offrono da tempo un codice anti-rapina: disattiva l’allarme come al solito e intanto avvisa in silenzio la centrale di vigilanza che qualcosa non va. In un’app cassaforte, l’azione nascosta di solito è mostrare qualcos’altro di innocuo oppure distruggere il contenuto vero.</p>
+        <p>Una <a href="/it/features/decoy-vault">cassaforte esca</a> mostra foto innocue e lascia intatta la tua cassaforte vera. Una cancellazione sotto coercizione distrugge la cassaforte vera, così non resta niente da mostrare. Noxium offre entrambe, come sequenze separate; la cancellazione d’emergenza è quella distruttiva.</p>
+        <p>Non è nemmeno un’impostazione del tipo “cancella dopo troppi tentativi sbagliati”. Noxium non cancella mai per i tentativi sbagliati; ti fa aspettare (30 secondi dopo 5 sequenze errate, cinque minuti dopo 10, trenta minuti dopo 15). Solo tu puoi far partire una cancellazione.</p>
 
-        <h2 id="setup">Come si configura la cancellazione d’emergenza?</h2>
-        <p>Apri la cassaforte principale, vai in <span class="path">Impostazioni › Casseforti › Sequenza di cancellazione d’emergenza</span>, scegli cosa viene cancellato e disegna una nuova sequenza.</p>
-        <ol class="steps">
-          <li><strong>Apri la cassaforte principale</strong> e tocca <span class="path">Impostazioni</span>. In <span class="path">Casseforti</span>, tocca <span class="path">Sequenza di cancellazione d’emergenza</span>. Serve Pro.</li>
-          <li><strong>Scegli cosa viene cancellato:</strong>
-            <ul>
-              <li><span class="path">Solo questo iPhone</span>, indicata come consigliata. I backup iCloud restano, quindi potrai ripristinare in seguito con la tua sequenza normale.</li>
-              <li><span class="path">Questo iPhone e i backup iCloud</span>. Elimina anche i backup iCloud delle altre casseforti. Niente potrà recuperarli.</li>
-            </ul>
-          </li>
-          <li><strong>Conferma</strong> di aver capito che la sequenza elimina definitivamente le altre casseforti, poi tocca <span class="path">Disegna sequenza di cancellazione d’emergenza</span>.</li>
-          <li><strong>Disegna una sequenza</strong> che passi per almeno 6 bulloni e che non usi per nessun’altra cassaforte.</li>
-          <li><strong>Non provarla.</strong> Disegnarla cancella davvero le tue casseforti. Esercitati a tracciare la forma altrove, per esempio su carta.</li>
-        </ol>
-        <p>Se hai scelto «Solo questo iPhone», assicurati che il <a href="/it/features/encrypted-icloud-backup">backup iCloud</a> sia aggiornato in <span class="path">Impostazioni › Backup iCloud</span>. È con quel backup che recupererai le foto in seguito.</p>
+        <h2 id="how">Come funziona la cancellazione d’emergenza dietro le quinte</h2>
+        <p>La cancellazione passa per il normale percorso di sblocco, quindi disegnarla sembra uno sblocco qualsiasi. Succedono quattro cose, in quest’ordine.</p>
 
-        <h2 id="restore">Si possono recuperare le foto dopo?</h2>
-        <p>Solo se hai scelto «Solo questo iPhone» e il backup era aggiornato. In quel caso le casseforti sono ancora nel tuo iCloud e la tua sequenza normale le ripristina.</p>
-        <p>Se hai scelto «Questo iPhone e i backup iCloud», niente può recuperarle: né noi né Apple. È proprio lo scopo di questa opzione, ed è per questo che Noxium mostra un avviso e ti chiede di confermare prima di impostarla.</p>
+        <h3>Passo 1: la disegni nella normale schermata di blocco</h3>
+        <p>Non c’è nessun pulsante speciale, gesto o seconda schermata. La sequenza di cancellazione d’emergenza è una sequenza qualsiasi sulla stessa piastra di 5×5 bulloni (25 bulloni), che passa per almeno 6 bulloni, come ogni <a href="/it/features/pattern-lock">sequenza di Noxium</a>. Chi guarda non può distinguerla da quella vera, se non per la forma.</p>
 
-        <h2 id="limits">Da cosa non protegge la cancellazione d’emergenza?</h2>
-        <p>Cancella ciò che si trova in Noxium su questo iPhone. Non può raggiungere nient’altro e non può cambiare ciò che qualcuno sa già.</p>
+        <h3>Passo 2: lo sblocco trova la cassaforte d’emergenza come tutte le altre</h3>
+        <p>Noxium non tiene nessun elenco di quale sequenza apre quale cassaforte. Fa passare ciò che hai disegnato per Argon2id (3 passaggi, 64 MiB di memoria, un salt casuale di 16 byte per installazione) e ottiene una chiave di 32 byte, poi prova quella chiave sull’intestazione di ogni cassaforte dell’iPhone, e continua a provare anche dopo una corrispondenza, così i tempi non rivelano quale cassaforte si è aperta né quante ce ne sono. La cassaforte d’emergenza viene trovata esattamente come la tua cassaforte principale o una cassaforte esca, con lo stesso lavoro di Argon2id (circa mezzo secondo su un iPhone 12, secondo la misura dello sviluppatore). Ogni sblocco riuscito mostra la stessa schermata “Sblocco…” per almeno un giro completo della sua animazione a iride, 2,4 secondi nel codice. La pagina <a href="/features/hidden-vaults">casseforti nascoste</a> (in inglese) spiega perché non c’è nessun elenco di casseforti da trovare.</p>
+
+        <h3>Passo 3: tutte le altre casseforti vengono cancellate</h3>
+        <p>Dato che la cassaforte corrispondente è quella d’emergenza, Noxium cancella tutte le altre casseforti del dispositivo prima di mostrare qualsiasi cosa: la cassaforte principale, ogni cassaforte esca e ogni copia di cassaforte condivisa su questo iPhone. Elimina le loro righe nel database e le cartelle di file cifrati, poi fa pulizia delle cartelle rimaste da importazioni interrotte, dello stato salvato del motore di sincronizzazione iCloud e della cartella temporanea delle copie decifrate. Per ultimo esegue un checkpoint del write-ahead log (WAL) di SQLite, lancia VACUUM per ricostruire il file del database e fa un altro checkpoint. L’opzione secure_delete di SQLite è attiva su ogni connessione, quindi le righe eliminate vengono sovrascritte con zeri invece di restare nelle pagine libere. Tutto questo avviene dietro la stessa schermata “Sblocco…”; con una cassaforte molto grande, eliminare migliaia di file può tenerla visibile un po’ più del solito.</p>
+
+        <h3>Passo 4: la cassaforte d’emergenza diventa la tua cassaforte principale</h3>
+        <p>Poi la cassaforte d’emergenza viene riscritta come una normale cassaforte principale. Il suo ambito di cancellazione torna a “Solo questo iPhone” e Face ID è disattivato per lei. Noxium elimina anche la chiave di Face ID che teneva nel portachiavi di iOS per la cassaforte principale cancellata. Da quel momento, disegnare di nuovo la stessa sequenza apre semplicemente questa cassaforte: non cancella niente, perché non è rimasto nient’altro. La tua vecchia sequenza principale, le sequenze esca e la vecchia frase di recupero non aprono più niente su questo iPhone.</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>Disegna</strong><span>La sequenza d’emergenza, nella solita schermata di blocco.</span></li>
+            <li><strong>Trova</strong><span>La chiave di Argon2id viene provata su ogni intestazione; corrisponde la cassaforte d’emergenza.</span></li>
+            <li><strong>Cancella</strong><span>Righe, file, cartelle, stato di sincronizzazione e file temporanei delle altre casseforti eliminati.</span></li>
+            <li><strong>Compatta</strong><span>Checkpoint e VACUUM del database, con secure_delete attivo.</span></li>
+            <li><strong>Apri</strong><span>La cassaforte d’emergenza si apre come normale cassaforte principale, Face ID disattivato.</span></li>
+          </ol>
+          <figcaption>Cosa fa Noxium 1.3 quando viene disegnata la sequenza di cancellazione d’emergenza, nell’ordine del suo codice.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>Finestre di conferma quando la disegni</dt><dd>0</dd></div>
+          <div><dt>Ambiti di cancellazione tra cui scegliere</dt><dd>2</dd></div>
+          <div><dt>Bulloni nella sequenza più corta</dt><dd>6</dd></div>
+          <div><dt>Piano</dt><dd>Pro</dd></div>
+        </dl>
+
+        <h2 id="shows">Cosa mostra l’interfaccia silenziosa e cosa no</h2>
+
+        <h3>Nessuna conferma, nessun conto alla rovescia, nessun messaggio</h3>
+        <p>Non c’è nessun “Sei sicuro?”, nessuna barra di avanzamento e nessun avviso “Casseforti cancellate”. Una finestra di dialogo direbbe a chi guarda cosa hai appena fatto, e gli darebbe la possibilità di fermarti. Vede il solito caricamento “Sblocco…”, poi una cassaforte.</p>
+
+        <h3>Ma la cassaforte è vuota, e può sembrare strano</h3>
+        <p>La cassaforte d’emergenza si apre vuota. Non puoi riempirla prima, perché è proprio aprirla a far partire la cancellazione. Chi si aspettava di vedere delle foto potrebbe non credere a una cassaforte vuota e apparentemente nuova. Se pensi che sia probabile, una <a href="/it/features/decoy-vault">cassaforte esca</a> piena di foto innocue è spesso la prima risposta migliore, e la nostra guida <a href="/it/guides/what-is-a-decoy-vault">che cos’è una cassaforte esca</a> spiega perché.</p>
+
+        <h3>Lo spazio dell’app in Spazio iPhone diminuisce</h3>
+        <p>I tuoi file cifrati vengono eliminati, quindi lo spazio che Noxium occupa in <span class="path">Impostazioni › Generali › Spazio iPhone</span> scende. Chi sapeva più o meno quanto era grande Noxium, o confronta prima e dopo, può vedere che sono appena spariti molti dati. La cancellazione nasconde cosa c’era. Non nasconde che qualcosa è stato rimosso.</p>
+
+        <h2 id="removed">Cosa viene rimosso, esattamente</h2>
+        <p>Tutto ciò che apparteneva alle altre casseforti su questo iPhone e, solo se l’hai scelto, i loro backup iCloud.</p>
+
+        <h3>Righe del database</h3>
+        <p>Ogni riga di ogni altra cassaforte: elementi (foto, video, Live Photo, note e documenti, compresi gli Eliminati di recente), album, registri delle eliminazioni e la riga della cassaforte con la chiave della cassaforte avvolta e l’involucro della frase di recupero. Il test di Noxium <code>duressErasesEverythingElse</code> riempie una cassaforte principale e una esca, disegna la sequenza d’emergenza e verifica che restino solo le righe e la cartella della cassaforte d’emergenza e che i file del database (file principale, write-ahead log, memoria condivisa) non contengano più gli ID delle casseforti cancellate.</p>
+
+        <h3>File cifrati, cartelle e copie temporanee</h3>
+        <p>La cartella di ogni cassaforte con gli originali cifrati e le miniature sparisce, insieme alle cartelle lasciate da importazioni interrotte e alla cartella temporanea delle copie decifrate. I loro nomi erano già stringhe casuali di 32 caratteri, mai i nomi dei tuoi file.</p>
+
+        <h3>Stato di sincronizzazione e zone iCloud</h3>
+        <p>Lo stato salvato del motore di sincronizzazione viene svuotato a ogni cancellazione. Noxium fa il backup di ogni cassaforte in una sua zona del tuo database privato su iCloud. Quelle zone vengono eliminate solo se in configurazione hai scelto “Questo iPhone e i backup iCloud”. L’eliminazione arriva a iCloud tramite CloudKit di Apple, quindi serve una connessione di rete. Se in quel momento l’iPhone è offline, i backup restano su iCloud almeno finché non si ricollega.</p>
+
+        <h3>La realtà forense</h3>
+        <p>Eliminare un file su una memoria flash non garantisce che ogni vecchia copia fisica venga sovrascritta; la memoria flash sposta i dati, e un’app non può controllarlo. La protezione di Noxium non dipende dalla sovrascrittura. Ogni file era testo cifrato AES-256-GCM sotto una sua chiave di file casuale, avvolta con la chiave della cassaforte. Ogni chiave di cassaforte esisteva sull’iPhone solo avvolta con la sequenza di quella cassaforte (e, per la cassaforte principale, con la tua frase di recupero), più la copia della cassaforte principale nel portachiavi se Face ID era attivo. La cancellazione elimina quelle righe e la copia nel portachiavi, quindi i blocchi flash che sopravvivono sono testo cifrato senza più nessuna chiave sul dispositivo per aprirlo. NIST SP 800-88 Rev. 1 chiama cancellazione crittografica questo modo di sanificare distruggendo le chiavi. Anche una vecchia intestazione di cassaforte sopravvissuta nella flash conterrebbe solo la chiave avvolta, che richiede comunque la tua sequenza.</p>
+
+        <h3>Cosa resta: la copia su iCloud, se l’hai tenuta</h3>
+        <p>Con “Solo questo iPhone”, il tuo <a href="/it/features/encrypted-icloud-backup">backup iCloud cifrato</a> non viene toccato: contiene ancora la chiave avvolta di ogni cassaforte, l’involucro della frase e il salt, quindi la tua sequenza normale o la tua <a href="/it/features/recovery-phrase">frase di recupero</a> lo ripristina. È il senso di questa scelta, e significa anche che i dati non vengono distrutti. Qualcuno con accesso al tuo account iCloud che scopra la tua sequenza potrebbe ripristinarlo anche lui, e le intestazioni del backup mostrano conteggi in chiaro (elementi, album, dimensione totale, nome del dispositivo, una data) senza aprire niente.</p>
+
+        <h2 id="when">Quando usarla e quando no</h2>
+        <p>La cancellazione d’emergenza serve per una sola situazione. Nella maggior parte delle altre è lo strumento sbagliato.</p>
+
+        <h3>Qualcuno ti costringe fisicamente ad aprire Noxium</h3>
+        <p>È fatta per questo: una persona senza alcun diritto sulle tue foto, accanto a te, che può costringerti a sbloccare l’app e guardare. Vede una cassaforte vuota, e le casseforti che voleva non esistono più sul telefono.</p>
+
+        <h3>Non per un telefono perso o rubato</h3>
+        <p>La sequenza funziona solo se viene disegnata sul telefono stesso. Un ladro continua a non conoscere la tua sequenza, e Noxium si blocca appena esce dallo schermo (l’impostazione predefinita). Per inizializzare a distanza un iPhone perso, usa gli strumenti di Apple. Stai vendendo un telefono? Leggi <a href="/guides/wipe-iphone-before-selling">come inizializzare un iPhone prima di venderlo</a> (in inglese).</p>
+
+        <h3>Non alla frontiera né con la polizia</h3>
+        <p>In molti paesi, cancellare dati dopo che la polizia o gli agenti di frontiera li hanno chiesti può essere di per sé un reato. La cancellazione d’emergenza è pensata contro la coercizione da parte di persone che non hanno alcun diritto legale sulle tue foto, non per disobbedire a un ordine legittimo. Informati sulle regole prima di viaggiare, e valuta di lasciare le foto delicate fuori dal telefono. Questa pagina è un’informazione generale, non una consulenza legale.</p>
+
+        <h3>Quando una cassaforte esca è la risposta migliore</h3>
+        <p>Se è probabile che la persona torni o dubiti di una cassaforte vuota, una cassaforte esca con foto credibili conserva la tua cassaforte vera e le dà qualcosa da vedere. Puoi impostarle entrambe: una cassaforte esca per le pressioni di tutti i giorni, la sequenza d’emergenza per il caso peggiore.</p>
+
+        <h2 id="setup">Come configurarla</h2>
+        <p>Apri la tua cassaforte principale e vai in <span class="path">Impostazioni › Casseforti › Sequenza di cancellazione d’emergenza</span>. Serve Noxium Pro. La riga dice “Apre una cassaforte innocua e cancella le altre”.</p>
+
+        <h3>Passo 1: leggi il foglio</h3>
+        <p>Il foglio si apre con: “Se qualcuno ti costringe ad aprire Noxium, disegna invece questa sequenza. Apre una nuova cassaforte vuota e cancella di nascosto tutte le casseforti su questo iPhone, compresa quella in cui ti trovi. L’operazione non può essere annullata.”</p>
+
+        <h3>Passo 2: scegli cosa viene cancellato</h3>
+        <p>In “Cosa viene cancellato” scegli un’opzione:</p>
         <ul>
-          <li><strong>Copie fuori da Noxium.</strong> Le foto ancora nel rullino, in Eliminati di recente, in Foto di iCloud, in un backup sul computer o in un’app di messaggistica non vengono toccate.</li>
-          <li><strong>I backup iCloud, per impostazione predefinita.</strong> Con «Solo questo iPhone», i backup cifrati restano nel tuo iCloud. Sono illeggibili senza la tua sequenza, ma esistono.</li>
-          <li><strong>Una cassaforte vuota può sembrare strana.</strong> Chi si aspettava di vedere delle foto potrebbe non credere a un Noxium vuoto. Una <a href="/it/features/decoy-vault">cassaforte esca</a> piena di foto innocue è spesso la prima risposta migliore.</li>
-          <li><strong>Chi conosce la funzione.</strong> La cancellazione d’emergenza di Noxium è pubblica, anche su questa pagina.</li>
-          <li><strong>Tutto ciò che è già stato copiato.</strong> Se qualcuno ha copiato dei file o fotografato lo schermo in precedenza, cancellare ora non lo annulla.</li>
-          <li><strong>La legge.</strong> In molti paesi, cancellare dati dopo che la polizia o gli agenti di frontiera li hanno richiesti può essere di per sé un reato. La cancellazione d’emergenza serve contro la coercizione di persone che non hanno alcun diritto sulle tue foto, non per disobbedire a un ordine legittimo. Questa pagina è un’informazione generale, non una consulenza legale.</li>
+          <li><span class="path">Solo questo iPhone</span>: “Consigliato. I backup iCloud restano, quindi potrai ripristinare in seguito con la tua sequenza normale.” È l’opzione predefinita.</li>
+          <li><span class="path">Questo iPhone e i backup iCloud</span>: “Elimina anche i backup iCloud delle altre casseforti. Non sarà possibile recuperarli.” Se la scegli compare un avviso: “Attenzione: con questa scelta, disegnare la sequenza di cancellazione d’emergenza elimina le foto per sempre, ovunque.”</li>
         </ul>
 
+        <h3>Passo 3: conferma e disegna</h3>
+        <p>Attiva “Ho capito che la sequenza di cancellazione d’emergenza elimina definitivamente le altre casseforti”. Solo allora <span class="path">Disegna sequenza di cancellazione d’emergenza</span> diventa disponibile. Disegna una sequenza che passi per almeno 6 bulloni. Una sequenza che apre già un’altra cassaforte su questo iPhone viene rifiutata. Quando è salvata, Noxium mostra “Sequenza di cancellazione d’emergenza impostata”.</p>
+
+        <h3>Passo 4: adatta il resto della configurazione</h3>
+        <p>Se hai scelto “Solo questo iPhone”, controlla in <span class="path">Impostazioni › Backup iCloud</span> che il backup sia aggiornato, perché è da lì che recuperi le tue foto. Poi pensa a Face ID. Con Face ID attivo, Noxium lo chiede appena compare la schermata di blocco, e Face ID apre sempre e solo la cassaforte principale. Chi ti mette il telefono davanti al viso può aprire la tua cassaforte vera prima che tu disegni qualcosa. Se la cancellazione d’emergenza fa parte del tuo piano, valuta di disattivare l’interruttore di Face ID in <span class="path">Impostazioni › Blocco</span>.</p>
+
+        <div class="callout is-warn">
+          <span class="callout-title">Non si torna indietro</span>
+          <p>Non provarla. Disegnare la sequenza d’emergenza cancella davvero le tue casseforti, senza conferma e senza cestino. Esercitati con la forma su carta. Se hai tenuto i backup iCloud ed erano aggiornati, puoi recuperare le casseforti: nella cassaforte che ti è rimasta, vai in <span class="path">Impostazioni › Backup iCloud › Ripristina da iCloud</span> e disegna la sequenza della cassaforte da recuperare, oppure tocca “Usa frase di recupero”. Se hai scelto “Questo iPhone e i backup iCloud”, niente può riportarle indietro: né noi, né Apple.</p>
+        </div>
+        <p>Dopo una cancellazione, la cassaforte che ti resta non ha una frase di recupero sua. Se continui a usarla, creane una in <span class="path">Impostazioni › Frase di recupero</span>.</p>
+
+        <h2 id="limits">Da cosa non protegge la cancellazione d’emergenza?</h2>
+        <p>Cancella ciò che è in Noxium su questo iPhone, nient’altro.</p>
+        <ul>
+          <li><strong>Copie fuori da Noxium.</strong> Le foto nel rullino, in Foto di iCloud, in un backup sul computer o in un’app di chat non vengono toccate.</li>
+          <li><strong>Backup iCloud, per impostazione predefinita.</strong> Con “Solo questo iPhone”, i backup cifrati restano nel tuo iCloud e si possono ripristinare con la tua sequenza o la tua frase.</li>
+          <li><strong>Face ID.</strong> Con Face ID attivo, una scansione del volto apre la cassaforte principale, mai quella d’emergenza.</li>
+          <li><strong>Chi conosce la funzione.</strong> La cancellazione d’emergenza è pubblica, anche su questa pagina. Una persona determinata può chiedere “l’altra sequenza”.</li>
+          <li><strong>Ciò che è già stato copiato.</strong> Se qualcuno ha già fatto un’immagine del telefono, copiato file o fotografato lo schermo, cancellare adesso non lo annulla.</li>
+          <li><strong>Che Noxium è installata.</strong> L’app resta sul telefono e apre comunque una cassaforte.</li>
+          <li><strong>La legge.</strong> Cancellare dati richiesti dalle autorità può essere un reato. Vedi <a href="#when">quando non usarla</a>.</li>
+        </ul>
+        <p>Per il quadro completo di cosa conserva ogni livello, vedi <a href="/features/security-architecture">l’architettura di sicurezza di Noxium</a> (in inglese).</p>
+
         <h2 id="plans">È gratis o Pro?</h2>
-        <p>La cancellazione d’emergenza fa parte di Noxium Pro. Il piano gratuito include 1 cassaforte esca, che aiuta in molte delle stesse situazioni.</p>
-        <p>Pro aggiunge anche elementi illimitati, sincronizzazione iPhone e iPad, icone app personalizzate, sequenze album e <a href="/features/shared-vaults">casseforti condivise</a>. Vedi i <a href="/#pricing">prezzi</a>.</p>
+        <p>La cancellazione d’emergenza fa parte di Noxium Pro: 2,99 € a settimana, 19,99 € all’anno (1,66 € al mese) oppure 44,99 € una tantum. Il piano gratuito include 1 cassaforte esca, che aiuta in molte situazioni simili.</p>
+        <p>Pro aggiunge anche elementi illimitati, sincronizzazione iPhone e iPad, icone app personalizzate, sequenze per album e <a href="/features/shared-vaults">casseforti condivise</a> (in inglese). Vedi i <a href="/#pricing">prezzi</a>.</p>
 
         <div class="cta-card">
-          <p class="cta-card-title">L’ultima risorsa che speri di non usare mai</p>
-          <p>Una sequenza apre una cassaforte vuota e cancella il resto. Sei tu a scegliere se i backup iCloud restano.</p>
+          <p class="cta-card-title">Un’ultima risorsa che speri di non usare mai</p>
+          <p>Una sequenza apre una cassaforte vuota e cancella il resto. Scegli tu se i backup iCloud restano.</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="Unisciti alla beta" data-label-live="Scarica dall’App Store">Scarica dall’App Store</a>
           <!-- build:status -->
           <span class="release-status">Disponibile sull’App Store per iPhone e iPad.</span>
@@ -335,26 +422,42 @@
         <h2 id="faq">Domande frequenti</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Cos’è una cancellazione antipanico in una cassaforte per foto?</span></span></summary>
-            <div class="faq-body"><p>Un codice o una sequenza che elimina il contenuto della cassaforte invece di aprirlo. In Noxium apre una cassaforte vuota e cancella tutte le altre casseforti sull’iPhone.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Che cos’è una cancellazione antipanico in una cassaforte per foto?</span></span></summary>
+            <div class="faq-body"><p>Un codice o una sequenza di coercizione che elimina il contenuto della cassaforte invece di aprirlo. In Noxium apre una cassaforte vuota e cancella tutte le altre casseforti sull’iPhone, senza alcun messaggio.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>La cancellazione d’emergenza elimina il mio backup iCloud?</span></span></summary>
-            <div class="faq-body"><p>Solo se durante la configurazione hai scelto «Questo iPhone e i backup iCloud». La scelta consigliata, «Solo questo iPhone», conserva i backup così potrai ripristinare in seguito.</p></div>
+            <div class="faq-body"><p>Solo se in configurazione hai scelto “Questo iPhone e i backup iCloud”. La scelta consigliata, “Solo questo iPhone”, conserva i backup, così potrai ripristinare in seguito con la tua sequenza normale.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Noxium mostra qualcosa quando viene disegnata la sequenza di cancellazione?</span></span></summary>
-            <div class="faq-body"><p>No. Apre una cassaforte vuota dall’aspetto normale, senza messaggi, conti alla rovescia o conferme.</p></div>
+            <div class="faq-body"><p>No. Mostra la stessa schermata “Sblocco…” di qualsiasi cassaforte, poi una cassaforte vuota, senza messaggi, conto alla rovescia o conferme.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Posso mettere prima delle foto nella cassaforte d’emergenza?</span></span></summary>
+            <div class="faq-body"><p>No. È proprio l’apertura della cassaforte d’emergenza a far partire la cancellazione, quindi la prima volta che si apre è sempre vuota. Per una cassaforte con foto innocue, usa una cassaforte esca.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Posso annullare una cancellazione d’emergenza?</span></span></summary>
             <div class="faq-body"><p>Non sull’iPhone. Se i backup iCloud sono stati conservati ed erano aggiornati, la tua sequenza normale li ripristina; altrimenti le casseforti sono perse per sempre.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Dovrei usarla a una frontiera?</span></span></summary>
-            <div class="faq-body"><p>Fai attenzione. In molti paesi cancellare dati dopo che gli agenti li hanno richiesti può essere un reato. Informati sulle regole del luogo in cui vai prima di partire, e valuta piuttosto di non tenere foto delicate sul telefono.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Dovrei usarla alla frontiera?</span></span></summary>
+            <div class="faq-body"><p>Attenzione. In molti paesi, cancellare dati dopo che gli agenti li hanno chiesti può essere un reato. Leggi le regole del paese in cui vai prima di partire, e valuta piuttosto di lasciare le foto delicate fuori dal telefono.</p></div>
           </details>
         </div>
+
+        <h2 id="sources">Fonti</h2>
+        <ul>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/88/r1/final">NIST SP 800-88 Rev. 1, Guidelines for Media Sanitization</a>: descrive la cancellazione crittografica, che sanifica un supporto cifrato distruggendone le chiavi. Ritirato il 26 settembre 2025 e sostituito dalla Rev. 2. Verificato il 6 dicembre 2026.</li>
+          <li><a href="https://www.sqlite.org/pragma.html#pragma_secure_delete">SQLite, PRAGMA secure_delete</a>: se è attivo, SQLite sovrascrive con zeri il contenuto eliminato; VACUUM è l’altro modo per evitare tracce forensi. Verificato il 6 dicembre 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/fips/197/final">FIPS 197, Advanced Encryption Standard (AES)</a>: il cifrario AES con cui vengono cifrati i file di Noxium. Verificato il 6 dicembre 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D, Galois/Counter Mode (GCM)</a>: la modalità autenticata usata per i file e per avvolgere le chiavi. Verificato il 6 dicembre 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2</a>: la funzione che richiede molta memoria e trasforma una sequenza in una chiave. Verificato il 6 dicembre 2026.</li>
+          <li><a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web">Apple Platform Security, Data Protection classes</a>: cosa significano le classi “Complete Protection” e “Protected Until First User Authentication” usate per i file e il database di Noxium. Verificato il 6 dicembre 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>Come è stata fatta questa pagina: scritta con l’aiuto dell’IA, poi verificata sul codice dell’app e sulle fonti qui sopra da Inertia Projects, che sviluppa Noxium.</em></p>
 
         <p><em>Qualcosa di sbagliato o superato? Scrivi a <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> e lo correggeremo.</em></p>
       </article>
@@ -363,12 +466,16 @@
         <nav class="toc" aria-label="Indice">
           <p class="toc-title">In questa pagina</p>
           <ol>
+            <li><a href="#what">Cos’è una password di coercizione</a></li>
             <li><a href="#how">Come funziona</a></li>
+            <li><a href="#shows">Cosa mostra</a></li>
+            <li><a href="#removed">Cosa viene rimosso</a></li>
+            <li><a href="#when">Quando usarla</a></li>
             <li><a href="#setup">Configurarla</a></li>
-            <li><a href="#restore">Recuperare le foto</a></li>
             <li><a href="#limits">Da cosa non protegge</a></li>
             <li><a href="#plans">Gratis o Pro</a></li>
             <li><a href="#faq">Domande frequenti</a></li>
+            <li><a href="#sources">Fonti</a></li>
           </ol>
         </nav>
         <!-- build:related -->

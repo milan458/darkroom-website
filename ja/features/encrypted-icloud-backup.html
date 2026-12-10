@@ -49,7 +49,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="ja_JP">
   <meta property="article:published_time" content="2026-11-23">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-09">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="写真保管庫の暗号化 iCloud バックアップ：Noxium">
   <meta name="twitter:description" content="Noxium は保管庫の暗号化コピーを自分の iCloud にバックアップ。何が送られるか、新しい iPhone での復元方法、できないこと。">
@@ -118,7 +118,7 @@
         "mainEntityOfPage": "https://getnoxium.app/ja/features/encrypted-icloud-backup",
         "image": "https://getnoxium.app/assets/guides/noxium-backup.jpg",
         "datePublished": "2026-11-23",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-09",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -165,7 +165,7 @@
             "name": "写真保管庫アプリは iCloud にバックアップする？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "するものもあれば、独自のクラウドを使うもの、写真を iPhone の中だけに置くものもあります。頼る前に、そのアプリの設定やヘルプページを確認しましょう。Noxium は、先に iPhone 上で暗号化したうえで、あなた自身の iCloud にバックアップします。"
+              "text": "するものもあれば、独自のクラウドを使うもの、写真を iPhone の中だけに置くものもあります。頼る前に確認しましょう。Noxium は、先に iPhone 上で暗号化したうえで、あなた自身の iCloud にバックアップします。"
             }
           },
           {
@@ -173,7 +173,7 @@
             "name": "保管庫の写真が iCloud 写真に表示される？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "いいえ。Noxium のバックアップは CloudKit を通じて iCloud 写真とは別に保存され、暗号化されています。Apple の「非表示」アルバムは事情が違います。 iPhone の「非表示」アルバムは本当にプライベート？ を参照してください。"
+              "text": "いいえ。Noxium のバックアップは CloudKit を通じて、iCloud 写真のライブラリとは別に保存され、暗号化されています。Apple の「非表示」アルバムは事情が違います。 iPhone の「非表示」アルバムは本当にプライベート？ を参照してください。"
             }
           },
           {
@@ -181,7 +181,7 @@
             "name": "バックアップは iCloud ストレージを使う？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "はい。Apple の CloudKit ドキュメントによると、App のプライベートデータベースのデータは iCloud ストレージの容量に含まれます。"
+              "text": "はい。Apple の CloudKit のドキュメントによると、App のプライベートデータベースにあるデータは iCloud ストレージの容量に含まれます。Noxium の使用量は 設定 › iCloud バックアップ で確認できます。"
             }
           },
           {
@@ -189,7 +189,7 @@
             "name": "別の Apple アカウントで復元できる？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "いいえ。バックアップは、それを作成した Apple アカウントのプライベートな iCloud にあるので、新しい iPhone はそのアカウントでサインインしている必要があります。"
+              "text": "いいえ。バックアップは、それを作った Apple アカウントのプライベートな iCloud にあるので、新しい iPhone はそのアカウントでサインインしている必要があります。"
             }
           },
           {
@@ -197,7 +197,15 @@
             "name": "「高度なデータ保護」は必要？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Noxium のバックアップには必要ありません。どちらにしてもアップロード前に暗号化されるからです。それでも、写真やデバイスのバックアップなど、iCloud のほかのデータのためにオンにする価値はあります。"
+              "text": "Noxium のバックアップには不要です。どちらにしてもアップロード前に暗号化されるからです。それでも、写真やデバイスのバックアップなど、iCloud のほかのデータのためにオンにする価値はあります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apple アカウントのパスワードを知る人は保管庫を見られる？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "直接は見られません。見つかるのは暗号化されたレコードと包まれた鍵です。その鍵に対してオフラインでパターンを試すことはできますが、Argon2id で 1 回ごとの試行が遅くなるので、締め出せるかどうかは長く不規則なパターンにかかっています。アカウントは 2 ファクタ認証で守りましょう。"
             }
           }
         ]
@@ -264,80 +272,144 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>機能</p>
         <h1>暗号化 iCloud バックアップ：保管庫はあなたの iCloud に、ほかの誰にも読めない形で</h1>
         <!-- build:byline -->
-        <p class="byline"><span>著者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>公開日：<time datetime="2026-11-23">2026年11月23日</time></span><span aria-hidden="true">·</span><span>最終更新日：<time datetime="2026-12-03">2026年12月3日</time></span></p>
+        <p class="byline"><span>著者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>公開日：<time datetime="2026-11-23">2026年11月23日</time></span><span aria-hidden="true">·</span><span>最終更新日：<time datetime="2026-12-09">2026年12月9日</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">結論</span>
-          <p>はい、Noxium は iCloud にバックアップします。保管庫の暗号化コピーはあなた自身のプライベートな iCloud（CloudKit）に保存され、iPhone から出ていくのは暗号化されたデータだけです。新しい iPhone ではパターンを描くと保管庫が復元されます。バックアップと復元は無料プランに含まれます。パターンを忘れ、復元フレーズもなくした場合は、誰もバックアップを開けません。</p>
+          <p>はい、Noxium は iCloud にバックアップします。しかも、アップロードの前に iPhone 上ですべてを暗号化します。ファイルは AES-256-GCM で封印され、保管庫の鍵はパターンから作った鍵で包んだ形でしか送られず、コピーは Apple の CloudKit を通じて、あなた自身のプライベートな iCloud データベースに置かれます。新しい iPhone では、パターンを描くか復元フレーズを入力すれば保管庫が復元されます。バックアップと復元は無料プランに含まれます。パターンと復元フレーズの両方をなくすと、誰もバックアップを開けません。</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>私たちが開発する写真保管庫 Noxium は、保管庫の暗号化コピーをあなた自身のプライベートな iCloud にバックアップします。iPhone から出ていくのは、いつも暗号化されたデータだけです。このページは、プライベートなままの iCloud バックアップがある写真保管庫を探している人に向けて、何がアップロードされるか、Apple 自身の iCloud バックアップとどう違うか、新しい iPhone での復元方法、そしてバックアップにできないことを説明します。</p>
+        <p>私たちが開発する写真保管庫 Noxium は、保管庫の暗号化コピーをあなた自身のプライベートな iCloud にバックアップします。iPhone から出ていくのは、暗号化されたデータと、暗号化されていない管理用フィールドの短いリストだけで、このページではその両方を示します。プライベートなままの iCloud バックアップが欲しく、その中身を確かめたい人に向けて、何がアップロードされるか、それでも誰が攻撃しうるか、新しい iPhone での復元方法を説明します。</p>
 
-        <h2 id="how">Noxium の暗号化バックアップのしくみは？</h2>
-        <p>Noxium はまず iPhone 上ですべてを暗号化し、その暗号化データを Apple の CloudKit を通じてあなた自身の iCloud に保存します。間に Noxium のアカウントや Noxium のサーバはありません。</p>
-        <ol class="steps">
-          <li><strong>まず暗号化。</strong>写真、ビデオ、メモと、その名前・日付・場所は、パターンから作られる鍵を使い、デバイス上で AES-256-GCM により暗号化されます（<a href="/ja/features/on-device-encryption">デバイス上の暗号化</a>を参照）。</li>
-          <li><strong>プライベートな iCloud にアップロード。</strong>暗号化されたデータは CloudKit に送られます。Apple のドキュメントによると、App のプライベートデータベースは 1 つの iCloud アカウントに属し、デフォルトではそのユーザだけがアクセスできます。App の開発者は、Apple の開発者ツールでそのデータを見ることができません（<a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase" rel="noopener">CloudKit privateCloudDatabase</a>）。</li>
-          <li><strong>パターンで復元。</strong>新しい iPhone でパターンを描くと、保管庫が復元されます。パターンはどこにも保存されないので、iCloud に送られることもありません。</li>
-        </ol>
-        <p>つまりバックアップは 2 層で守られています。Apple による iCloud アカウントの保護と、Apple が鍵を持たない Noxium の暗号化です。Apple に対してさえ写真をプライベートに保つのは、2 層目のほうです。</p>
-        <figure class="shot">
-          <img src="/assets/guides/noxium-backup.jpg" alt="Noxium の iCloud バックアップ設定画面：写真、ビデオ、メモ、アルバムがバックアップ済みと表示され、「iPhone で暗号化されてから、自分の iCloud にプライベートにバックアップされます。」という一文がある" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>iPhone から出ていくのは暗号化されたデータだけ。保存先はあなた自身のプライベートな iCloud です。</figcaption>
+        <h2 id="what-is">「iCloud に送る前に暗号化」とはどういう意味？</h2>
+        <p>アプリが、何かをアップロードする前に、クラウド事業者が決して受け取らない鍵を使って、デバイス上でデータを暗号化するという意味です。「iCloud 上で暗号化」は別の、より弱い約束です。データは暗号化されていても、鍵を事業者が持っている場合があります。</p>
+        <p>Apple の iCloud データセキュリティの概要では、3 つのレベルが説明されています（<a href="https://support.apple.com/ja-jp/102651" rel="noopener">Apple サポート 102651</a>）。</p>
+        <h3>標準のデータ保護</h3>
+        <p>初期設定です。データは転送中も Apple のサーバ上でも暗号化されますが、iCloud バックアップと写真の鍵は Apple のデータセンターに保管されます。そのため Apple はデータの復旧を手伝うことができ、復号することもできます。サードパーティ App のデータは、転送中もサーバ上も常に暗号化されています。</p>
+        <h3>高度なデータ保護</h3>
+        <p>「高度なデータ保護」をオンにすると、iCloud バックアップと写真を含む 25 のデータカテゴリがエンドツーエンドで暗号化され、鍵はあなたの信頼できるデバイスにだけ置かれます。Apple によると、オンにした場合、サードパーティ App の CloudKit の暗号化されたフィールドとアセットもエンドツーエンドで暗号化されます。</p>
+        <h3>アップロード前に暗号化</h3>
+        <p>アプリが CloudKit に渡す前に、自分でデータを暗号化することもできます。そうすれば、保護はどの iCloud 設定を選んだかに左右されません。Noxium はこの方式です。写真はパターンから作られる鍵で iPhone 上で封印されるので、「高度なデータ保護」のオン・オフにかかわらず、Apple が受け取るのは鍵を持たないデータです。</p>
+        <p>ここが iCloud バックアップや iCloud 写真との違いです。標準のデータ保護では、それらの鍵は Apple が持っていますが、Noxium のバックアップの鍵は持っていません。それでも、iCloud のほかのデータのために「高度なデータ保護」をオンにする価値はあります。ほかの保管庫アプリとの比較は<a href="/guides/do-photo-vault-apps-back-up-to-icloud">写真保管庫アプリは iCloud にバックアップされる？</a>（英語）をご覧ください。</p>
+
+        <h2 id="how">内部のしくみ</h2>
+        <p>バックアップは 4 つの部品でできています。暗号化されたファイル、プライベートな CloudKit データベース、包まれた保管庫の鍵、キーリングのレコードです。全体の構成は <a href="/features/security-architecture">Noxium のセキュリティアーキテクチャ</a>（英語）で説明しています。</p>
+
+        <h3>ステップ 1：各ファイルを iPhone 上で暗号化</h3>
+        <p>写真、ビデオ、Live Photos、メモ、書類の 1 つずつに、ランダムなファイル鍵が割り当てられます。ファイルは Apple の CryptoKit を使い、AES-256-GCM で 1 MiB ずつのチャンクに分けて暗号化されます。各チャンクには固有のノンスと 16 バイトのタグがあり、チャンクの位置と最後のチャンクかどうかを示すフラグが組み込まれているので、チャンクの並べ替え、削除、切り詰めは気づかれずには行えません。サムネールには、ファイル鍵から HKDF-SHA256 で導出した鍵を使います。ファイル鍵は保管庫の鍵で包まれ、項目の暗号化された詳細情報の中に、名前・日付・場所と並んで入っています。詳しくは<a href="/ja/features/on-device-encryption">デバイス上の暗号化</a>をご覧ください。</p>
+
+        <h3>ステップ 2：暗号化されたレコードをプライベートな CloudKit データベースへ</h3>
+        <p>Noxium は Apple の CloudKit を通じて、あなたの iCloud アカウントのプライベートデータベースにアップロードします。Apple のドキュメントによると、プライベートデータベースにはデフォルトでユーザ本人しかアクセスできず、そのデータは開発者ポータルに表示されず、あなたの iCloud ストレージを消費します（<a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase" rel="noopener">Apple CloudKit ドキュメント</a>）。保管庫ごとに専用の CloudKit ゾーンがあり、ヘッダレコード 1 つ、アルバムごとに 1 つ、項目ごとに 1 つのレコードが入り、暗号化されたファイルとサムネールはアセットとして添付されます。間に Noxium のアカウントやサーバはありません。また、バックアップは暗号文しか扱わないので、待機中のアップロードは保管庫がロックされたあとも続きます。</p>
+
+        <h3>ステップ 3：保管庫の鍵は包んだ形でしか送られない</h3>
+        <p>保管庫ごとに、ランダムな 256 ビットの保管庫の鍵があります。パターンは Argon2id（libsodium）に、3 パス、64 MiB のメモリ、ランダムな 16 バイトのソルトで通され、32 バイトのパターン鍵になります。このパターン鍵が AES-256-GCM で保管庫の鍵を包み、包まれたコピーだけが保管庫のヘッダレコードに入ります。メイン保管庫のヘッダには、同じ鍵をもう 1 つ包んだものも入っています。こちらはあなたの<a href="/ja/features/recovery-phrase">復元フレーズ</a>から、同じ Argon2id の設定で作られます。包みはそれぞれ用途に結びつけられているので、包まれた鍵を別の役割に差し替えることはできません。パターンもフレーズも、iPhone にも iCloud にも保存されません。</p>
+
+        <h3>ステップ 4：キーリングで新しい iPhone が鍵を作り直す</h3>
+        <p>Argon2id で同じ鍵を得るには、同じソルトと同じ設定が必要です。そのため Noxium は、このインストールのソルト、Argon2id の設定、フォーマットのバージョンを記録した小さなキーリングのレコードを iCloud に置きます。各保管庫のヘッダにも、それぞれのソルトと設定が入っています。新しい iPhone では、Noxium がそれらを読み、パターンをもう一度 Argon2id に通して、その結果を iCloud 内のすべてのヘッダで試します。包みが開いたヘッダの保管庫が復元されます。</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>iPhone で暗号化</strong><span>1 MiB のチャンクごとに AES-256-GCM、項目ごとにランダムな鍵</span></li>
+            <li><strong>保管庫の鍵を包む</strong><span>パターンから Argon2id で作った鍵で包み、復元フレーズからもう 1 つ包む</span></li>
+            <li><strong>CloudKit にアップロード</strong><span>あなたのプライベートな iCloud データベース、保管庫ごとに 1 ゾーン</span></li>
+            <li><strong>復元</strong><span>キーリングのソルトとパターンで鍵を作り直し、ヘッダを開く</span></li>
+          </ol>
+          <figcaption>写真から iCloud までのあいだに起きること。アップロードされるのは暗号文、包まれた鍵、下記の管理用フィールドだけです。</figcaption>
         </figure>
 
-        <h2 id="what">iCloud に送られるもの、送られないものは？</h2>
-        <p>送られるのは暗号化されたデータだけです。項目ごとに見ると、次のとおりです。</p>
+        <dl class="stats">
+          <div><dt>ファイルの暗号化</dt><dd>AES-256-GCM</dd></div>
+          <div><dt>チャンクのサイズ</dt><dd>1 MiB</dd></div>
+          <div><dt>Argon2id の 1 回あたりのメモリ</dt><dd>64 MiB</dd></div>
+          <div><dt>包まずにアップロードされる鍵</dt><dd>0</dd></div>
+        </dl>
+
+        <figure class="shot">
+          <img src="/assets/guides/noxium-backup.jpg" alt="Noxium の iCloud バックアップ設定画面。写真、ビデオ、メモ、アルバムがバックアップ対象として示され、「iPhone で暗号化されてから、自分の iCloud にプライベートにバックアップされます。」という一文がある" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>バックアップは設定時に案内され、オフにしない限りオンのままです。</figcaption>
+        </figure>
+
+        <h2 id="uploaded">iCloud に送られるもの、送られないものは？</h2>
+        <p>コンテンツと、それを説明する情報はすべて暗号化されます。暗号化されないフィールドもいくつかあります。鍵がなくてもレコードを並べ替え、サイズを把握し、同期するために、アプリが必要とするからです。</p>
         <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="up-caption">
           <table class="data-table">
             <caption id="up-caption">Noxium のバックアップがプライベートな iCloud に保存するもの</caption>
             <thead><tr><th scope="col">データ</th><th scope="col">iCloud に保存？</th></tr></thead>
             <tbody>
-              <tr><th scope="row">写真、ビデオ、メモ</th><td>はい。先に iPhone 上で暗号化</td></tr>
-              <tr><th scope="row">名前、日付、場所</th><td>はい。先に iPhone 上で暗号化</td></tr>
-              <tr><th scope="row">暗号化されていないもの</th><td>いいえ。デバイスから出るのは暗号化されたデータだけ</td></tr>
-              <tr><th scope="row">パターン</th><td>いいえ。どこにも保存されません</td></tr>
-              <tr><th scope="row">顔のデータ（Face ID）</th><td>いいえ。Apple によると、デバイスの外に出ることはありません</td></tr>
+              <tr><th scope="row">写真、ビデオ、Live Photos、書類、サムネール</th><td>はい。先に iPhone 上で暗号化</td></tr>
+              <tr><th scope="row">名前、日付、場所、アルバム名、メモの本文</th><td>はい。暗号化済み</td></tr>
+              <tr><th scope="row">保管庫がメイン保管庫かおとり保管庫か</th><td>はい。保管庫の詳細情報の中で暗号化</td></tr>
+              <tr><th scope="row">保管庫の鍵</th><td>はい。パターンの鍵（および復元フレーズの鍵）で包んだ形のみ</td></tr>
+              <tr><th scope="row">ソルトと Argon2id の設定</th><td>はい。平文（復元に必要）</td></tr>
+              <tr><th scope="row">項目の種類、バイト数、位置、変更日時と削除日時</th><td>はい。平文</td></tr>
+              <tr><th scope="row">保管庫ごとの項目数、アルバム数、合計バイト数</th><td>はい。平文</td></tr>
+              <tr><th scope="row">デバイス名</th><td>はい。平文</td></tr>
+              <tr><th scope="row">パターンと復元フレーズ</th><td>いいえ。どこにも保存されません</td></tr>
+              <tr><th scope="row">Face ID の鍵と顔のデータ</th><td>いいえ</td></tr>
             </tbody>
           </table>
         </div>
-        <p>Face ID の行は、私たちではなく Apple のルールです。Apple は、Face ID のデータはデバイスの外に出ず、iCloud などにバックアップされることもないとしています（<a href="https://support.apple.com/ja-jp/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>）。</p>
+        <h3>平文のフィールドの詳細</h3>
+        <p>各項目のレコードには、種類（写真、ビデオ、Live Photos、メモ、書類）、バイト数、並び順の位置、入っているアルバムのランダムな ID、最終変更の日時、そして「最近削除した項目」にある場合は削除の日時が含まれます。アルバムのレコードには、親アルバムのランダムな ID と位置が含まれます。各保管庫のヘッダには、項目数（メモは含まない）、アルバム数、合計バイト数、日時、デバイス名が含まれます。デバイス名は、iOS 16 以降の iOS がアプリに渡す「iPhone」のような汎用の名前です。Noxium は、あなたが iPhone に付けた名前を読むための Apple の権限を持っていないからです（<a href="https://developer.apple.com/documentation/uikit/uidevice/name" rel="noopener">Apple UIDevice name</a>）。</p>
+        <h3>平文のフィールドからわかること</h3>
+        <p>生のレコードを読んだ人には、どのくらいの量を保存しているか、写真に対してビデオがいくつあるか、いつ追加したかがおおよそわかります。保管庫ごとにゾーンが分かれているので、バックアップされた保管庫の数も数えられます。ただし、どれがおとりかはわからず、名前も日付も読めず、1 ピクセルも見えません。Noxium 自身の復元画面は合計値しか表示しないので、その数を明かしません。2 つ目の保管庫があること自体を隠したいなら、先に<a href="/features/hidden-vaults">隠し保管庫</a>（英語）をお読みください。</p>
+        <h3>iPhone に残るもの</h3>
+        <p>Face ID をオンにすると、メイン保管庫の鍵は iOS のキーチェーンに「このデバイスのみ」の項目として保存されるので、iCloud と同期されることはありません。Face ID のデータそのものは、デバイスの外に出ることはありません（<a href="https://support.apple.com/ja-jp/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>）。</p>
 
-        <h2 id="icloud">iCloud バックアップや iCloud 写真とどう違う？</h2>
-        <p>標準の iCloud バックアップと iCloud 写真の鍵は、Apple が持っています。Noxium のバックアップの鍵は、Apple にはありません。</p>
-        <p>Apple の iCloud データセキュリティの概要によると、標準のデータ保護では、iCloud バックアップと写真は転送中も Apple のサーバ上でも暗号化されますが、鍵は Apple が保管しています。エンドツーエンドで暗号化されるのは、「高度なデータ保護」をオンにしたときだけです。同じページには、CloudKit 内のサードパーティ App のデータは転送中とサーバ上で暗号化され、「高度なデータ保護」をオンにすると CloudKit の暗号化されたフィールドとアセットがエンドツーエンドで暗号化される、とも書かれています（<a href="https://support.apple.com/ja-jp/102651" rel="noopener">Apple サポート：iCloud データセキュリティの概要</a>）。</p>
-        <p>Noxium はどちらの設定にも左右されません。データはアップロード前に iPhone 上で暗号化されるため、「高度なデータ保護」のオン・オフにかかわらず、Apple が受け取るのは読めないデータだけです。それでも、iCloud のほかのデータのために「高度なデータ保護」をオンにする価値はあります。</p>
+        <h2 id="apple">Apple が復号できないのはなぜ？ 誰なら試せる？</h2>
+        <p>鍵が使える形で Apple に届くことがないからです。ファイル鍵はすべて保管庫の鍵で包まれ、保管庫の鍵は、パターンを描いているあいだだけ存在する鍵で包んだ形でしかアップロードされません。</p>
+        <h3>正直に言うと：オフラインでの推測</h3>
+        <p>包まれた保管庫の鍵、ソルト、Argon2id の設定は、新しい iPhone が必要とするため、すべて iCloud にあります。つまり、たとえば Apple アカウントに入り込んでその生のレコードを手に入れた人は、自分のコンピュータで、包まれた鍵に対してパターンを試せます。アプリ内の待ち時間（5 回間違えると 30 秒、10 回で 5 分、15 回で 30 分）は、そこでは効きません。それでも効くのが Argon2id です。1 回の推測ごとに 64 MiB のメモリを 3 パス使う必要があり、Argon2 の標準はこれをメモリハード関数と説明しています（<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>）。</p>
+        <h3>パターンの長さが重要な理由</h3>
+        <p>Argon2id は推測を 1 回ずつ遅くしますが、推測しやすいパターンを安全にするわけではありません。L、Z、自分のイニシャルなどは早い段階で試されます。最低限の 6 本より多くのボルトを使い、向きを変えましょう。パターンの数え方は<a href="/ja/features/pattern-lock">パターンロック</a>で、短いコードがどれほど速く破られるかは<a href="/free-tools/passcode-crack-time">パスコード解読時間の計算ツール</a>（英語）で確認できます。そして Apple アカウントは 2 ファクタ認証で守りましょう。レコードへの入り口だからです。</p>
+
+        <h2 id="when">こんなときに役立つ</h2>
+        <h3>iPhone をなくした、盗まれた、壊れた</h3>
+        <p>1 台の iPhone にしかない保管庫は、その iPhone と運命をともにします。バックアップがオンなら、代わりの iPhone でアップロードを終えたものすべてが復元されます。最後のバックアップがいつ完了したかは <span class="path">設定 › iCloud バックアップ</span> で確認できます。</p>
+        <h3>iPhone の空き容量が少ない</h3>
+        <p><span class="path">設定 › iCloud バックアップ › 空き領域を増やす</span> は、すでにバックアップ済みの項目のフルサイズのコピーを iPhone から削除します。プレビューは残り、オリジナルは開いたときに改めてダウンロードされます。こうすると iCloud のコピーが唯一のフルサイズのコピーになるので、バックアップはオンのままにしてください。</p>
 
         <h2 id="restore">新しい iPhone で保管庫を復元するには？</h2>
-        <p>同じ Apple アカウントでサインインし、Noxium をインストールして、パターンを描きます。保管庫が iCloud から復元されます。</p>
-        <ol class="steps">
-          <li><strong>同じ Apple アカウントを使う。</strong>CloudKit のプライベートデータベースは 1 つの iCloud アカウントに属するので、新しい iPhone はバックアップを作ったアカウントでサインインしている必要があります。</li>
-          <li><strong>Noxium をインストール。</strong>iOS 17 以降が必要です。</li>
-          <li><strong>パターンを描く。</strong>古い iPhone で使っていたものと同じパターンです。保管庫が復元されます。</li>
-          <li><strong>パターンを忘れたら？</strong>設定時に書き留めた<a href="/ja/features/recovery-phrase">復元フレーズ</a>で保管庫を開けます。パターンをリセットできる人はいません。私たちも Apple もできません。</li>
-        </ol>
-        <p>古い iPhone を消去する前にやることも含めたチェックリストは、<a href="/ja/guides/move-photo-vault-to-new-iphone">写真保管庫を新しい iPhone に移す方法</a>にまとめています。</p>
+        <p>同じ Apple アカウントでサインインした iPhone に Noxium をインストールし、パターンを描きます。CloudKit のプライベートデータベースは 1 つの iCloud アカウントに属するので、別のアカウントではバックアップが見つかりません。Noxium には iOS 17 以降が必要です。移行の完全なチェックリストは<a href="/ja/guides/move-photo-vault-to-new-iphone">写真保管庫を新しい iPhone に移す方法</a>にまとめています。</p>
+        <h3>ステップ 1：Noxium を開き、バックアップを見つけてもらう</h3>
+        <p>初回起動時、Noxium は iCloud 内のキーリングを探し、「バックアップが見つかりました」と、デバイス名、最後のバックアップの日時、アルバム・項目・サイズの合計を表示します。サムネールは表示されません。パターンを描くまで暗号化されたままだからです。</p>
+        <h3>ステップ 2：パターンを描くか、復元フレーズを入力する</h3>
+        <p>古い iPhone で使っていたパターンを描くか、「復元フレーズを使用」をタップして入力します。Noxium は作り直した鍵をすべての保管庫のヘッダで試し、開けたものを復元します。ほかの保管庫は、<span class="path">設定 › iCloud バックアップ › iCloud から復元</span> でそれぞれのパターンを描くまで iCloud に残ります。</p>
+        <h3>ステップ 3：先にサムネール、オリジナルはあとから</h3>
+        <p>アルバム、暗号化された詳細情報、サムネールが先にダウンロードされるので、ライブラリはすぐに表示されます。「フルサイズの写真をダウンロード」で「今すぐ」（初期設定）を選ぶと、すべてのオリジナルをバックグラウンドで取得し、「開いたとき」を選ぶと、必要になったときに 1 つずつ取得します。「代わりに新しい Noxium を始める」を選ぶと、バックアップには手を付けずに後に残します。</p>
 
-        <h2 id="check">機種変更の前にバックアップを確認するには？</h2>
-        <p>何かを消去する前に、復元できることを確かめましょう。</p>
+        <h2 id="setup">バックアップの設定と確認</h2>
+        <p>バックアップは初期設定でオンです。設定時には「iCloud にバックアップ」が最初からオンになっています。</p>
         <ol class="steps">
-          <li><strong>iCloud の空き容量を確保する。</strong>Apple のドキュメントによると、App のプライベート CloudKit データベースのデータは、iCloud ストレージの容量に含まれます。ストレージは <span class="path">設定 › [ユーザ名] › iCloud</span> で確認できます（<a href="https://support.apple.com/ja-jp/108922" rel="noopener">Apple Support: Manage your iCloud storage</a>）。容量が足りないときは、<a href="/guides/photo-vault-storage-space">写真保管庫がストレージを使う理由</a>を参照してください。</li>
-          <li><strong>古い iPhone はそのままにしておく。</strong>新しい iPhone に保管庫が戻るまでは触りません。</li>
-          <li><strong>新しい iPhone で復元し、</strong>写真を何枚か、ビデオとメモを 1 つずつ開いてみる。</li>
-          <li><strong>それから古い iPhone を消去する。</strong>新しい iPhone で項目が開けるのを確認してからにしましょう。</li>
+          <li><strong><span class="path">設定 › iCloud バックアップ</span> を開く。</strong>この項目は「バックアップ」の下にあります。最後のバックアップ、待機中の項目数、iCloud がいっぱいの場合はあとどれだけの容量が必要かが表示されます。</li>
+          <li><strong>バックアップする対象を選ぶ。</strong>「この保管庫をバックアップ」は開いている保管庫のスイッチなので、おとり保管庫も含め、保管庫ごとに専用のスイッチがあります。</li>
+          <li><strong>モバイルデータ通信の扱いを決める。</strong>「ビデオは Wi-Fi のみ」は初期設定でオンです。iPhone がモバイルデータ通信を使っているあいだ、50 MiB を超えるビデオは Wi-Fi を待ちます。すぐに送りたいならオフにします。</li>
+          <li><strong>機種変更の前にバックアップする。</strong>「今すぐバックアップ」をタップし、待機中のものがなくなるまで待ちます。</li>
+          <li><strong>iCloud ストレージを確認する。</strong>「iCloud の使用量」に Noxium の分が表示されます。全体は <span class="path">設定 › [ユーザ名] › iCloud</span> で確認できます（<a href="https://support.apple.com/ja-jp/108922" rel="noopener">Apple サポート</a>）。</li>
+          <li><strong>何かを消去する前に確かめる。</strong>新しい iPhone で復元し、写真を何枚か、ビデオとメモを 1 つずつ開いてから、古い iPhone を消去します。</li>
         </ol>
+
+        <div class="callout is-warn">
+          <span class="callout-title">復元フレーズは安全な場所に保管してください</span>
+          <p>バックアップを開けるのは、パターンか復元フレーズだけです。パターンをリセットできる人はいません。私たちも Apple もできません。パターンを忘れ、フレーズもなくすと、バックアップは永久に読めなくなります。新しいフレーズは <span class="path">設定 › 復元フレーズ</span> で作成でき、古いフレーズと置き換わります。</p>
+        </div>
+
+        <h2 id="sync">バックアップ？ それとも同期？</h2>
+        <p>バックアップです。復元のもとになる暗号化コピーです。iPhone と iPad を同じ状態に保つのは、別の Pro 機能の<a href="/features/iphone-ipad-sync">iPhone と iPad の同期</a>（英語）です。iCloud でバックアップが削除されても、iCloud からサインアウトしても、iPhone 上の項目はそのまま残ります。</p>
 
         <h2 id="limits">バックアップが守れないものは？</h2>
         <ul>
-          <li><strong>2 つの鍵を両方忘れること。</strong>パターンと復元フレーズの両方をなくすと、誰もバックアップを開けません。私たちも Apple も開けません。</li>
-          <li><strong>Apple アカウントに入り込み、時間をかけて推測する人。</strong>バックアップはパターンから作られる鍵で暗号化されているので、推測に対する強さはパターンの強さと同じです。Argon2id で 1 回ごとの試行は遅くなりますが、短いパターンやありがちなパターンは破られることがあります。強いパスワードと 2 ファクタ認証で Apple アカウントを守りましょう。</li>
-          <li><strong>Apple アカウントを失うこと。</strong>バックアップはあなたの iCloud にあります。アカウントを失ったり、そこにあるデータが削除されたりすると、バックアップも一緒に失われます。</li>
+          <li><strong>2 つの鍵を両方忘れること。</strong>パターンも復元フレーズもなければ、誰にとってもバックアップはないのと同じです。</li>
+          <li><strong>オフラインの推測に対する弱いパターン。</strong>あなたの iCloud レコードを持つ人は、アプリ内の待ち時間なしに推測できます。Argon2id は遅らせるだけで、止められるのは見抜かれにくいパターンだけです。</li>
+          <li><strong>平文のフィールド。</strong>件数、サイズ、種類、日時、バックアップされた保管庫の数は、生のレコードを読める人なら誰でも読めます。</li>
+          <li><strong>Apple アカウントを失うこと。</strong>アカウントを失ったり、iCloud で Noxium のデータを削除したりすると、バックアップも一緒に失われます。</li>
           <li><strong>保管庫の外にあるコピー。</strong>iCloud 写真に残したオリジナル、スクリーンショット、書き出したファイルは、Noxium ではなく Apple の設定の対象です。</li>
-          <li><strong>リアルタイムの同期。</strong>バックアップは保管庫を復元するためのものです。iPhone と iPad を同じ状態に保つのは、別の Pro 機能「iPhone と iPad の同期」です。</li>
+          <li><strong>iCloud まで含む消去。</strong><a href="/ja/features/emergency-erase">緊急消去パターン</a>を「この iPhone と iCloud バックアップ」に設定している場合、それを描くとほかの保管庫の iCloud バックアップも削除されます。</li>
+          <li><strong>終わっていないアップロード。</strong>Wi-Fi を待っているビデオなど、まだ待機中の項目は iCloud にありません。</li>
         </ul>
 
         <h2 id="plans">iCloud バックアップは無料？それとも Pro？</h2>
@@ -356,48 +428,60 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>写真保管庫アプリは iCloud にバックアップする？</span></span></summary>
-            <div class="faq-body"><p>するものもあれば、独自のクラウドを使うもの、写真を iPhone の中だけに置くものもあります。頼る前に、そのアプリの設定やヘルプページを確認しましょう。Noxium は、先に iPhone 上で暗号化したうえで、あなた自身の iCloud にバックアップします。</p></div>
+            <div class="faq-body"><p>するものもあれば、独自のクラウドを使うもの、写真を iPhone の中だけに置くものもあります。頼る前に確認しましょう。Noxium は、先に iPhone 上で暗号化したうえで、あなた自身の iCloud にバックアップします。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>保管庫の写真が iCloud 写真に表示される？</span></span></summary>
-            <div class="faq-body"><p>いいえ。Noxium のバックアップは CloudKit を通じて iCloud 写真とは別に保存され、暗号化されています。Apple の「非表示」アルバムは事情が違います。<a href="/ja/guides/is-iphone-hidden-album-private">iPhone の「非表示」アルバムは本当にプライベート？</a>を参照してください。</p></div>
+            <div class="faq-body"><p>いいえ。Noxium のバックアップは CloudKit を通じて、iCloud 写真のライブラリとは別に保存され、暗号化されています。Apple の「非表示」アルバムは事情が違います。<a href="/ja/guides/is-iphone-hidden-album-private">iPhone の「非表示」アルバムは本当にプライベート？</a>を参照してください。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>バックアップは iCloud ストレージを使う？</span></span></summary>
-            <div class="faq-body"><p>はい。Apple の CloudKit ドキュメントによると、App のプライベートデータベースのデータは iCloud ストレージの容量に含まれます。</p></div>
+            <div class="faq-body"><p>はい。Apple の CloudKit のドキュメントによると、App のプライベートデータベースにあるデータは iCloud ストレージの容量に含まれます。Noxium の使用量は <span class="path">設定 › iCloud バックアップ</span> で確認できます。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>別の Apple アカウントで復元できる？</span></span></summary>
-            <div class="faq-body"><p>いいえ。バックアップは、それを作成した Apple アカウントのプライベートな iCloud にあるので、新しい iPhone はそのアカウントでサインインしている必要があります。</p></div>
+            <div class="faq-body"><p>いいえ。バックアップは、それを作った Apple アカウントのプライベートな iCloud にあるので、新しい iPhone はそのアカウントでサインインしている必要があります。</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>「高度なデータ保護」は必要？</span></span></summary>
-            <div class="faq-body"><p>Noxium のバックアップには必要ありません。どちらにしてもアップロード前に暗号化されるからです。それでも、写真やデバイスのバックアップなど、iCloud のほかのデータのためにオンにする価値はあります。</p></div>
+            <div class="faq-body"><p>Noxium のバックアップには不要です。どちらにしてもアップロード前に暗号化されるからです。それでも、写真やデバイスのバックアップなど、iCloud のほかのデータのためにオンにする価値はあります。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Apple アカウントのパスワードを知る人は保管庫を見られる？</span></span></summary>
+            <div class="faq-body"><p>直接は見られません。見つかるのは暗号化されたレコードと包まれた鍵です。その鍵に対してオフラインでパターンを試すことはできますが、Argon2id で 1 回ごとの試行が遅くなるので、締め出せるかどうかは長く不規則なパターンにかかっています。アカウントは 2 ファクタ認証で守りましょう。</p></div>
           </details>
         </div>
 
         <h2 id="sources">出典</h2>
         <ul>
-          <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple Developer: CloudKit privateCloudDatabase</a>：デフォルトではユーザ本人だけが自分のプライベートデータベースにアクセスでき、開発者ポータルには表示されず、ユーザの iCloud ストレージの容量に含まれる。2026 年 11 月 29 日に確認。</li>
-          <li><a href="https://support.apple.com/ja-jp/102651">Apple サポート：iCloud データセキュリティの概要</a>：「高度なデータ保護」の有無によって、iCloud バックアップ、写真、サードパーティ App の CloudKit データの鍵を誰が持つか。2026 年 11 月 29 日に確認。</li>
-          <li><a href="https://support.apple.com/ja-jp/102381">Apple Support: About Face ID advanced technology</a>：Face ID のデータはデバイスの外に出ず、iCloud にも送られない。2026 年 11 月 29 日に確認。</li>
-          <li><a href="https://support.apple.com/ja-jp/108922">Apple Support: Manage your iCloud storage</a>：iPhone で iCloud ストレージを確認する場所。2026 年 11 月 29 日に確認。</li>
+          <li><a href="https://support.apple.com/ja-jp/102651">Apple サポート：iCloud データセキュリティの概要</a>：標準のデータ保護と「高度なデータ保護」で、サードパーティの CloudKit データも含め、誰が鍵を持つか。2026 年 12 月 6 日に確認。</li>
+          <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple CloudKit documentation: privateCloudDatabase</a>：デフォルトでプライベート、開発者からは見えず、iCloud ストレージを消費する。2026 年 12 月 6 日に確認。</li>
+          <li><a href="https://csrc.nist.gov/pubs/fips/197/final">NIST FIPS 197</a>：256 ビット鍵の AES 暗号。2026 年 12 月 6 日に確認。</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D</a>：Galois/Counter Mode（GCM）。すべてのチャンクと鍵の包みに使われる認証付きモード。2026 年 12 月 6 日に確認。</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>：Argon2 とその派生 Argon2id。2026 年 12 月 6 日に確認。</li>
+          <li><a href="https://developer.apple.com/documentation/uikit/uidevice/name">Apple UIKit documentation: UIDevice name</a>：iOS 16 以降、アプリが受け取る汎用のデバイス名。2026 年 12 月 6 日に確認。</li>
+          <li><a href="https://support.apple.com/ja-jp/102381">Apple Support: About Face ID advanced technology</a>：Face ID のデータはデバイスの外に出ない。2026 年 12 月 6 日に確認。</li>
+          <li><a href="https://support.apple.com/ja-jp/108922">Apple Support: Manage your iCloud storage</a>：iPhone で iCloud ストレージを確認する場所。2026 年 12 月 6 日に確認。</li>
         </ul>
 
-        <p class="how-made"><em>このガイドの作り方：AI の助けを借りて下書きし、Noxium を開発する Inertia Projects が上記の出典と照らし合わせて確認しました。</em></p>
-        <p><em>誤りや古い情報を見つけたら、<a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> までお知らせください。修正します。</em></p>
+        <p class="how-made"><em>このページの作り方：AI の助けを借りて下書きし、Noxium を開発する Inertia Projects がアプリのコードと上記の出典と照らし合わせて確認しました。</em></p>
+        <p><em>誤りや古い情報がありましたら、<a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> までお知らせください。修正します。</em></p>
       </article>
 
       <aside class="article-aside" aria-label="このページの内容">
         <nav class="toc" aria-label="目次">
           <p class="toc-title">このページの内容</p>
           <ol>
-            <li><a href="#how">しくみ</a></li>
-            <li><a href="#what">iCloud に送られるもの</a></li>
-            <li><a href="#icloud">iCloud バックアップとの違い</a></li>
+            <li><a href="#what-is">iCloud の前に暗号化</a></li>
+            <li><a href="#how">内部のしくみ</a></li>
+            <li><a href="#uploaded">iCloud に送られるもの</a></li>
+            <li><a href="#apple">誰が開けようとしうるか</a></li>
+            <li><a href="#when">役立つとき</a></li>
             <li><a href="#restore">新しい iPhone で復元</a></li>
-            <li><a href="#check">機種変更前の確認</a></li>
+            <li><a href="#setup">設定と確認</a></li>
+            <li><a href="#sync">同期ではなくバックアップ</a></li>
             <li><a href="#limits">守れないもの</a></li>
+            <li><a href="#plans">無料か Pro か</a></li>
             <li><a href="#faq">よくある質問</a></li>
             <li><a href="#sources">出典</a></li>
           </ol>

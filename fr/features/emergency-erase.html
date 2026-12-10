@@ -49,7 +49,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="fr_CA">
   <meta property="article:published_time" content="2026-12-07">
-  <meta property="article:modified_time" content="2026-12-07">
+  <meta property="article:modified_time" content="2026-12-09">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Coffre photo et effacement d’urgence : le schéma de Noxium">
   <meta name="twitter:description" content="Tracez le schéma d’effacement d’urgence de Noxium : un coffre vide s’ouvre, les autres sont effacés. Ce qui est effacé, votre choix iCloud, ses limites.">
@@ -118,7 +118,7 @@
         "mainEntityOfPage": "https://getnoxium.app/fr/features/emergency-erase",
         "image": "https://getnoxium.app/assets/og/noxium-og.png",
         "datePublished": "2026-12-07",
-        "dateModified": "2026-12-07",
+        "dateModified": "2026-12-09",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -162,10 +162,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Qu’est-ce qu’un effacement panique dans un coffre photo?",
+            "name": "Qu’est-ce qu’un effacement de panique dans un coffre photo?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Un code ou un schéma qui supprime le contenu du coffre au lieu de l’ouvrir. Dans Noxium, il ouvre un coffre vide et efface tous les autres coffres de l’iPhone."
+              "text": "Un code ou un schéma de contrainte qui supprime le contenu du coffre au lieu de l’ouvrir. Dans Noxium, il ouvre un coffre vide et efface tous les autres coffres de l’iPhone, sans aucun message."
             }
           },
           {
@@ -173,7 +173,7 @@
             "name": "L’effacement d’urgence supprime-t-il ma sauvegarde iCloud?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Seulement si vous avez choisi « Cet iPhone et les sauvegardes iCloud » lors de la configuration. Le choix recommandé, « Cet iPhone uniquement », conserve vos sauvegardes pour que vous puissiez restaurer plus tard."
+              "text": "Seulement si vous avez choisi « Cet iPhone et les sauvegardes iCloud » à la configuration. Le choix recommandé, « Cet iPhone uniquement », garde vos sauvegardes pour que vous puissiez restaurer plus tard avec votre schéma habituel."
             }
           },
           {
@@ -181,15 +181,23 @@
             "name": "Noxium affiche-t-il quelque chose quand le schéma d’effacement est tracé?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Non. Il ouvre un coffre vide d’apparence ordinaire, sans message, compte à rebours ni confirmation."
+              "text": "Non. Il affiche le même écran « Déverrouillage… » que pour n’importe quel coffre, puis un coffre vide, sans message, compte à rebours ni confirmation."
             }
           },
           {
             "@type": "Question",
-            "name": "Puis-je annuler un effacement d’urgence?",
+            "name": "Puis-je mettre des photos dans le coffre d’urgence d’avance?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pas sur l’iPhone. Si vos sauvegardes iCloud ont été conservées et étaient à jour, votre schéma habituel les restaure; sinon, les coffres sont perdus pour de bon."
+              "text": "Non. C’est l’ouverture du coffre d’urgence qui déclenche l’effacement, donc il est toujours vide la première fois qu’il s’ouvre. Pour un coffre avec des photos inoffensives, utilisez un coffre leurre."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Peut-on annuler un effacement d’urgence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pas sur l’iPhone. Si vos sauvegardes iCloud ont été gardées et étaient à jour, votre schéma habituel les restaure; sinon, les coffres sont perdus pour de bon."
             }
           },
           {
@@ -197,7 +205,7 @@
             "name": "Devrais-je l’utiliser à une frontière?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Soyez prudent. Dans de nombreux pays, supprimer des données après que des agents les ont demandées peut constituer une infraction. Renseignez-vous sur les règles de votre destination avant de partir, et envisagez plutôt de ne pas garder de photos sensibles sur le téléphone."
+              "text": "Soyez prudent. Dans bien des pays, supprimer des données après que des agents les ont demandées peut être une infraction. Lisez les règles de votre destination avant de partir, et pensez plutôt à laisser les photos sensibles hors du téléphone."
             }
           }
         ]
@@ -264,68 +272,147 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>Fonction</p>
         <h1>Effacement d’urgence : un schéma qui efface vos coffres</h1>
         <!-- build:byline -->
-        <p class="byline"><span>Par <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Mis à jour le <time datetime="2026-12-07">7 décembre 2026</time></span></p>
+        <p class="byline"><span>Par <a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>Publié le <time datetime="2026-12-07">7 décembre 2026</time></span><span aria-hidden="true">·</span><span>Mis à jour le <time datetime="2026-12-09">9 décembre 2026</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">En bref</span>
-          <p>Le schéma d’effacement d’urgence est un schéma distinct que vous définissez dans Noxium Pro. Si quelqu’un vous force à ouvrir l’app, tracez-le au lieu de votre vrai schéma : Noxium ouvre un nouveau coffre vide et efface discrètement tous les autres coffres de l’iPhone. Vous choisissez lors de la configuration si vos sauvegardes iCloud sont conservées. Cette action est irréversible.</p>
+          <p>L’effacement d’urgence est un schéma distinct que vous définissez dans Noxium Pro. Si quelqu’un vous force à ouvrir l’app, tracez-le au lieu de votre vrai schéma : Noxium ouvre un nouveau coffre vide et efface discrètement tous les autres coffres de l’iPhone. Vous choisissez à la configuration si vos sauvegardes iCloud sont conservées. C’est irréversible.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>La plupart des coffres photo appellent cela un bouton panique ou un mode sous contrainte. Dans Noxium, le coffre photo que nous faisons, c’est un schéma : l’utiliser ressemble donc exactement à l’ouverture de l’app. Cette page explique ce qu’il efface, comment le configurer en toute sécurité et quand ne pas l’utiliser. C’est un dernier recours, et il est conçu pour en être un : pas d’annulation, pas de corbeille, pas d’écran de confirmation.</p>
+        <p>La plupart des coffres photo protègent contre un inconnu qui devine le code. Le cas le plus difficile, c’est une personne à côté de vous qui exige que vous ouvriez l’app. Noxium, le coffre photo que nous faisons, a un schéma d’effacement d’urgence distinct pour ce moment-là. Vous le tracez sur l’écran de verrouillage habituel; Noxium ouvre un coffre neuf et vide et, dans la même étape, efface tous les autres coffres de l’iPhone. Cette page explique l’idée, ce que l’app fait en coulisses, ce qu’elle supprime et ce qui reste, et quand ne pas s’en servir.</p>
 
-        <h2 id="how">Que se passe-t-il quand vous tracez le schéma d’effacement d’urgence?</h2>
-        <p>Noxium ouvre un coffre vide d’apparence ordinaire et efface, au même moment, tous les autres coffres de l’iPhone.</p>
-        <ol class="steps">
-          <li><strong>Vous le tracez sur l’écran verrouillé habituel.</strong> C’est un schéma sur la même plaque de 5×5 boulons : la personne qui regarde ne voit ni bouton spécial ni avertissement.</li>
-          <li><strong>Un nouveau coffre vide s’ouvre.</strong> Il ressemble à un Noxium ordinaire, et rien n’indique qu’il s’agissait d’un schéma d’effacement.</li>
-          <li><strong>Tous les autres coffres sont effacés.</strong> Votre coffre principal et chaque <a href="/fr/features/decoy-vault">coffre leurre</a> de l’iPhone : leurs fichiers, leurs entrées dans la base de données de Noxium et la clé Face ID du coffre principal. Les propres tests de Noxium vérifient qu’aucune trace des coffres effacés ne reste dans ses fichiers.</li>
-          <li><strong>Les anciens schémas ne fonctionnent plus.</strong> Ensuite, votre schéma principal n’ouvre plus rien.</li>
-          <li><strong>iCloud suit le choix fait à la configuration.</strong> Par défaut, vos sauvegardes iCloud sont conservées; si vous l’avez choisi, elles sont supprimées elles aussi.</li>
-        </ol>
-        <p>Comme les coffres sont chiffrés, les fichiers effacés étaient de toute façon illisibles sans votre schéma. L’effacement les fait disparaître complètement. Pour comprendre comment, voyez le <a href="/fr/features/on-device-encryption">chiffrement sur l’appareil</a>.</p>
+        <h2 id="what">Qu’est-ce qu’un mot de passe sous contrainte?</h2>
+        <p>Un mot de passe sous contrainte est un deuxième secret qui ressemble, pour qui regarde, à un déverrouillage normal, mais qui fait discrètement autre chose. En sécurité, on parle aussi de code de contrainte ou de mot de passe de panique. Il ne sert qu’à une menace : la contrainte physique, quand quelqu’un peut vous obliger à déverrouiller un appareil et vous regarder le faire.</p>
+        <p>L’idée est ancienne. Les systèmes d’alarme offrent depuis longtemps un code de contrainte : il désarme l’alarme comme d’habitude tout en signalant en silence à la centrale de surveillance que quelque chose ne va pas. Dans une app de coffre, l’action cachée consiste en général à montrer autre chose d’inoffensif, ou à détruire le vrai contenu.</p>
+        <p>Un <a href="/fr/features/decoy-vault">coffre leurre</a> montre des photos inoffensives et garde votre vrai coffre intact. Un effacement sous contrainte détruit le vrai coffre, pour qu’il ne reste rien à montrer. Noxium offre les deux, sous forme de schémas distincts; l’effacement d’urgence est le destructif.</p>
+        <p>Ce n’est pas non plus un réglage « effacer après trop d’essais ratés ». Noxium n’efface jamais à cause de mauvais essais; il vous fait attendre (30 secondes après 5 mauvais schémas, cinq minutes après 10, trente minutes après 15). Vous seul pouvez déclencher un effacement.</p>
 
-        <h2 id="setup">Comment configurer l’effacement d’urgence?</h2>
-        <p>Ouvrez votre coffre principal, allez dans <span class="path">Réglages › Coffres › Schéma d’effacement d’urgence</span>, choisissez ce qui est effacé et tracez un nouveau schéma.</p>
-        <ol class="steps">
-          <li><strong>Ouvrez votre coffre principal</strong> et touchez <span class="path">Réglages</span>. Sous <span class="path">Coffres</span>, touchez <span class="path">Schéma d’effacement d’urgence</span>. Il faut Pro.</li>
-          <li><strong>Choisissez ce qui est effacé :</strong>
-            <ul>
-              <li><span class="path">Cet iPhone uniquement</span>, indiqué comme recommandé. Vos sauvegardes iCloud sont conservées : vous pourrez restaurer plus tard avec votre schéma habituel.</li>
-              <li><span class="path">Cet iPhone et les sauvegardes iCloud</span>. Supprime aussi les sauvegardes iCloud des autres coffres. Rien ne peut les ramener.</li>
-            </ul>
-          </li>
-          <li><strong>Confirmez</strong> que vous comprenez que le schéma supprime définitivement vos autres coffres, puis touchez <span class="path">Tracer le schéma d’effacement d’urgence</span>.</li>
-          <li><strong>Tracez un schéma</strong> passant par au moins 6 boulons, que vous n’utilisez pour aucun autre coffre.</li>
-          <li><strong>Ne le testez pas.</strong> Le tracer efface réellement vos coffres. Exercez-vous à tracer la forme ailleurs, par exemple sur papier.</li>
-        </ol>
-        <p>Si vous avez choisi « Cet iPhone uniquement », assurez-vous que votre <a href="/fr/features/encrypted-icloud-backup">sauvegarde iCloud</a> est à jour dans <span class="path">Réglages › Sauvegarde iCloud</span>. C’est grâce à cette sauvegarde que vous récupérerez vos photos plus tard.</p>
+        <h2 id="how">Comment l’effacement d’urgence fonctionne en coulisses</h2>
+        <p>L’effacement passe par le chemin de déverrouillage normal : le tracer ressemble donc à n’importe quel déverrouillage. Quatre choses se produisent, dans l’ordre.</p>
 
-        <h2 id="restore">Peut-on récupérer ses photos ensuite?</h2>
-        <p>Seulement si vous avez choisi « Cet iPhone uniquement » et que votre sauvegarde était à jour. Vos coffres sont alors toujours dans votre iCloud, et votre schéma habituel les restaure.</p>
-        <p>Si vous avez choisi « Cet iPhone et les sauvegardes iCloud », rien ne peut les ramener : ni nous, ni Apple. C’est tout l’objet de cette option, et c’est pourquoi Noxium affiche un avertissement et vous demande de confirmer avant de la définir.</p>
+        <h3>Étape 1 : vous le tracez sur l’écran de verrouillage habituel</h3>
+        <p>Pas de bouton spécial, de geste ni de deuxième écran. Le schéma d’effacement d’urgence est un schéma ordinaire sur la même plaque de 5×5 boulons (25 boulons), passant par au moins 6 boulons, comme tout <a href="/fr/features/pattern-lock">schéma Noxium</a>. Personne qui regarde ne peut le distinguer de votre vrai schéma, à part la forme elle-même.</p>
 
-        <h2 id="limits">Contre quoi l’effacement d’urgence ne protège-t-il pas?</h2>
-        <p>Il efface ce qui se trouve dans Noxium sur cet iPhone. Il ne peut rien atteindre d’autre, ni changer ce que quelqu’un sait déjà.</p>
+        <h3>Étape 2 : le déverrouillage trouve le coffre d’urgence comme n’importe quel autre</h3>
+        <p>Noxium ne garde aucune liste de quel schéma ouvre quel coffre. Il fait passer ce que vous avez tracé par Argon2id (3 passes, 64 Mio de mémoire, un sel aléatoire de 16 octets par installation) pour obtenir une clé de 32 octets, puis essaie cette clé sur chaque en-tête de coffre de l’iPhone, et continue après une correspondance, pour que la durée ne révèle ni quel coffre s’est ouvert ni combien il y en a. Le coffre d’urgence est trouvé exactement comme votre coffre principal ou un leurre, avec le même travail d’Argon2id (environ une demi-seconde sur un iPhone 12, selon la mesure du développeur). Chaque déverrouillage réussi affiche le même écran « Déverrouillage… » pendant au moins un tour complet de son animation d’iris, 2,4 secondes dans le code. La page <a href="/features/hidden-vaults">coffres cachés</a> (en anglais) explique pourquoi il n’y a aucune liste de coffres à trouver.</p>
+
+        <h3>Étape 3 : tous les autres coffres sont effacés</h3>
+        <p>Comme le coffre correspondant est le coffre d’urgence, Noxium efface tous les autres coffres de l’appareil avant d’afficher quoi que ce soit : votre coffre principal, chaque leurre et toute copie de coffre partagé sur cet iPhone. Il supprime leurs lignes de base de données et leurs dossiers de fichiers chiffrés, puis fait le ménage des dossiers laissés par des importations interrompues, de l’état enregistré du moteur de synchronisation iCloud et du dossier temporaire des copies déchiffrées. Enfin, il fait un point de contrôle (checkpoint) du journal d’écriture anticipée (WAL) de SQLite, exécute VACUUM pour reconstruire le fichier de base de données, puis refait un point de contrôle. L’option secure_delete de SQLite est activée pour chaque connexion : les lignes supprimées sont donc écrasées par des zéros au lieu de rester dans des pages libres. Tout cela se passe derrière le même écran « Déverrouillage… »; avec un très gros coffre, supprimer des milliers de fichiers peut le laisser affiché un peu plus longtemps que d’habitude.</p>
+
+        <h3>Étape 4 : le coffre d’urgence devient votre coffre principal</h3>
+        <p>Le coffre d’urgence est ensuite réécrit en coffre principal ordinaire. Sa portée d’effacement est remise à « Cet iPhone uniquement » et Face ID est désactivé pour lui. Noxium supprime aussi la clé Face ID qu’il gardait dans le trousseau d’iOS pour le coffre principal effacé. Dorénavant, tracer de nouveau le même schéma ouvre simplement ce coffre : il n’efface rien, puisqu’il ne reste rien d’autre. Votre ancien schéma principal, vos schémas de leurre et votre ancienne phrase de récupération n’ouvrent plus rien sur cet iPhone.</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>Tracer</strong><span>Le schéma d’urgence, sur l’écran de verrouillage habituel.</span></li>
+            <li><strong>Trouver</strong><span>La clé Argon2id est essayée sur chaque en-tête de coffre; le coffre d’urgence correspond.</span></li>
+            <li><strong>Effacer</strong><span>Lignes, fichiers, dossiers, état de synchronisation et fichiers temporaires des autres coffres supprimés.</span></li>
+            <li><strong>Compacter</strong><span>Base de données passée au checkpoint et au VACUUM, secure_delete activé.</span></li>
+            <li><strong>Ouvrir</strong><span>Le coffre d’urgence s’ouvre comme coffre principal ordinaire, Face ID désactivé.</span></li>
+          </ol>
+          <figcaption>Ce que fait Noxium 1.3 quand le schéma d’effacement d’urgence est tracé, dans l’ordre de son code.</figcaption>
+        </figure>
+
+        <dl class="stats">
+          <div><dt>Boîtes de confirmation au tracé</dt><dd>0</dd></div>
+          <div><dt>Portées d’effacement au choix</dt><dd>2</dd></div>
+          <div><dt>Boulons dans le plus court schéma</dt><dd>6</dd></div>
+          <div><dt>Forfait</dt><dd>Pro</dd></div>
+        </dl>
+
+        <h2 id="shows">Ce que l’interface silencieuse montre, et ne montre pas</h2>
+
+        <h3>Pas de confirmation, pas de compte à rebours, pas de message</h3>
+        <p>Aucun « Êtes-vous sûr? », aucune barre de progression, aucun avis « Coffres effacés ». Une boîte de dialogue dirait à la personne qui regarde ce que vous venez de faire, et lui donnerait une chance de l’arrêter. Elle voit le chargement habituel « Déverrouillage… », puis un coffre.</p>
+
+        <h3>Mais le coffre est vide, et ça peut sembler étrange</h3>
+        <p>Le coffre d’urgence s’ouvre vide. Vous ne pouvez pas le remplir d’avance, puisque c’est son ouverture qui déclenche l’effacement. Quelqu’un qui s’attendait à voir des photos pourrait ne pas croire à un coffre vide, apparemment neuf. Si cela vous semble probable, un <a href="/fr/features/decoy-vault">coffre leurre</a> rempli de photos inoffensives est souvent la meilleure première réponse, et notre guide <a href="/fr/guides/what-is-a-decoy-vault">qu’est-ce qu’un coffre leurre</a> explique pourquoi.</p>
+
+        <h3>La taille de l’app dans Stockage iPhone diminue</h3>
+        <p>Vos fichiers chiffrés sont supprimés, donc l’espace qu’occupe Noxium dans <span class="path">Réglages › Général › Stockage iPhone</span> baisse. Quelqu’un qui savait à peu près quelle taille faisait Noxium, ou qui compare avant et après, peut voir que beaucoup de données viennent de disparaître. L’effacement cache ce qu’il y avait. Il ne cache pas que quelque chose a été supprimé.</p>
+
+        <h2 id="removed">Ce qui est supprimé, exactement</h2>
+        <p>Tout ce qui appartenait aux autres coffres de cet iPhone et, seulement si vous l’avez choisi, leurs sauvegardes iCloud.</p>
+
+        <h3>Lignes de base de données</h3>
+        <p>Chaque ligne de chaque autre coffre : éléments (photos, vidéos, Live Photos, notes et documents, Suppressions récentes comprises), albums, registres de suppression, et la ligne du coffre qui contient la clé de coffre enveloppée et l’enveloppe de la phrase de récupération. Le test de Noxium <code>duressErasesEverythingElse</code> remplit un coffre principal et un leurre, trace le schéma d’urgence et vérifie qu’il ne reste que les lignes et le dossier du coffre d’urgence, et que les fichiers de la base de données (fichier principal, journal d’écriture anticipée, mémoire partagée) ne contiennent plus les identifiants des coffres effacés.</p>
+
+        <h3>Fichiers chiffrés, dossiers et copies temporaires</h3>
+        <p>Le dossier de chaque coffre, avec ses originaux chiffrés et ses vignettes, disparaît, tout comme les dossiers laissés par des importations interrompues et le dossier temporaire des copies déchiffrées. Leurs noms étaient déjà des chaînes aléatoires de 32 caractères, jamais vos noms de fichiers.</p>
+
+        <h3>État de synchronisation et zones iCloud</h3>
+        <p>L’état enregistré du moteur de synchronisation est vidé à chaque effacement. Noxium sauvegarde chaque coffre dans sa propre zone de votre base de données iCloud privée. Ces zones ne sont supprimées que si vous avez choisi « Cet iPhone et les sauvegardes iCloud » à la configuration. La suppression part vers iCloud par CloudKit d’Apple : elle a donc besoin d’une connexion réseau. Si l’iPhone est hors ligne à ce moment-là, les sauvegardes restent dans iCloud au moins jusqu’à ce qu’il se reconnecte.</p>
+
+        <h3>La réalité de la criminalistique</h3>
+        <p>Supprimer un fichier sur une mémoire flash ne garantit pas que chaque ancienne copie physique est écrasée; la mémoire flash déplace les données, et une app ne peut pas contrôler ça. La protection de Noxium ne dépend pas de l’écrasement. Chaque fichier était un texte chiffré AES-256-GCM sous sa propre clé de fichier aléatoire, enveloppée sous la clé du coffre. Chaque clé de coffre n’existait sur l’iPhone qu’enveloppée sous le schéma de ce coffre (et, pour le coffre principal, sous votre phrase de récupération), plus la copie du coffre principal dans le trousseau si Face ID était activé. L’effacement supprime ces lignes et la copie du trousseau : les blocs flash qui survivent ne sont que du texte chiffré, sans aucune clé restée sur l’appareil pour l’ouvrir. Le NIST SP 800-88 Rev. 1 appelle cette façon d’assainir en détruisant les clés l’effacement cryptographique. Même un vieil en-tête de coffre resté dans la mémoire flash ne contiendrait que la clé enveloppée, qui exige toujours votre schéma.</p>
+
+        <h3>Ce qui reste : la copie iCloud, si vous l’avez gardée</h3>
+        <p>Avec « Cet iPhone uniquement », votre <a href="/fr/features/encrypted-icloud-backup">sauvegarde iCloud chiffrée</a> n’est pas touchée : elle contient toujours la clé enveloppée de chaque coffre, l’enveloppe de la phrase et le sel, donc votre schéma habituel ou votre <a href="/fr/features/recovery-phrase">phrase de récupération</a> la restaure. C’est tout l’intérêt de ce choix, et ça veut aussi dire que les données ne sont pas détruites. Quelqu’un qui a accès à votre compte iCloud et apprend votre schéma pourrait aussi la restaurer, et les en-têtes de la sauvegarde affichent des données en clair (nombre d’éléments et d’albums, taille totale, nom de l’appareil, une date) sans rien ouvrir.</p>
+
+        <h2 id="when">Quand l’utiliser, et quand ne pas l’utiliser</h2>
+        <p>L’effacement d’urgence sert dans une seule situation. Dans la plupart des autres, ce n’est pas le bon outil.</p>
+
+        <h3>Quelqu’un vous force physiquement à ouvrir Noxium</h3>
+        <p>C’est sa raison d’être : une personne qui n’a aucun droit sur vos photos, à côté de vous, qui peut vous obliger à déverrouiller l’app et vous regarder. Elle voit un coffre vide, et les coffres qu’elle voulait n’existent plus sur le téléphone.</p>
+
+        <h3>Pas pour un téléphone perdu ou volé</h3>
+        <p>Le schéma ne fonctionne que tracé sur le téléphone lui-même. Un voleur ne connaît toujours pas votre schéma, et Noxium se verrouille dès qu’il quitte l’écran (le réglage par défaut). Pour effacer à distance un iPhone perdu, utilisez les outils d’Apple. Vous vendez un téléphone? Voyez <a href="/guides/wipe-iphone-before-selling">comment effacer un iPhone avant de le vendre</a> (en anglais).</p>
+
+        <h3>Pas à la frontière ni avec la police</h3>
+        <p>Dans bien des pays, supprimer des données après que la police ou des agents frontaliers les ont demandées peut constituer une infraction en soi. L’effacement d’urgence vise la contrainte exercée par des personnes qui n’ont aucun droit légal sur vos photos, pas le refus d’obéir à un ordre légitime. Renseignez-vous sur les règles avant de voyager, et pensez à laisser les photos sensibles hors du téléphone. Cette page est une information générale, pas un avis juridique.</p>
+
+        <h3>Quand un leurre est la meilleure réponse</h3>
+        <p>Si la personne risque de revenir ou de douter d’un coffre vide, un leurre avec des photos crédibles garde votre vrai coffre et lui donne quelque chose à voir. Vous pouvez configurer les deux : un leurre pour la pression du quotidien, le schéma d’urgence pour le pire.</p>
+
+        <h2 id="setup">Comment le configurer</h2>
+        <p>Ouvrez votre coffre principal et allez dans <span class="path">Réglages › Coffres › Schéma d’effacement d’urgence</span>. Il faut Noxium Pro. La ligne indique « Ouvre un coffre inoffensif et efface les autres ».</p>
+
+        <h3>Étape 1 : lisez la feuille</h3>
+        <p>La feuille commence par : « Si quelqu’un vous force à ouvrir Noxium, tracez plutôt ce schéma. Il ouvre un nouveau coffre vide et efface discrètement tous les coffres de cet iPhone, y compris celui dans lequel vous êtes. Cette action est irréversible. »</p>
+
+        <h3>Étape 2 : choisissez ce qui est effacé</h3>
+        <p>Sous « Ce qui est effacé », choisissez une option :</p>
         <ul>
-          <li><strong>Les copies hors de Noxium.</strong> Les photos encore dans votre pellicule, dans Supprimées récemment, dans Photos iCloud, dans une sauvegarde sur ordinateur ou dans une app de messagerie ne sont pas touchées.</li>
-          <li><strong>Les sauvegardes iCloud, par défaut.</strong> Avec « Cet iPhone uniquement », les sauvegardes chiffrées restent dans votre iCloud. Elles sont illisibles sans votre schéma, mais elles existent.</li>
-          <li><strong>Un coffre vide peut sembler étrange.</strong> Quelqu’un qui s’attendait à voir des photos pourrait ne pas croire à un Noxium vide. Un <a href="/fr/features/decoy-vault">coffre leurre</a> rempli de photos anodines est souvent la meilleure première réponse.</li>
-          <li><strong>Quelqu’un qui connaît la fonction.</strong> L’effacement d’urgence de Noxium est public, y compris sur cette page.</li>
-          <li><strong>Tout ce qui a déjà été copié.</strong> Si quelqu’un a copié des fichiers ou photographié votre écran auparavant, effacer maintenant n’y change rien.</li>
-          <li><strong>La loi.</strong> Dans de nombreux pays, supprimer des données après que la police ou des agents frontaliers les ont demandées peut constituer une infraction en soi. L’effacement d’urgence sert contre la contrainte exercée par des personnes qui n’ont aucun droit sur vos photos, pas à désobéir à une ordonnance légale. Cette page est une information générale, pas un avis juridique.</li>
+          <li><span class="path">Cet iPhone uniquement</span> : « Recommandé. Vos sauvegardes iCloud sont conservées, vous pourrez donc restaurer plus tard avec votre schéma habituel. » C’est le choix par défaut.</li>
+          <li><span class="path">Cet iPhone et les sauvegardes iCloud</span> : « Supprime aussi les sauvegardes iCloud des autres coffres. Rien ne pourra les récupérer. » Ce choix affiche un avertissement : « Attention : avec ce choix, tracer le schéma d’effacement d’urgence supprime définitivement vos photos, partout. »</li>
         </ul>
 
+        <h3>Étape 3 : confirmez et tracez</h3>
+        <p>Activez « Je comprends que le schéma d’effacement d’urgence supprime définitivement mes autres coffres ». C’est seulement alors que <span class="path">Tracer le schéma d’effacement d’urgence</span> devient disponible. Tracez un schéma passant par au moins 6 boulons. Un schéma qui ouvre déjà un autre coffre sur cet iPhone est refusé. Une fois le schéma enregistré, Noxium affiche « Schéma d’effacement d’urgence défini ».</p>
+
+        <h3>Étape 4 : ajustez le reste de votre configuration</h3>
+        <p>Si vous avez choisi « Cet iPhone uniquement », vérifiez que votre sauvegarde est à jour dans <span class="path">Réglages › Sauvegarde iCloud</span>, puisque c’est elle qui vous permet de récupérer vos photos. Pensez ensuite à Face ID. Quand Face ID est activé, Noxium le demande dès que l’écran de verrouillage apparaît, et Face ID n’ouvre jamais que le coffre principal. Quelqu’un qui place le téléphone devant votre visage peut ouvrir votre vrai coffre avant que vous ayez tracé quoi que ce soit. Si l’effacement d’urgence fait partie de votre plan, envisagez de désactiver l’interrupteur Face ID dans <span class="path">Réglages › Verrouillage</span>.</p>
+
+        <div class="callout is-warn">
+          <span class="callout-title">Aucun retour en arrière</span>
+          <p>Ne le testez pas. Tracer le schéma d’urgence efface réellement vos coffres, sans confirmation ni corbeille. Entraînez-vous plutôt à la forme sur papier. Si vous avez gardé vos sauvegardes iCloud et qu’elles étaient à jour, vous pouvez récupérer vos coffres : dans le coffre qui vous reste, allez dans <span class="path">Réglages › Sauvegarde iCloud › Restaurer depuis iCloud</span> et tracez le schéma du coffre à récupérer, ou touchez « Utiliser la phrase de récupération ». Si vous avez choisi « Cet iPhone et les sauvegardes iCloud », rien ne pourra les récupérer : ni nous, ni Apple.</p>
+        </div>
+        <p>Après un effacement, le coffre qui vous reste n’a pas de phrase de récupération à lui. Si vous continuez à l’utiliser, créez-en une dans <span class="path">Réglages › Phrase de récupération</span>.</p>
+
+        <h2 id="limits">Contre quoi l’effacement d’urgence ne protège-t-il pas?</h2>
+        <p>Il efface ce qui se trouve dans Noxium sur cet iPhone, rien d’autre.</p>
+        <ul>
+          <li><strong>Les copies hors de Noxium.</strong> Les photos de votre pellicule, de Photos iCloud, d’une sauvegarde sur ordinateur ou d’une app de messagerie ne sont pas touchées.</li>
+          <li><strong>Les sauvegardes iCloud, par défaut.</strong> Avec « Cet iPhone uniquement », les sauvegardes chiffrées restent dans votre iCloud et peuvent être restaurées avec votre schéma ou votre phrase.</li>
+          <li><strong>Face ID.</strong> Quand Face ID est activé, un balayage du visage ouvre le coffre principal, jamais le coffre d’urgence.</li>
+          <li><strong>Quelqu’un qui connaît la fonction.</strong> L’effacement d’urgence est public, y compris sur cette page. Une personne déterminée peut demander « l’autre schéma ».</li>
+          <li><strong>Tout ce qui a déjà été copié.</strong> Si quelqu’un a déjà fait une image du téléphone, copié des fichiers ou photographié votre écran, effacer maintenant n’y change rien.</li>
+          <li><strong>Le fait que Noxium est installée.</strong> L’app reste sur le téléphone et ouvre toujours un coffre.</li>
+          <li><strong>La loi.</strong> Supprimer des données que des autorités ont demandées peut être un crime. Voyez <a href="#when">quand ne pas l’utiliser</a>.</li>
+        </ul>
+        <p>Pour une vue complète de ce que chaque couche stocke, voyez <a href="/features/security-architecture">l’architecture de sécurité de Noxium</a> (en anglais).</p>
+
         <h2 id="plans">Est-ce gratuit ou Pro?</h2>
-        <p>L’effacement d’urgence fait partie de Noxium Pro. L’offre gratuite inclut 1 coffre leurre, qui aide dans bon nombre des mêmes situations.</p>
-        <p>Pro ajoute aussi les éléments illimités, la synchronisation iPhone et iPad, les icônes d’app personnalisées, les schémas d’album et les <a href="/features/shared-vaults">coffres partagés</a>. Voir les <a href="/#pricing">tarifs</a>.</p>
+        <p>L’effacement d’urgence fait partie de Noxium Pro : 3,99 $ par semaine, 24,99 $ par année (2,08 $ par mois) ou 49,99 $ en une fois, en dollars canadiens. Le forfait gratuit comprend 1 coffre leurre, qui aide dans bien des situations semblables.</p>
+        <p>Pro ajoute aussi les éléments illimités, la synchronisation iPhone et iPad, les icônes d’app personnalisées, les schémas d’album et les <a href="/features/shared-vaults">coffres partagés</a> (en anglais). Voyez les <a href="/#pricing">prix</a>.</p>
 
         <div class="cta-card">
-          <p class="cta-card-title">Un dernier recours dont vous espérez ne jamais avoir besoin</p>
-          <p>Un schéma ouvre un coffre vide et efface le reste. Vous choisissez si vos sauvegardes iCloud sont conservées.</p>
+          <p class="cta-card-title">Un dernier recours qu’on espère ne jamais utiliser</p>
+          <p>Un schéma ouvre un coffre vide et efface le reste. Vous choisissez si vos sauvegardes iCloud restent.</p>
           <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="Rejoindre la bêta" data-label-live="Télécharger sur l’App Store">Télécharger sur l’App Store</a>
           <!-- build:status -->
           <span class="release-status">Disponible sur l’App Store pour iPhone et iPad (sauf en France).</span>
@@ -335,40 +422,60 @@
         <h2 id="faq">Questions fréquentes</h2>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Qu’est-ce qu’un effacement panique dans un coffre photo?</span></span></summary>
-            <div class="faq-body"><p>Un code ou un schéma qui supprime le contenu du coffre au lieu de l’ouvrir. Dans Noxium, il ouvre un coffre vide et efface tous les autres coffres de l’iPhone.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Qu’est-ce qu’un effacement de panique dans un coffre photo?</span></span></summary>
+            <div class="faq-body"><p>Un code ou un schéma de contrainte qui supprime le contenu du coffre au lieu de l’ouvrir. Dans Noxium, il ouvre un coffre vide et efface tous les autres coffres de l’iPhone, sans aucun message.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>L’effacement d’urgence supprime-t-il ma sauvegarde iCloud?</span></span></summary>
-            <div class="faq-body"><p>Seulement si vous avez choisi « Cet iPhone et les sauvegardes iCloud » lors de la configuration. Le choix recommandé, « Cet iPhone uniquement », conserve vos sauvegardes pour que vous puissiez restaurer plus tard.</p></div>
+            <div class="faq-body"><p>Seulement si vous avez choisi « Cet iPhone et les sauvegardes iCloud » à la configuration. Le choix recommandé, « Cet iPhone uniquement », garde vos sauvegardes pour que vous puissiez restaurer plus tard avec votre schéma habituel.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Noxium affiche-t-il quelque chose quand le schéma d’effacement est tracé?</span></span></summary>
-            <div class="faq-body"><p>Non. Il ouvre un coffre vide d’apparence ordinaire, sans message, compte à rebours ni confirmation.</p></div>
+            <div class="faq-body"><p>Non. Il affiche le même écran « Déverrouillage… » que pour n’importe quel coffre, puis un coffre vide, sans message, compte à rebours ni confirmation.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-summary"><span class="faq-summary-left"><span>Puis-je annuler un effacement d’urgence?</span></span></summary>
-            <div class="faq-body"><p>Pas sur l’iPhone. Si vos sauvegardes iCloud ont été conservées et étaient à jour, votre schéma habituel les restaure; sinon, les coffres sont perdus pour de bon.</p></div>
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Puis-je mettre des photos dans le coffre d’urgence d’avance?</span></span></summary>
+            <div class="faq-body"><p>Non. C’est l’ouverture du coffre d’urgence qui déclenche l’effacement, donc il est toujours vide la première fois qu’il s’ouvre. Pour un coffre avec des photos inoffensives, utilisez un coffre leurre.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Peut-on annuler un effacement d’urgence?</span></span></summary>
+            <div class="faq-body"><p>Pas sur l’iPhone. Si vos sauvegardes iCloud ont été gardées et étaient à jour, votre schéma habituel les restaure; sinon, les coffres sont perdus pour de bon.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>Devrais-je l’utiliser à une frontière?</span></span></summary>
-            <div class="faq-body"><p>Soyez prudent. Dans de nombreux pays, supprimer des données après que des agents les ont demandées peut constituer une infraction. Renseignez-vous sur les règles de votre destination avant de partir, et envisagez plutôt de ne pas garder de photos sensibles sur le téléphone.</p></div>
+            <div class="faq-body"><p>Soyez prudent. Dans bien des pays, supprimer des données après que des agents les ont demandées peut être une infraction. Lisez les règles de votre destination avant de partir, et pensez plutôt à laisser les photos sensibles hors du téléphone.</p></div>
           </details>
         </div>
 
-        <p><em>Une erreur ou une information dépassée? Écrivez à <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> et nous la corrigerons.</em></p>
+        <h2 id="sources">Sources</h2>
+        <ul>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/88/r1/final">NIST SP 800-88 Rev. 1, Guidelines for Media Sanitization</a> : décrit l’effacement cryptographique, qui assainit un support chiffré en détruisant ses clés. Retiré le 26 septembre 2025 et remplacé par la Rev. 2. Relevé le 6 décembre 2026.</li>
+          <li><a href="https://www.sqlite.org/pragma.html#pragma_secure_delete">SQLite, PRAGMA secure_delete</a> : quand il est activé, SQLite écrase le contenu supprimé par des zéros; VACUUM est l’autre façon d’éviter les traces exploitables en criminalistique. Relevé le 6 décembre 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/fips/197/final">FIPS 197, Advanced Encryption Standard (AES)</a> : le chiffrement AES avec lequel les fichiers de Noxium sont chiffrés. Relevé le 6 décembre 2026.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D, Galois/Counter Mode (GCM)</a> : le mode authentifié utilisé pour les fichiers et l’enveloppement des clés. Relevé le 6 décembre 2026.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2</a> : la fonction gourmande en mémoire qui transforme un schéma en clé. Relevé le 6 décembre 2026.</li>
+          <li><a href="https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web">Apple Platform Security, Data Protection classes</a> : ce que signifient les classes « Complete Protection » et « Protected Until First User Authentication » utilisées pour les fichiers et la base de données de Noxium. Relevé le 6 décembre 2026.</li>
+        </ul>
+
+        <p class="how-made"><em>Comment cette page a été faite : rédigée avec l’aide de l’IA, puis vérifiée à partir du code de l’app et des sources ci-dessus par Inertia Projects, qui fait Noxium.</em></p>
+
+        <p><em>Une erreur ou une information dépassée? Écrivez par courriel à <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> et nous la corrigerons.</em></p>
       </article>
 
       <aside class="article-aside" aria-label="Sur cette page">
         <nav class="toc" aria-label="Table des matières">
           <p class="toc-title">Sur cette page</p>
           <ol>
+            <li><a href="#what">Le mot de passe sous contrainte</a></li>
             <li><a href="#how">Fonctionnement</a></li>
+            <li><a href="#shows">Ce qui s’affiche</a></li>
+            <li><a href="#removed">Ce qui est supprimé</a></li>
+            <li><a href="#when">Quand l’utiliser</a></li>
             <li><a href="#setup">Le configurer</a></li>
-            <li><a href="#restore">Récupérer ses photos</a></li>
             <li><a href="#limits">Ce qu’il ne protège pas</a></li>
             <li><a href="#plans">Gratuit ou Pro</a></li>
             <li><a href="#faq">Questions fréquentes</a></li>
+            <li><a href="#sources">Sources</a></li>
           </ol>
         </nav>
         <!-- build:related -->

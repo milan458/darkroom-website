@@ -49,7 +49,7 @@
   <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
   <meta property="og:locale" content="ko_KR">
   <meta property="article:published_time" content="2026-11-23">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-09">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="사진 금고 암호화 iCloud 백업: Noxium">
   <meta name="twitter:description" content="Noxium은 금고의 암호화된 사본을 내 iCloud에 백업합니다. 무엇이 올라가는지, 새 iPhone에서 복원하는 법, 못 하는 일.">
@@ -118,7 +118,7 @@
         "mainEntityOfPage": "https://getnoxium.app/ko/features/encrypted-icloud-backup",
         "image": "https://getnoxium.app/assets/guides/noxium-backup.jpg",
         "datePublished": "2026-11-23",
-        "dateModified": "2026-12-03",
+        "dateModified": "2026-12-09",
         "author": {
           "@id": "https://getnoxium.app/#org"
         },
@@ -165,7 +165,7 @@
             "name": "사진 금고 앱은 iCloud에 백업하나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "백업하는 앱도 있고, 자체 클라우드를 쓰는 앱도 있으며, 사진을 폰에만 두는 앱도 있습니다. 믿고 쓰기 전에 앱의 설정과 도움말 페이지를 확인하세요. Noxium은 iPhone에서 먼저 암호화한 뒤 내 iCloud에 백업합니다."
+              "text": "백업하는 앱도 있고, 자체 클라우드를 쓰는 앱도 있으며, 사진을 폰에만 두는 앱도 있습니다. 믿고 쓰기 전에 확인하세요. Noxium은 iPhone에서 먼저 암호화한 뒤 내 iCloud에 백업합니다."
             }
           },
           {
@@ -173,7 +173,7 @@
             "name": "금고 사진이 iCloud 사진에 나타나나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "아니요. Noxium 백업은 CloudKit을 통해 iCloud 사진과 따로 저장되며, 암호화되어 있습니다. Apple의 '가려진 항목' 앨범은 다른 경우입니다. iPhone '가려진 항목' 앨범은 정말 안전할까? 를 참고하세요."
+              "text": "아니요. Noxium 백업은 CloudKit을 통해 iCloud 사진 보관함과 따로 저장되며, 암호화되어 있습니다. Apple의 '가려진 항목' 앨범은 다른 경우입니다. iPhone '가려진 항목' 앨범은 정말 안전할까? 를 참고하세요."
             }
           },
           {
@@ -181,7 +181,7 @@
             "name": "백업이 내 iCloud 저장 공간을 사용하나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "네. Apple의 CloudKit 문서에 따르면 앱의 비공개 데이터베이스에 있는 데이터는 iCloud 저장 공간 할당량에 포함됩니다."
+              "text": "네. Apple의 CloudKit 문서에 따르면 앱의 비공개 데이터베이스에 있는 데이터는 iCloud 저장 공간 할당량에 포함됩니다. Noxium이 얼마나 쓰는지는 설정 › iCloud 백업 에서 볼 수 있습니다."
             }
           },
           {
@@ -198,6 +198,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Noxium 백업에는 필요 없습니다. 어느 쪽이든 업로드 전에 암호화되기 때문입니다. 그래도 사진이나 기기 백업처럼 iCloud의 나머지 데이터를 위해서는 켜 둘 만합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "내 Apple 계정 암호를 아는 사람이 금고를 볼 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "바로는 볼 수 없습니다. 찾을 수 있는 것은 암호화된 레코드와 감싼 키입니다. 그 키에 오프라인으로 패턴을 대입해 볼 수는 있지만, Argon2id가 시도 하나하나를 느리게 만들므로, 그 사람을 막는 것은 길고 불규칙한 패턴입니다. 계정은 이중 인증으로 보호하세요."
             }
           }
         ]
@@ -264,84 +272,148 @@
         <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>기능</p>
         <h1>암호화된 iCloud 백업: 내 금고를 내 iCloud에, 다른 누구도 못 읽게</h1>
         <!-- build:byline -->
-        <p class="byline"><span>작성:<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>게시일:<time datetime="2026-11-23">2026년 11월 23일</time></span><span aria-hidden="true">·</span><span>최종 업데이트:<time datetime="2026-12-03">2026년 12월 3일</time></span></p>
+        <p class="byline"><span>작성:<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>게시일:<time datetime="2026-11-23">2026년 11월 23일</time></span><span aria-hidden="true">·</span><span>최종 업데이트:<time datetime="2026-12-09">2026년 12월 9일</time></span></p>
         <!-- /build:byline -->
         <div class="answer">
           <span class="answer-label">짧은 답변</span>
-          <p>네, Noxium은 iCloud에 백업합니다. 금고의 암호화된 사본이 나만의 비공개 iCloud(CloudKit)에 저장되고, iPhone 밖으로 나가는 것은 암호화된 데이터뿐입니다. 새 iPhone에서 패턴을 그리면 금고가 복원됩니다. 백업과 복원은 무료 플랜에 포함됩니다. 패턴을 잊고 복구 문구까지 잃어버리면 누구도 백업을 열 수 없습니다.</p>
+          <p>네, Noxium은 iCloud에 백업하며, 업로드하기 전에 iPhone에서 모든 것을 암호화합니다. 파일은 AES-256-GCM으로 봉인되고, 금고 키는 패턴에서 만든 키로 감싼 형태로만 이동하며, 사본은 Apple의 CloudKit을 통해 나만의 비공개 iCloud 데이터베이스에 저장됩니다. 새 iPhone에서 패턴을 그리거나 복구 문구를 입력하면 금고가 복원됩니다. 백업과 복원은 무료 플랜에 포함됩니다. 패턴과 복구 문구를 모두 잃으면 누구도 백업을 열 수 없습니다.</p>
         </div>
       </div>
     </div>
 
     <div class="container article-layout">
       <article class="prose">
-        <p>저희가 만드는 사진 금고 Noxium은 금고의 암호화된 사본을 나만의 비공개 iCloud에 백업하며, iPhone 밖으로 나가는 것은 언제나 암호화된 데이터뿐입니다. 이 페이지는 비공개로 유지되는 iCloud 백업을 갖춘 사진 금고를 찾는 분을 위한 것입니다. 무엇이 업로드되는지, Apple의 iCloud 백업과 무엇이 다른지, 새 iPhone에서 복원하는 방법, 그리고 백업이 할 수 없는 일을 설명합니다.</p>
+        <p>저희가 만드는 사진 금고 Noxium은 금고의 암호화된 사본을 나만의 비공개 iCloud에 백업합니다. iPhone 밖으로 나가는 것은 암호화된 데이터와, 암호화되지 않은 짧은 관리용 필드 목록뿐이며, 이 페이지는 두 가지를 모두 밝힙니다. 비공개로 유지되는 iCloud 백업을 원하고 그 방식을 직접 확인하고 싶은 분을 위해, 무엇이 업로드되는지, 그래도 누가 공격할 수 있는지, 새 iPhone에서 어떻게 복원하는지 설명합니다.</p>
 
-        <h2 id="how">Noxium의 암호화 백업은 어떻게 작동하나요?</h2>
-        <p>Noxium은 먼저 iPhone에서 모든 것을 암호화한 다음, 그 암호화된 데이터를 Apple의 CloudKit을 통해 내 iCloud에 넣습니다. 중간에 Noxium 계정도, Noxium 서버도 없습니다.</p>
-        <ol class="steps">
-          <li><strong>먼저 암호화합니다.</strong> 사진, 비디오, 메모와 그 이름, 날짜, 장소는 패턴에서 만든 키로 기기에서 AES-256-GCM으로 암호화됩니다(<a href="/ko/features/on-device-encryption">기기 내 암호화</a> 참고).</li>
-          <li><strong>내 비공개 iCloud에 업로드합니다.</strong> 암호화된 데이터는 CloudKit으로 갑니다. Apple 문서에 따르면 앱의 비공개 데이터베이스는 하나의 iCloud 계정에 속하고, 기본적으로 그 사용자만 접근할 수 있으며, 앱 개발자는 Apple 개발자 도구에서 그 데이터를 볼 수 없습니다(<a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase" rel="noopener">CloudKit privateCloudDatabase</a>).</li>
-          <li><strong>패턴으로 복원합니다.</strong> 새 iPhone에서 패턴을 그리면 금고가 복원됩니다. 패턴은 어디에도 저장되지 않으므로 iCloud로 가는 일도 없습니다.</li>
-        </ol>
-        <p>즉 백업은 두 겹으로 보호됩니다. Apple이 내 iCloud 계정에 제공하는 보호, 그리고 Apple에 키가 없는 Noxium의 암호화입니다. Apple로부터도 사진을 비공개로 지켜 주는 것은 두 번째 겹입니다.</p>
-        <figure class="shot">
-          <img src="/assets/guides/noxium-backup.jpg" alt="Noxium의 iCloud 백업 설정 화면: 사진, 비디오, 메모, 앨범이 백업됨으로 표시되어 있고, 'iPhone에서 암호화된 후 사용자의 iCloud에 비공개로 백업됩니다.'라는 문구가 있음" width="559" height="1216" loading="lazy" decoding="async">
-          <figcaption>iPhone 밖으로 나가는 것은 암호화된 데이터뿐입니다. 데이터는 나만의 비공개 iCloud로 갑니다.</figcaption>
+        <h2 id="what-is">'iCloud에 올리기 전에 암호화'란 무슨 뜻인가요?</h2>
+        <p>앱이 무엇이든 업로드하기 전에, 클라우드 업체가 절대 받지 못하는 키로 기기에서 데이터를 암호화한다는 뜻입니다. 'iCloud에서 암호화'는 다르고 더 약한 약속입니다. 데이터는 암호화되어 있어도 키는 업체가 가지고 있을 수 있습니다.</p>
+        <p>Apple의 iCloud 데이터 보안 개요는 세 가지 수준을 설명합니다(<a href="https://support.apple.com/ko-kr/102651" rel="noopener">Apple 지원 102651</a>).</p>
+        <h3>표준 데이터 보호</h3>
+        <p>기본 설정입니다. 데이터는 전송 중과 Apple 서버에서 암호화되지만, iCloud 백업과 사진의 키는 Apple 데이터 센터에 보관됩니다. 그래서 Apple은 데이터 복구를 도와줄 수 있고, 데이터를 복호화할 수도 있습니다. 타사 앱 데이터는 전송 중과 서버에서 항상 암호화됩니다.</p>
+        <h3>고급 데이터 보호</h3>
+        <p>고급 데이터 보호를 켜면 iCloud 백업과 사진을 포함한 25개 데이터 범주가 종단 간 암호화되고, 키는 신뢰하는 기기에만 있습니다. Apple에 따르면 이 기능을 켜면 타사 앱의 CloudKit 암호화된 필드와 에셋도 종단 간 암호화됩니다.</p>
+        <h3>업로드 전에 암호화</h3>
+        <p>앱이 CloudKit에 넘기기 전에 직접 데이터를 암호화할 수도 있습니다. 그러면 보호 수준이 어떤 iCloud 설정을 골랐는지에 좌우되지 않습니다. Noxium이 이렇게 합니다. 사진은 패턴에서 나온 키로 iPhone에서 봉인되므로, 고급 데이터 보호를 켜든 끄든 Apple이 받는 것은 키가 없는 데이터입니다.</p>
+        <p>이것이 iCloud 백업, iCloud 사진과의 차이입니다. 표준 데이터 보호에서 Apple은 그 둘의 키를 가지고 있지만, Noxium 백업의 키는 없습니다. 그래도 iCloud의 나머지 데이터를 위해 고급 데이터 보호는 켜 둘 만합니다. 다른 금고 앱과의 비교는 <a href="/guides/do-photo-vault-apps-back-up-to-icloud">사진 금고 앱은 iCloud에 백업될까?</a>(영어)에서 확인하세요.</p>
+
+        <h2 id="how">내부 작동 방식</h2>
+        <p>백업은 네 가지 요소로 이루어집니다. 암호화된 파일, 비공개 CloudKit 데이터베이스, 감싼 금고 키, 키링 레코드입니다. 전체 구조는 <a href="/features/security-architecture">Noxium 보안 아키텍처</a>(영어) 페이지에 있습니다.</p>
+
+        <h3>1단계: 파일마다 iPhone에서 암호화</h3>
+        <p>사진, 비디오, Live Photo, 메모, 문서는 하나하나 무작위 파일 키를 받습니다. 파일은 Apple의 CryptoKit으로 AES-256-GCM을 사용해 1MiB 청크 단위로 암호화됩니다. 청크마다 고유한 논스와 16바이트 태그가 있고, 그 안에 청크의 위치와 마지막 청크 표시가 묶여 있어서, 청크의 순서를 바꾸거나 빼거나 잘라 내면 드러납니다. 썸네일은 HKDF-SHA256으로 파일 키에서 파생한 키를 씁니다. 파일 키는 금고 키로 감싸여 항목의 암호화된 세부 정보 안에 이름, 날짜, 장소와 함께 들어 있습니다. 자세한 내용: <a href="/ko/features/on-device-encryption">기기 내 암호화</a>.</p>
+
+        <h3>2단계: 암호화된 레코드가 비공개 CloudKit 데이터베이스로</h3>
+        <p>Noxium은 Apple의 CloudKit을 통해 내 iCloud 계정의 비공개 데이터베이스에 업로드합니다. Apple 문서에 따르면 비공개 데이터베이스에는 기본적으로 사용자 본인만 접근할 수 있고, 그 데이터는 개발자 포털에 보이지 않으며, 내 iCloud 저장 공간을 차지합니다(<a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase" rel="noopener">Apple CloudKit 문서</a>). 금고마다 전용 CloudKit 영역이 있고, 그 안에 헤더 레코드 하나, 앨범마다 레코드 하나, 항목마다 레코드 하나가 들어가며, 암호화된 파일과 썸네일은 에셋으로 첨부됩니다. 중간에 Noxium 계정이나 서버는 없습니다. 또 백업은 암호문만 다루므로, 대기 중인 업로드는 금고가 잠긴 뒤에도 계속됩니다.</p>
+
+        <h3>3단계: 금고 키는 감싼 형태로만 이동</h3>
+        <p>금고마다 무작위 256비트 금고 키가 있습니다. 패턴은 Argon2id(libsodium)를 3회 패스, 64MiB 메모리, 무작위 16바이트 솔트로 거쳐 32바이트 패턴 키가 됩니다. 이 패턴 키가 AES-256-GCM으로 금고 키를 감싸고, 감싼 사본만 금고의 헤더 레코드에 들어갑니다. 기본 금고의 헤더에는 같은 키를 한 번 더 감싼 것도 들어 있는데, 이것은 같은 Argon2id 설정으로 <a href="/ko/features/recovery-phrase">복구 문구</a>에서 만든 것입니다. 감싼 키는 각각 용도에 묶여 있어서 다른 역할로 바꿔 끼울 수 없습니다. 패턴과 문구는 iPhone에도 iCloud에도 저장되지 않습니다.</p>
+
+        <h3>4단계: 키링으로 새 iPhone이 키를 다시 만듦</h3>
+        <p>Argon2id가 같은 키를 내려면 같은 솔트와 같은 설정이 필요합니다. 그래서 Noxium은 이 설치의 솔트, Argon2id 설정, 형식 버전을 담은 작은 키링 레코드를 iCloud에 저장하고, 금고 헤더마다 자신의 솔트와 설정도 함께 담습니다. 새 iPhone에서 Noxium은 이를 읽고, 패턴을 다시 Argon2id에 통과시킨 뒤, 그 결과를 내 iCloud에 있는 모든 헤더에 시험합니다. 감싼 키가 열리는 헤더의 금고가 복원됩니다.</p>
+
+        <figure class="flow">
+          <ol>
+            <li><strong>iPhone에서 암호화</strong><span>1MiB 청크 단위 AES-256-GCM, 항목마다 무작위 키 하나</span></li>
+            <li><strong>금고 키 감싸기</strong><span>패턴에서 만든 Argon2id 키로 감싸고, 복구 문구로 한 번 더 감쌈</span></li>
+            <li><strong>CloudKit에 업로드</strong><span>나만의 비공개 iCloud 데이터베이스, 금고마다 영역 하나</span></li>
+            <li><strong>복원</strong><span>키링의 솔트와 패턴으로 키를 다시 만들어 헤더를 엶</span></li>
+          </ol>
+          <figcaption>사진에서 iCloud까지 사이에 일어나는 일. 업로드되는 것은 암호문, 감싼 키, 아래의 관리용 필드뿐입니다.</figcaption>
         </figure>
 
-        <h2 id="what">iCloud에 올라가는 것과 올라가지 않는 것은?</h2>
-        <p>올라가는 것은 암호화된 데이터뿐입니다. 항목별로 보면 다음과 같습니다.</p>
+        <dl class="stats">
+          <div><dt>파일 암호화</dt><dd>AES-256-GCM</dd></div>
+          <div><dt>청크 크기</dt><dd>1MiB</dd></div>
+          <div><dt>Argon2id 추측 1회당 메모리</dt><dd>64MiB</dd></div>
+          <div><dt>감싸지 않고 업로드되는 키</dt><dd>0</dd></div>
+        </dl>
+
+        <figure class="shot">
+          <img src="/assets/guides/noxium-backup.jpg" alt="Noxium의 iCloud 백업 설정 화면. 사진, 비디오, 메모, 앨범이 백업 대상으로 표시되어 있고 'iPhone에서 암호화된 후 사용자의 iCloud에 비공개로 백업됩니다.'라는 문구가 있음" width="559" height="1216" loading="lazy" decoding="async">
+          <figcaption>백업은 설정 중에 안내되며, 끄지 않는 한 켜져 있습니다.</figcaption>
+        </figure>
+
+        <h2 id="uploaded">iCloud에 올라가는 것과 올라가지 않는 것은?</h2>
+        <p>콘텐츠와 그것을 설명하는 정보는 모두 암호화됩니다. 암호화되지 않는 필드도 몇 개 있습니다. 키 없이도 레코드를 정렬하고, 크기를 파악하고, 동기화하려면 앱에 그 필드가 필요하기 때문입니다.</p>
         <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="up-caption">
           <table class="data-table">
             <caption id="up-caption">Noxium 백업이 내 비공개 iCloud에 넣는 것</caption>
             <thead><tr><th scope="col">데이터</th><th scope="col">iCloud에 저장?</th></tr></thead>
             <tbody>
-              <tr><th scope="row">사진, 비디오, 메모</th><td>예, iPhone에서 먼저 암호화</td></tr>
-              <tr><th scope="row">이름, 날짜, 장소</th><td>예, iPhone에서 먼저 암호화</td></tr>
-              <tr><th scope="row">암호화되지 않은 모든 것</th><td>아니요. 기기 밖으로 나가는 것은 암호화된 데이터뿐</td></tr>
-              <tr><th scope="row">내 패턴</th><td>아니요. 어디에도 저장되지 않음</td></tr>
-              <tr><th scope="row">얼굴 데이터(Face ID)</th><td>아니요. Apple에 따르면 기기 밖으로 나가지 않음</td></tr>
+              <tr><th scope="row">사진, 비디오, Live Photo, 문서, 썸네일</th><td>예, iPhone에서 먼저 암호화</td></tr>
+              <tr><th scope="row">이름, 날짜, 장소, 앨범 이름, 메모 내용</th><td>예, 암호화됨</td></tr>
+              <tr><th scope="row">금고가 기본 금고인지 위장 금고인지</th><td>예, 금고의 세부 정보 안에서 암호화됨</td></tr>
+              <tr><th scope="row">금고 키</th><td>예, 패턴의 키(와 복구 문구의 키)로 감싼 형태로만</td></tr>
+              <tr><th scope="row">솔트와 Argon2id 설정</th><td>예, 평문(복원에 필요)</td></tr>
+              <tr><th scope="row">항목 종류, 바이트 크기, 위치, 변경 및 삭제 시각</th><td>예, 평문</td></tr>
+              <tr><th scope="row">금고별 항목 수, 앨범 수, 총 바이트</th><td>예, 평문</td></tr>
+              <tr><th scope="row">기기 이름</th><td>예, 평문</td></tr>
+              <tr><th scope="row">패턴과 복구 문구</th><td>아니요. 어디에도 저장되지 않음</td></tr>
+              <tr><th scope="row">Face ID 키와 얼굴 데이터</th><td>아니요</td></tr>
             </tbody>
           </table>
         </div>
-        <p>Face ID 항목은 저희가 아니라 Apple의 규칙입니다. Apple은 Face ID 데이터가 기기를 떠나지 않으며, iCloud나 다른 어디에도 백업되지 않는다고 설명합니다(<a href="https://support.apple.com/ko-kr/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>).</p>
+        <h3>평문 필드 자세히 보기</h3>
+        <p>항목 레코드마다 종류(사진, 비디오, Live Photo, 메모, 문서), 바이트 크기, 정렬 위치, 들어 있는 앨범의 무작위 ID, 마지막 변경 시각, 그리고 '최근 삭제된 항목'에 있다면 삭제 시각이 담깁니다. 앨범 레코드에는 상위 앨범의 무작위 ID와 위치가 담깁니다. 금고 헤더마다 항목 수(메모 제외), 앨범 수, 총 바이트, 시각, 기기 이름이 담깁니다. 기기 이름은 iOS 16부터 iOS가 앱에 주는 'iPhone' 같은 일반 이름입니다. Noxium에는 사용자가 휴대폰에 붙인 이름을 읽는 Apple의 권한이 없기 때문입니다(<a href="https://developer.apple.com/documentation/uikit/uidevice/name" rel="noopener">Apple UIDevice name</a>).</p>
+        <h3>평문 필드로 알 수 있는 것</h3>
+        <p>원본 레코드를 읽는 사람은 대략 얼마나 저장했는지, 사진에 비해 비디오가 몇 개인지, 언제 추가했는지를 알 수 있습니다. 금고마다 영역이 따로 있으므로 백업된 금고의 수도 셀 수 있지만, 어느 것이 위장 금고인지 알거나, 이름이나 날짜를 읽거나, 픽셀 하나라도 볼 수는 없습니다. Noxium 자체의 복원 화면은 합계만 보여 주므로 그 수를 드러내지 않습니다. 두 번째 금고가 있다는 사실 자체를 숨기는 것이 중요하다면 <a href="/features/hidden-vaults">숨겨진 금고</a>(영어)를 먼저 읽어 보세요.</p>
+        <h3>iPhone에 남는 것</h3>
+        <p>Face ID를 켜면 기본 금고의 키는 iOS 키체인에 '이 기기에서만' 항목으로 저장되므로, iCloud와 동기화되지 않습니다. Face ID 데이터 자체는 기기를 떠나지 않습니다(<a href="https://support.apple.com/ko-kr/102381" rel="noopener">Apple Support: About Face ID advanced technology</a>).</p>
 
-        <h2 id="icloud">iCloud 백업이나 iCloud 사진과 무엇이 다른가요?</h2>
-        <p>표준 iCloud 백업과 iCloud 사진의 키는 Apple이 가지고 있습니다. Noxium 백업의 키는 Apple에 없습니다.</p>
-        <p>Apple의 iCloud 데이터 보안 개요에 따르면, 표준 데이터 보호에서 iCloud 백업과 사진은 전송 중과 Apple 서버에서 암호화되지만, 키는 Apple이 보관합니다. 고급 데이터 보호를 켜야만 종단 간 암호화됩니다. 같은 페이지는 CloudKit에 있는 타사 앱 데이터가 전송 중과 서버에서 암호화되며, 고급 데이터 보호를 켜면 CloudKit의 암호화된 필드와 에셋이 종단 간 암호화된다고 설명합니다(<a href="https://support.apple.com/ko-kr/102651" rel="noopener">Apple 지원: iCloud 데이터 보안 개요</a>).</p>
-        <p>Noxium은 어느 설정에도 의존하지 않습니다. 데이터가 업로드되기 전에 iPhone에서 암호화되므로, 고급 데이터 보호를 켜든 끄든 Apple이 받는 것은 읽을 수 없는 데이터뿐입니다. 그래도 iCloud의 나머지 데이터를 위해 고급 데이터 보호는 켜 둘 만합니다.</p>
+        <h2 id="apple">Apple은 왜 복호화할 수 없고, 누가 시도할 수 있나요?</h2>
+        <p>키가 쓸 수 있는 형태로 Apple에 도달하는 일이 없기 때문입니다. 모든 파일 키는 금고 키로 감싸이고, 금고 키는 패턴을 그리는 동안에만 존재하는 키로 감싼 형태로만 업로드됩니다.</p>
+        <h3>솔직한 반대편: 오프라인 추측</h3>
+        <p>감싼 금고 키, 솔트, Argon2id 설정은 새 iPhone에 필요하기 때문에 모두 iCloud에 있습니다. 그래서 예를 들어 내 Apple 계정에 들어가 그 원본 레코드를 손에 넣은 사람은, 자기 컴퓨터에서 감싼 키에 패턴을 대입해 볼 수 있습니다. 앱의 대기 시간(5번 틀리면 30초, 10번이면 5분, 15번이면 30분)은 거기서 적용되지 않습니다. 그래도 적용되는 것은 Argon2id입니다. 추측 한 번마다 64MiB 메모리를 3회 패스해야 하며, Argon2 표준은 이를 메모리 하드 함수라고 설명합니다(<a href="https://www.rfc-editor.org/rfc/rfc9106.html" rel="noopener">RFC 9106</a>).</p>
+        <h3>패턴 길이가 중요한 이유</h3>
+        <p>Argon2id는 추측을 한 번씩 느리게 할 뿐, 짐작하기 쉬운 패턴을 안전하게 만들지는 않습니다. L, Z, 이니셜 같은 모양은 일찍 시도됩니다. 최소 6개보다 많은 볼트를 쓰고 방향을 바꾸세요. 패턴을 세는 방법은 <a href="/ko/features/pattern-lock">패턴 잠금</a>에, 짧은 코드가 얼마나 빨리 뚫리는지는 <a href="/free-tools/passcode-crack-time">암호 해독 시간 계산기</a>(영어)에 있습니다. 그리고 Apple 계정은 이중 인증으로 보호하세요. 레코드로 들어가는 문이니까요.</p>
+
+        <h2 id="when">이럴 때 중요합니다</h2>
+        <h3>iPhone을 잃어버렸거나 도난당했거나 고장 났을 때</h3>
+        <p>iPhone 한 대에만 있는 금고는 그 iPhone과 운명을 같이합니다. 백업을 켜 두면 새 iPhone에서 업로드를 마친 모든 것이 복원됩니다. 마지막 백업이 언제 완료됐는지는 <span class="path">설정 › iCloud 백업</span>에서 볼 수 있습니다.</p>
+        <h3>iPhone 저장 공간이 부족할 때</h3>
+        <p><span class="path">설정 › iCloud 백업 › 공간 확보</span>는 이미 백업된 항목의 원본 크기 사본을 iPhone에서 지웁니다. 미리 보기는 남고, 원본은 열 때 다시 다운로드됩니다. 이렇게 하면 iCloud의 사본이 유일한 원본 크기 사본이 되므로, 백업은 켜 두세요.</p>
 
         <h2 id="restore">새 iPhone에서 금고를 어떻게 복원하나요?</h2>
-        <p>같은 Apple 계정으로 로그인하고, Noxium을 설치한 뒤 패턴을 그리세요. 금고가 iCloud에서 복원됩니다.</p>
-        <ol class="steps">
-          <li><strong>같은 Apple 계정을 사용하세요.</strong> CloudKit 비공개 데이터베이스는 하나의 iCloud 계정에 속하므로, 새 iPhone은 백업을 만든 계정으로 로그인되어 있어야 합니다.</li>
-          <li><strong>Noxium을 설치하세요.</strong> iOS 17 이상이 필요합니다.</li>
-          <li><strong>패턴을 그리세요.</strong> 이전 iPhone에서 쓰던 것과 같은 패턴입니다. 금고가 복원됩니다.</li>
-          <li><strong>패턴을 잊으셨나요?</strong> 설정할 때 적어 둔 <a href="/ko/features/recovery-phrase">복구 문구</a>로 금고를 열 수 있습니다. 패턴은 누구도 재설정할 수 없습니다. 저희도, Apple도 마찬가지입니다.</li>
-        </ol>
-        <p>이전 폰을 지우기 전에 할 일까지 담은 전체 체크리스트는 <a href="/ko/guides/move-photo-vault-to-new-iphone">사진 금고를 새 iPhone으로 옮기는 방법</a>에 있습니다.</p>
+        <p>같은 Apple 계정으로 로그인한 iPhone에 Noxium을 설치하고 패턴을 그리세요. CloudKit 비공개 데이터베이스는 하나의 iCloud 계정에 속하므로, 다른 계정으로는 백업을 찾을 수 없습니다. Noxium은 iOS 17 이상이 필요합니다. 전체 이전 체크리스트는 <a href="/ko/guides/move-photo-vault-to-new-iphone">사진 금고를 새 iPhone으로 옮기는 방법</a>에 있습니다.</p>
+        <h3>1단계: Noxium을 열고 백업을 찾게 하기</h3>
+        <p>처음 실행하면 Noxium은 내 iCloud에서 키링을 찾고, '백업 발견됨'과 함께 기기 이름, 마지막 백업 시각, 앨범·항목·크기의 합계를 보여 줍니다. 썸네일은 보이지 않습니다. 패턴을 그릴 때까지 암호화된 상태로 남기 때문입니다.</p>
+        <h3>2단계: 패턴을 그리거나 복구 문구 입력하기</h3>
+        <p>이전 iPhone의 패턴을 그리거나, '복구 문구 사용'을 탭하고 입력하세요. Noxium은 다시 만든 키를 모든 금고 헤더에 시험해 열리는 금고를 복원합니다. 다른 금고는 <span class="path">설정 › iCloud 백업 › iCloud에서 복원</span>에서 각각의 패턴을 그릴 때까지 iCloud에 남아 있습니다.</p>
+        <h3>3단계: 썸네일 먼저, 원본은 나중에</h3>
+        <p>앨범, 암호화된 세부 정보, 썸네일이 먼저 다운로드되므로 보관함이 금방 나타납니다. '원본 크기 사진 다운로드'에서 '지금'(기본값)은 모든 원본을 백그라운드에서 받고, '열 때'는 필요할 때 하나씩 받습니다. '대신 새 Noxium 시작'은 백업을 건드리지 않고 나중을 위해 남겨 둡니다.</p>
 
-        <h2 id="check">폰을 바꾸기 전에 백업을 어떻게 확인하나요?</h2>
-        <p>무엇이든 지우기 전에 복원이 제대로 되는지 확인하세요.</p>
+        <h2 id="setup">백업 설정 및 확인 방법</h2>
+        <p>백업은 기본으로 켜져 있습니다. 설정 화면에 'iCloud에 백업'이 이미 켜진 상태로 나옵니다.</p>
         <ol class="steps">
-          <li><strong>iCloud 공간을 확보하세요.</strong> Apple 문서에 따르면 앱의 비공개 CloudKit 데이터베이스에 있는 데이터는 iCloud 저장 공간 할당량에 포함됩니다. 저장 공간은 <span class="path">설정 › [사용자 이름] › iCloud</span>에서 볼 수 있습니다(<a href="https://support.apple.com/ko-kr/108922" rel="noopener">Apple Support: Manage your iCloud storage</a>). 공간이 빠듯하다면 <a href="/guides/photo-vault-storage-space">사진 금고가 저장 공간을 차지하는 이유</a>를 참고하세요.</li>
-          <li><strong>이전 iPhone은 그대로 두세요.</strong> 새 iPhone에 금고가 들어올 때까지요.</li>
-          <li><strong>새 iPhone에서 복원하고</strong> 사진 몇 장, 비디오 하나, 메모 하나를 열어 보세요.</li>
-          <li><strong>그다음 이전 iPhone을 지우세요.</strong> 새 iPhone에서 항목이 열리는 것을 확인한 뒤에요.</li>
+          <li><strong><span class="path">설정 › iCloud 백업</span>을 엽니다.</strong> 이 항목은 '백업' 아래에 있습니다. 마지막 백업, 대기 중인 항목 수, iCloud가 꽉 찼다면 저장 공간이 얼마나 더 필요한지가 표시됩니다.</li>
+          <li><strong>무엇을 백업할지 고릅니다.</strong> '이 금고 백업'은 열려 있는 금고의 스위치이므로, 위장 금고를 포함해 금고마다 자기 스위치가 있습니다.</li>
+          <li><strong>셀룰러 데이터 사용을 정합니다.</strong> '비디오는 Wi-Fi에서만'은 기본으로 켜져 있습니다. iPhone이 셀룰러 데이터를 쓰는 동안 50MiB가 넘는 비디오는 Wi-Fi를 기다립니다. 바로 보내려면 끄세요.</li>
+          <li><strong>기기를 바꾸기 전에 백업합니다.</strong> '지금 백업'을 탭하고, 대기 중인 항목이 없어질 때까지 기다립니다.</li>
+          <li><strong>iCloud 저장 공간을 확인합니다.</strong> 'iCloud 사용량'에 Noxium이 쓰는 양이 나오고, 전체는 <span class="path">설정 › [사용자 이름] › iCloud</span>에서 볼 수 있습니다(<a href="https://support.apple.com/ko-kr/108922" rel="noopener">Apple 지원</a>).</li>
+          <li><strong>무엇이든 지우기 전에 확인합니다.</strong> 새 iPhone에서 복원하고 사진 몇 장, 비디오 하나, 메모 하나를 열어 본 다음, 이전 iPhone을 지우세요.</li>
         </ol>
+
+        <div class="callout is-warn">
+          <span class="callout-title">복구 문구를 안전한 곳에 보관하세요</span>
+          <p>백업은 패턴이나 복구 문구로만 열립니다. 패턴은 누구도 재설정할 수 없습니다. 저희도, Apple도 마찬가지입니다. 패턴을 잊고 문구까지 잃으면 백업은 영원히 읽을 수 없습니다. 새 문구는 <span class="path">설정 › 복구 문구</span>에서 만들 수 있으며, 이전 문구를 대체합니다.</p>
+        </div>
+
+        <h2 id="sync">백업인가요, 동기화인가요?</h2>
+        <p>백업입니다. 복원할 때 쓰는 암호화된 사본입니다. iPhone과 iPad를 같은 상태로 유지하는 것은 별도의 Pro 기능인 <a href="/features/iphone-ipad-sync">iPhone 및 iPad 동기화</a>(영어)입니다. iCloud에서 백업이 삭제되거나 iCloud에서 로그아웃해도 iPhone에 있는 항목은 그대로 남습니다.</p>
 
         <h2 id="limits">백업이 지켜 주지 못하는 것은?</h2>
         <ul>
-          <li><strong>두 키를 모두 잊는 경우.</strong> 패턴과 복구 문구를 모두 잃으면 누구도 백업을 열 수 없습니다. 저희도, Apple도요.</li>
-          <li><strong>내 Apple 계정에 들어와 시간을 들여 추측하는 사람.</strong> 백업은 패턴에서 만든 키로 암호화되므로, 추측에 대한 강도는 패턴의 강도와 같습니다. Argon2id가 시도 하나하나를 느리게 만들지만, 짧거나 뻔한 패턴은 그래도 뚫릴 수 있습니다. 강한 비밀번호와 이중 인증으로 Apple 계정을 보호하세요.</li>
-          <li><strong>Apple 계정을 잃는 경우.</strong> 백업은 내 iCloud에 있습니다. 계정을 잃거나 그곳의 데이터가 삭제되면 백업도 함께 사라집니다.</li>
+          <li><strong>두 키를 모두 잊는 경우.</strong> 패턴도 복구 문구도 없으면, 누구에게도 백업은 없습니다.</li>
+          <li><strong>오프라인 추측에 약한 패턴.</strong> 내 iCloud 레코드를 가진 사람은 앱의 대기 시간 없이 추측할 수 있습니다. Argon2id는 속도를 늦출 뿐이고, 막는 것은 덜 뻔한 패턴뿐입니다.</li>
+          <li><strong>평문 필드.</strong> 개수, 크기, 종류, 시각, 백업된 금고의 수는 원본 레코드를 읽는 누구나 볼 수 있습니다.</li>
+          <li><strong>Apple 계정을 잃는 경우.</strong> 계정을 잃거나 iCloud에서 Noxium의 데이터를 삭제하면 백업도 함께 사라집니다.</li>
           <li><strong>금고 밖의 사본.</strong> iCloud 사진에 남긴 원본, 스크린샷, 내보낸 파일은 Noxium이 아니라 Apple의 설정을 따릅니다.</li>
-          <li><strong>실시간 동기화.</strong> 백업은 금고를 복원하는 기능입니다. iPhone과 iPad를 같은 상태로 유지하는 것은 별도의 Pro 기능인 iPhone 및 iPad 동기화입니다.</li>
+          <li><strong>iCloud까지 지우는 삭제.</strong> <a href="/ko/features/emergency-erase">긴급 삭제 패턴</a>을 '이 iPhone 및 iCloud 백업'으로 설정했다면, 그 패턴을 그릴 때 다른 금고의 iCloud 백업도 삭제됩니다.</li>
+          <li><strong>끝나지 않은 업로드.</strong> Wi-Fi를 기다리는 비디오처럼 아직 대기 중인 항목은 아직 iCloud에 없습니다.</li>
         </ul>
 
         <h2 id="plans">iCloud 백업은 무료인가요, Pro인가요?</h2>
-        <p>전체 iCloud 백업과 복원은 무료 플랜에 포함됩니다. 무료 플랜은 사진 150장, 비디오 10개, 무제한 메모, 위장 금고 1개를 제공합니다. Noxium Pro는 무제한 항목과 iPhone 및 iPad 동기화 등을 더합니다. Pro가 끝나도 금고에 이미 있는 모든 것을 보고, 내보내고, 백업할 수 있는 권한은 그대로 유지됩니다.</p>
+        <p>전체 iCloud 백업과 복원은 무료 플랜에 포함됩니다. 무료 플랜은 사진 150장, 비디오 10개, 무제한 메모, 위장 금고 1개를 제공합니다. Noxium Pro는 무제한 항목과 iPhone 및 iPad 동기화 등을 더합니다. Pro가 끝나도 금고에 이미 있는 모든 것을 보고, 내보내고, 백업할 수 있는 전체 권한은 그대로 유지됩니다.</p>
 
         <div class="cta-card">
           <p class="cta-card-title">새 폰이어도 전부 돌아옵니다.</p>
@@ -356,15 +428,15 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>사진 금고 앱은 iCloud에 백업하나요?</span></span></summary>
-            <div class="faq-body"><p>백업하는 앱도 있고, 자체 클라우드를 쓰는 앱도 있으며, 사진을 폰에만 두는 앱도 있습니다. 믿고 쓰기 전에 앱의 설정과 도움말 페이지를 확인하세요. Noxium은 iPhone에서 먼저 암호화한 뒤 내 iCloud에 백업합니다.</p></div>
+            <div class="faq-body"><p>백업하는 앱도 있고, 자체 클라우드를 쓰는 앱도 있으며, 사진을 폰에만 두는 앱도 있습니다. 믿고 쓰기 전에 확인하세요. Noxium은 iPhone에서 먼저 암호화한 뒤 내 iCloud에 백업합니다.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>금고 사진이 iCloud 사진에 나타나나요?</span></span></summary>
-            <div class="faq-body"><p>아니요. Noxium 백업은 CloudKit을 통해 iCloud 사진과 따로 저장되며, 암호화되어 있습니다. Apple의 '가려진 항목' 앨범은 다른 경우입니다. <a href="/ko/guides/is-iphone-hidden-album-private">iPhone '가려진 항목' 앨범은 정말 안전할까?</a>를 참고하세요.</p></div>
+            <div class="faq-body"><p>아니요. Noxium 백업은 CloudKit을 통해 iCloud 사진 보관함과 따로 저장되며, 암호화되어 있습니다. Apple의 '가려진 항목' 앨범은 다른 경우입니다. <a href="/ko/guides/is-iphone-hidden-album-private">iPhone '가려진 항목' 앨범은 정말 안전할까?</a>를 참고하세요.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>백업이 내 iCloud 저장 공간을 사용하나요?</span></span></summary>
-            <div class="faq-body"><p>네. Apple의 CloudKit 문서에 따르면 앱의 비공개 데이터베이스에 있는 데이터는 iCloud 저장 공간 할당량에 포함됩니다.</p></div>
+            <div class="faq-body"><p>네. Apple의 CloudKit 문서에 따르면 앱의 비공개 데이터베이스에 있는 데이터는 iCloud 저장 공간 할당량에 포함됩니다. Noxium이 얼마나 쓰는지는 <span class="path">설정 › iCloud 백업</span>에서 볼 수 있습니다.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-summary"><span class="faq-summary-left"><span>다른 Apple 계정으로 복원할 수 있나요?</span></span></summary>
@@ -374,30 +446,42 @@
             <summary class="faq-summary"><span class="faq-summary-left"><span>고급 데이터 보호가 필요한가요?</span></span></summary>
             <div class="faq-body"><p>Noxium 백업에는 필요 없습니다. 어느 쪽이든 업로드 전에 암호화되기 때문입니다. 그래도 사진이나 기기 백업처럼 iCloud의 나머지 데이터를 위해서는 켜 둘 만합니다.</p></div>
           </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>내 Apple 계정 암호를 아는 사람이 금고를 볼 수 있나요?</span></span></summary>
+            <div class="faq-body"><p>바로는 볼 수 없습니다. 찾을 수 있는 것은 암호화된 레코드와 감싼 키입니다. 그 키에 오프라인으로 패턴을 대입해 볼 수는 있지만, Argon2id가 시도 하나하나를 느리게 만들므로, 그 사람을 막는 것은 길고 불규칙한 패턴입니다. 계정은 이중 인증으로 보호하세요.</p></div>
+          </details>
         </div>
 
         <h2 id="sources">출처</h2>
         <ul>
-          <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple Developer: CloudKit privateCloudDatabase</a>: 기본적으로 사용자 본인만 자신의 비공개 데이터베이스에 접근할 수 있고, 개발자 포털에 표시되지 않으며, 사용자의 iCloud 저장 공간 할당량에 포함됩니다. 2026년 11월 29일 확인.</li>
-          <li><a href="https://support.apple.com/ko-kr/102651">Apple 지원: iCloud 데이터 보안 개요</a>: 고급 데이터 보호 사용 여부에 따라 iCloud 백업, 사진, 타사 앱의 CloudKit 데이터의 키를 누가 갖는지. 2026년 11월 29일 확인.</li>
-          <li><a href="https://support.apple.com/ko-kr/102381">Apple Support: About Face ID advanced technology</a>: Face ID 데이터는 기기를 떠나지 않으며 iCloud로도 가지 않습니다. 2026년 11월 29일 확인.</li>
-          <li><a href="https://support.apple.com/ko-kr/108922">Apple Support: Manage your iCloud storage</a>: iPhone에서 iCloud 저장 공간을 확인하는 곳. 2026년 11월 29일 확인.</li>
+          <li><a href="https://support.apple.com/ko-kr/102651">Apple 지원: iCloud 데이터 보안 개요</a>: 표준 데이터 보호와 고급 데이터 보호에서 타사 CloudKit 데이터를 포함해 누가 키를 갖는지. 2026년 12월 6일 확인.</li>
+          <li><a href="https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase">Apple CloudKit documentation: privateCloudDatabase</a>: 기본적으로 비공개이고, 개발자에게 보이지 않으며, iCloud 저장 공간을 차지함. 2026년 12월 6일 확인.</li>
+          <li><a href="https://csrc.nist.gov/pubs/fips/197/final">NIST FIPS 197</a>: 256비트 키를 쓰는 AES 암호. 2026년 12월 6일 확인.</li>
+          <li><a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">NIST SP 800-38D</a>: 모든 청크와 키 감싸기에 쓰는 인증 모드인 Galois/Counter Mode(GCM). 2026년 12월 6일 확인.</li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc9106.html">RFC 9106, Argon2 Memory-Hard Function</a>: Argon2와 그 변형인 Argon2id. 2026년 12월 6일 확인.</li>
+          <li><a href="https://developer.apple.com/documentation/uikit/uidevice/name">Apple UIKit documentation: UIDevice name</a>: iOS 16부터 앱이 받는 일반 기기 이름. 2026년 12월 6일 확인.</li>
+          <li><a href="https://support.apple.com/ko-kr/102381">Apple Support: About Face ID advanced technology</a>: Face ID 데이터는 기기를 떠나지 않음. 2026년 12월 6일 확인.</li>
+          <li><a href="https://support.apple.com/ko-kr/108922">Apple Support: Manage your iCloud storage</a>: iPhone에서 iCloud 저장 공간을 확인하는 곳. 2026년 12월 6일 확인.</li>
         </ul>
 
-        <p class="how-made"><em>이 가이드를 만든 방법: AI의 도움으로 초안을 쓰고, Noxium을 만드는 Inertia Projects가 위 출처와 대조해 확인했습니다.</em></p>
-        <p><em>틀리거나 오래된 정보를 발견하셨나요? <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>로 알려 주시면 고치겠습니다.</em></p>
+        <p class="how-made"><em>이 페이지를 만든 방법: AI의 도움으로 초안을 쓰고, Noxium을 만드는 Inertia Projects가 앱 코드 및 위 출처와 대조해 확인했습니다.</em></p>
+        <p><em>틀리거나 오래된 내용이 있나요? <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>로 알려 주시면 고치겠습니다.</em></p>
       </article>
 
       <aside class="article-aside" aria-label="이 페이지의 내용">
         <nav class="toc" aria-label="목차">
           <p class="toc-title">이 페이지의 내용</p>
           <ol>
-            <li><a href="#how">작동 방식</a></li>
-            <li><a href="#what">iCloud에 올라가는 것</a></li>
-            <li><a href="#icloud">iCloud 백업과의 차이</a></li>
+            <li><a href="#what-is">iCloud 전에 암호화</a></li>
+            <li><a href="#how">내부 작동 방식</a></li>
+            <li><a href="#uploaded">iCloud에 올라가는 것</a></li>
+            <li><a href="#apple">누가 열려고 할 수 있나</a></li>
+            <li><a href="#when">중요한 순간</a></li>
             <li><a href="#restore">새 iPhone에서 복원</a></li>
-            <li><a href="#check">바꾸기 전 확인</a></li>
+            <li><a href="#setup">설정과 확인</a></li>
+            <li><a href="#sync">동기화가 아닌 백업</a></li>
             <li><a href="#limits">지켜 주지 못하는 것</a></li>
+            <li><a href="#plans">무료 또는 Pro</a></li>
             <li><a href="#faq">자주 묻는 질문</a></li>
             <li><a href="#sources">출처</a></li>
           </ol>
