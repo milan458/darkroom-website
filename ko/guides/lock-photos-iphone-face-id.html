@@ -324,7 +324,7 @@
         <h2 id="one-album">앨범 하나만 잠그거나 Face ID 대신 패턴을 쓸 수 있나요?</h2>
         <p>사진 앱에서는 안 됩니다. 잠금이 있는 앨범은 '가려진 항목'과 '최근 삭제된 항목'뿐이고, iPhone 자체 잠금은 Face ID, Touch ID, 암호를 씁니다. 원하는 앨범을 잠그거나 패턴을 쓰려면 금고 앱이 필요합니다.</p>
         <p>잠금은 그 뒤에 있는 것만큼만 강합니다. 어떤 금고 앱에서는 코드가 평범한 파일 앞에 화면 하나를 띄울 뿐이고, 다른 앱에서는 코드로 암호화 키를 만듭니다. 믿기 전에 앱이 코드를 어떻게 쓰는지 확인하세요. 차이는 <a href="/ko/guides/how-encrypted-photo-vaults-work">암호화 사진 금고의 작동 방식</a>에서 설명합니다.</p>
-        <p>저희가 만드는 Noxium에서는 볼트 25개가 있는 5×5 볼트 판 위에 <a href="/ko/features/pattern-lock">볼트 6개 이상을 지나는 패턴</a>을 그립니다. 패턴은 저장되지 않습니다. 키는 Argon2id로 패턴에서 만들어지고, 파일은 iPhone에서 AES-256-GCM으로 봉인됩니다. 기본 금고는 Face ID로도 열 수 있습니다. Noxium Pro에서는 앨범마다 <a href="/features/album-patterns">고유한 패턴</a>을 둘 수 있고, 두 번째 패턴으로 무해한 별도의 <a href="/ko/guides/what-is-a-decoy-vault">위장 금고</a>를 열 수도 있습니다(무료 요금제에 1개 포함). 막지 못하는 것: 기본 금고에 Face ID를 켜면 내 얼굴로 열리고, 패턴과 복구 문구를 모두 잊으면 저희도 Apple도 누구도 금고를 열 수 없습니다.</p>
+        <p>저희가 만드는 Noxium에서는 볼트 25개가 있는 5×5 볼트 판 위에 <a href="/ko/features/pattern-lock">볼트 6개 이상을 지나는 패턴</a>을 그립니다. 패턴은 저장되지 않습니다. 키는 Argon2id로 패턴에서 만들어지고, 파일은 iPhone에서 AES-256-GCM으로 봉인됩니다. 기본 금고는 Face ID로도 열 수 있습니다. Noxium Pro에서는 앨범마다 <a href="/ko/features/album-patterns">고유한 패턴</a>을 둘 수 있고, 두 번째 패턴으로 무해한 별도의 <a href="/ko/guides/what-is-a-decoy-vault">위장 금고</a>를 열 수도 있습니다(무료 요금제에 1개 포함). 막지 못하는 것: 기본 금고에 Face ID를 켜면 내 얼굴로 열리고, 패턴과 복구 문구를 모두 잊으면 저희도 Apple도 누구도 금고를 열 수 없습니다.</p>
         <figure class="shot">
           <img src="/assets/guides/noxium-lock.jpg" alt="Noxium 잠금 화면: 패턴이 그려진 5×5 볼트 판" width="559" height="1216" loading="lazy" decoding="async">
           <figcaption>Noxium의 잠금: 5×5 볼트 판 위에 그리는 패턴으로, iPhone 암호와 분리되어 있습니다.</figcaption>

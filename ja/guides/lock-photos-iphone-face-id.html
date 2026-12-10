@@ -324,7 +324,7 @@
         <h2 id="one-album">1 つのアルバムだけロックしたり、Face ID の代わりにパターンを使ったりできる？</h2>
         <p>「写真」ではできません。ロックがあるのは「非表示」と「最近削除」のアルバムだけで、iPhone 自体のロックは Face ID、Touch ID、パスコードを使います。好きなアルバムをロックしたり、パターンを使ったりするには、保管庫アプリが必要です。</p>
         <p>ロックの強さは、その裏にあるもので決まります。保管庫アプリによっては、コードは普通のファイルの前に画面を 1 枚置くだけです。別のアプリでは、コードから暗号鍵を作ります。信頼する前に、アプリがコードをどう使っているか確かめてください。違いは <a href="/ja/guides/how-encrypted-photo-vaults-work">暗号化写真保管庫の仕組み</a>で説明しています。</p>
-        <p>私たちが作っている Noxium では、25 本のボルトが並ぶ 5×5 のボルトプレートに、<a href="/ja/features/pattern-lock">6 本以上のボルトを通るパターン</a>を描きます。パターンは保存されません。鍵は Argon2id でパターンから作られ、ファイルは iPhone 上で AES-256-GCM で封印されます。メイン保管庫は Face ID でも開けます。Noxium Pro では、アルバムごとに<a href="/features/album-patterns">専用のパターン</a>を設定でき、2 つ目のパターンで別の無害な<a href="/ja/guides/what-is-a-decoy-vault">おとり保管庫</a>を開くこともできます（無料プランにも 1 つ含まれます）。防げないこと：メイン保管庫で Face ID をオンにすると、あなたの顔で開きます。また、パターンと復元フレーズの両方を忘れると、私たちも Apple も含め、誰も保管庫を開けません。</p>
+        <p>私たちが作っている Noxium では、25 本のボルトが並ぶ 5×5 のボルトプレートに、<a href="/ja/features/pattern-lock">6 本以上のボルトを通るパターン</a>を描きます。パターンは保存されません。鍵は Argon2id でパターンから作られ、ファイルは iPhone 上で AES-256-GCM で封印されます。メイン保管庫は Face ID でも開けます。Noxium Pro では、アルバムごとに<a href="/ja/features/album-patterns">専用のパターン</a>を設定でき、2 つ目のパターンで別の無害な<a href="/ja/guides/what-is-a-decoy-vault">おとり保管庫</a>を開くこともできます（無料プランにも 1 つ含まれます）。防げないこと：メイン保管庫で Face ID をオンにすると、あなたの顔で開きます。また、パターンと復元フレーズの両方を忘れると、私たちも Apple も含め、誰も保管庫を開けません。</p>
         <figure class="shot">
           <img src="/assets/guides/noxium-lock.jpg" alt="Noxium のロック画面：5×5 のボルトプレートにパターンが描かれている" width="559" height="1216" loading="lazy" decoding="async">
           <figcaption>Noxium のロック：5×5 のボルトプレートに描くパターン。iPhone のパスコードとは別です。</figcaption>
