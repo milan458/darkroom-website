@@ -778,10 +778,48 @@ def build_page(page):
     return out
 
 
+OPEN_TAG = re.compile(r"<([a-z][a-z0-9]*)\b([^>]*)>", re.I)
+QUOTED = re.compile(r'"[^"]*"|\'[^\']*\'')
+HIDDEN_ATTR = re.compile(r"(?:^|\s)hidden(?=[\s=/]|$)", re.I)
+VOID_TAGS = {"area", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
+
+
+def drop_hidden(body):
+    """Remove elements that carry the HTML `hidden` attribute, children included.
+
+    A visitor never sees them (the beta sign-up blocks that toggle_release hides once the app is
+    live, messages that JS shows later), so they must not reach llms-full.txt either, where an AI
+    reader would take "Private beta on TestFlight" as the app's current state."""
+    out, pos = [], 0
+    while True:
+        m = OPEN_TAG.search(body, pos)
+        while m and not HIDDEN_ATTR.search(QUOTED.sub('""', m.group(2))):
+            m = OPEN_TAG.search(body, m.end())
+        if not m:
+            out.append(body[pos:])
+            return "".join(out)
+        out.append(body[pos:m.start()])
+        tag = m.group(1).lower()
+        if tag in VOID_TAGS or m.group(0).endswith("/>"):
+            pos = m.end()
+            continue
+        depth, scan = 1, m.end()
+        tags = re.compile(rf"<(/?){tag}\b[^>]*>", re.I)
+        while depth:
+            t = tags.search(body, scan)
+            if not t:
+                scan = len(body)
+                break
+            depth += -1 if t.group(1) else 1
+            scan = t.end()
+        pos = scan
+
+
 def main_text(html_text):
     m = re.search(r"<main\b[^>]*>(.*?)</main>", html_text, re.S)
     body = m.group(1) if m else html_text
     body = re.sub(r"<!--.*?-->", " ", body, flags=re.S)
+    body = drop_hidden(body)
     body = re.sub(r"<(nav|svg|form|button|dialog)\b.*?</\1>", " ", body, flags=re.S)
     body = re.sub(r"</(p|li|h[1-6]|dt|dd|tr|summary|div)>", "\n", body)
     body = re.sub(r"<h([1-6])[^>]*>", lambda m: "\n" + "#" * (int(m.group(1)) + 1) + " ", body)
