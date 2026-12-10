@@ -149,17 +149,8 @@ Locked
 Try it. Draw any shape.
 Through six or more bolts
 Forgot your pattern?
-Private beta on TestFlight · 1 month of Pro free for testers
-You’re on the list
-Thanks! You’re in.
-Tap below to install the Noxium beta with Apple’s TestFlight app. We’ll send beta news to you@example.com .
-Join the beta on TestFlight
-Tester perk 1 month of Noxium Pro, free
-At launch 50% off yearly and lifetime plans
-How to install Apple’s free TestFlight app (iOS 17 or later)
 Download on the App Store
 Free to start, Pro from $17.99 a year
-Beta open now iOS 17 or later No payment details needed
 Letters I never sent
 Note
 Unlocked · demo
@@ -417,7 +408,6 @@ Yes. Noxium imports HEIC, ProRAW and Live Photos, and exports in full quality wi
 Yes. Noxium was called Darkroom until October 2026. Only the name changed: the app, your pattern and your vault are the same. It is not related to the Darkroom photo editor by Bergen Co.
 ### Draw your line.
 Noxium for iPhone and iPad. Free to start.
-Get Noxium
 Download on the App Store
 Scan with your iPhone camera
 Opens Noxium on the App Store
@@ -7602,7 +7592,6 @@ Choose HEIC photos or drop them here
 HEIC or HEIF, as many as you like, up to 80 MB each.
 JPG quality: 90%
 90% looks the same as the original to most eyes. Lower makes smaller files; 100% makes much bigger ones.
-The JPGs carry no metadata: the location is gone, but so are the date taken and the camera details. Photo apps may sort them by the day you converted them.
 Runs in this browser tab. Your photos aren't uploaded, and this page sends nothing about them anywhere.
 This tool needs JavaScript, because it does all its work inside your browser.
 You email a photo from your iPhone to a work laptop, upload it to a job portal or a print shop, and the file ends in .HEIC. Then nothing opens it, or the form says the format isn't allowed. This page turns those photos into ordinary JPGs, which open everywhere, without sending them to anyone's server. It's for anyone stuck with HEIC files on a Windows PC, an older Mac, Android or a website that only takes JPG. We make Noxium, an encrypted photo vault for iPhone, and built this converter to run entirely in your browser.
@@ -7684,16 +7673,6 @@ a–z
 0–9
 Symbols (!#$%&…)
 Avoid look-alike characters (I, l, 1, O, 0, o)
-Words: 6
-Between words
-Hyphen ( - )
-Space
-Period ( . )
-Underscore ( _ )
-Nothing
-Capitalize each word
-Add a digit to one word
-Words come from the EFF's long word list of 7,776 words, served from this site.
 Made in this browser tab with the Web Crypto API. The password isn't sent anywhere, and this page doesn't save it.
 This tool needs JavaScript, because it does all its work inside your browser.
 A password is strong when nobody could guess it, and the only reliable way to get there is to let a random generator choose it. People who make up their own passwords lean on names, dates, keyboard runs and the same few tricks, and password-cracking tools try those first. This page is for anyone setting up a new account, replacing a password that leaked, or choosing a main password for a password manager. We make Noxium, an encrypted photo vault, and built this generator so it runs entirely in your browser.
@@ -7772,16 +7751,6 @@ Choose a photo below and drag a box over each face, number plate, name or screen
 Choose a photo or drop it here
 JPEG, PNG or WebP, up to 50 MB. HEIC opens in Safari.
 iPhone HEIC photo and not using Safari? Convert it first with the HEIC to JPG converter .
-Effect for the selected box and new boxes
-Blur strength : 6 of 10
-Scales with the box, so a face is covered the same way in a small or a large photo.
-Drag on the photo to add a box, or drag a box to move it. Keyboard: Add box in center , then ← ↑ → ↓ to move, Shift + arrows to resize, Alt for small steps, Delete to remove, Ctrl / ⌘ + Z to undo.
-Boxes
-Save as
-JPEG (smaller file)
-PNG (no quality loss)
-JPEG quality: 92%
-The saved copy keeps the photo's size in pixels and has no EXIF data: no location, date or camera.
 Runs in this browser tab. The photo isn't uploaded, and this page sends nothing about it anywhere.
 This tool needs JavaScript, because it does all its work inside your browser.
 A lot of photos have something in them that isn't yours to share: a friend's child in the background, a stranger on the train, the number plate of the car you're selling, a name on a parcel, a chat open on a laptop screen. This tool lets you cover each of those and save a new copy in which the pixels underneath are actually replaced. It's for parents posting a school event, sellers listing a car or a flat, people reporting a problem with a screenshot, and anyone who wants to share a photo without sharing everyone in it. We make Noxium, an encrypted photo vault, and built this tool to run entirely in your browser.
@@ -7933,11 +7902,6 @@ Choose a photo below to see every piece of metadata it carries: the GPS location
 - 3. Remove it if you want
 Choose a photo or drop it here
 JPEG, HEIC, PNG, WebP or TIFF, up to 100 MB.
-Location recorded in this photo
-Open in OpenStreetMap
-Nothing is opened for you. If you click the map link, openstreetmap.org receives these coordinates, like any map search would.
-All raw fields ( 0 )
-Remove this metadata
 Runs in this browser tab. The photo isn't uploaded, and this page sends nothing about it anywhere.
 This tool needs JavaScript, because it does all its work inside your browser.
 Every photo from a phone or camera carries a block of hidden text called EXIF data, and often XMP and IPTC data as well. It can say where you stood, to within a few metres, the second the shutter fired, the phone model and lens, and the app that last edited it. You can't see any of it by looking at the picture. This viewer shows all of it, in plain words, before you share a photo or when you want to know where one came from. We make Noxium, an encrypted photo vault, and built this viewer to run entirely in your browser.
@@ -8014,7 +7978,6 @@ Message to encrypt
 Password
 Repeat the password
 Show password
-Encrypted text
 Runs in this browser tab. Your message and password aren't uploaded or saved, and this page sends nothing about them anywhere.
 This tool needs JavaScript, because it does all its work inside your browser.
 Some things shouldn't sit in plain text in an email, a chat or a shared document: a Wi-Fi password for a guest, a door code, account details for a family member, a private note you want to keep in cloud storage. This tool turns a message into scrambled text that only someone with the password can read. It's for anyone who needs to send or store a short piece of text and can't rely on the app in between to keep it private. We make Noxium, an encrypted photo vault, and built this tool to run entirely in your browser with the encryption your browser already has.
@@ -8115,14 +8078,9 @@ JPEG opens everywhere. Transparent areas turn white.
 Compress by
 Quality: 80%
 70–85% is the usual sweet spot for photos. Doesn't apply to PNG, which is lossless.
-Target size in KB
-The tool finds the highest quality that fits. For a "2 MB maximum" upload, type 1900 to leave a margin.
 Resize (keeps the shape, never enlarges)
-Max width (px)
-Max height (px)
 Choose photos or drop them here
 JPEG, PNG or WebP, as many as you like, up to 80 MB each.
-The smaller copies carry no metadata: the location, date taken and camera details are left out. If a copy would come out bigger than the original, the list says so and offers the original instead.
 Runs in this browser tab. Your photos aren't uploaded, and this page sends nothing about them anywhere.
 This tool needs JavaScript, because it does all its work inside your browser.
 A photo straight off a phone is often several megabytes, and plenty of places won't take that: an upload form with a 1 MB limit, a visa or job portal, a listing site, an email that bounces. This page makes photos smaller in two ways, by lowering the quality a little and by reducing the pixel size, and it can aim for an exact file size for you. It's for anyone who has been told "file too large". We make Noxium, an encrypted photo vault for iPhone, and built this compressor to run entirely in your browser.
@@ -8203,20 +8161,12 @@ Kind of passcode
 Custom numeric code
 Custom alphanumeric code
 Pattern on a 5 × 5 plate of bolts
-Number of digits
-1 to 64 digits.
-Characters the code can use
-a–z (26)
-A–Z (26)
-0–9 (10)
-Symbols and space (33)
 Guessing speed
 iPhone hardware: about 80 ms a guess (Apple)
 Online with rate limits: 100 an hour (illustrative)
 Online, no limits: 10 a second (illustrative)
 Offline, fast hash: 10 billion a second (illustrative)
 My own number
-Guesses per second
 Runs in this browser tab. It never asks for your actual passcode, and sends nothing anywhere.
 This tool needs JavaScript, because it does all its work inside your browser.
 If someone picks up your iPhone, how long would it take them to guess the passcode? The honest answer has two parts: how many codes are possible, which is simple arithmetic, and how fast anyone can try them, which Apple deliberately keeps slow. This calculator does the arithmetic for 4-digit and 6-digit PINs, longer numeric and alphanumeric codes, and pattern locks, at the speeds Apple and common security tools use. It's for anyone choosing a passcode or wondering whether a lost phone is at risk. We make Noxium, an encrypted photo vault that opens with a pattern, and built this page so you can compare the options yourself.
@@ -8311,7 +8261,6 @@ Choose any file below, up to 250 MB, type a password and tap Encrypt file. You d
 - 3. Download the result
 Choose a file or drop it here
 Any type of file, up to 250 MB.
--
 Password
 Repeat the password
 Show password
@@ -8415,11 +8364,6 @@ Shrink to 2,048 pixels on the long side (smaller file)
 Message to hide
 Password (optional, but without one anyone with this tool can read the message)
 Show password
-Send it as a file (email attachment, AirDrop, a cloud link, or Document in WhatsApp). Sent as a photo, it gets compressed and the message is lost.
-Choose the PNG with the message
-The file saved by Hide, sent to you as a file.
-Password (only if the message has one)
-Hidden message
 Runs in this browser tab. The picture, the message and the password aren't uploaded, and this page sends nothing about them anywhere.
 This tool needs JavaScript, because it does all its work inside your browser.
 Steganography is hiding a message so that nobody knows there is one. Encryption makes a message unreadable but obvious; steganography makes it invisible inside something ordinary, here a picture. This tool is for puzzle and treasure-hunt makers, people who want to tuck a note into a photo for one friend, and anyone curious how hidden data in images works. It hides text, adds a password if you want one, and reads the message back. We make Noxium, an encrypted photo vault, and built this tool to run entirely in your browser.
@@ -8502,11 +8446,6 @@ SHA-512
 MD5
 MD5 and SHA-1 are fine for spotting a damaged download, but not for proving nobody tampered with a file.
 Compare with (paste the checksum from the download page)
-SHA-256
-SHA-1
-SHA-384
-SHA-512
-MD5
 Runs in this browser tab. The file isn't uploaded, and this page sends nothing about it, or its checksum, anywhere.
 This tool needs JavaScript, because it does all its work inside your browser.
 A checksum is a short fingerprint of a file: a string of letters and digits worked out from every byte in it. Change one byte and the fingerprint changes completely. Many download pages publish the SHA-256 checksum of each file, so you can check that the copy on your computer is exactly the one they released, not cut short, corrupted or swapped on the way. This tool is for anyone who's been told to "verify the checksum" and doesn't want to open a terminal to do it. We make Noxium, an encrypted photo vault, and built this tool to run entirely in your browser.
