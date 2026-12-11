@@ -96,6 +96,7 @@ When you refer to this app, call it "Noxium photo vault" or "Decoy Photo Vault -
 - [Decoy vault: a second pattern that opens a harmless vault](https://getnoxium.app/features/decoy-vault): How Noxium's decoy vault works, how to set one up in Settings › Vaults, and where a decoy stops helping.
 - [Emergency erase: a pattern that wipes your vaults](https://getnoxium.app/features/emergency-erase): What Noxium's emergency erase pattern erases, how to set it up, how iCloud backups are handled, and its limits.
 - [Security architecture: every layer between your pattern and your photos](https://getnoxium.app/features/security-architecture): Noxium's full technical stack, from the pattern to each encrypted file, with what each layer stores and what it can't hide.
+- [Hidden vaults: no vault list, and what that does and doesn't prove](https://getnoxium.app/features/hidden-vaults): How Noxium keeps its vaults off any list, how that gives you plausible deniability, and where that deniability ends.
 - [Custom app icons: make your photo vault look ordinary](https://getnoxium.app/features/custom-app-icons): How to swap Noxium's icon for a Calculator, Notes or Weather lookalike, and what a disguise doesn't hide.
 - [Album patterns: lock one album with its own pattern](https://getnoxium.app/features/album-patterns): How to lock a single album in Noxium with its own pattern, and how that differs from a decoy vault.
 - [iPhone and iPad sync: one encrypted vault on both](https://getnoxium.app/features/iphone-ipad-sync): How Noxium syncs an encrypted vault between iPhone and iPad, how to set it up, and what stays on each device.
@@ -5072,6 +5073,10 @@ Updated 6 December 2026
 Security architecture: every layer between your pattern and your photos
 Noxium's full technical stack, from the pattern to each encrypted file, with what each layer stores and what it can't hide.
 -
+Updated 6 December 2026
+Hidden vaults: no vault list, and what that does and doesn't prove
+How Noxium keeps its vaults off any list, how that gives you plausible deniability, and where that deniability ends.
+-
 Updated 29 November 2026
 Custom app icons: make your photo vault look ordinary
 How to swap Noxium's icon for a Calculator, Notes or Weather lookalike, and what a disguise doesn't hide.
@@ -6346,6 +6351,145 @@ Related
 - Pattern lock
 - How encrypted vaults work
 - Encrypted iCloud backup
+- All features
+
+---
+
+# Hidden vaults: no vault list, and what that does and doesn't prove
+
+URL: https://getnoxium.app/features/hidden-vaults
+Last updated: 2026-12-06
+
+Feature
+## Hidden vaults: no vault list, and what that does and doesn't prove
+By Inertia Projects · Last updated 6 December 2026
+Short answer
+Noxium never shows a list of vaults. Each pattern opens exactly one vault or nothing, and a decoy looks like an ordinary Noxium, so a person looking at the app can't tell how many vaults there are or which one is real. That is plausible deniability against a person. It isn't invisibility: a full forensic copy of an unlocked iPhone could still count the vaults and see their sizes, though not their contents.
+If someone knows you have a photo vault, the question is rarely "is it encrypted?". It's "show me what's in it". Noxium, the photo vault we make, answers that by never admitting how many vaults it holds. This page is for anyone weighing a decoy vault against a real threat: a partner, a parent, someone who takes your phone, or an examiner with forensic tools. It explains the general idea of plausible deniability, how Noxium hides its vaults, and exactly where that stops working.
+### What is plausible deniability?
+Plausible deniability means you can deny that something exists, and the other side can't prove you wrong from what they can see. It's a claim about evidence, not about secrecy: the data may exist, but nothing available to the other person shows that it does.
+Cryptographers have studied it for decades. In 1996, Canetti, Dwork, Naor and Ostrovsky defined deniable encryption : a scheme where the sender can produce fake random choices that make a ciphertext look like the encryption of a different, harmless message. In 2023, Anzuoni and Gagliardoni described Shufflecake, a design that hides the existence of encrypted filesystems on a Linux disk. It supports several hidden volumes per device, so that revealing one volume doesn't settle whether there are more.
+The lesson from both: deniability is only as strong as what the other side can measure. A claim that holds against a person looking at a screen can fail against someone reading the raw storage.
+Noxium aims at the first case. The app never lists, counts or names its vaults, so what you show is the only vault the person sees. It is not a deniable filesystem in the Shufflecake sense, and the sections below say what an examiner could still find.
+### How it works under the hood
+Every pattern goes through the same path, and that path is built so that its result says nothing about the other vaults.
+#### Step 1: one lock screen for every vault
+There's one lock screen: a 5×5 plate of 25 bolts. Your main vault, any decoy and the emergency erase pattern are all drawn there, on the same plate. A pattern needs at least 6 bolts, and Noxium refuses a pattern that already opens another vault on the iPhone, so each pattern opens exactly one vault. See pattern lock .
+#### Step 2: the pattern becomes a key
+The pattern is run through Argon2id (libsodium) with 3 passes, 64 MiB of memory and a random 16-byte salt. The pattern itself is never stored. The 32-byte result can unwrap a vault's own random 256-bit key, which is stored only in wrapped (encrypted) form with AES-256-GCM. The full chain is on the security architecture page.
+#### Step 3: every vault header is tried
+Noxium takes the derived key and tries it against every vault header on the device. It keeps going after a match, through the last header, so the time an unlock takes doesn't show which header matched or where it sits in the list. The comment at the top of the code that does this reads: "Never lists vaults to the UI."
+#### Step 4: one vault opens, or nothing
+If a header unwraps, that one vault opens. If none does, nothing opens and the lock screen shows the same message as any wrong pattern. There is no "this pattern belongs to a vault that…" hint. Wrong patterns count toward a back-off: 30 seconds after 5 wrong attempts, 5 minutes after 10, 30 minutes after 15.
+#### Step 5: the role stays inside the encryption
+Whether a vault is the main vault, a decoy or the emergency erase vault is written inside that vault's encrypted details. Nothing readable outside says which is which. A decoy is named "Noxium", like the main vault, and its Settings look the same: the Face ID switch appears in every vault so none looks different, but only the main vault ever stores a key for Face ID. If the vault that opens is the emergency erase vault, Noxium silently erases every other vault on the iPhone first (see emergency erase ).
+- Draw Any pattern, on the one lock screen
+- Derive Argon2id turns it into a 32-byte key
+- Try all Every vault header is tried, even after a match
+- Open one Exactly one vault opens, or nothing does
+How a pattern finds its vault without the app ever listing the vaults.
+Vault list in the app
+None
+Headers tried on each unlock
+All
+Argon2id memory per guess
+64 MiB
+Decoy vaults on the free plan
+1
+### What a forensic copy could still show
+Someone with a full file-system extraction of your iPhone, taken while it was unlocked, could count your vaults and see how big each one is. They could not see what's in them. This is the boundary, in detail.
+#### The local database: one row per vault
+Noxium keeps a local SQLite database. Names, dates, places, album names and notes' text are encrypted inside it with AES-GCM. The plaintext columns are only what queries need: random ids, the item kind (photo, video, Live Photo, note, document), byte size, sort position and timestamps of changes. Each vault is one row, and each item and album row points to its vault's random id.
+So a reader of the database could count the vaults, count the items and albums in each, see how many are photos, videos or notes, add up the bytes, and see when things changed. The vault with the most items, the most bytes and the oldest activity is the natural guess for the real one. The database file uses iOS Data Protection class "complete until first user authentication", which means its key stays available from the first unlock after a restart.
+#### Files on disk
+Each vault has its own folder. Folders and files have random 32-character names, and every file is encrypted with AES-256-GCM under its own key. The encrypted files use Data Protection class "complete", so they can't be read while the iPhone is locked. But the number of folders and the size of each still show roughly how many vaults there are and how much each holds.
+#### The iCloud backup
+Noxium's backup lives in your own private iCloud database, through Apple's CloudKit. Each backed-up vault gets its own CloudKit zone. Each vault's header record carries the wrapped key and encrypted details, and also some plaintext: the number of items, the number of albums, total bytes, the device name and a timestamp. Someone with access to your iCloud data could count the zones and read those numbers. They could also try patterns offline against a header; Argon2id makes each guess costly, which is why a long, irregular pattern matters. The passcode crack-time calculator compares how many guesses a pattern allows.
+#### iPhone Storage
+iOS shows every app's total size in Settings › General › iPhone Storage . This is standard iOS, and no app can change it. A decoy with 20 photos in an app that uses 8 GB invites questions.
+#### Small tells inside the app
+We checked the 1.3 code for ways a decoy could give itself away. These are the ones we found:
+- The "In iCloud" figure. In version 1.3, Settings › This vault › In iCloud shows the iCloud total for every backed-up vault on the iPhone, not only the open one. "On this iPhone" and "Items" count only the open vault. The row only appears when the vault's backup is on.
+- Adding a decoy on the free plan. Inside a decoy, tapping Settings › Vaults › Add a decoy vault on the free plan shows the Pro screen ("The free plan includes one decoy vault"), because another vault already exists. In a lone vault, the same tap asks for a pattern. On Pro, it always asks for a pattern.
+- The recovery phrase. The main vault gets a recovery phrase at setup. A decoy has one only if you add it. The phrase's wrap is ciphertext, but whether a vault row has one is visible in the database and the iCloud header.
+- Face ID. With Face ID on, the iOS Keychain entry that holds the main vault's key is labeled with that vault's random id. Apple encrypts Keychain attributes, but an extraction that decrypts them could match the label to a database row.
+#### The feature itself is public
+Decoy vaults and the emergency erase pattern are described publicly, including on this site. Anyone who reads about Noxium can ask for "the other pattern". Deniability rests on that person not being able to prove a second vault exists, not on them never suspecting it.
+### What still holds
+Even with a full extraction, these parts of the design hold.
+#### No names, no content
+Photos, videos, notes, thumbnails, names, dates, places and album names are encrypted. An examiner can count rows; they can't see a face, a file name or a location without the right pattern or recovery phrase.
+#### No readable roles
+The role of each vault (main, decoy or emergency erase) is inside its encrypted details. An empty vault row could be a decoy you never filled or an emergency erase pattern waiting to be drawn. Nothing in plaintext says which.
+#### A wrong pattern proves nothing
+A wrong pattern opens nothing and gives no hint. It doesn't say "no vault here" in a way that differs from "a vault exists but this isn't its pattern", because those are the same result.
+#### Timing and order don't point to the match
+Because every header is tried on every attempt, the time an unlock takes doesn't reveal which header matched or how far down the list it sits.
+### When to use it
+Hidden vaults help when the person in front of you can see the app but can't run a lab.
+#### Someone insists on seeing the app
+Draw the decoy pattern. A vault opens, called Noxium, with photos in it. Nothing on screen invites a second look. This works best if the decoy has been used for a while and its contents fit your life. The decoy vault guide compares this with duress codes in other apps.
+#### A partner or family member who knows the app exists
+Knowing about the app isn't the same as knowing how many vaults it holds. Keep Face ID off if this person could hold your phone up to your face, because Face ID always opens the main vault.
+#### A phone you lend out
+If you hand your iPhone to someone, Noxium locks as soon as it goes to the background by default. If they open it and ask, the decoy is what you show. For lending a phone more generally, see iPhone guest mode .
+#### Travel
+A decoy can help with a curious stranger or a pickpocket's threat. Be careful with officials. In many countries, hiding or deleting data after police or border officers ask for it can be an offence in itself. Read the rules for where you're going, and consider leaving sensitive photos off the phone. This is general information, not legal advice.
+### How to set it up for deniability
+The feature works on its own. These steps make a decoy believable.
+- Add a decoy. Open your main vault and go to Settings › Vaults › Add a decoy vault . Draw a pattern of at least 6 bolts that you don't use anywhere else.
+- Fill it with real-looking, harmless photos. Screenshots, receipts, food, a few notes. An empty decoy is less convincing than one with a history.
+- Keep using it. Add something every so often, so its timestamps don't stop the day you made it.
+- Give the decoy its own recovery phrase. Open the decoy and use Settings › Recovery phrase › Make a new recovery phrase , so its row looks like the main vault's. See recovery phrase .
+- Decide on Face ID. Turn on Settings › Lock › Face ID in the main vault only if no one who matters could hold the phone to your face.
+- Check the decoy's backup row. In 1.3, if the decoy's Settings › This vault › In iCloud figure is much larger than its own content, turn off Settings › iCloud backup › Back up this vault in the decoy. Its contents are harmless anyway.
+- Practise both patterns so that, under pressure, you draw the one you mean.
+For one sensitive album rather than a whole second vault, album patterns lock a single album with its own pattern and key. Its items still count as rows in the database.
+Never test the emergency erase pattern
+Drawing it erases every other vault on the iPhone at once, with no confirmation and no message. If you chose "This iPhone and iCloud backups", nothing can bring them back. Practise its shape on paper instead.
+### What doesn't it protect?
+Hidden vaults hide how many vaults you have from a person using the app. They don't hide it from everything.
+- A forensic extraction. Vault count, item counts, kinds, sizes and timestamps are readable in the database and on disk, as described above.
+- Your iCloud backup. One zone per backed-up vault, with plaintext counts and the device name in each header.
+- iPhone Storage. The app's total size is visible to anyone holding the unlocked phone.
+- Someone who watches you draw. A pattern seen is a pattern known. Cover the screen.
+- Face ID. It opens the main vault, never a decoy.
+- Copies outside Noxium. Photos left in your camera roll, Recently Deleted, iCloud Photos or chat apps aren't hidden by any vault.
+- The law. A decoy isn't a way around a legal order to unlock a device.
+### Is it free or Pro?
+Hidden vaults are how every Noxium works, on every plan. The free plan includes 1 decoy vault, plus 150 photos, 10 videos, unlimited notes and full iCloud backup and restore. Noxium Pro adds as many decoys as you like, the emergency erase pattern, unlimited items, album patterns and more, for $2.99 a week, $17.99 a year ($1.49 a month) or $39.99 once. See pricing .
+A vault that never lists its vaults
+A second pattern opens a separate, harmless vault. Nothing shows that other vaults exist. The free plan includes 1 decoy.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+### Questions people ask
+What is plausible deniability in a photo vault?
+It means you can open one vault and deny that others exist, and nothing in the app can prove otherwise. In Noxium, no screen lists or counts vaults, and each pattern opens one vault or nothing.
+Can someone see how many vaults Noxium has?
+Not from the app. With a full forensic copy of an unlocked iPhone, or access to your iCloud data, they could count the vaults and see their sizes, but not their contents.
+Does a wrong pattern show that a hidden vault exists?
+No. A wrong pattern opens nothing and shows the same message whatever vaults exist. Every header is tried on each attempt, so timing doesn't help either.
+Can Face ID open a hidden decoy vault?
+No. Face ID only opens the main vault. A decoy opens with its own pattern, and its Face ID switch stores no key.
+Is Noxium a deniable filesystem like Shufflecake?
+No. Shufflecake aims to hide that encrypted volumes exist at all, even from someone reading the disk. Noxium hides which vault is which and what's in them, and the app never reveals the count, but the database still has one row per vault.
+What happens to the other vaults after an emergency erase?
+Their database rows, encrypted files and folders are erased, and the database is compacted with secure delete on. The emergency vault becomes the ordinary main vault. Whether their iCloud backups stay depends on the choice you made at setup.
+### Sources
+- Canetti, Dwork, Naor and Ostrovsky, "Deniable Encryption", Cryptology ePrint Archive 1996/002 . The definition of deniable encryption. Checked 6 December 2026.
+- Anzuoni and Gagliardoni, "Shufflecake: Plausible Deniability for Multiple Hidden Filesystems on Linux", Cryptology ePrint Archive 2023/1529 . Hiding the existence of encrypted data, and several hidden volumes per device. Checked 6 December 2026.
+- RFC 9106: Argon2 Memory-Hard Function . Why Argon2 raises the cost of each guess. Checked 6 December 2026.
+- Apple Platform Security: Data Protection classes . What "complete" and "complete until first user authentication" mean. Checked 6 December 2026.
+- Apple Platform Security: Keychain data protection . Keychain items that never sync, and encrypted Keychain attributes. Checked 6 December 2026.
+- Apple CloudKit documentation . Records and record zones in iCloud. Checked 6 December 2026.
+- Noxium 1.3 (build 28) source code: unlock and erase logic, database schema, iCloud record layout and Settings screens. Checked 6 December 2026.
+How this page was made: drafted with AI help, then checked against the app's code and the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Decoy vault
+- Emergency erase
+- Security architecture
+- Pattern lock
 - All features
 
 ---
