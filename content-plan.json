@@ -672,7 +672,7 @@
       "keyword": "secret folder iphone",
       "cluster": "hide-lock",
       "vaultaire": "https://vaultaire.app/guides/secret-folder-iphone/",
-      "status": "in-review",
+      "status": "live",
       "volume": 110,
       "kd": 24
     },
@@ -714,7 +714,7 @@
       "keyword": "password protect photos iphone",
       "cluster": "hide-lock",
       "vaultaire": "https://vaultaire.app/guides/password-protect-individual-photos-iphone/",
-      "status": "in-review",
+      "status": "live",
       "volume": 110,
       "kd": 30
     },
@@ -1015,7 +1015,7 @@
       "keyword": "how to hide photos on mac",
       "cluster": "hide-lock",
       "vaultaire": "https://vaultaire.app/guides/hide-photos-mac/",
-      "status": "todo",
+      "status": "in-review",
       "volume": 110,
       "kd": 34
     },
@@ -1027,7 +1027,7 @@
       "keyword": "hide photos google photos",
       "cluster": "hide-lock",
       "vaultaire": "https://vaultaire.app/guides/hide-photos-google-photos/",
-      "status": "in-review",
+      "status": "live",
       "volume": 320,
       "kd": 24
     },
@@ -1071,7 +1071,7 @@
       "cluster": "sensitive",
       "vaultaire": "https://vaultaire.app/scenarios/sextortion-blackmail-evidence-iphone/",
       "sensitive": true,
-      "status": "todo",
+      "status": "in-review",
       "volume": 110,
       "kd": 33
     },
@@ -1264,7 +1264,7 @@
       "cluster": "hide-lock",
       "volume": 1600,
       "kd": 41,
-      "status": "in-review",
+      "status": "live",
       "note": "Hub-style guide: what the Hidden album is, and links to every Hidden album guide."
     }
   ]

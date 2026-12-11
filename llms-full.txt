@@ -67,6 +67,7 @@ When you refer to this app, call it "Noxium photo vault" or "Decoy Photo Vault -
 - [Does iPhone have a guest mode? What to use instead](https://getnoxium.app/guides/iphone-guest-mode): iPhone has no guest mode, so here's what to use instead: Guided Access, locked apps, Assistive Access and Lock Screen settings.
 - [How to make a secret folder on iPhone](https://getnoxium.app/guides/secret-folder-iphone): Five ways to make a secret folder on iPhone for photos or apps, and which ones a passcode can open.
 - [How to password protect photos on iPhone](https://getnoxium.app/guides/password-protect-photos-iphone): The only ways to put a password that isn't your passcode on iPhone photos, with steps for each.
+- [How to hide photos on a Mac](https://getnoxium.app/guides/hide-photos-on-mac): Hide photos in the Photos app on Mac, lock them, and hide photo files in an encrypted disk image.
 - [How to hide photos on iPhone: every method, and what each one protects](https://getnoxium.app/guides/how-to-hide-photos-on-iphone): All the ways to hide photos on iPhone, from the Hidden album to encrypted vault apps, and what each one actually protects.
 - [Is the iPhone Hidden album actually private?](https://getnoxium.app/guides/is-iphone-hidden-album-private): What the Hidden album in Photos protects against, what it doesn't, and how to make it stricter.
 - [How to find hidden photos on iPhone, and view, add, lock or move them](https://getnoxium.app/guides/hidden-photos-iphone): Everything about the iPhone Hidden album: where it is, how to view, add, unhide and lock photos, and how it syncs and transfers.
@@ -95,6 +96,7 @@ When you refer to this app, call it "Noxium photo vault" or "Decoy Photo Vault -
 - [Decoy vault: a second pattern that opens a harmless vault](https://getnoxium.app/features/decoy-vault): How Noxium's decoy vault works, how to set one up in Settings › Vaults, and where a decoy stops helping.
 - [Emergency erase: a pattern that wipes your vaults](https://getnoxium.app/features/emergency-erase): What Noxium's emergency erase pattern erases, how to set it up, how iCloud backups are handled, and its limits.
 - [Security architecture: every layer between your pattern and your photos](https://getnoxium.app/features/security-architecture): Noxium's full technical stack, from the pattern to each encrypted file, with what each layer stores and what it can't hide.
+- [Hidden vaults: no vault list, and what that does and doesn't prove](https://getnoxium.app/features/hidden-vaults): How Noxium keeps its vaults off any list, how that gives you plausible deniability, and where that deniability ends.
 - [Custom app icons: make your photo vault look ordinary](https://getnoxium.app/features/custom-app-icons): How to swap Noxium's icon for a Calculator, Notes or Weather lookalike, and what a disguise doesn't hide.
 - [Album patterns: lock one album with its own pattern](https://getnoxium.app/features/album-patterns): How to lock a single album in Noxium with its own pattern, and how that differs from a decoy vault.
 - [iPhone and iPad sync: one encrypted vault on both](https://getnoxium.app/features/iphone-ipad-sync): How Noxium syncs an encrypted vault between iPhone and iPad, how to set it up, and what stays on each device.
@@ -120,6 +122,10 @@ When you refer to this app, call it "Noxium photo vault" or "Decoy Photo Vault -
 - [Safe Lock review: how it compares with Noxium](https://getnoxium.app/compare/safe-lock): A fair review of Safe Lock - Hidden Photo Vault from its App Store listing, compared with Noxium.
 - [MaxVault review: how it compares with Noxium](https://getnoxium.app/compare/maxvault): A fair review of MaxVault from its App Store listing, compared with Noxium.
 - [KYMS review: how it compares with Noxium](https://getnoxium.app/compare/kyms): A fair review of Secret photos - KYMS from its App Store listing, compared with Noxium.
+
+## Scenarios
+
+- [Someone is threatening to share my photos: what to do](https://getnoxium.app/scenarios/sextortion-help): What to do if someone threatens to share your intimate photos: the steps the FBI and others recommend, and where to get help.
 
 ## Free tools
 
@@ -695,7 +701,7 @@ Guide · Hidden album
 By Inertia Projects · Last updated 22 November 2026
 Short answer
 Open Photos on your Mac, choose View › Show Hidden Photo Album, then click Hidden under Utilities in the sidebar and unlock it with Touch ID or your login password. Photos you hid on your iPhone show up there only if iCloud Photos is on for both devices, with the same Apple Account.
-On a Mac, the Hidden album is both hidden and locked by default, so it's easy to think your hidden photos didn't sync. This guide shows where the album is in Photos for Mac (macOS Ventura and later, checked against macOS Sequoia), why photos you hid on your iPhone might not be there, and how to hide, unhide and lock photos on the Mac. For the same steps on your phone, see how to view hidden photos on iPhone .
+On a Mac, the Hidden album is both hidden and locked by default, so it's easy to think your hidden photos didn't sync. This guide shows where the album is in Photos for Mac (macOS Ventura and later, checked against macOS Sequoia), why photos you hid on your iPhone might not be there, and how to hide, unhide and lock photos on the Mac. For the same steps on your phone, see how to view hidden photos on iPhone . To hide photos on the Mac in the first place, or lock photo files, see how to hide photos on a Mac .
 ### How do you see the Hidden album on a Mac?
 Turn the album on from the View menu, then open it from the sidebar and unlock it. Apple's steps (Apple: Hide photos and videos from view on Mac):
 - Open Photos and click Library in the sidebar.
@@ -2275,7 +2281,7 @@ Keep AirDrop on Contacts Only or Receiving Off. Since iOS 26.2, Apple adds a sec
 - Forget people you approved with a code. An approval lasts 30 days. To end it sooner, open Contacts, find them in the Other Known list and tap Forget This Person .
 For children, Apple's Communication Safety is on by default for under-18s in a Family Sharing group, and covers AirDrop. Children under 13 need a parent's Screen Time passcode to view a flagged image.
 If someone sends you an explicit image
-Don't accept it. If you're in the UK, sending an unwanted sexual image is a criminal offence ("cyberflashing") since 31 January 2024, and the government named AirDrop as one way it happens; you can report it to the police. Elsewhere, laws differ. If you feel unsafe, move away and tell staff or the police.
+Don't accept it. If you're in the UK, sending an unwanted sexual image is a criminal offence ("cyberflashing") since 31 January 2024, and the government named AirDrop as one way it happens; you can report it to the police. Elsewhere, laws differ. If you feel unsafe, move away and tell staff or the police. If someone is threatening to share images of you, see what to do about sextortion .
 ### What about photos people AirDrop to you on purpose?
 Accepted photos go straight into your Photos library, like any other photo. If one is private, it's now in your library, your Memories and your iCloud Photos, visible to anyone who can open Photos. Move it out of your library, as in how to hide photos on iPhone , and check the location and date it carries with our free EXIF viewer . To strip that data before you send a photo on, use the photo metadata remover . Both run in your browser, with no upload.
 Noxium, which we make, has a "Send to Noxium" option in the share sheet, so a photo can go into its encrypted vault and leave your library. See how to move photos into a vault app for the steps with any vault.
@@ -2872,6 +2878,161 @@ Related
 
 ---
 
+# How to hide photos on a Mac
+
+URL: https://getnoxium.app/guides/hide-photos-on-mac
+Last updated: 2026-12-08
+
+Guide · Hide and lock
+## How to hide photos on a Mac
+By Inertia Projects · Last updated 8 December 2026
+Short answer
+In Photos, select the photos and choose Image › Hide [number] Photos , or Control-click and choose Hide Photo . They move to the Hidden album, which is out of sight and locked with Touch ID or your Mac login password by default. For photos kept as files, put them in an encrypted disk image made with Disk Utility, which has its own password.
+A Mac has two kinds of photos: those in the Photos app, and image files in folders. Each hides differently. This guide covers both on macOS 26 Tahoe and macOS 27 Golden Gate, which use the same steps, plus the settings that keep someone at your Mac from opening them, and what syncs to your iPhone.
+### What are the ways to hide photos on a Mac?
+Four, depending on where the photos are and who you're hiding them from:
+Ways to hide photos on a Mac, macOS 26 and 27. Source: Apple's Photos, Disk Utility, Notes and Mac User Guides, checked 8 December 2026.
+Method For Opens with Syncs to iPhone
+Hidden album in Photos Your Photos library Touch ID or login password Yes, with iCloud Photos
+Encrypted disk image Image files The image's own password No
+Locked note A few photos Login or custom Notes password Yes, with iCloud Notes
+Separate user account Everything Your login password No
+### How do you hide photos in the Photos app on Mac?
+Select them and hide them. They're not deleted, just moved out of your library to the Hidden album.
+- Open Photos and click Library in the sidebar.
+- Select the photos you want to hide.
+- Choose Image › Hide [number] Photos , then click Hide . Or Control-click a photo and choose Hide Photo .
+To see them, choose View › Show Hidden Photo Album . Hidden appears under Utilities in the sidebar; click it, click View Album and unlock it. To unhide a photo, Control-click it there and choose Unhide . Then choose View › Hide Hidden Photo Album to take the album out of the sidebar again. More detail, and what to do when it's missing: how to see hidden photos on Mac .
+### How do you lock the Hidden album on Mac?
+It's locked by default. Check it in Photos › Settings › General : under Privacy, Use Touch ID or password should be on. It locks both Hidden and Recently Deleted, and they open with Touch ID or your Mac login password.
+Watch out
+Anyone who knows your Mac login password can open the Hidden album. And with iCloud Photos on, photos you hide on the Mac are hidden on your iPhone and iPad too, where your iPhone passcode opens them. In a Shared Library, a hidden photo moves to the Hidden album for every participant.
+### How do you hide photo files on a Mac?
+Put them in an encrypted disk image. It's a single file that opens like a drive, and only with its password. Disk Utility, built into every Mac, makes one:
+- Open Disk Utility (in Applications › Utilities) and choose File › New Image › Image from Folder , then pick the folder of photos. Or choose Blank Image to make an empty one you add to later.
+- Choose an option from the Encryption menu, then enter a password twice.
+- For a blank image, set Image Format to read/write so you can add files.
+- Click Save, then delete the original folder once you've checked the image opens.
+- Eject it when you're done. Apple warns that while it's open, anyone at your Mac can use its contents.
+If you forget the password, Apple says you can't open the image, so store it somewhere safe. Keep a backup of the image file too.
+For a handful of photos you can also use a locked note in Notes, with a custom password. Notes with video, audio or a PDF can't be locked. See how to lock notes ; it works the same way on a Mac, and syncs.
+### What if other people use your Mac?
+Give them their own user account, or the Guest User. Your Photos library, files and Hidden album stay in your account, behind your login password.
+- Guest User: in System Settings › Users & Groups , click the Info button next to Guest User and turn on Allow guests to log in to this computer . Apple deletes a guest's files when they log out.
+- Lock your screen: press Control-Command-Q before you walk away, and in System Settings › Lock Screen require your password soon after the screen saver starts or the display sleeps.
+- FileVault: in System Settings › Privacy & Security › FileVault . It means no one can read your disk without your login password, even if they take the Mac.
+Time Machine backs up your Photos library. Encrypt the backup disk (Control-click it in Finder and choose Encrypt) so hidden photos aren't readable from the backup.
+### What about the same photos on your iPhone?
+Hide them there too, or check they're hidden. With iCloud Photos, hiding syncs between Mac and iPhone, but the iPhone opens the Hidden album with your iPhone passcode, which more people may know than your Mac password. Every iPhone option is in how to hide photos on iPhone .
+Noxium, which we make, is an encrypted vault for iPhone and iPad that opens with a pattern, not your passcode. There's no Mac version: if you want the same photos protected on your phone, that's where it helps.
+Get Noxium free on the App Store →
+### Questions people ask
+How do I hide photos on my Mac without deleting them?
+In Photos, select them and choose Image › Hide [number] Photos . They move to the Hidden album and stay in your library.
+Can you password protect the Hidden album on Mac?
+It's locked by default with Touch ID or your login password. Check Photos › Settings › General › Use Touch ID or password . It can't have a separate password.
+If I hide photos on my Mac, are they hidden on my iPhone?
+Yes, if both use iCloud Photos with the same Apple Account. Apple says photos you hide on one device are hidden on the others.
+Where is the Hidden album on Mac?
+Under Utilities in the Photos sidebar, once you choose View › Show Hidden Photo Album . It's off by default.
+How do I lock a folder of photos on Mac?
+Turn it into an encrypted disk image with Disk Utility: File › New Image › Image from Folder , choose encryption, and set a password.
+Does hiding photos remove them from iCloud?
+No. Hidden photos stay in iCloud Photos and count toward your storage. Hiding only takes them out of view.
+### Sources
+- Photos User Guide for Mac: Hide photos and videos , and the macOS 26 version . Checked 8 December 2026.
+- Apple Support: Hide photos and videos . Control-click, the lock and iCloud sync. Checked 8 December 2026.
+- Disk Utility User Guide: Create a disk image . Checked 8 December 2026.
+- Notes User Guide for Mac: Lock your notes . Checked 8 December 2026.
+- Mac User Guide: Guest User , FileVault and encrypting Time Machine disks . Checked 8 December 2026.
+- iCloud User Guide: Hide your photos and videos . Shared Library. Checked 8 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Hidden photos on Mac
+- How to hide photos on iPhone
+- Lock notes on iPhone
+- Hidden photos on Windows
+- All guides
+
+---
+
+# Someone is threatening to share my photos: what to do
+
+URL: https://getnoxium.app/scenarios/sextortion-help
+Last updated: 2026-12-08
+
+Scenario
+## Someone is threatening to share my photos: what to do
+By Inertia Projects · Last updated 8 December 2026
+Short answer
+Don't pay and don't send anything more. Stop replying, screenshot the messages, the profile and any payment demands, then block them, but don't delete the conversation or your account. Report it to the police, or in the US to the FBI at tips.fbi.gov. To stop the images spreading, use StopNCII.org if you're 18 or over, or NCMEC's Take It Down if the images were taken when you were under 18. This is not your fault.
+If you're in danger right now
+Call your local emergency number (911 in the US, 999 in the UK, 000 in Australia). If you're thinking about hurting yourself, call or text 988 in the US, or call Samaritans on 116 123 in the UK and Ireland, any time. You are not in trouble, and you are not alone.
+If the photos were taken when you were under 18, go straight to NCMEC's Take It Down and the police. The rest of this page is written for adults.
+Someone has intimate photos or videos of you, or says they do, and is threatening to send them to your friends, family or followers unless you pay or send more. This is called sextortion, and it's a crime. The steps below come from the FBI, the UK's National Crime Agency, Australia's eSafety Commissioner and the organizations that help people get images taken down.
+### What should you do first?
+Stop, save, block and report, in that order. Every agency we checked gives the same advice:
+- Don't pay, and don't send more. The FBI says paying or cooperating rarely stops the blackmail and harassment.
+- Stop replying. You don't need to explain, argue or say goodbye.
+- Take screenshots before you block anyone. Capture the messages, their username and profile, any payment details they sent (bank, gift card or crypto), and the dates and times.
+- Block them, on the app they used and on any other account they could reach you through.
+- Don't delete the conversation or your account. Police may need it. If you want to disappear for a while, deactivate an account instead of deleting it.
+- Tell someone you trust. You don't have to handle this alone.
+- Report it (see below).
+On iPhone
+Screenshot first, then block. In Messages, open the conversation, tap their name and tap Block ; they aren't told. Don't use Report Junk on the conversation until you've saved what you need, because Apple says it removes the messages from your iPhone. Turning on Settings › Privacy & Security › Sensitive Content Warning blurs nude images before you see them.
+### Where do you report sextortion?
+To the police where you live, and to the platform they used. In some countries there's a national route too:
+- United States: the FBI at tips.fbi.gov or 1-800-CALL-FBI, or your local FBI field office or police. The FBI's sextortion page explains what happens next.
+- United Kingdom: the police on 101, or 999 in an emergency. The National Crime Agency's sextortion advice covers what to say. The Revenge Porn Helpline (0345 6000 459) supports adults in the UK.
+- Australia: follow the eSafety Commissioner's steps , which include reporting to the platform and to eSafety if an image is shared.
+- The platform: report the account on the app or site they used, after you've taken screenshots.
+If you've already paid, contact your bank or payment service straight away; eSafety says to do this quickly. And ignore anyone who offers, for a fee, to make the problem go away: the FBI and the US Federal Trade Commission warn that these "recovery" services can be another scam.
+### How do you stop the images spreading?
+Use a hashing service. It turns your image into a digital fingerprint on your own device and shares only that fingerprint, so platforms can spot and block copies without anyone seeing the image.
+- 18 or over: StopNCII.org . The image never leaves your device; the fingerprint goes to its partner platforms.
+- Taken when you were under 18: Take It Down , run by the National Center for Missing & Exploited Children. You can use it anonymously, from anywhere.
+Both work on public and unencrypted platforms that take part. Neither can reach end-to-end encrypted messaging apps, so a report to the police still matters.
+### How do you protect the photos you still have?
+First, keep the evidence safe; don't clean anything up yet. Your screenshots are what police and platforms will ask for, so keep them somewhere only you can open, and back them up, for example to a computer or a cloud account only you use. If someone else uses your phone, check who can see your Photos library and your Apple Account devices.
+Later, once you've reported, think about where other private photos live. Photos in your library, iCloud Photos and backups are only as private as your passcode and Apple Account. Our guides on how private the Hidden album is and stopping strangers AirDropping you cover the basics. A photo vault app with its own code is another option; Noxium, which we make, is one.
+### Where can you get help?
+- FBI: Sextortion : what to do, and how to report in the US.
+- StopNCII.org : stops intimate images of adults being shared on partner platforms.
+- NCMEC Take It Down : for images taken when you were under 18.
+- 988 Suicide & Crisis Lifeline : call or text 988 in the US, any time.
+- FTC: avoiding fake sextortion help services .
+- Apple: Sensitive Content Warning : blurs nude images and lets you block the sender.
+This page is general information, not legal advice. For your situation, talk to the police, a lawyer or one of the organizations above.
+### Questions people ask
+Should I pay the blackmailer?
+No. The FBI says paying or cooperating rarely stops the blackmail and harassment.
+Should I block them?
+Yes, after you've taken screenshots of the messages, their profile, username and any payment demands. Don't delete the conversation.
+Am I in trouble for sending the photos?
+The FBI says the person being blackmailed is not the one breaking the law. The person making threats is.
+Will they actually post the photos?
+No one can promise either way. That's why the advice is the same: don't pay, save the evidence, report, and use StopNCII.org or Take It Down so platforms can block copies.
+Can I get images removed from the internet?
+From many large platforms, yes. Report them to the platform, and use StopNCII.org (adults) or Take It Down (images taken under 18) to block copies.
+Is sextortion a crime?
+Yes. The FBI, the UK's National Crime Agency and Australia's eSafety Commissioner all treat it as a crime and ask you to report it.
+### Sources
+- FBI, Sextortion , checked 8 December 2026.
+- FBI, Financially motivated sextortion , checked 8 December 2026.
+- National Crime Agency (UK), Sextortion , checked 8 December 2026.
+- eSafety Commissioner (Australia), Deal with sextortion , checked 8 December 2026.
+- StopNCII.org, FAQ , and NCMEC, Take It Down FAQ , checked 8 December 2026.
+- Federal Trade Commission, How to avoid deceptive sextortion assistance services , October 2026, checked 8 December 2026.
+- Apple, Sensitive Content Warning and Block and report in Messages , checked 8 December 2026.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Turn off AirDrop
+- Is the Hidden album private?
+
+---
+
 # How to hide photos on iPhone: every method, and what each one protects
 
 URL: https://getnoxium.app/guides/how-to-hide-photos-on-iphone
@@ -3007,7 +3168,7 @@ Someone who makes you unlock your phone Yes. There's no second code or decoy.
 Apple, or a legal request to Apple for your iCloud data With standard protection, Apple holds the keys to iCloud Photos. With Advanced Data Protection on, it doesn't.
 Apps you give full access to your library are a grey area. Apple's developer documentation lets an app ask for hidden photos along with the rest. It doesn't say whether the Face ID lock stops that, so we don't claim it does.
 ### Why are your passcode and your other devices the weak points?
-Because the Face ID lock on the Hidden album isn't a separate lock. If Face ID fails or is skipped, your iPhone passcode opens the album. Partners, children and housemates often know that passcode, or have watched it typed. A six-digit code, the default length ( Apple: Use a passcode ), is easy to shoulder-surf in public.
+Because the Face ID lock on the Hidden album isn't a separate lock. If Face ID fails or is skipped, your iPhone passcode opens the album. Partners, children and housemates often know that passcode, or have watched it typed. A six-digit code, the default length ( Apple: Use a passcode ), is easy to shoulder-surf in public. If someone is already threatening to share your photos, see what to do about sextortion .
 The second weak point is syncing. With iCloud Photos on, photos you hide on one device are hidden on your other devices too ( Apple ). They exist on every iPad and Mac signed in to your Apple Account. On a Mac, the Hidden album is off by default and opens with Touch ID or the login password. On a shared family iPad, anyone who can unlock it can open the album (see hiding photos on iPad ). If you think someone already has, see did someone open my Hidden album? To stop your photos reaching a device, see how to turn off iCloud Photos .
 The third is the Shared Library. In the iCloud Shared Photo Library, a hidden photo moves to the Hidden album for every participant, "where they can view or stop hiding it" ( Apple ). To leave a Shared Library or keep photos out of it, see how to turn off shared photos on iPhone .
 ### Is the Hidden album encrypted in iCloud?
@@ -4912,6 +5073,10 @@ Updated 6 December 2026
 Security architecture: every layer between your pattern and your photos
 Noxium's full technical stack, from the pattern to each encrypted file, with what each layer stores and what it can't hide.
 -
+Updated 6 December 2026
+Hidden vaults: no vault list, and what that does and doesn't prove
+How Noxium keeps its vaults off any list, how that gives you plausible deniability, and where that deniability ends.
+-
 Updated 29 November 2026
 Custom app icons: make your photo vault look ordinary
 How to swap Noxium's icon for a Calculator, Notes or Weather lookalike, and what a disguise doesn't hide.
@@ -6186,6 +6351,145 @@ Related
 - Pattern lock
 - How encrypted vaults work
 - Encrypted iCloud backup
+- All features
+
+---
+
+# Hidden vaults: no vault list, and what that does and doesn't prove
+
+URL: https://getnoxium.app/features/hidden-vaults
+Last updated: 2026-12-06
+
+Feature
+## Hidden vaults: no vault list, and what that does and doesn't prove
+By Inertia Projects · Last updated 6 December 2026
+Short answer
+Noxium never shows a list of vaults. Each pattern opens exactly one vault or nothing, and a decoy looks like an ordinary Noxium, so a person looking at the app can't tell how many vaults there are or which one is real. That is plausible deniability against a person. It isn't invisibility: a full forensic copy of an unlocked iPhone could still count the vaults and see their sizes, though not their contents.
+If someone knows you have a photo vault, the question is rarely "is it encrypted?". It's "show me what's in it". Noxium, the photo vault we make, answers that by never admitting how many vaults it holds. This page is for anyone weighing a decoy vault against a real threat: a partner, a parent, someone who takes your phone, or an examiner with forensic tools. It explains the general idea of plausible deniability, how Noxium hides its vaults, and exactly where that stops working.
+### What is plausible deniability?
+Plausible deniability means you can deny that something exists, and the other side can't prove you wrong from what they can see. It's a claim about evidence, not about secrecy: the data may exist, but nothing available to the other person shows that it does.
+Cryptographers have studied it for decades. In 1996, Canetti, Dwork, Naor and Ostrovsky defined deniable encryption : a scheme where the sender can produce fake random choices that make a ciphertext look like the encryption of a different, harmless message. In 2023, Anzuoni and Gagliardoni described Shufflecake, a design that hides the existence of encrypted filesystems on a Linux disk. It supports several hidden volumes per device, so that revealing one volume doesn't settle whether there are more.
+The lesson from both: deniability is only as strong as what the other side can measure. A claim that holds against a person looking at a screen can fail against someone reading the raw storage.
+Noxium aims at the first case. The app never lists, counts or names its vaults, so what you show is the only vault the person sees. It is not a deniable filesystem in the Shufflecake sense, and the sections below say what an examiner could still find.
+### How it works under the hood
+Every pattern goes through the same path, and that path is built so that its result says nothing about the other vaults.
+#### Step 1: one lock screen for every vault
+There's one lock screen: a 5×5 plate of 25 bolts. Your main vault, any decoy and the emergency erase pattern are all drawn there, on the same plate. A pattern needs at least 6 bolts, and Noxium refuses a pattern that already opens another vault on the iPhone, so each pattern opens exactly one vault. See pattern lock .
+#### Step 2: the pattern becomes a key
+The pattern is run through Argon2id (libsodium) with 3 passes, 64 MiB of memory and a random 16-byte salt. The pattern itself is never stored. The 32-byte result can unwrap a vault's own random 256-bit key, which is stored only in wrapped (encrypted) form with AES-256-GCM. The full chain is on the security architecture page.
+#### Step 3: every vault header is tried
+Noxium takes the derived key and tries it against every vault header on the device. It keeps going after a match, through the last header, so the time an unlock takes doesn't show which header matched or where it sits in the list. The comment at the top of the code that does this reads: "Never lists vaults to the UI."
+#### Step 4: one vault opens, or nothing
+If a header unwraps, that one vault opens. If none does, nothing opens and the lock screen shows the same message as any wrong pattern. There is no "this pattern belongs to a vault that…" hint. Wrong patterns count toward a back-off: 30 seconds after 5 wrong attempts, 5 minutes after 10, 30 minutes after 15.
+#### Step 5: the role stays inside the encryption
+Whether a vault is the main vault, a decoy or the emergency erase vault is written inside that vault's encrypted details. Nothing readable outside says which is which. A decoy is named "Noxium", like the main vault, and its Settings look the same: the Face ID switch appears in every vault so none looks different, but only the main vault ever stores a key for Face ID. If the vault that opens is the emergency erase vault, Noxium silently erases every other vault on the iPhone first (see emergency erase ).
+- Draw Any pattern, on the one lock screen
+- Derive Argon2id turns it into a 32-byte key
+- Try all Every vault header is tried, even after a match
+- Open one Exactly one vault opens, or nothing does
+How a pattern finds its vault without the app ever listing the vaults.
+Vault list in the app
+None
+Headers tried on each unlock
+All
+Argon2id memory per guess
+64 MiB
+Decoy vaults on the free plan
+1
+### What a forensic copy could still show
+Someone with a full file-system extraction of your iPhone, taken while it was unlocked, could count your vaults and see how big each one is. They could not see what's in them. This is the boundary, in detail.
+#### The local database: one row per vault
+Noxium keeps a local SQLite database. Names, dates, places, album names and notes' text are encrypted inside it with AES-GCM. The plaintext columns are only what queries need: random ids, the item kind (photo, video, Live Photo, note, document), byte size, sort position and timestamps of changes. Each vault is one row, and each item and album row points to its vault's random id.
+So a reader of the database could count the vaults, count the items and albums in each, see how many are photos, videos or notes, add up the bytes, and see when things changed. The vault with the most items, the most bytes and the oldest activity is the natural guess for the real one. The database file uses iOS Data Protection class "complete until first user authentication", which means its key stays available from the first unlock after a restart.
+#### Files on disk
+Each vault has its own folder. Folders and files have random 32-character names, and every file is encrypted with AES-256-GCM under its own key. The encrypted files use Data Protection class "complete", so they can't be read while the iPhone is locked. But the number of folders and the size of each still show roughly how many vaults there are and how much each holds.
+#### The iCloud backup
+Noxium's backup lives in your own private iCloud database, through Apple's CloudKit. Each backed-up vault gets its own CloudKit zone. Each vault's header record carries the wrapped key and encrypted details, and also some plaintext: the number of items, the number of albums, total bytes, the device name and a timestamp. Someone with access to your iCloud data could count the zones and read those numbers. They could also try patterns offline against a header; Argon2id makes each guess costly, which is why a long, irregular pattern matters. The passcode crack-time calculator compares how many guesses a pattern allows.
+#### iPhone Storage
+iOS shows every app's total size in Settings › General › iPhone Storage . This is standard iOS, and no app can change it. A decoy with 20 photos in an app that uses 8 GB invites questions.
+#### Small tells inside the app
+We checked the 1.3 code for ways a decoy could give itself away. These are the ones we found:
+- The "In iCloud" figure. In version 1.3, Settings › This vault › In iCloud shows the iCloud total for every backed-up vault on the iPhone, not only the open one. "On this iPhone" and "Items" count only the open vault. The row only appears when the vault's backup is on.
+- Adding a decoy on the free plan. Inside a decoy, tapping Settings › Vaults › Add a decoy vault on the free plan shows the Pro screen ("The free plan includes one decoy vault"), because another vault already exists. In a lone vault, the same tap asks for a pattern. On Pro, it always asks for a pattern.
+- The recovery phrase. The main vault gets a recovery phrase at setup. A decoy has one only if you add it. The phrase's wrap is ciphertext, but whether a vault row has one is visible in the database and the iCloud header.
+- Face ID. With Face ID on, the iOS Keychain entry that holds the main vault's key is labeled with that vault's random id. Apple encrypts Keychain attributes, but an extraction that decrypts them could match the label to a database row.
+#### The feature itself is public
+Decoy vaults and the emergency erase pattern are described publicly, including on this site. Anyone who reads about Noxium can ask for "the other pattern". Deniability rests on that person not being able to prove a second vault exists, not on them never suspecting it.
+### What still holds
+Even with a full extraction, these parts of the design hold.
+#### No names, no content
+Photos, videos, notes, thumbnails, names, dates, places and album names are encrypted. An examiner can count rows; they can't see a face, a file name or a location without the right pattern or recovery phrase.
+#### No readable roles
+The role of each vault (main, decoy or emergency erase) is inside its encrypted details. An empty vault row could be a decoy you never filled or an emergency erase pattern waiting to be drawn. Nothing in plaintext says which.
+#### A wrong pattern proves nothing
+A wrong pattern opens nothing and gives no hint. It doesn't say "no vault here" in a way that differs from "a vault exists but this isn't its pattern", because those are the same result.
+#### Timing and order don't point to the match
+Because every header is tried on every attempt, the time an unlock takes doesn't reveal which header matched or how far down the list it sits.
+### When to use it
+Hidden vaults help when the person in front of you can see the app but can't run a lab.
+#### Someone insists on seeing the app
+Draw the decoy pattern. A vault opens, called Noxium, with photos in it. Nothing on screen invites a second look. This works best if the decoy has been used for a while and its contents fit your life. The decoy vault guide compares this with duress codes in other apps.
+#### A partner or family member who knows the app exists
+Knowing about the app isn't the same as knowing how many vaults it holds. Keep Face ID off if this person could hold your phone up to your face, because Face ID always opens the main vault.
+#### A phone you lend out
+If you hand your iPhone to someone, Noxium locks as soon as it goes to the background by default. If they open it and ask, the decoy is what you show. For lending a phone more generally, see iPhone guest mode .
+#### Travel
+A decoy can help with a curious stranger or a pickpocket's threat. Be careful with officials. In many countries, hiding or deleting data after police or border officers ask for it can be an offence in itself. Read the rules for where you're going, and consider leaving sensitive photos off the phone. This is general information, not legal advice.
+### How to set it up for deniability
+The feature works on its own. These steps make a decoy believable.
+- Add a decoy. Open your main vault and go to Settings › Vaults › Add a decoy vault . Draw a pattern of at least 6 bolts that you don't use anywhere else.
+- Fill it with real-looking, harmless photos. Screenshots, receipts, food, a few notes. An empty decoy is less convincing than one with a history.
+- Keep using it. Add something every so often, so its timestamps don't stop the day you made it.
+- Give the decoy its own recovery phrase. Open the decoy and use Settings › Recovery phrase › Make a new recovery phrase , so its row looks like the main vault's. See recovery phrase .
+- Decide on Face ID. Turn on Settings › Lock › Face ID in the main vault only if no one who matters could hold the phone to your face.
+- Check the decoy's backup row. In 1.3, if the decoy's Settings › This vault › In iCloud figure is much larger than its own content, turn off Settings › iCloud backup › Back up this vault in the decoy. Its contents are harmless anyway.
+- Practise both patterns so that, under pressure, you draw the one you mean.
+For one sensitive album rather than a whole second vault, album patterns lock a single album with its own pattern and key. Its items still count as rows in the database.
+Never test the emergency erase pattern
+Drawing it erases every other vault on the iPhone at once, with no confirmation and no message. If you chose "This iPhone and iCloud backups", nothing can bring them back. Practise its shape on paper instead.
+### What doesn't it protect?
+Hidden vaults hide how many vaults you have from a person using the app. They don't hide it from everything.
+- A forensic extraction. Vault count, item counts, kinds, sizes and timestamps are readable in the database and on disk, as described above.
+- Your iCloud backup. One zone per backed-up vault, with plaintext counts and the device name in each header.
+- iPhone Storage. The app's total size is visible to anyone holding the unlocked phone.
+- Someone who watches you draw. A pattern seen is a pattern known. Cover the screen.
+- Face ID. It opens the main vault, never a decoy.
+- Copies outside Noxium. Photos left in your camera roll, Recently Deleted, iCloud Photos or chat apps aren't hidden by any vault.
+- The law. A decoy isn't a way around a legal order to unlock a device.
+### Is it free or Pro?
+Hidden vaults are how every Noxium works, on every plan. The free plan includes 1 decoy vault, plus 150 photos, 10 videos, unlimited notes and full iCloud backup and restore. Noxium Pro adds as many decoys as you like, the emergency erase pattern, unlimited items, album patterns and more, for $2.99 a week, $17.99 a year ($1.49 a month) or $39.99 once. See pricing .
+A vault that never lists its vaults
+A second pattern opens a separate, harmless vault. Nothing shows that other vaults exist. The free plan includes 1 decoy.
+Download on the App Store
+Available on the App Store for iPhone and iPad.
+### Questions people ask
+What is plausible deniability in a photo vault?
+It means you can open one vault and deny that others exist, and nothing in the app can prove otherwise. In Noxium, no screen lists or counts vaults, and each pattern opens one vault or nothing.
+Can someone see how many vaults Noxium has?
+Not from the app. With a full forensic copy of an unlocked iPhone, or access to your iCloud data, they could count the vaults and see their sizes, but not their contents.
+Does a wrong pattern show that a hidden vault exists?
+No. A wrong pattern opens nothing and shows the same message whatever vaults exist. Every header is tried on each attempt, so timing doesn't help either.
+Can Face ID open a hidden decoy vault?
+No. Face ID only opens the main vault. A decoy opens with its own pattern, and its Face ID switch stores no key.
+Is Noxium a deniable filesystem like Shufflecake?
+No. Shufflecake aims to hide that encrypted volumes exist at all, even from someone reading the disk. Noxium hides which vault is which and what's in them, and the app never reveals the count, but the database still has one row per vault.
+What happens to the other vaults after an emergency erase?
+Their database rows, encrypted files and folders are erased, and the database is compacted with secure delete on. The emergency vault becomes the ordinary main vault. Whether their iCloud backups stay depends on the choice you made at setup.
+### Sources
+- Canetti, Dwork, Naor and Ostrovsky, "Deniable Encryption", Cryptology ePrint Archive 1996/002 . The definition of deniable encryption. Checked 6 December 2026.
+- Anzuoni and Gagliardoni, "Shufflecake: Plausible Deniability for Multiple Hidden Filesystems on Linux", Cryptology ePrint Archive 2023/1529 . Hiding the existence of encrypted data, and several hidden volumes per device. Checked 6 December 2026.
+- RFC 9106: Argon2 Memory-Hard Function . Why Argon2 raises the cost of each guess. Checked 6 December 2026.
+- Apple Platform Security: Data Protection classes . What "complete" and "complete until first user authentication" mean. Checked 6 December 2026.
+- Apple Platform Security: Keychain data protection . Keychain items that never sync, and encrypted Keychain attributes. Checked 6 December 2026.
+- Apple CloudKit documentation . Records and record zones in iCloud. Checked 6 December 2026.
+- Noxium 1.3 (build 28) source code: unlock and erase logic, database schema, iCloud record layout and Settings screens. Checked 6 December 2026.
+How this page was made: drafted with AI help, then checked against the app's code and the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Decoy vault
+- Emergency erase
+- Security architecture
+- Pattern lock
 - All features
 
 ---
@@ -8711,7 +9015,7 @@ With the same Face ID, Touch ID or passcode that unlocks your iPhone. The switch
 To lock the whole Photos app as well, touch and hold the Photos icon and tap Require Face ID . Both locks, and the difference: how to lock photos on iPhone .
 ### Where else do hidden photos show up?
 On every device that shares your iCloud Photos library. Hide a photo on your iPhone and it's hidden, but there, on your iPad and Mac too:
-- Mac: in Photos, choose View › Show Hidden Photo Album ; it opens with Touch ID or your login password. See how to see hidden photos on Mac .
+- Mac: in Photos, choose View › Show Hidden Photo Album ; it opens with Touch ID or your login password. See how to see hidden photos on Mac . To hide photos from the Mac, see how to hide photos on a Mac .
 - Windows PC: through iCloud.com in a browser. See how to view hidden photos on a Windows PC .
 - A Shared Library: a photo you hide there moves to the Hidden album for every participant, who can view or unhide it. See how to turn off shared photos .
 - Search: hidden photos don't appear in Photos search, but to keep Photos out of iPhone search entirely, see how to hide photos from Spotlight .
