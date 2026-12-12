@@ -465,6 +465,28 @@
       "source": "2026-11-15",
       "published": "2026-12-07",
       "updated": "2026-12-07"
+    },
+    "/features/album-patterns": {
+      "title": "iPhone でアルバムを個別にロック：Noxium",
+      "description": "iPhone の「写真」では 1 つのアルバムだけをロックできません。Noxium Pro なら専用のパターンと鍵を設定できます。しくみ、設定方法、限界。",
+      "headline": "アルバムのパターン：1 つのアルバムを専用のパターンでロック",
+      "summary": "Noxium で 1 つのアルバムを専用のパターンでロックする方法と、おとり保管庫との違い。",
+      "crumb": "アルバムのパターン",
+      "keyword": "iphone アルバム 個別 ロック",
+      "source": "2026-11-17",
+      "published": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    "/features/iphone-ipad-sync": {
+      "title": "写真保管庫を iPhone と iPad で同期：Noxium",
+      "description": "Noxium Pro は自分の iCloud で暗号化保管庫を iPhone と iPad に同期。iPad の設定、容量の節約、同期されないものを解説します。",
+      "headline": "iPhone と iPad の同期：1 つの暗号化保管庫を両方で",
+      "summary": "Noxium が暗号化保管庫を iPhone と iPad の間で同期するしくみ、設定方法、各デバイスに残るもの。",
+      "crumb": "iPhone と iPad の同期",
+      "keyword": "写真保管庫 iphone ipad 同期",
+      "source": "2026-11-17",
+      "published": "2026-12-10",
+      "updated": "2026-12-10"
     }
   },
   "facts": [
