@@ -531,6 +531,28 @@
       "source": "2026-11-15",
       "published": "2026-12-07",
       "updated": "2026-12-07"
+    },
+    "/features/encrypted-notes": {
+      "title": "iPhone 加密備忘錄 App：Noxium 的備忘錄",
+      "description": "Noxium 在 iPhone 上以 AES-256-GCM 加密備忘錄，和私密照片放在一起，只有你的圖形能打開。並與 Apple「備忘錄」比較。",
+      "headline": "加密備忘錄：私密文字和私密照片放在一起",
+      "summary": "Noxium 加密備忘錄的運作方式、寫法，以及和 Apple「備忘錄」鎖定備忘錄的比較。",
+      "crumb": "加密備忘錄",
+      "keyword": "iphone 加密備忘錄 app",
+      "source": "2026-11-18",
+      "published": "2026-12-12",
+      "updated": "2026-12-12"
+    },
+    "/compare/pv-secret-photo-album": {
+      "title": "私密相簿管家（PV）評價：和 Noxium 比較",
+      "description": "私密相簿管家（PV）評價：有假密碼、朝下切換和付費雲端，但沒寫加密方式，免費版有廣告，還有追蹤資料。和 Noxium 比較。",
+      "headline": "私密相簿管家（PV）評價：和 Noxium 比一比",
+      "summary": "根據 App Store 頁面公平評價 PV - Secret Photo Album，並和 Noxium 比較。",
+      "crumb": "Noxium 和 PV",
+      "keyword": "私密相簿管家 評價",
+      "source": "2026-11-20",
+      "published": "2026-12-12",
+      "updated": "2026-12-12"
     }
   }
 }

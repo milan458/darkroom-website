@@ -465,6 +465,28 @@
       "source": "2026-11-15",
       "published": "2026-12-07",
       "updated": "2026-12-07"
+    },
+    "/features/encrypted-notes": {
+      "title": "아이폰 암호화 메모 앱: Noxium의 메모",
+      "description": "Noxium은 iPhone에서 메모를 AES-256-GCM으로 암호화해 사진 옆에 두고 패턴으로만 엽니다. Apple 메모 앱과도 비교합니다.",
+      "headline": "암호화된 메모: 개인 사진 옆에 두는 비밀 텍스트",
+      "summary": "Noxium의 암호화된 메모가 작동하는 방식, 메모 쓰는 법, Apple 메모 앱의 잠긴 메모와의 비교.",
+      "crumb": "암호화된 메모",
+      "keyword": "아이폰 암호화 메모 앱",
+      "source": "2026-11-18",
+      "published": "2026-12-12",
+      "updated": "2026-12-12"
+    },
+    "/compare/pv-secret-photo-album": {
+      "title": "PV Secret Photo Album 후기(2026)",
+      "description": "PV 후기: 가짜 비밀번호, 뒤집으면 전환, 유료 클라우드 백업. 하지만 암호화 방식 언급이 없고 무료 버전 광고와 추적 데이터가 있습니다.",
+      "headline": "PV Secret Photo Album 후기: Noxium과 비교하면",
+      "summary": "PV - Secret Photo Album을 App Store 페이지를 바탕으로 공정하게 살펴보고 Noxium과 비교합니다.",
+      "crumb": "Noxium vs PV",
+      "keyword": "pv secret photo album 후기",
+      "source": "2026-11-20",
+      "published": "2026-12-12",
+      "updated": "2026-12-12"
     }
   },
   "facts": [

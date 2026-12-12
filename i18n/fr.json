@@ -466,6 +466,28 @@
       "source": "2026-11-15",
       "published": "2026-12-07",
       "updated": "2026-12-07"
+    },
+    "/features/encrypted-notes": {
+      "title": "App de notes chiffrées pour iPhone : les notes de Noxium",
+      "description": "Noxium chiffre vos notes sur l’iPhone avec AES-256-GCM, à côté de vos photos privées, et seul votre schéma les ouvre. Comparaison avec Notes d’Apple.",
+      "headline": "Notes chiffrées : du texte privé à côté de vos photos privées",
+      "summary": "Comment fonctionnent les notes chiffrées de Noxium, comment en écrire une et comment elles se comparent aux notes verrouillées de Notes d’Apple.",
+      "crumb": "Notes chiffrées",
+      "keyword": "app notes chiffrées iphone",
+      "source": "2026-11-18",
+      "published": "2026-12-12",
+      "updated": "2026-12-12"
+    },
+    "/compare/pv-secret-photo-album": {
+      "title": "Avis PV Secret Photo Album (2026) : face à Noxium",
+      "description": "Avis sur PV : faux mot de passe, bascule face contre table, sauvegarde nuage payante, mais aucun chiffrement nommé, des pubs au gratuit et du pistage.",
+      "headline": "Avis sur PV Secret Photo Album : comment il se compare à Noxium",
+      "summary": "Un avis équitable sur PV - Secret Photo Album, tiré de sa fiche App Store, comparé à Noxium.",
+      "crumb": "Noxium ou PV",
+      "keyword": "pv secret photo album avis",
+      "source": "2026-11-20",
+      "published": "2026-12-12",
+      "updated": "2026-12-12"
     }
   },
   "facts": [

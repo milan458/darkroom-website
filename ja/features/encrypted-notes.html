@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
+  <!-- build:meta -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWNMHW99TP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-WWNMHW99TP');
+  </script>
+  <!-- X conversion tracking base code -->
+  <script>
+  !function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+  },s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+  a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+  twq('config','rm6yc');
+  </script>
+  <!-- End X conversion tracking base code -->
+  <title>iPhone の暗号化メモアプリ：Noxium のメモ</title>
+  <meta name="description" content="Noxium は iPhone 上でメモを AES-256-GCM で暗号化し写真の隣に保管。開けるのはあなたのパターンだけ。Apple の「メモ」との違いも。">
+  <link rel="canonical" href="https://getnoxium.app/ja/features/encrypted-notes">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="alternate" hreflang="en" href="https://getnoxium.app/features/encrypted-notes">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/features/encrypted-notes">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/features/encrypted-notes">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/features/encrypted-notes">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/features/encrypted-notes">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/features/encrypted-notes">
+  <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/features/encrypted-notes">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/features/encrypted-notes">
+  <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/features/encrypted-notes">
+  <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/features/encrypted-notes">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Noxium">
+  <meta property="og:title" content="iPhone の暗号化メモアプリ：Noxium のメモ">
+  <meta property="og:description" content="Noxium は iPhone 上でメモを AES-256-GCM で暗号化し写真の隣に保管。開けるのはあなたのパターンだけ。Apple の「メモ」との違いも。">
+  <meta property="og:url" content="https://getnoxium.app/ja/features/encrypted-notes">
+  <meta property="og:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="article:published_time" content="2026-12-12">
+  <meta property="article:modified_time" content="2026-12-12">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="iPhone の暗号化メモアプリ：Noxium のメモ">
+  <meta name="twitter:description" content="Noxium は iPhone 上でメモを AES-256-GCM で暗号化し写真の隣に保管。開けるのはあなたのパターンだけ。Apple の「メモ」との違いも。">
+  <meta name="twitter:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta name="twitter:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta name="apple-itunes-app" content="app-id=6824616093">
+  <!-- /build:meta -->
+
+  <link rel="icon" type="image/svg+xml" href="/assets/noxium-logo.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/noxium-icon-96.png">
+  <link rel="apple-touch-icon" href="/assets/noxium-icon-180.png">
+
+  <link rel="preload" href="/assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/pages.css">
+
+  <!-- build:jsonld -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://getnoxium.app/#org",
+        "name": "Inertia Projects",
+        "url": "https://getnoxium.app/about",
+        "email": "business@inertiaprojects.info",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://getnoxium.app/assets/noxium-icon-512.png"
+        },
+        "brand": {
+          "@type": "Brand",
+          "name": "Noxium"
+        },
+        "founder": {
+          "@id": "https://getnoxium.app/#maker"
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/apple-store/id6824616093"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://getnoxium.app/#maker",
+        "name": "Milan Sharma",
+        "url": "https://getnoxium.app/about",
+        "worksFor": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "brand": {
+          "@type": "Brand",
+          "name": "Inertia Projects"
+        },
+        "sameAs": [
+          "https://x.com/sharmamilan458"
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://getnoxium.app/ja/features/encrypted-notes#article",
+        "headline": "暗号化メモ：プライベートな写真の隣に、プライベートなテキストを",
+        "description": "Noxium は iPhone 上でメモを AES-256-GCM で暗号化し写真の隣に保管。開けるのはあなたのパターンだけ。Apple の「メモ」との違いも。",
+        "url": "https://getnoxium.app/ja/features/encrypted-notes",
+        "mainEntityOfPage": "https://getnoxium.app/ja/features/encrypted-notes",
+        "image": "https://getnoxium.app/assets/og/noxium-og.png",
+        "datePublished": "2026-12-12",
+        "dateModified": "2026-12-12",
+        "author": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "publisher": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "inLanguage": "ja-JP",
+        "isPartOf": {
+          "@id": "https://getnoxium.app/#website"
+        },
+        "about": {
+          "@id": "https://getnoxium.app/#app"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Noxium",
+            "item": "https://getnoxium.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "機能",
+            "item": "https://getnoxium.app/ja/features/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "暗号化メモ",
+            "item": "https://getnoxium.app/ja/features/encrypted-notes"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://getnoxium.app/ja/features/encrypted-notes#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "iPhone の暗号化メモアプリとは？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "自分だけが管理する鍵で、デバイス上でメモを暗号化するアプリです。Noxium は写真保管庫の中のメモでこれを行います。Apple の「メモ」は、iPhone のパスコードまたはメモ用パスワードで個々のメモをロックできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Noxium のメモは無料？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。メモは無料プランでも Pro でも無制限です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "メモのタイトルも暗号化される？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。Noxium では、メモのタイトルとプレビューも本文と一緒に暗号化されるため、パターンなしでは何も読めません。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "削除したメモは元に戻せる？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "30 日間は戻せます。削除したメモは写真と同じく、まず保管庫内の「最近削除した項目」に移ります。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /build:jsonld -->
+</head>
+<body data-section="feature">
+  <!-- build:header -->
+  <!-- Shared header (homepage and subpages). Edit partials/header.html, then run python3 tools/build.py. -->
+  <a href="#main-content" class="skip-link">メインコンテンツへスキップ</a>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <nav class="nav glass" aria-label="メインナビゲーション">
+        <a href="/" class="wordmark" aria-label="Noxium ホーム"><img src="/assets/noxium-icon-96.png" alt="" width="30" height="30" decoding="async">Noxium</a>
+
+        <div class="nav-links">
+          <a href="/#features">機能</a>
+          <a href="/#security">セキュリティ</a>
+          <a href="/#pricing">料金</a>
+          <a href="/ja/compare/">比較</a>
+          <a href="/ja/guides/">ガイド</a>
+        </div>
+
+        <div class="nav-actions">
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-ink btn-nav nav-cta" data-cta="nav" data-label-waitlist="ベータ版に参加" data-label-live="Noxium を入手">Noxium を入手</a>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニュー">
+            <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h14"/></svg>
+            <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <div class="mobile-drawer glass" id="mobile-drawer" hidden>
+      <nav class="mobile-drawer-list" aria-label="モバイル">
+        <a href="/#features">機能</a>
+        <a href="/#security">セキュリティ</a>
+        <a href="/#pricing">料金</a>
+        <a href="/ja/best-photo-vault-apps-iphone">保管庫アプリを比較</a>
+        <a href="/ja/guides/">ガイド</a>
+        <a href="/about">概要</a>
+        <a href="/support">サポート</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /build:header -->
+
+  <main id="main-content" tabindex="-1">
+    <div class="page-hero">
+      <div class="container">
+        <!-- build:breadcrumbs -->
+        <nav class="crumbs" aria-label="パンくずリスト">
+          <ol>
+            <li><a href="/">Noxium</a></li>
+            <li><a href="/ja/features/">機能</a></li>
+            <li aria-current="page">暗号化メモ</li>
+          </ol>
+        </nav>
+        <!-- /build:breadcrumbs -->
+        <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>機能</p>
+        <h1>暗号化メモ：プライベートな写真の隣に、プライベートなテキストを</h1>
+        <!-- build:byline -->
+        <p class="byline"><span>著者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>最終更新日：<time datetime="2026-12-12">2026年12月12日</time></span></p>
+        <!-- /build:byline -->
+        <div class="answer">
+          <span class="answer-label">結論</span>
+          <p>Noxium は、写真と同じ暗号化された保管庫にメモを保管します。各メモのタイトルと本文は iPhone 上で AES-256-GCM により暗号化され、あなたのパターンでしか開かず、あなた自身の iCloud に暗号化されたままバックアップされます。メモは無料プランを含むすべてのプランで無制限です。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container article-layout">
+      <article class="prose">
+        <p>保管庫の写真にまつわるパスワード、キャッシュカードの暗証番号、通院時のメモ、写真の裏にあるエピソード。テキストの中には、一緒にある写真と同じ保護が必要なものがあります。私たちが作っている写真保管庫 Noxium には、メモ機能が組み込まれています。このページでは、メモがどう守られるか、どう使うか、Apple の「メモ」とどう違うかを説明します。Apple 自身の方法については、ロックしたメモも扱っている<a href="/ja/guides/lock-photos-iphone-face-id">iPhone で写真をロックする方法</a>をご覧ください。</p>
+
+        <h2 id="how">Noxium のメモはどう暗号化される？</h2>
+        <p>写真とまったく同じです。メモは保管庫の項目の 1 つなので、同じ暗号化、バックアップ、ロックが適用されます。</p>
+        <ol class="steps">
+          <li><strong>iPhone 上で暗号化。</strong>メモの本文は、専用の鍵を使って AES-256-GCM で封印されます。タイトルとプレビューも暗号化されます。<a href="/ja/features/on-device-encryption">デバイス上の暗号化</a>をご覧ください。</li>
+          <li><strong>パターンで開く。</strong>これらの鍵は、パターンから Argon2id で作られる保管庫の鍵でロック解除されます。パターンがなければメモは開けません。<a href="/ja/features/pattern-lock">パターンロック</a>をご覧ください。</li>
+          <li><strong>入力しながら保存。</strong>保存のたびに新しい暗号化ファイルを書き込んで確認し、そのあとで古いファイルを削除します。そのため、保存中にクラッシュしても、書きかけのメモが残ることはありません。</li>
+          <li><strong>暗号化したままバックアップ。</strong>メモは保管庫のほかの項目と一緒に、暗号化されたデータとしてあなたのプライベートな iCloud に保存されます。<a href="/ja/features/encrypted-icloud-backup">暗号化 iCloud バックアップ</a>をご覧ください。</li>
+        </ol>
+
+        <h2 id="use">Noxium でメモを書くには？</h2>
+        <p>保管庫で追加ボタンをタップし、<span class="path">新規メモ</span> を選びます。</p>
+        <ol class="steps">
+          <li><strong>保管庫を開きます。</strong>メモを入れたいアルバムを開いてもかまいません。</li>
+          <li><strong>追加ボタンをタップし、</strong><span class="path">新規メモ</span> を選びます。</li>
+          <li><strong>タイトルと本文を入力します。</strong>メモは自動で保存され、最後に編集した日時が表示されます。</li>
+          <li><strong><span class="path">完了</span> をタップするか、</strong>前の画面に戻ります。メモは保管庫の中で、写真やビデオの隣に置かれます。</li>
+          <li><strong>あとで探すときは、</strong>メモのタイトルで保管庫を検索します。</li>
+          <li><strong>削除するときは、</strong>メモの中の削除ボタンを使います。メモはまず <span class="path">最近削除した項目</span> に移り、30 日間保管されます。</li>
+        </ol>
+        <p><a href="/features/album-patterns">専用のパターン</a>（英語）を設定したアルバム（Pro）に入れたメモは、そのアルバムのパターンを描くまでロックされたままです。<a href="/ja/features/decoy-vault">おとり保管庫</a>に入れたメモは、そのおとり保管庫にしか表示されません。</p>
+
+        <h2 id="apple">Noxium のメモと Apple の「メモ」の違いは？</h2>
+        <p>Apple の「メモ」は本格的なメモアプリです。Noxium のメモは、プライベートな写真の隣に置くプレーンテキストです。</p>
+        <div class="data-table-wrap" tabindex="0" role="region" aria-labelledby="notes-caption">
+          <table class="data-table">
+            <caption id="notes-caption">Noxium のメモと、Apple の「メモ」でロックしたメモ</caption>
+            <thead><tr><th scope="col"></th><th scope="col">Noxium のメモ</th><th scope="col">Apple の「メモ」（ロックしたメモ）</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">開く方法</th><td>保管庫のパターン</td><td>iPhone のパスコードまたは別のメモ用パスワード、Face ID</td></tr>
+              <tr><th scope="row">ロック中にタイトルを隠す</th><td class="yes">はい（暗号化）</td><td>メモの一覧に表示される</td></tr>
+              <tr><th scope="row">書式、チェックリスト、スケッチ</th><td class="no">いいえ（プレーンテキスト）</td><td class="yes">はい</td></tr>
+              <tr><th scope="row">一緒に置かれるもの</th><td>保管庫の写真とビデオ</td><td>ほかのメモ</td></tr>
+              <tr><th scope="row">おとり</th><td>おとり保管庫に別のメモ</td><td class="no">なし</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>パスコードでロックしてかまわない書式付きのメモには、Apple の「メモ」を使いましょう。プライベートな写真と一緒に置き、パターンでしか開きたくない短いテキストには、Noxium のメモが向いています。</p>
+
+        <h2 id="limits">暗号化メモで守れないものは？</h2>
+        <ul>
+          <li><strong>ほかの場所にあるコピー。</strong>ほかのアプリから貼り付けたテキストや、Apple の「メモ」やチャットに残っているテキストは対象外です。</li>
+          <li><strong>クリップボード。</strong>メモからテキストをコピーすると iPhone のクリップボードに入り、あなたが開くほかのアプリから読み取れます。</li>
+          <li><strong>パターンを知っている人。</strong>その人は、ほかのものと一緒にメモも開けます。</li>
+          <li><strong>本文での検索。</strong>保管庫の検索はメモのタイトルに一致するもので、中の本文は検索しません。覚えやすいタイトルを付けておきましょう。</li>
+        </ul>
+
+        <h2 id="plans">無料ですか、Pro ですか？</h2>
+        <p>暗号化メモはすべてのプランで無制限です。無料プランには、ほかに写真 150 枚、ビデオ 10 本、おとり保管庫 1 つ、iCloud への完全なバックアップと復元も含まれます。<a href="/#pricing">料金</a>をご覧ください。</p>
+
+        <div class="cta-card">
+          <p class="cta-card-title">パターンでしか開かないメモ</p>
+          <p>プライベートな写真の隣に、iPhone 上で暗号化されたプライベートなメモを。無制限で、どのプランでも使えます。</p>
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="ベータに参加" data-label-live="App Store でダウンロード">App Store でダウンロード</a>
+          <!-- build:status -->
+          <span class="release-status">iPhone と iPad 向けに App Store で配信中。</span>
+          <!-- /build:status -->
+        </div>
+
+        <h2 id="faq">よくある質問</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>iPhone の暗号化メモアプリとは？</span></span></summary>
+            <div class="faq-body"><p>自分だけが管理する鍵で、デバイス上でメモを暗号化するアプリです。Noxium は写真保管庫の中のメモでこれを行います。Apple の「メモ」は、iPhone のパスコードまたはメモ用パスワードで個々のメモをロックできます。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Noxium のメモは無料？</span></span></summary>
+            <div class="faq-body"><p>はい。メモは無料プランでも Pro でも無制限です。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>メモのタイトルも暗号化される？</span></span></summary>
+            <div class="faq-body"><p>はい。Noxium では、メモのタイトルとプレビューも本文と一緒に暗号化されるため、パターンなしでは何も読めません。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>削除したメモは元に戻せる？</span></span></summary>
+            <div class="faq-body"><p>30 日間は戻せます。削除したメモは写真と同じく、まず保管庫内の「最近削除した項目」に移ります。</p></div>
+          </details>
+        </div>
+
+        <p><em>誤りや古い情報がありましたら、<a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> までお知らせください。修正します。</em></p>
+      </article>
+
+      <aside class="article-aside" aria-label="このページの内容">
+        <nav class="toc" aria-label="目次">
+          <p class="toc-title">このページの内容</p>
+          <ol>
+            <li><a href="#how">仕組み</a></li>
+            <li><a href="#use">メモを書く</a></li>
+            <li><a href="#apple">Apple の「メモ」との比較</a></li>
+            <li><a href="#limits">守れないもの</a></li>
+            <li><a href="#plans">無料か Pro か</a></li>
+            <li><a href="#faq">よくある質問</a></li>
+          </ol>
+        </nav>
+        <!-- build:related -->
+        <div class="related">
+          <p class="toc-title">関連ページ</p>
+          <ul role="list">
+            <li><a href="/ja/features/on-device-encryption">デバイス上の暗号化</a></li>
+            <li><a href="/ja/guides/lock-photos-iphone-face-id">写真をロック</a></li>
+            <li><a href="/ja/features/pattern-lock">パターンロック</a></li>
+            <li><a href="/ja/features/encrypted-icloud-backup">暗号化 iCloud バックアップ</a></li>
+            <li><a href="/ja/features/">機能一覧</a></li>
+          </ul>
+        </div>
+        <!-- /build:related -->
+      </aside>
+    </div>
+  </main>
+
+  <!-- build:footer -->
+  <!-- Shared footer for subpages (the homepage has its own copy with build:status). Edit partials/footer.html, then run python3 tools/build.py. -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" class="wordmark" aria-label="Noxium ホーム"><img src="/assets/noxium-icon-96.png" alt="" width="30" height="30" decoding="async">Noxium</a>
+          <p>写真・ビデオ・メモのためのプライベートな保管庫。</p>
+          <p class="listed-on"><a href="https://alternativeto.net/software/noxium-photo-vault/about/?utm_source=badge&amp;utm_medium=referral" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="AlternativeTo の Noxium photo vault" width="183" height="59" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></p>
+        </div>
+
+        <nav class="footer-groups" aria-label="フッター">
+          <div>
+            <h2 class="footer-heading">製品</h2>
+            <ul role="list">
+              <li><a href="/#features">機能</a></li>
+              <li><a href="/#security">暗号化のしくみ</a></li>
+              <li><a href="/#pricing">無料版と Pro</a></li>
+              <li><a href="/ja/best-photo-vault-apps-iphone">写真保管庫アプリの比較</a></li>
+              <li><a href="/#faq">よくある質問</a></li>
+              <li><a href="/free-tools/">無料ツール</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">ガイド</h2>
+            <ul role="list">
+              <li><a href="/ja/guides/how-to-hide-photos-on-iphone">iPhone で写真を隠す方法</a></li>
+  <li><a href="/ja/guides/is-iphone-hidden-album-private">「非表示」アルバムは安全？</a></li>
+  <li><a href="/ja/guides/hidden-photos-iphone">非表示の写真</a></li>
+  <li><a href="/ja/guides/move-photo-vault-to-new-iphone">保管庫を新しい iPhone へ</a></li>
+  <li><a href="/ja/guides/photo-vault-lost-photos">保管庫の写真が消えた</a></li>
+  <li><a href="/ja/guides/keepsafe-alternatives">Keepsafe の代わり</a></li>
+  <li><a href="/ja/guides/vaultaire-vs-keepsafe">Vaultaire と Keepsafe</a></li>
+              <li><a href="/ja/guides/">すべてのガイド</a></li>
+              <li><a href="/ja/features/">機能</a></li>
+  <li><a href="/ja/compare/">比較</a></li>
+  <li><a href="/free-tools/">Free tools</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">会社情報</h2>
+            <ul role="list">
+              <li><a href="/about">概要</a></li>
+              <li><a href="/support">サポート</a></li>
+              <li><a href="/privacy">プライバシーポリシー</a></li>
+              <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">利用規約</a></li>
+              <li><a href="https://www.producthunt.com/products/noxium-private-photo-vault" rel="noopener">Product Hunt</a></li>
+              <li><a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-maker">&copy; 2026 Inertia Projects · Milan Sharma</p>
+        <p>Noxium。独立系デベロッパ Inertia Projects が開発。App Store のプライバシーラベル：購入履歴のみ、ユーザに関連付けられない。</p>
+        <nav class="lang-list" aria-label="言語"><a href="/features/encrypted-notes" hreflang="en" lang="en">English</a><a href="/de/features/encrypted-notes" hreflang="de" lang="de">Deutsch</a><a href="/fr/features/encrypted-notes" hreflang="fr" lang="fr">Français</a><a href="/es/features/encrypted-notes" hreflang="es" lang="es">Español</a><a href="/pt-br/features/encrypted-notes" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/it/features/encrypted-notes" hreflang="it" lang="it">Italiano</a><a href="/ja/features/encrypted-notes" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/ko/features/encrypted-notes" hreflang="ko" lang="ko">한국어</a><a href="/zh-hant/features/encrypted-notes" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
+        <p>Apple、Apple のロゴ、iPhone、iPad、Face ID は、米国およびその他の国や地域で登録された Apple Inc. の商標です。App Store は Apple Inc. のサービスマークです。</p>
+      </div>
+    </div>
+  </footer>
+  <!-- /build:footer -->
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

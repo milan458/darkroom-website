@@ -465,6 +465,28 @@
       "source": "2026-11-15",
       "published": "2026-12-07",
       "updated": "2026-12-07"
+    },
+    "/features/encrypted-notes": {
+      "title": "iPhone の暗号化メモアプリ：Noxium のメモ",
+      "description": "Noxium は iPhone 上でメモを AES-256-GCM で暗号化し写真の隣に保管。開けるのはあなたのパターンだけ。Apple の「メモ」との違いも。",
+      "headline": "暗号化メモ：プライベートな写真の隣に、プライベートなテキストを",
+      "summary": "Noxium の暗号化メモの仕組み、書き方、Apple の「メモ」でロックしたメモとの違い。",
+      "crumb": "暗号化メモ",
+      "keyword": "暗号化 メモ アプリ iphone",
+      "source": "2026-11-18",
+      "published": "2026-12-12",
+      "updated": "2026-12-12"
+    },
+    "/compare/pv-secret-photo-album": {
+      "title": "秘密の写真保存（PV）の評判：Noxium と比較",
+      "description": "秘密の写真保存（PV）の評判：偽パスワード、伏せて切り替え、有料クラウド。ただし暗号化方式の記載なし、無料版は広告、トラッキングあり。",
+      "headline": "秘密の写真保存（PV）の評判：Noxium との比較",
+      "summary": "PV - Secret Photo Album を App Store のページから公平にレビューし、Noxium と比較。",
+      "crumb": "Noxium と PV",
+      "keyword": "秘密の写真保存 評判",
+      "source": "2026-11-20",
+      "published": "2026-12-12",
+      "updated": "2026-12-12"
     }
   },
   "facts": [

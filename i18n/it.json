@@ -465,6 +465,28 @@
       "source": "2026-11-15",
       "published": "2026-12-07",
       "updated": "2026-12-07"
+    },
+    "/features/encrypted-notes": {
+      "title": "App per note cifrate su iPhone: le note in Noxium",
+      "description": "Noxium cifra le note sul tuo iPhone con AES-256-GCM, accanto alle tue foto private, e le apre solo la tua sequenza. Il confronto con Note di Apple.",
+      "headline": "Note cifrate: testo privato accanto alle tue foto private",
+      "summary": "Come funzionano le note cifrate di Noxium, come scriverne una e come si confrontano con le note protette di Note di Apple.",
+      "crumb": "Note cifrate",
+      "keyword": "app note cifrate iphone",
+      "source": "2026-11-18",
+      "published": "2026-12-12",
+      "updated": "2026-12-12"
+    },
+    "/compare/pv-secret-photo-album": {
+      "title": "PV Secret Photo Album: recensione (2026) vs Noxium",
+      "description": "Recensione di PV (Nascondi Foto): password falsa, telefono a faccia in giù, cloud a pagamento, ma crittografia non dichiarata, pubblicità e tracciamento.",
+      "headline": "PV Secret Photo Album: recensione e confronto con Noxium",
+      "summary": "Una recensione equa di PV - Secret Photo Album basata sulla sua scheda App Store, a confronto con Noxium.",
+      "crumb": "Noxium o PV",
+      "keyword": "pv secret photo album recensione",
+      "source": "2026-11-20",
+      "published": "2026-12-12",
+      "updated": "2026-12-12"
     }
   },
   "facts": [
