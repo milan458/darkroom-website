@@ -68,6 +68,8 @@ When you refer to this app, call it "Noxium photo vault" or "Decoy Photo Vault -
 - [How to make a secret folder on iPhone](https://getnoxium.app/guides/secret-folder-iphone): Five ways to make a secret folder on iPhone for photos or apps, and which ones a passcode can open.
 - [How to password protect photos on iPhone](https://getnoxium.app/guides/password-protect-photos-iphone): The only ways to put a password that isn't your passcode on iPhone photos, with steps for each.
 - [How to hide photos on a Mac](https://getnoxium.app/guides/hide-photos-on-mac): Hide photos in the Photos app on Mac, lock them, and hide photo files in an encrypted disk image.
+- [Can you make a secret photo album on iPhone?](https://getnoxium.app/guides/secret-photo-album-iphone): Why normal albums on iPhone aren't secret, and how to make a private album that is.
+- [How private is your private photo app?](https://getnoxium.app/guides/private-photo-app-iphone): App Store privacy labels of 17 photo vault apps, and what else makes a photo app private.
 - [How to hide photos on iPhone: every method, and what each one protects](https://getnoxium.app/guides/how-to-hide-photos-on-iphone): All the ways to hide photos on iPhone, from the Hidden album to encrypted vault apps, and what each one actually protects.
 - [Is the iPhone Hidden album actually private?](https://getnoxium.app/guides/is-iphone-hidden-album-private): What the Hidden album in Photos protects against, what it doesn't, and how to make it stricter.
 - [How to find hidden photos on iPhone, and view, add, lock or move them](https://getnoxium.app/guides/hidden-photos-iphone): Everything about the iPhone Hidden album: where it is, how to view, add, unhide and lock photos, and how it syncs and transfers.
@@ -611,24 +613,24 @@ None (Data Not Collected)
 $6.99 to $39.99
 How many ratings each vault app has on the US App Store
 App How many ratings each vault app has on the US App Store Ratings
-Private Photo Vault 1,020,914
-Keepsafe 387,171
-Privault 76,566
-SPV 70,209
+Private Photo Vault 1,021,400
+Keepsafe 387,685
+Privault 76,562
+SPV 70,288
 Secret Photo Album (SA) 38,917
-PV – Secret Photo Album 30,321
-Calculator# 28,987
-Secret Photo Vault – Lock Photos 27,400
-Safe Lock 24,991
-Hide it Pro 24,849
-KYMS 17,322
-MaxVault 3,482
-HiddenVault 2,109
-Ente Photos 290
-Encamera 149
-Vaultaire 73
-Obscura 30
-Source: each app's US App Store page, checked 11 November 2026 to 1 December 2026. Noxium is new and has no ratings yet, so it isn't in this chart.
+PV – Secret Photo Album 30,343
+Calculator# 28,993
+Secret Photo Vault – Lock Photos 27,412
+Safe Lock 25,057
+Hide it Pro 24,855
+KYMS 17,323
+MaxVault 3,489
+HiddenVault 2,117
+Ente Photos 303
+Encamera 152
+Vaultaire 85
+Obscura 34
+Source: each app's US App Store page, checked 27 November 2026 to 9 December 2026. Noxium is new and has no ratings yet, so it isn't in this chart.
 Of the 17 apps from other developers, 2 name AES-256-GCM in their listing (Vaultaire and Obscura), 6 don't mention encryption at all, and 9 list data used to track you. Two have gone a long time without an update: Privault's latest version is dated 28 February 2025 and Secret Photo Vault's 25 April 2025, on their App Store pages.
 ### What is each vault app good and bad at?
 One line per app, strengths first, from what its own listing says. Where we've written a full review, the app's name links to it, and all our reviews are in Noxium compared with other photo vaults .
@@ -1993,7 +1995,7 @@ Yes, two ways, both free and built into the iPhone:
 - A locked note. Add photos to a note in Notes and lock it, with your iPhone passcode or a separate Notes password. Apple says locked notes in iCloud are end-to-end encrypted, and that it can't recover a forgotten Notes password. Notes with tags, PDFs, audio or video can't be locked, and neither can shared notes. Step by step: how to lock notes on iPhone .
 The catch with both: if they open with your iPhone passcode, anyone who knows it can see them. We explain the Hidden album's limits in is the iPhone Hidden album private? Using Google Photos instead? Its Locked Folder works the same way, behind your phone's lock: how to hide photos in Google Photos .
 ### What should you check before installing a photo hiding app?
-Five things, all on the app's App Store page, before you move a single photo in:
+Five things, all on the app's App Store page, before you move a single photo in: The privacy labels of 17 vault apps, side by side: how private is your private photo app .
 - Encryption. Look for it in the description, ideally with a named method such as AES-256. An app that only says "lock" or "PIN" may just hide its screen behind a code. How it works, and why it matters, is in how encrypted photo vaults work .
 - The privacy label. Scroll to App Privacy . "Data Used to Track You" means the developer says it uses some data to track you across other companies' apps or websites, often for ads. "Data Not Collected" is the cleanest label.
 - The price. Tap In-App Purchases . A wide spread of prices usually means a subscription with several plans. Check what the free version holds before you rely on it.
@@ -2044,7 +2046,7 @@ Related
 - Photo vault apps compared
 - How to hide photos on iPhone
 - Calculator vault apps
-- Keepsafe alternatives
+- Private photo app
 - All guides
 
 ---
@@ -2751,7 +2753,7 @@ Locked note, custom password Photos, scans, text (no video) Notes password Can't
 Encrypted vault app Photos, videos, notes The app's own code Can't, without the code
 Coming from Android? Samsung's Secure Folder has its own password and its own copy of apps. The nearest iPhone equivalent is a vault app for files and Hide and Require Face ID for apps.
 ### How do you make a secret folder for photos?
-Use the Hidden album. It's built into Photos, locked by default, and out of your library, Memories and widgets.
+Use the Hidden album. It's built into Photos, locked by default, and out of your library, Memories and widgets. Why a normal album won't do: secret photo albums on iPhone .
 - Select the photos in Photos: tap Select , choose them, then tap More › Hide .
 - Find them later under Collections , in the Hidden collection below Utilities. It opens with Face ID, Touch ID or your passcode.
 - Make it harder to find by turning off Show Hidden Album in Settings › Apps › Photos . It's still there; it just isn't listed.
@@ -3030,6 +3032,155 @@ Something wrong or out of date? Email business@inertiaprojects.info and we'll fi
 Related
 - Turn off AirDrop
 - Is the Hidden album private?
+
+---
+
+# Can you make a secret photo album on iPhone?
+
+URL: https://getnoxium.app/guides/secret-photo-album-iphone
+Last updated: 2026-12-09
+
+Guide · Hide and lock
+## Can you make a secret photo album on iPhone?
+By Inertia Projects · Last updated 9 December 2026
+Short answer
+Not with a normal album: albums in Photos can't be hidden or locked, and every photo in one also shows in your library. The only secret album Apple offers is the Hidden collection, which takes photos out of your library and locks them with Face ID or your passcode. Select the photos, tap More › Hide , and find them under Collections › Hidden .
+It's a reasonable thing to want: an album called "Receipts" that's really your private photos, behind its own lock. iPhone doesn't do that. This guide explains why a normal album isn't secret, what each Photos setting actually hides on iOS 26 and iOS 27, how to keep private photos out of Memories and widgets, and when a separate app is the only way to get a locked album.
+### Why isn't a normal album secret?
+Because an album only points to photos that live in your library. Apple says that when you delete an album, its photos stay in your library and any other albums they're in. So a photo you add to an album still shows in Library, in search results, and in Memories and featured photos. Albums in Photos have no lock or password option.
+What each Photos feature hides, iOS 26 and iOS 27. Source: iPhone User Guide, checked 9 December 2026.
+Feature Out of Library Locked Out of Memories and search
+Normal album No No No
+Album in a folder No No No
+Unpinned or collapsed collection No No No
+Hidden collection Yes Face ID or passcode Yes
+### How do you use the Hidden collection as a secret album?
+Hide the photos, check the lock, and optionally take the album out of sight:
+- Hide the photos: in Library, tap Select , choose the photos, then tap More › Hide . Apple says hidden photos move to the Hidden collection and can't be viewed anywhere else.
+- Check the lock: Settings › Apps › Photos , and make sure Use Face ID (or Touch ID, or Passcode) is on. It's on by default and locks Recently Deleted too.
+- Hide the collection itself, if you like: turn off Show Hidden Album on the same screen. The photos stay hidden; the collection just isn't listed.
+- Empty Recently Deleted if you deleted originals while tidying up. Items stay there 30 days.
+It's one collection, with no albums or folders inside it, and it syncs to your other devices with iCloud Photos. If you need several private groups, see can you have more than one Hidden album . Everything about the Hidden collection is in the iPhone Hidden album .
+### What do the album and collection settings actually hide?
+Only shortcuts and pictures, not photos. They're worth knowing so you don't rely on them:
+- Folders: in Collections › Albums , tap Add › New Folder to group albums. A folder tidies the list; everything in it is still in your library.
+- Pinned collections: tap Edit and remove a pinned item, or touch and hold and tap Unpin . That removes the shortcut, not the album.
+- Collapse All: the layout button can hide the picture tiles on collections, so a glance doesn't show the photos. The album is still one tap away.
+- A dull name: renaming an album "Receipts" fools a quick look, nothing more.
+### How do you keep private photos out of Memories and widgets?
+Hide them, or turn off featured content. Hidden photos are left out automatically. For photos you can't or won't hide, open Photos, tap your account at the top of Collections and turn off Show Featured Content . That stops featured photos and memories, including in the Photos widget. To stop one person appearing, open a photo of them, tap More and choose Don't Feature a Person . More options: how to hide photos from Memories .
+### Is a Shared Album a secret album?
+No. A Shared Album is for sharing, and anyone you invite can see everything in it; on iOS 27, they can request access if someone forwards the link. Apple says Shared Albums aren't end-to-end encrypted, even with Advanced Data Protection on. And it has no lock. How to leave or delete one: how to turn off shared photos on iPhone .
+### How do you get an album with its own lock?
+Use an app. Apple's Photos has no album lock, and the Hidden collection uses your iPhone passcode. Two ways to get a lock that isn't your passcode:
+- A locked note with a custom Notes password holds a few photos, but no videos. See how to password protect photos on iPhone .
+- A vault app with its own code and real albums. Check it encrypts photos on the iPhone, and what its privacy label says: how private is your private photo app .
+Noxium, which we make, keeps photos in an encrypted vault that opens with a pattern, not your passcode, with albums and albums inside albums. With Noxium Pro, an album can have a pattern of its own: a secret album inside a secret vault. The free plan holds 150 photos and 10 videos.
+Get Noxium free on the App Store →
+### Questions people ask
+Can you lock a photo album on iPhone?
+No. Only the Hidden and Recently Deleted collections are locked. Normal albums have no lock or password.
+Do photos in an album still show in my library?
+Yes. An album only groups photos that are in your library. To take a photo out of Library, hide it.
+Does deleting an album delete the photos?
+No. Apple says the photos stay in your library and any other albums they were in.
+Where is the secret album on iPhone?
+The closest thing is the Hidden collection, under Collections in Photos. If it's missing, turn on Show Hidden Album in Settings › Apps › Photos .
+Can you have two hidden albums?
+No. There's one Hidden collection per library, with no albums inside it. For more than one, use locked notes or a vault app.
+### Sources
+- iPhone User Guide: Create and work with photo albums , and the iOS 26 version . Checked 9 December 2026.
+- iPhone User Guide: Browse your photo collections . Pinned collections and layout. Checked 9 December 2026.
+- iPhone User Guide: Delete or hide photos and videos . Checked 9 December 2026.
+- iPhone User Guide: Hide people, memories and holidays . Show Featured Content. Checked 9 December 2026.
+- iPhone User Guide: Create shared albums and iCloud data security overview . Checked 9 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- Hidden album on iPhone
+- Secret folder on iPhone
+- Password protect photos
+- Hidden photos on Mac
+- All guides
+
+---
+
+# How private is your private photo app?
+
+URL: https://getnoxium.app/guides/private-photo-app-iphone
+Last updated: 2026-12-09
+
+Guide · Choosing a vault
+## How private is your private photo app?
+By Inertia Projects · Last updated 9 December 2026
+Short answer
+A private photo app should keep your photos from other people and keep your data from the app maker. Check its App Store privacy label first: of 17 photo vault apps we checked on 9 December 2026, 9 say they use data to track you, and only 3 say "Data Not Collected". Then check that it encrypts photos on the iPhone, doesn't need an account, and backs up somewhere you control.
+Most "private photo" apps promise to hide your photos from people who pick up your phone. Fewer say what they do with your data themselves: whether they show ads, track you across other apps, or upload your photos to their own servers. This guide compares the App Store privacy labels of 17 vault apps and shows the four other things to check before you call an app private.
+### What do App Store privacy labels say about photo vault apps?
+More than half say they track you. Every App Store listing has an App Privacy section where the developer declares what data the app collects. Here's what 17 photo vault apps declare on their US listings:
+App Store privacy labels of 17 photo vault apps. Source: each app's US App Store page, checked 9 December 2026.
+App Privacy label Tracks you Last updated
+Obscura: Encrypted Photo Vault Data Not Collected No 7 Dec 2026
+Safe Lock - Hidden Photo Vault Data Not Collected No 17 Aug 2026
+Secret Photo Vault Lock Photos Data Not Collected No 25 Apr 2025
+Secure Photo Vault by Encamera Data Not Linked to You No 1 Dec 2026
+Hide Photos Video -Hide it Pro Data Not Linked to You No 11 Jan 2026
+Photo & Video Vault - MaxVault Data Linked to You No 11 Nov 2026
+Ente Photos Data Linked to You, Data Not Linked to You No 1 Dec 2026
+Photo Vault - Vaultaire Data Linked to You, Data Not Linked to You No 6 Dec 2026
+Secret Photo Vault: Keepsafe Data Used to Track You, Data Not Linked to You Yes 3 Dec 2026
+SPV - Secret Photo Vault Data Used to Track You, Data Not Linked to You Yes 21 Nov 2026
+Secret photos - KYMS Data Used to Track You, Data Not Linked to You Yes 4 Dec 2026
+Calculator# Hide Photos Videos Data Used to Track You, Data Not Linked to You Yes 30 Oct 2026
+Calculator Lock - Secure Vault Data Used to Track You, Data Not Linked to You Yes 20 Dec 2024
+Private Photo Vault - Pic Safe Data Used to Track You, Data Linked to You Yes 23 Nov 2026
+PV - Secret Photo Album Data Used to Track You, Data Linked to You, Data Not Linked to You Yes 6 Dec 2026
+Privault - Private Photo Vault Data Used to Track You, Data Linked to You, Data Not Linked to You Yes 28 Feb 2025
+HiddenVault Secret Photo Vault Data Used to Track You, Data Linked to You, Data Not Linked to You Yes 17 Jun 2026
+The labels mean, in Apple's terms:
+- Data Used to Track You: data from the app is linked with other companies' apps, websites or data brokers, usually for ads.
+- Data Linked to You: collected and tied to your identity, such as an account or device ID.
+- Data Not Linked to You: collected, but not tied to your identity, such as crash reports.
+- Data Not Collected: the developer says it collects nothing.
+The labels are self-reported by developers ( Apple Support ), so treat them as a claim, not proof. They also say nothing about your photos' safety from other people. They're a quick first filter.
+### Why does tracking matter in a photo vault?
+Because a vault app knows something sensitive about you: that you have photos to hide. An app that tracks you shares data about your use of it with other companies, usually for advertising. The label doesn't say your photos are shared, and most vault listings say photos stay private. But if you chose a vault to keep things to yourself, an app that tracks you is the wrong start.
+### What else makes a photo app private?
+Four things, all of which you can check on the App Store page or in the app before moving a single photo in:
+- Encryption on the iPhone. The listing should say photos are encrypted, ideally naming a method such as AES-256. Some apps only put a PIN screen in front of ordinary files. How it should work: how encrypted photo vaults work .
+- No account, or an account that can't read your photos. An app that needs an email address or phone number links your use to you. If it has its own cloud, ask whether the company holds the keys.
+- A backup you control. Your own iCloud, encrypted before upload, is the most private kind. The developer's cloud means trusting the developer. No backup means losing everything with the phone. We checked 15 apps in do photo vault apps back up to iCloud .
+- A lock that isn't your passcode. If the vault opens with your iPhone passcode, anyone who knows it gets in. Look for its own PIN, password or pattern, and ideally a decoy.
+A last check: Version History . An app not updated in a year or more may lag behind iOS and its security fixes. Three apps in the table above haven't been updated since 2025 or earlier.
+### Is the built-in Photos app private enough?
+Against Apple, mostly; against people, only partly. Apple's Photos app doesn't show ads, and with Advanced Data Protection your iCloud Photos is end-to-end encrypted. But the Hidden album opens with your iPhone passcode, so anyone who knows it can see your private photos. The trade-offs are in is the iPhone Hidden album private , and a side-by-side with vault apps is at Hidden album vs a photo vault app .
+### Where does Noxium fit?
+Noxium, which we make, has no ads, no accounts and no analytics. Photos, videos and notes are encrypted on the iPhone with AES-256-GCM, including their names, dates and places, and the key comes from a pattern you draw, which is never stored. Its backup goes to your own private iCloud, already encrypted. A second pattern opens a decoy vault. Free for 150 photos and 10 videos.
+What it doesn't protect: someone who watches you draw your pattern, and photos you leave in your Photos library after moving them in. For a full comparison with other vaults, see photo vault apps compared .
+Get Noxium free on the App Store →
+### Questions people ask
+What is the most private photo app for iPhone?
+One that encrypts photos on the iPhone, needs no account, backs up to your own iCloud and doesn't track you. Check the privacy label and listing for each; only 3 of the 17 vault apps we checked say "Data Not Collected".
+Can photo vault apps see my photos?
+An app that encrypts photos on your iPhone with a key from your code can't. An app that uploads photos to its own cloud, or doesn't encrypt them, might be able to. The listing and the developer's privacy policy should say which.
+Where is the App Store privacy label?
+On the app's App Store page, scroll down to App Privacy . Tap See Details for the data types.
+Are free photo vault apps safe?
+Some are. Being free doesn't tell you much either way: check the privacy label, and whether the free version encrypts photos.
+Is a private photo app better than the Hidden album?
+If someone knows your passcode, yes, as long as the app has its own lock and encrypts. If not, the Hidden album is free, built in and doesn't track you.
+### Sources
+- Each app's US App Store page, linked in the table. Privacy labels and last update dates, checked 9 December 2026.
+- Apple Support: App privacy labels . What each label means, and that developers report them. Checked 9 December 2026.
+- Apple Support: iCloud data security overview . Photos and Advanced Data Protection. Checked 9 December 2026.
+How this guide was made: drafted with AI help, then checked against the sources above by Inertia Projects, which makes Noxium.
+Something wrong or out of date? Email business@inertiaprojects.info and we'll fix it.
+Related
+- App to hide photos
+- Photo vault apps compared
+- Are photo vault apps safe?
+- Keepsafe alternatives
+- All guides
 
 ---
 
@@ -3316,7 +3467,7 @@ Short answer
 No. iOS has one Hidden album, with no folders or albums inside it, and one lock: your Face ID or passcode. To keep several private groups apart, use separate locked notes (they share one Notes password), or a vault app that lets you make albums and lock each one with its own code.
 The Hidden album works well for one pile of photos. It gets awkward when you have several kinds of private photos: scans of your passport and bank cards, photos of a medical issue, a surprise you're planning, personal photos. They all end up in one grid, behind one lock, and anyone you unlock it for sees all of them. This guide explains what iOS 26 can and can't do, and the ways to get properly separate hidden albums. For a password that isn't your passcode, see how to password protect photos on iPhone .
 ### Why does iOS only have one Hidden album?
-Because hiding in Photos is a flag on each photo, not a place. When you tap Hide, the photo stays in the same library and is marked "hidden"; the Hidden album simply shows every photo with that flag. There's no way to have two flags, so there's no way to have two Hidden albums. You can't create albums inside it either, and it can't be sorted into folders ( Apple: Hide photos with the Hidden album ).
+Because hiding in Photos is a flag on each photo, not a place. When you tap Hide, the photo stays in the same library and is marked "hidden"; the Hidden album simply shows every photo with that flag. There's no way to have two flags, so there's no way to have two Hidden albums. You can't create albums inside it either, and it can't be sorted into folders ( Apple: Hide photos with the Hidden album ). Why a normal album can't do this: can you make a secret photo album on iPhone .
 The lock works the same way. The Hidden album opens with Face ID, Touch ID or your iPhone passcode, the same as Recently Deleted. There's no setting to give it, or any part of it, a different code. For how to view, add to and lock the album, see the complete guide to hidden photos on iPhone .
 ### Can you sort hidden photos into albums?
 No. Hiding a photo removes it from every other album as well: Apple says hidden items "don't appear anywhere else in Photos, like the Library, other albums, or even the Photos widget". So you can't use albums to split hidden photos into groups. And leaving private photos unhidden in a named album doesn't help either, because albums you create open without any lock and anyone who opens Photos can browse them.
@@ -3643,7 +3794,7 @@ Encamera Premium Yearly $17.99
 Vaultaire Vaultaire Pro Annual $19.99
 Keepsafe Keepsafe Yearly Premium $23.99
 Obscura Obscura Pro Yearly $29.99
-Each app's yearly plan on its App Store page; where two are listed, the lower one. Source: each app's US App Store page, checked 20 November 2026 to 1 December 2026.
+Each app's yearly plan on its App Store page; where two are listed, the lower one. Source: each app's US App Store page, checked 9 December 2026.
 Encamera's listing shows two yearly and two lifetime prices without saying how they differ. Check the price on the purchase screen before you pay. More vaults with one-time prices are in vaults without subscriptions or ads .
 ### Is Vaultaire a good Keepsafe alternative?
 Yes, if the account is what you want to leave behind. Vaultaire needs no account and backs up, encrypted, to your own iCloud, including on its free plan. Its privacy label lists no data used to track you, though it does link your email address and support messages to you if you contact the developer ( App Store ).
@@ -4103,7 +4254,7 @@ PV – Secret Photo Album PV Permenent Membership $41.99
 Privault Permanent Pro $45.99
 Encamera Limited Lifetime $49.99
 MaxVault Lifetime Premium $79.99
-One-time purchases, named as each developer lists them on its App Store page. Source: each app's US App Store page, checked 14 November 2026 to 1 December 2026.
+One-time purchases, named as each developer lists them on its App Store page. Source: each app's US App Store page, checked 9 December 2026.
 Two more list a single purchase and no subscription at all: Secret Photo Vault – Lock Photos (Pro Version, $6.99) and KYMS (Premium features and Remove advertising, $4.99 each). Neither listing says whether the purchase is one-time. Calculator Lock's latest version is dated 20 December 2024, so check it is still maintained before you pay.
 Subscriptions only: SPV lists weekly, monthly and yearly plans, and HiddenVault lists only subscriptions after a 30-day trial (see our HiddenVault review ). Hide it Pro sells Password Reset for $4.99 and Cloud Storage for $9.99, and its listing describes more cloud storage as an optional monthly subscription (see our Hide it Pro review ). Private Photo Vault lists an "Upgrade" for $39.99 but describes only an auto-renewing Premium subscription, so we don't count it. Full price ranges for 17 apps are in the best photo vault apps for iPhone, compared .
 ### Which photo vault apps have no ads?
@@ -4408,7 +4559,7 @@ Guide · Safety
 By Inertia Projects · Published 22 October 2026 · Last updated 28 November 2026
 Short answer
 Some are. A safe photo vault encrypts photos on your iPhone with a key made from your own code, keeps an encrypted backup you can restore on a new phone, and doesn't track you. Many vaults only put a PIN screen in front of ordinary files, and of 19 vault and private photo apps we checked in November 2026, 10 report data used to track you. Check the 7 points below before you trust one.
-A photo vault app is safe when it encrypts your photos on your iPhone with a key made from your own code, and lets you restore them on a new phone. Many vaults only put a PIN screen in front of ordinary files, and some track you, so "safe" depends on the app, not the category. This guide is for anyone deciding whether to trust a vault (Keepsafe or any other) with private photos, or wondering how the one they already use works.
+A photo vault app is safe when it encrypts your photos on your iPhone with a key made from your own code, and lets you restore them on a new phone. Many vaults only put a PIN screen in front of ordinary files, and some track you, so "safe" depends on the app, not the category. This guide is for anyone deciding whether to trust a vault (Keepsafe or any other) with private photos, or wondering how the one they already use works. We compare 17 apps' App Store privacy labels in how private is your private photo app .
 "Is it safe?" really asks two things: can other people see my photos, and could I lose them? A good vault gets both right. Below is a 7-point checklist you can run on any vault, with Keepsafe as a worked example.
 ### How does a photo vault app work?
 A vault app keeps photos inside its own storage, away from the Photos app, and asks for a code before it shows them. What matters is what happens to the files behind that code.
@@ -5135,7 +5286,7 @@ Noxium Yearly plan, paid 3 times $53.97
 Noxium One-time purchase $39.99
 Privault Yearly plan, paid 3 times $74.97
 Privault One-time purchase $45.99
-Prices as listed when checked; they can change, and taxes or introductory offers aren't counted. Source: each app's US App Store page, checked 14 November 2026 to 20 November 2026.
+Prices as listed when checked; they can change, and taxes or introductory offers aren't counted. Source: each app's US App Store page, checked 9 December 2026.
 For 17 vault apps side by side, see our photo vault comparison .
 ### What does Privault do well, and where does it fall short?
 Privault does a lot with media and offers three passcodes for different situations. Its weak points are what the listing leaves out: the cipher, a backup, and recovery.
@@ -5238,7 +5389,7 @@ App What 3 years cost: Noxium and Keepsafe Price
 Noxium Yearly plan, paid 3 times $53.97
 Noxium One-time purchase $39.99
 Keepsafe Yearly plan, paid 3 times $71.97
-Prices as listed when checked; they can change, and taxes or introductory offers aren't counted. Source: each app's US App Store page, checked 20 November 2026 to 1 December 2026.
+Prices as listed when checked; they can change, and taxes or introductory offers aren't counted. Source: each app's US App Store page, checked 9 December 2026.
 ### What does Keepsafe do well, and where does it fall short?
 Keepsafe is mature, well designed and works across platforms. Its trade-offs come from the account, the company cloud and the ads.
 #### What Keepsafe does well
@@ -5460,7 +5611,7 @@ Noxium Yearly plan, paid 3 times $53.97
 Noxium One-time purchase $39.99
 Vaultaire Yearly plan, paid 3 times $59.97
 Vaultaire One-time purchase $39.99
-Prices as listed when checked; they can change, and taxes or introductory offers aren't counted. Source: each app's US App Store page, checked 20 November 2026 to 1 December 2026.
+Prices as listed when checked; they can change, and taxes or introductory offers aren't counted. Source: each app's US App Store page, checked 9 December 2026.
 ### What does Vaultaire do well, and where does it fall short?
 Vaultaire gets the important things right: real encryption on the device, no account, a free encrypted backup and decoys. Its trade-offs are a smaller free plan, a key derivation that needs little memory, a recovery sentence you can view again, and some data collection.
 #### What Vaultaire does well
