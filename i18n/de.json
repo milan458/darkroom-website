@@ -465,6 +465,17 @@
       "source": "2026-11-15",
       "published": "2026-12-07",
       "updated": "2026-12-07"
+    },
+    "/features/encrypted-notes": {
+      "title": "Verschlüsselte Notizen auf dem iPhone: Notizen in Noxium",
+      "description": "Noxium verschlüsselt Notizen auf dem iPhone mit AES-256-GCM, neben deinen privaten Fotos, und nur dein Muster öffnet sie. Mit Vergleich zu Apple Notizen.",
+      "headline": "Verschlüsselte Notizen: privater Text neben deinen privaten Fotos",
+      "summary": "Wie die verschlüsselten Notizen von Noxium funktionieren, wie du eine schreibst und wie sie sich von gesperrten Notizen in Apple Notizen unterscheiden.",
+      "crumb": "Verschlüsselte Notizen",
+      "keyword": "verschlüsselte notizen iphone",
+      "source": "2026-11-18",
+      "published": "2026-12-12",
+      "updated": "2026-12-12"
     }
   },
   "facts": [
