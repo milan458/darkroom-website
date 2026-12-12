@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
+  <!-- build:meta -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWNMHW99TP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-WWNMHW99TP');
+  </script>
+  <!-- X conversion tracking base code -->
+  <script>
+  !function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+  },s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+  a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+  twq('config','rm6yc');
+  </script>
+  <!-- End X conversion tracking base code -->
+  <title>從照片保險庫以原始畫質匯出照片：Noxium</title>
+  <meta name="description" content="Noxium 匯入 HEIC、ProRAW 和原況照片，並以原始畫質和原始日期匯出。如何放進、拿出照片而不留下副本。">
+  <link rel="canonical" href="https://getnoxium.app/zh-hant/features/import-export">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="alternate" hreflang="en" href="https://getnoxium.app/features/import-export">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/features/import-export">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/features/import-export">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/features/import-export">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/features/import-export">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/features/import-export">
+  <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/features/import-export">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/features/import-export">
+  <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/features/import-export">
+  <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/features/import-export">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Noxium">
+  <meta property="og:title" content="從照片保險庫以原始畫質匯出照片：Noxium">
+  <meta property="og:description" content="Noxium 匯入 HEIC、ProRAW 和原況照片，並以原始畫質和原始日期匯出。如何放進、拿出照片而不留下副本。">
+  <meta property="og:url" content="https://getnoxium.app/zh-hant/features/import-export">
+  <meta property="og:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="article:published_time" content="2026-12-11">
+  <meta property="article:modified_time" content="2026-12-11">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="從照片保險庫以原始畫質匯出照片：Noxium">
+  <meta name="twitter:description" content="Noxium 匯入 HEIC、ProRAW 和原況照片，並以原始畫質和原始日期匯出。如何放進、拿出照片而不留下副本。">
+  <meta name="twitter:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta name="twitter:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta name="apple-itunes-app" content="app-id=6824616093">
+  <!-- /build:meta -->
+
+  <link rel="icon" type="image/svg+xml" href="/assets/noxium-logo.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/noxium-icon-96.png">
+  <link rel="apple-touch-icon" href="/assets/noxium-icon-180.png">
+
+  <link rel="preload" href="/assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/pages.css">
+
+  <!-- build:jsonld -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://getnoxium.app/#org",
+        "name": "Inertia Projects",
+        "url": "https://getnoxium.app/about",
+        "email": "business@inertiaprojects.info",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://getnoxium.app/assets/noxium-icon-512.png"
+        },
+        "brand": {
+          "@type": "Brand",
+          "name": "Noxium"
+        },
+        "founder": {
+          "@id": "https://getnoxium.app/#maker"
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/apple-store/id6824616093"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://getnoxium.app/#maker",
+        "name": "Milan Sharma",
+        "url": "https://getnoxium.app/about",
+        "worksFor": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "brand": {
+          "@type": "Brand",
+          "name": "Inertia Projects"
+        },
+        "sameAs": [
+          "https://x.com/sharmamilan458"
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://getnoxium.app/zh-hant/features/import-export#article",
+        "headline": "匯入與匯出：原始畫質進，原始畫質出",
+        "description": "Noxium 匯入 HEIC、ProRAW 和原況照片，並以原始畫質和原始日期匯出。如何放進、拿出照片而不留下副本。",
+        "url": "https://getnoxium.app/zh-hant/features/import-export",
+        "mainEntityOfPage": "https://getnoxium.app/zh-hant/features/import-export",
+        "image": "https://getnoxium.app/assets/og/noxium-og.png",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "publisher": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "inLanguage": "zh-Hant",
+        "isPartOf": {
+          "@id": "https://getnoxium.app/#website"
+        },
+        "about": {
+          "@id": "https://getnoxium.app/#app"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Noxium",
+            "item": "https://getnoxium.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "功能",
+            "item": "https://getnoxium.app/zh-hant/features/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "匯入與匯出",
+            "item": "https://getnoxium.app/zh-hant/features/import-export"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://getnoxium.app/zh-hant/features/import-export#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "照片保險庫 App 會降低照片畫質嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "有些會，為了省空間。Noxium 保留原始檔案，包括 HEIC、ProRAW 和原況照片，並以原始畫質匯出。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "匯出的照片會保留原始日期嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "會。儲存到「照片」會保留拍攝日期，照片會出現在圖庫中正確的位置。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "如果我不再使用 Noxium，可以全部匯出嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以。匯出在每種方案都能用，而且 Pro 到期後，你仍可完整匯出保險庫裡的內容。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "匯入會把照片從相機膠卷刪除嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "只有你允許時才會。開啟「提供從『照片』刪除的選項」後，Noxium 會在加入後詢問；之後請清空「照片」裡的「最近刪除」。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /build:jsonld -->
+</head>
+<body data-section="feature">
+  <!-- build:header -->
+  <!-- Shared header (homepage and subpages). Edit partials/header.html, then run python3 tools/build.py. -->
+  <a href="#main-content" class="skip-link">跳至主要內容</a>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <nav class="nav glass" aria-label="主要導覽">
+        <a href="/" class="wordmark" aria-label="Noxium 首頁"><img src="/assets/noxium-icon-96.png" alt="" width="30" height="30" decoding="async">Noxium</a>
+
+        <div class="nav-links">
+          <a href="/#features">功能</a>
+          <a href="/#security">安全性</a>
+          <a href="/#pricing">價格</a>
+          <a href="/zh-hant/compare/">比較</a>
+          <a href="/zh-hant/guides/">指南</a>
+        </div>
+
+        <div class="nav-actions">
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-ink btn-nav nav-cta" data-cta="nav" data-label-waitlist="加入 Beta 測試" data-label-live="下載 Noxium">下載 Noxium</a>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="選單">
+            <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h14"/></svg>
+            <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <div class="mobile-drawer glass" id="mobile-drawer" hidden>
+      <nav class="mobile-drawer-list" aria-label="行動版">
+        <a href="/#features">功能</a>
+        <a href="/#security">安全性</a>
+        <a href="/#pricing">價格</a>
+        <a href="/zh-hant/best-photo-vault-apps-iphone">比較保險庫 App</a>
+        <a href="/zh-hant/guides/">指南</a>
+        <a href="/about">關於</a>
+        <a href="/support">支援</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /build:header -->
+
+  <main id="main-content" tabindex="-1">
+    <div class="page-hero">
+      <div class="container">
+        <!-- build:breadcrumbs -->
+        <nav class="crumbs" aria-label="導覽路徑">
+          <ol>
+            <li><a href="/">Noxium</a></li>
+            <li><a href="/zh-hant/features/">功能</a></li>
+            <li aria-current="page">匯入與匯出</li>
+          </ol>
+        </nav>
+        <!-- /build:breadcrumbs -->
+        <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>功能</p>
+        <h1>匯入與匯出：原始畫質進，原始畫質出</h1>
+        <!-- build:byline -->
+        <p class="byline"><span>作者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>最後更新：<time datetime="2026-12-11">2026年12月11日</time></span></p>
+        <!-- /build:byline -->
+        <div class="answer">
+          <span class="answer-label">簡短回答</span>
+          <p>Noxium 可以從「照片」、「檔案」、內建相機和分享選單匯入，包括 HEIC、ProRAW 和原況照片。匯出到「照片」或「檔案」時，保留原始畫質和原始拍攝日期。匯出的副本不再加密，所以只在需要時才把照片移出保險庫。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container article-layout">
+      <article class="prose">
+        <p>保險庫要有用，照片必須毫無損失地放進去，再原封不動地拿出來。有些保險庫 App 會<a href="/guides/photo-vault-full-resolution">為了省空間而縮小照片</a>（英文），或把日期拿掉。Noxium 是我們開發的照片保險庫，它保留原始檔案和日期。本頁說明所有放進和拿出照片的方式，以及如何搬移照片而不留下副本。如果你是從其他 App 換過來，請看<a href="/zh-hant/guides/move-photo-vault-to-new-iphone">保險庫移到新 iPhone</a>和<a href="/zh-hant/guides/photo-vault-lost-photos">保險庫照片不見了</a>。</p>
+
+        <h2 id="import">怎麼把照片加入 Noxium？</h2>
+        <p>在保險庫中點一下加入按鈕，選擇<span class="path">從「照片」</span>、<span class="path">從「檔案」</span>或<span class="path">相機</span>，也可以從任何 App 的分享選單傳送項目。</p>
+        <ul>
+          <li><strong>從「照片」。</strong>HEIC、ProRAW 和原況照片會原樣匯入。開啟<span class="path">設定 › App 設定 › 提供從「照片」刪除的選項</span>後，Noxium 會在加入後提議刪除原始照片。</li>
+          <li><strong>從「檔案」。</strong>存在「檔案」、iCloud Drive 或 USB 隨身碟裡的照片和影片。</li>
+          <li><strong>相機。</strong>用 Noxium 相機拍的照片和影片會直接進入保險庫，不會存到「照片」。</li>
+          <li><strong>「傳送到 Noxium」。</strong>在任何 App 的分享選單裡。項目會立刻加密，即使 Noxium 已鎖定也一樣，並移入你下一個打開的保險庫。</li>
+          <li><strong>備忘錄。</strong>在保險庫裡寫<a href="/features/encrypted-notes">加密備忘錄</a>（英文）。</li>
+        </ul>
+        <p>每個項目在儲存前都會在 iPhone 上以 AES-256-GCM 加密，連同名稱、日期和地點。請看<a href="/zh-hant/features/on-device-encryption">裝置端加密</a>。</p>
+
+        <h2 id="move">怎麼搬移照片又不留下副本？</h2>
+        <p>先加入、再檢查，然後刪除原始照片並清空「最近刪除」。完整的檢查清單，包括被遺忘的副本常藏在哪裡，請看<a href="/guides/move-photos-into-vault-app">把照片移進保險庫 App</a>（英文）。</p>
+        <ol class="steps">
+          <li><strong>開啟<span class="path">提供從「照片」刪除的選項</span>，</strong>位置在<span class="path">設定 › App 設定</span>。</li>
+          <li><strong>從「照片」加入照片，</strong>等 Noxium 加入完成。</li>
+          <li><strong>在保險庫中檢查：</strong>數量相符、影片能播放、原況照片會動。</li>
+          <li><strong>讓 Noxium 刪除原始照片，</strong>並確認 iOS 的提示。</li>
+          <li><strong>清空「照片」的<span class="path">最近刪除</span>。</strong>否則 iOS 會把原始照片在那裡保留最多 30 天。</li>
+        </ol>
+        <p>用「傳送到 Noxium」送出的項目會進入你下一個打開的保險庫，所以送出後請打開主要保險庫，而不是偽裝保險庫。</p>
+
+        <h2 id="export">怎麼以原始畫質匯出照片？</h2>
+        <p>選取項目，點一下<span class="path">輸出</span>，再選<span class="path">儲存到「照片」</span>、<span class="path">儲存到「檔案」</span>或<span class="path">分享⋯</span>。要離開其他保險庫 App，請看<a href="/guides/export-photos-from-vault-app">如何從保險庫 App 匯出照片</a>（英文）。</p>
+        <ul>
+          <li><strong><span class="path">儲存到「照片」</span></strong>保留原始畫質和拍攝日期，照片會出現在圖庫中正確的位置。</li>
+          <li><strong><span class="path">儲存到「檔案」</span></strong>把原始檔案存到「檔案」、iCloud Drive 或外接硬碟。</li>
+          <li><strong><span class="path">分享⋯</span></strong>打開 iOS 的分享選單，可用 AirDrop、郵件或其他 App 分享。</li>
+        </ul>
+        <p>Noxium 匯出時會解密一份暫存副本，完成後刪除這份副本。若某張照片的原始大小拷貝只在 iCloud 上，請先使用<span class="path">設定 › iCloud 備份 › 下載所有原始大小拷貝</span>。</p>
+
+        <h2 id="limits">匯入與匯出無法保護什麼？</h2>
+        <p>在 Noxium 裡，項目是加密的。到了外面，它們又是普通檔案。</p>
+        <ul>
+          <li><strong>匯出的副本。</strong>它們不再加密。存到「照片」或「檔案」的任何東西，或分享出去的東西，都在保險庫的保護之外。</li>
+          <li><strong>忘了刪除的原始照片。</strong>匯入是複製照片。原始照片會留在「照片」和「最近刪除」，直到你移除為止。</li>
+          <li><strong>其他地方的副本。</strong>iCloud 照片、電腦備份或聊天 App 可能仍有這張照片。</li>
+          <li><strong>使用你已解鎖保險庫的人。</strong>如果你不希望能夠匯出，請開啟<span class="path">設定 › App 設定 › 關閉分享</span>。這會隱藏輸出和分享，並停用「傳送到 Noxium」。</li>
+        </ul>
+
+        <h2 id="plans">免費還是 Pro？</h2>
+        <p>匯入與匯出在每種方案都能用。免費版可存 150 張照片、10 個影片和不限數量的備忘錄；Pro 取消這些上限。</p>
+        <p>如果 Pro 到期，你仍可完整檢視、匯出和備份保險庫裡已有的一切，所以東西永遠不會被挾持。請看<a href="/#pricing">價格</a>。</p>
+
+        <div class="cta-card">
+          <p class="cta-card-title">你的原始照片，保持原樣</p>
+          <p>HEIC、ProRAW 和原況照片原樣進來；原始畫質和原始日期原樣出去。放在裡面的期間，始終加密。</p>
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="加入 Beta" data-label-live="在 App Store 下載">在 App Store 下載</a>
+          <!-- build:status -->
+          <span class="release-status">可在 App Store 下載，支援 iPhone 和 iPad。</span>
+          <!-- /build:status -->
+        </div>
+
+        <h2 id="faq">常見問題</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>照片保險庫 App 會降低照片畫質嗎？</span></span></summary>
+            <div class="faq-body"><p>有些會，為了省空間。Noxium 保留原始檔案，包括 HEIC、ProRAW 和原況照片，並以原始畫質匯出。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>匯出的照片會保留原始日期嗎？</span></span></summary>
+            <div class="faq-body"><p>會。儲存到「照片」會保留拍攝日期，照片會出現在圖庫中正確的位置。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>如果我不再使用 Noxium，可以全部匯出嗎？</span></span></summary>
+            <div class="faq-body"><p>可以。匯出在每種方案都能用，而且 Pro 到期後，你仍可完整匯出保險庫裡的內容。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>匯入會把照片從相機膠卷刪除嗎？</span></span></summary>
+            <div class="faq-body"><p>只有你允許時才會。開啟「提供從『照片』刪除的選項」後，Noxium 會在加入後詢問；之後請清空「照片」裡的「最近刪除」。</p></div>
+          </details>
+        </div>
+
+        <p><em>內容有誤或過時？請寫信到 <a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a>，我們會修正。</em></p>
+      </article>
+
+      <aside class="article-aside" aria-label="本頁內容">
+        <nav class="toc" aria-label="目錄">
+          <p class="toc-title">本頁內容</p>
+          <ol>
+            <li><a href="#import">加入照片</a></li>
+            <li><a href="#move">搬移不留副本</a></li>
+            <li><a href="#export">匯出</a></li>
+            <li><a href="#limits">無法保護的事</a></li>
+            <li><a href="#plans">免費或 Pro</a></li>
+            <li><a href="#faq">常見問題</a></li>
+          </ol>
+        </nav>
+        <!-- build:related -->
+        <div class="related">
+          <p class="toc-title">相關頁面</p>
+          <ul role="list">
+            <li><a href="/zh-hant/guides/move-photo-vault-to-new-iphone">保險庫移到新 iPhone</a></li>
+            <li><a href="/zh-hant/guides/photo-vault-lost-photos">保險庫照片不見了</a></li>
+            <li><a href="/zh-hant/features/encrypted-icloud-backup">加密 iCloud 備份</a></li>
+            <li><a href="/zh-hant/features/pattern-lock">圖形鎖</a></li>
+            <li><a href="/zh-hant/features/">全部功能</a></li>
+          </ul>
+        </div>
+        <!-- /build:related -->
+      </aside>
+    </div>
+  </main>
+
+  <!-- build:footer -->
+  <!-- Shared footer for subpages (the homepage has its own copy with build:status). Edit partials/footer.html, then run python3 tools/build.py. -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" class="wordmark" aria-label="Noxium 首頁"><img src="/assets/noxium-icon-96.png" alt="" width="30" height="30" decoding="async">Noxium</a>
+          <p>照片、影片和備忘錄的私密保險庫。</p>
+          <p class="listed-on"><a href="https://alternativeto.net/software/noxium-photo-vault/about/?utm_source=badge&amp;utm_medium=referral" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Noxium photo vault 在 AlternativeTo" width="183" height="59" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></p>
+        </div>
+
+        <nav class="footer-groups" aria-label="頁尾">
+          <div>
+            <h2 class="footer-heading">產品</h2>
+            <ul role="list">
+              <li><a href="/#features">功能</a></li>
+              <li><a href="/#security">加密原理</a></li>
+              <li><a href="/#pricing">免費版與 Pro 版</a></li>
+              <li><a href="/zh-hant/best-photo-vault-apps-iphone">照片保險庫 App 比較</a></li>
+              <li><a href="/#faq">常見問題</a></li>
+              <li><a href="/free-tools/">免費工具</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">指南</h2>
+            <ul role="list">
+              <li><a href="/zh-hant/guides/how-to-hide-photos-on-iphone">iPhone 隱藏照片</a></li>
+  <li><a href="/zh-hant/guides/is-iphone-hidden-album-private">「已隱藏」相簿安全嗎？</a></li>
+  <li><a href="/zh-hant/guides/hidden-photos-iphone">隱藏的照片</a></li>
+  <li><a href="/zh-hant/guides/move-photo-vault-to-new-iphone">保險庫移到新 iPhone</a></li>
+  <li><a href="/zh-hant/guides/photo-vault-lost-photos">保險庫照片不見了</a></li>
+  <li><a href="/zh-hant/guides/keepsafe-alternatives">Keepsafe 替代 App</a></li>
+  <li><a href="/zh-hant/guides/vaultaire-vs-keepsafe">Vaultaire 和 Keepsafe</a></li>
+              <li><a href="/zh-hant/guides/">全部指南</a></li>
+              <li><a href="/zh-hant/features/">功能</a></li>
+  <li><a href="/zh-hant/compare/">比較</a></li>
+  <li><a href="/free-tools/">Free tools</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">公司</h2>
+            <ul role="list">
+              <li><a href="/about">關於</a></li>
+              <li><a href="/support">支援</a></li>
+              <li><a href="/privacy">隱私政策</a></li>
+              <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">使用條款</a></li>
+              <li><a href="https://www.producthunt.com/products/noxium-private-photo-vault" rel="noopener">Product Hunt</a></li>
+              <li><a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-maker">&copy; 2026 Inertia Projects · Milan Sharma</p>
+        <p>Noxium。由獨立開發者 Inertia Projects 開發。App Store 隱私標籤：僅購買記錄，未與你連結。</p>
+        <nav class="lang-list" aria-label="語言"><a href="/features/import-export" hreflang="en" lang="en">English</a><a href="/de/features/import-export" hreflang="de" lang="de">Deutsch</a><a href="/fr/features/import-export" hreflang="fr" lang="fr">Français</a><a href="/es/features/import-export" hreflang="es" lang="es">Español</a><a href="/pt-br/features/import-export" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/it/features/import-export" hreflang="it" lang="it">Italiano</a><a href="/ja/features/import-export" hreflang="ja" lang="ja">日本語</a><a href="/ko/features/import-export" hreflang="ko" lang="ko">한국어</a><a href="/zh-hant/features/import-export" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></nav>
+        <p>Apple、Apple 標誌、iPhone、iPad 和 Face ID 是 Apple Inc. 在美國和其他國家和地區註冊的商標。App Store 是 Apple Inc. 的服務商標。</p>
+      </div>
+    </div>
+  </footer>
+  <!-- /build:footer -->
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

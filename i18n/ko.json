@@ -465,6 +465,28 @@
       "source": "2026-11-15",
       "published": "2026-12-07",
       "updated": "2026-12-07"
+    },
+    "/features/shared-vaults": {
+      "title": "공유 사진 금고 앱: Noxium의 공유 금고",
+      "description": "암호화된 Noxium 금고를 iCloud로 한 사람과 공유하고, 직접 알려 준 암호로 엽니다. 설정 방법과 위험.",
+      "headline": "공유 금고: 나와 다른 한 사람을 위한 암호화된 금고",
+      "summary": "Noxium 공유 금고의 작동 방식, 한 사람을 초대하는 방법, 공유로 보호할 수 없는 것.",
+      "crumb": "공유 금고",
+      "keyword": "공유 사진 금고 앱",
+      "source": "2026-11-17",
+      "published": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    "/features/import-export": {
+      "title": "사진 금고에서 원본 화질로 내보내기: Noxium",
+      "description": "Noxium은 HEIC, ProRAW, Live Photos를 가져오고 원본 화질과 촬영 날짜 그대로 내보냅니다. 사본 없이 넣고 꺼내는 법.",
+      "headline": "가져오기와 내보내기: 원본 화질 그대로 넣고, 그대로 꺼내기",
+      "summary": "Noxium에 사진을 추가하는 모든 방법, 원본 화질로 내보내는 법, 사본을 남기지 않는 법.",
+      "crumb": "가져오기와 내보내기",
+      "keyword": "사진 금고 내보내기 원본 화질",
+      "source": "2026-11-17",
+      "published": "2026-12-11",
+      "updated": "2026-12-11"
     }
   },
   "facts": [

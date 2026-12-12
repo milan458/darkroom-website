@@ -465,6 +465,28 @@
       "source": "2026-11-15",
       "published": "2026-12-07",
       "updated": "2026-12-07"
+    },
+    "/features/shared-vaults": {
+      "title": "Geteilter Foto-Tresor: ein Noxium-Tresor für zwei",
+      "description": "Teile einen verschlüsselten Noxium-Tresor über iCloud mit einer Person, geöffnet mit einem Passwort, das du persönlich gibst. Einrichtung und Risiken.",
+      "headline": "Geteilte Tresore: ein verschlüsselter Tresor für dich und eine weitere Person",
+      "summary": "Wie der geteilte Tresor in Noxium funktioniert, wie du eine Person einlädst und wovor das Teilen nicht schützt.",
+      "crumb": "Geteilte Tresore",
+      "keyword": "geteilter foto-tresor",
+      "source": "2026-11-17",
+      "published": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    "/features/import-export": {
+      "title": "Fotos aus dem Tresor exportieren, volle Qualität: Noxium",
+      "description": "Noxium importiert HEIC, ProRAW und Live Photos und exportiert sie in voller Qualität mit Originaldatum. So bringst du Fotos rein und raus, ohne Kopien.",
+      "headline": "Import und Export: volle Qualität rein, volle Qualität raus",
+      "summary": "Alle Wege, Fotos zu Noxium hinzuzufügen und in voller Qualität zu exportieren, und wie du keine Kopien zurücklässt.",
+      "crumb": "Import und Export",
+      "keyword": "foto tresor exportieren volle qualität",
+      "source": "2026-11-17",
+      "published": "2026-12-11",
+      "updated": "2026-12-11"
     }
   },
   "facts": [

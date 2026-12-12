@@ -465,6 +465,28 @@
       "source": "2026-11-15",
       "published": "2026-12-07",
       "updated": "2026-12-07"
+    },
+    "/features/shared-vaults": {
+      "title": "Cofre de fotos compartilhado: um cofre do Noxium para dois",
+      "description": "Compartilhe um cofre criptografado do Noxium com uma pessoa pelo iCloud, aberto com uma senha passada pessoalmente. Como configurar e os riscos.",
+      "headline": "Cofres compartilhados: um cofre criptografado para você e mais uma pessoa",
+      "summary": "Como funciona o cofre compartilhado do Noxium, como convidar uma pessoa e do que o compartilhamento não protege.",
+      "crumb": "Cofres compartilhados",
+      "keyword": "cofre de fotos compartilhado",
+      "source": "2026-11-17",
+      "published": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    "/features/import-export": {
+      "title": "Exportar fotos do cofre em qualidade total: Noxium",
+      "description": "O Noxium importa HEIC, ProRAW e Live Photos e exporta tudo em qualidade total, com a data original. Como pôr e tirar fotos sem deixar cópias.",
+      "headline": "Importar e exportar: qualidade total na entrada e na saída",
+      "summary": "Todos os jeitos de adicionar fotos ao Noxium e exportá-las em qualidade total, sem deixar cópias para trás.",
+      "crumb": "Importar e exportar",
+      "keyword": "exportar fotos do cofre qualidade original",
+      "source": "2026-11-17",
+      "published": "2026-12-11",
+      "updated": "2026-12-11"
     }
   },
   "facts": [

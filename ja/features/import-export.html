@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
+  <!-- build:meta -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWNMHW99TP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-WWNMHW99TP');
+  </script>
+  <!-- X conversion tracking base code -->
+  <script>
+  !function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+  },s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+  a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+  twq('config','rm6yc');
+  </script>
+  <!-- End X conversion tracking base code -->
+  <title>写真保管庫から元の画質で書き出す：Noxium</title>
+  <meta name="description" content="Noxium は HEIC、ProRAW、Live Photos を読み込み、元の画質と撮影日のまま書き出します。コピーを残さず出し入れする方法。">
+  <link rel="canonical" href="https://getnoxium.app/ja/features/import-export">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="alternate" hreflang="en" href="https://getnoxium.app/features/import-export">
+  <link rel="alternate" hreflang="de" href="https://getnoxium.app/de/features/import-export">
+  <link rel="alternate" hreflang="fr" href="https://getnoxium.app/fr/features/import-export">
+  <link rel="alternate" hreflang="es" href="https://getnoxium.app/es/features/import-export">
+  <link rel="alternate" hreflang="pt-BR" href="https://getnoxium.app/pt-br/features/import-export">
+  <link rel="alternate" hreflang="it" href="https://getnoxium.app/it/features/import-export">
+  <link rel="alternate" hreflang="ja" href="https://getnoxium.app/ja/features/import-export">
+  <link rel="alternate" hreflang="ko" href="https://getnoxium.app/ko/features/import-export">
+  <link rel="alternate" hreflang="zh-Hant" href="https://getnoxium.app/zh-hant/features/import-export">
+  <link rel="alternate" hreflang="x-default" href="https://getnoxium.app/features/import-export">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Noxium">
+  <meta property="og:title" content="写真保管庫から元の画質で書き出す：Noxium">
+  <meta property="og:description" content="Noxium は HEIC、ProRAW、Live Photos を読み込み、元の画質と撮影日のまま書き出します。コピーを残さず出し入れする方法。">
+  <meta property="og:url" content="https://getnoxium.app/ja/features/import-export">
+  <meta property="og:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="article:published_time" content="2026-12-11">
+  <meta property="article:modified_time" content="2026-12-11">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="写真保管庫から元の画質で書き出す：Noxium">
+  <meta name="twitter:description" content="Noxium は HEIC、ProRAW、Live Photos を読み込み、元の画質と撮影日のまま書き出します。コピーを残さず出し入れする方法。">
+  <meta name="twitter:image" content="https://getnoxium.app/assets/og/noxium-og.png">
+  <meta name="twitter:image:alt" content="Noxium photo vault: a 5×5 plate of bolts with a red pattern drawn across it. Photos only you can see.">
+  <meta name="apple-itunes-app" content="app-id=6824616093">
+  <!-- /build:meta -->
+
+  <link rel="icon" type="image/svg+xml" href="/assets/noxium-logo.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/noxium-icon-96.png">
+  <link rel="apple-touch-icon" href="/assets/noxium-icon-180.png">
+
+  <link rel="preload" href="/assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/pages.css">
+
+  <!-- build:jsonld -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://getnoxium.app/#org",
+        "name": "Inertia Projects",
+        "url": "https://getnoxium.app/about",
+        "email": "business@inertiaprojects.info",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://getnoxium.app/assets/noxium-icon-512.png"
+        },
+        "brand": {
+          "@type": "Brand",
+          "name": "Noxium"
+        },
+        "founder": {
+          "@id": "https://getnoxium.app/#maker"
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/apple-store/id6824616093"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://getnoxium.app/#maker",
+        "name": "Milan Sharma",
+        "url": "https://getnoxium.app/about",
+        "worksFor": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "brand": {
+          "@type": "Brand",
+          "name": "Inertia Projects"
+        },
+        "sameAs": [
+          "https://x.com/sharmamilan458"
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://getnoxium.app/ja/features/import-export#article",
+        "headline": "読み込みと書き出し：元の画質で入れて、元の画質で出す",
+        "description": "Noxium は HEIC、ProRAW、Live Photos を読み込み、元の画質と撮影日のまま書き出します。コピーを残さず出し入れする方法。",
+        "url": "https://getnoxium.app/ja/features/import-export",
+        "mainEntityOfPage": "https://getnoxium.app/ja/features/import-export",
+        "image": "https://getnoxium.app/assets/og/noxium-og.png",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "publisher": {
+          "@id": "https://getnoxium.app/#org"
+        },
+        "inLanguage": "ja-JP",
+        "isPartOf": {
+          "@id": "https://getnoxium.app/#website"
+        },
+        "about": {
+          "@id": "https://getnoxium.app/#app"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Noxium",
+            "item": "https://getnoxium.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "機能",
+            "item": "https://getnoxium.app/ja/features/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "読み込みと書き出し",
+            "item": "https://getnoxium.app/ja/features/import-export"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://getnoxium.app/ja/features/import-export#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "写真保管庫アプリで画質は落ちますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "容量を節約するために画質を落とすアプリもあります。Noxium は HEIC、ProRAW、Live Photos を含め元のファイルを保ち、元の画質のまま書き出します。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "書き出した写真の日付は元のままですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。“写真”に保存は撮影日を保つので、写真がライブラリの正しい位置に表示されます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Noxium を使うのをやめたら、すべて書き出せますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。書き出しはすべてのプランで使えます。Pro が終了しても、保管庫の中身を書き出す権利はそのまま残ります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "読み込むとカメラロールから写真が削除されますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "許可した場合だけです。“写真”からの削除を提案がオンなら、追加のあとで Noxium が確認します。そのあと “写真” の「最近削除した項目」を空にしてください。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /build:jsonld -->
+</head>
+<body data-section="feature">
+  <!-- build:header -->
+  <!-- Shared header (homepage and subpages). Edit partials/header.html, then run python3 tools/build.py. -->
+  <a href="#main-content" class="skip-link">メインコンテンツへスキップ</a>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <nav class="nav glass" aria-label="メインナビゲーション">
+        <a href="/" class="wordmark" aria-label="Noxium ホーム"><img src="/assets/noxium-icon-96.png" alt="" width="30" height="30" decoding="async">Noxium</a>
+
+        <div class="nav-links">
+          <a href="/#features">機能</a>
+          <a href="/#security">セキュリティ</a>
+          <a href="/#pricing">料金</a>
+          <a href="/ja/compare/">比較</a>
+          <a href="/ja/guides/">ガイド</a>
+        </div>
+
+        <div class="nav-actions">
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-ink btn-nav nav-cta" data-cta="nav" data-label-waitlist="ベータ版に参加" data-label-live="Noxium を入手">Noxium を入手</a>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニュー">
+            <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h14"/></svg>
+            <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <div class="mobile-drawer glass" id="mobile-drawer" hidden>
+      <nav class="mobile-drawer-list" aria-label="モバイル">
+        <a href="/#features">機能</a>
+        <a href="/#security">セキュリティ</a>
+        <a href="/#pricing">料金</a>
+        <a href="/ja/best-photo-vault-apps-iphone">保管庫アプリを比較</a>
+        <a href="/ja/guides/">ガイド</a>
+        <a href="/about">概要</a>
+        <a href="/support">サポート</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /build:header -->
+
+  <main id="main-content" tabindex="-1">
+    <div class="page-hero">
+      <div class="container">
+        <!-- build:breadcrumbs -->
+        <nav class="crumbs" aria-label="パンくずリスト">
+          <ol>
+            <li><a href="/">Noxium</a></li>
+            <li><a href="/ja/features/">機能</a></li>
+            <li aria-current="page">読み込みと書き出し</li>
+          </ol>
+        </nav>
+        <!-- /build:breadcrumbs -->
+        <p class="eyebrow"><span class="dot dot-ink" aria-hidden="true"></span>機能</p>
+        <h1>読み込みと書き出し：元の画質で入れて、元の画質で出す</h1>
+        <!-- build:byline -->
+        <p class="byline"><span>著者：<a href="https://getnoxium.app/about" rel="author">Inertia Projects</a></span><span aria-hidden="true">·</span><span>最終更新日：<time datetime="2026-12-11">2026年12月11日</time></span></p>
+        <!-- /build:byline -->
+        <div class="answer">
+          <span class="answer-label">結論</span>
+          <p>Noxium は “写真”、“ファイル”、内蔵カメラ、共有メニューから読み込めます。HEIC、ProRAW、Live Photos にも対応しています。書き出し先は “写真” か “ファイル” で、元の画質と元の撮影日のままです。書き出したコピーはもう暗号化されていないので、保管庫の外に出すのは必要なときだけにしましょう。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container article-layout">
+      <article class="prose">
+        <p>保管庫は、写真が何も失わずに入り、同じ状態で出てこなければ役に立ちません。保管庫アプリの中には、<a href="/guides/photo-vault-full-resolution">容量を節約するために写真を縮小する</a>（英語）ものや、日付を消してしまうものがあります。私たちが開発する写真保管庫 Noxium は、元のファイルとその日付を保ちます。このページでは、写真を入れる方法と出す方法をすべて紹介し、コピーを残さずに移す方法を説明します。ほかのアプリから乗り換える場合は、<a href="/ja/guides/move-photo-vault-to-new-iphone">保管庫を新しい iPhone に移す方法</a>と<a href="/ja/guides/photo-vault-lost-photos">保管庫の写真が消えたとき</a>もご覧ください。</p>
+
+        <h2 id="import">Noxium に写真を追加するには？</h2>
+        <p>保管庫で追加ボタンをタップし、<span class="path">“写真”から</span>、<span class="path">“ファイル”から</span>、<span class="path">カメラ</span>のいずれかを選びます。どのアプリの共有メニューからでも送れます。</p>
+        <ul>
+          <li><strong>“写真”から。</strong>HEIC、ProRAW、Live Photos がそのまま入ります。<span class="path">設定 › App 設定 › “写真”からの削除を提案</span>をオンにしておくと、追加のあとで Noxium が元の写真の削除を提案します。</li>
+          <li><strong>“ファイル”から。</strong>“ファイル” App、iCloud Drive、USB ドライブに保存した写真とビデオ。</li>
+          <li><strong>カメラ。</strong>Noxium のカメラで撮った写真とビデオは、そのまま保管庫に入ります。“写真” には何も保存されません。</li>
+          <li><strong>「Noxium に送信」。</strong>どのアプリの共有メニューにもあります。項目は Noxium がロックされていてもすぐに暗号化され、次に開いた保管庫に移ります。</li>
+          <li><strong>メモ。</strong>保管庫の中で<a href="/features/encrypted-notes">暗号化メモ</a>（英語）を書けます。</li>
+        </ul>
+        <p>すべての項目は、保存される前に iPhone 上で AES-256-GCM により暗号化されます。名前、日付、場所も一緒です。<a href="/ja/features/on-device-encryption">デバイス上の暗号化</a>をご覧ください。</p>
+
+        <h2 id="move">コピーを残さずに写真を移すには？</h2>
+        <p>追加して、確認して、それから元の写真を削除し、「最近削除した項目」を空にします。消し忘れたコピーが残りやすい場所も含めた完全なチェックリストは、<a href="/guides/move-photos-into-vault-app">写真を保管庫アプリに移す方法</a>（英語）にあります。</p>
+        <ol class="steps">
+          <li><strong><span class="path">“写真”からの削除を提案</span>をオンにします。</strong><span class="path">設定 › App 設定</span>にあります。</li>
+          <li><strong>写真を追加します。</strong>“写真” から追加し、Noxium の追加が終わるまで待ちます。</li>
+          <li><strong>確認します。</strong>保管庫で、枚数が合っているか、ビデオが再生できるか、Live Photos が動くかを見ます。</li>
+          <li><strong>Noxium に元の写真を削除させます。</strong>iOS の確認画面で許可します。</li>
+          <li><strong>“写真” の<span class="path">最近削除した項目</span>を空にします。</strong>そうしないと、iOS は元の写真を最大 30 日間そこに残します。</li>
+        </ol>
+        <p>「Noxium に送信」で送った項目は次に開いた保管庫に入るので、送ったあとはおとり保管庫ではなくメイン保管庫を開いてください。</p>
+
+        <h2 id="export">元の画質のまま写真を書き出すには？</h2>
+        <p>項目を選択して<span class="path">書き出す</span>をタップし、<span class="path">“写真”に保存</span>、<span class="path">“ファイル”に保存</span>、<span class="path">共有…</span>のいずれかを選びます。ほかの保管庫アプリから乗り換えるときは、<a href="/guides/export-photos-from-vault-app">保管庫アプリから写真を書き出す方法</a>（英語）をご覧ください。</p>
+        <ul>
+          <li><strong><span class="path">“写真”に保存</span></strong>は、元の画質と撮影日を保つので、写真がライブラリの正しい位置に入ります。</li>
+          <li><strong><span class="path">“ファイル”に保存</span></strong>は、元のファイルを “ファイル” App、iCloud Drive、外付けドライブに保存します。</li>
+          <li><strong><span class="path">共有…</span></strong>は、AirDrop、メール、ほかのアプリに送るための iOS の共有メニューを開きます。</li>
+        </ul>
+        <p>Noxium は書き出しのために一時的なコピーを復号し、終わったらそのコピーを削除します。フルサイズのコピーが iCloud にしかない写真は、先に<span class="path">設定 › iCloud バックアップ › フルサイズのコピーをすべてダウンロード</span>を使ってください。</p>
+
+        <h2 id="limits">読み込みと書き出しで守れないものは？</h2>
+        <p>Noxium の中では、項目は暗号化されています。外に出れば、また普通のファイルです。</p>
+        <ul>
+          <li><strong>書き出したコピー。</strong>もう暗号化されていません。“写真” や “ファイル” に保存したもの、共有したものは、保管庫の保護の外にあります。</li>
+          <li><strong>削除し忘れた元の写真。</strong>読み込みは写真をコピーします。元の写真は、自分で削除するまで “写真” と「最近削除した項目」に残ります。</li>
+          <li><strong>ほかの場所にあるコピー。</strong>iCloud 写真、コンピュータのバックアップ、チャットアプリに写真が残っているかもしれません。</li>
+          <li><strong>ロックを解除した保管庫を使う人。</strong>書き出しをできないようにしたい場合は、<span class="path">設定 › App 設定 › 共有をオフにする</span>をオンにします。書き出しと共有が表示されなくなり、「Noxium に送信」も止まります。</li>
+        </ul>
+
+        <h2 id="plans">無料？それとも Pro？</h2>
+        <p>読み込みと書き出しはすべてのプランで使えます。無料プランでは写真 150 枚、ビデオ 10 本、メモは無制限まで保存でき、Pro なら上限がなくなります。</p>
+        <p>Pro が終了しても、保管庫にすでにあるものはすべて、引き続き表示、書き出し、バックアップできます。人質に取られることはありません。<a href="/#pricing">料金</a>をご覧ください。</p>
+
+        <div class="cta-card">
+          <p class="cta-card-title">元の写真を、元のままに</p>
+          <p>HEIC、ProRAW、Live Photos をそのまま入れて、元の画質と元の日付で出す。中にあるあいだは、ずっと暗号化されています。</p>
+          <a href="https://apps.apple.com/app/apple-store/id6824616093" class="btn btn-primary" data-cta="body" data-label-waitlist="ベータに参加" data-label-live="App Store でダウンロード">App Store でダウンロード</a>
+          <!-- build:status -->
+          <span class="release-status">iPhone と iPad 向けに App Store で配信中。</span>
+          <!-- /build:status -->
+        </div>
+
+        <h2 id="faq">よくある質問</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>写真保管庫アプリで画質は落ちますか？</span></span></summary>
+            <div class="faq-body"><p>容量を節約するために画質を落とすアプリもあります。Noxium は HEIC、ProRAW、Live Photos を含め元のファイルを保ち、元の画質のまま書き出します。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>書き出した写真の日付は元のままですか？</span></span></summary>
+            <div class="faq-body"><p>はい。“写真”に保存は撮影日を保つので、写真がライブラリの正しい位置に表示されます。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>Noxium を使うのをやめたら、すべて書き出せますか？</span></span></summary>
+            <div class="faq-body"><p>はい。書き出しはすべてのプランで使えます。Pro が終了しても、保管庫の中身を書き出す権利はそのまま残ります。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary"><span class="faq-summary-left"><span>読み込むとカメラロールから写真が削除されますか？</span></span></summary>
+            <div class="faq-body"><p>許可した場合だけです。“写真”からの削除を提案がオンなら、追加のあとで Noxium が確認します。そのあと “写真” の「最近削除した項目」を空にしてください。</p></div>
+          </details>
+        </div>
+
+        <p><em>誤りや古い情報がありましたら、<a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a> までお知らせください。修正します。</em></p>
+      </article>
+
+      <aside class="article-aside" aria-label="このページの内容">
+        <nav class="toc" aria-label="目次">
+          <p class="toc-title">このページの内容</p>
+          <ol>
+            <li><a href="#import">写真を追加</a></li>
+            <li><a href="#move">コピーを残さず移す</a></li>
+            <li><a href="#export">書き出し</a></li>
+            <li><a href="#limits">守れないもの</a></li>
+            <li><a href="#plans">無料か Pro か</a></li>
+            <li><a href="#faq">よくある質問</a></li>
+          </ol>
+        </nav>
+        <!-- build:related -->
+        <div class="related">
+          <p class="toc-title">関連ページ</p>
+          <ul role="list">
+            <li><a href="/ja/guides/move-photo-vault-to-new-iphone">保管庫を新しい iPhone へ</a></li>
+            <li><a href="/ja/guides/photo-vault-lost-photos">保管庫の写真が消えた</a></li>
+            <li><a href="/ja/features/encrypted-icloud-backup">暗号化 iCloud バックアップ</a></li>
+            <li><a href="/ja/features/pattern-lock">パターンロック</a></li>
+            <li><a href="/ja/features/">機能一覧</a></li>
+          </ul>
+        </div>
+        <!-- /build:related -->
+      </aside>
+    </div>
+  </main>
+
+  <!-- build:footer -->
+  <!-- Shared footer for subpages (the homepage has its own copy with build:status). Edit partials/footer.html, then run python3 tools/build.py. -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" class="wordmark" aria-label="Noxium ホーム"><img src="/assets/noxium-icon-96.png" alt="" width="30" height="30" decoding="async">Noxium</a>
+          <p>写真・ビデオ・メモのためのプライベートな保管庫。</p>
+          <p class="listed-on"><a href="https://alternativeto.net/software/noxium-photo-vault/about/?utm_source=badge&amp;utm_medium=referral" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="AlternativeTo の Noxium photo vault" width="183" height="59" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></p>
+        </div>
+
+        <nav class="footer-groups" aria-label="フッター">
+          <div>
+            <h2 class="footer-heading">製品</h2>
+            <ul role="list">
+              <li><a href="/#features">機能</a></li>
+              <li><a href="/#security">暗号化のしくみ</a></li>
+              <li><a href="/#pricing">無料版と Pro</a></li>
+              <li><a href="/ja/best-photo-vault-apps-iphone">写真保管庫アプリの比較</a></li>
+              <li><a href="/#faq">よくある質問</a></li>
+              <li><a href="/free-tools/">無料ツール</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">ガイド</h2>
+            <ul role="list">
+              <li><a href="/ja/guides/how-to-hide-photos-on-iphone">iPhone で写真を隠す方法</a></li>
+  <li><a href="/ja/guides/is-iphone-hidden-album-private">「非表示」アルバムは安全？</a></li>
+  <li><a href="/ja/guides/hidden-photos-iphone">非表示の写真</a></li>
+  <li><a href="/ja/guides/move-photo-vault-to-new-iphone">保管庫を新しい iPhone へ</a></li>
+  <li><a href="/ja/guides/photo-vault-lost-photos">保管庫の写真が消えた</a></li>
+  <li><a href="/ja/guides/keepsafe-alternatives">Keepsafe の代わり</a></li>
+  <li><a href="/ja/guides/vaultaire-vs-keepsafe">Vaultaire と Keepsafe</a></li>
+              <li><a href="/ja/guides/">すべてのガイド</a></li>
+              <li><a href="/ja/features/">機能</a></li>
+  <li><a href="/ja/compare/">比較</a></li>
+  <li><a href="/free-tools/">Free tools</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">会社情報</h2>
+            <ul role="list">
+              <li><a href="/about">概要</a></li>
+              <li><a href="/support">サポート</a></li>
+              <li><a href="/privacy">プライバシーポリシー</a></li>
+              <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">利用規約</a></li>
+              <li><a href="https://www.producthunt.com/products/noxium-private-photo-vault" rel="noopener">Product Hunt</a></li>
+              <li><a href="mailto:business@inertiaprojects.info">business@inertiaprojects.info</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-maker">&copy; 2026 Inertia Projects · Milan Sharma</p>
+        <p>Noxium。独立系デベロッパ Inertia Projects が開発。App Store のプライバシーラベル：購入履歴のみ、ユーザに関連付けられない。</p>
+        <nav class="lang-list" aria-label="言語"><a href="/features/import-export" hreflang="en" lang="en">English</a><a href="/de/features/import-export" hreflang="de" lang="de">Deutsch</a><a href="/fr/features/import-export" hreflang="fr" lang="fr">Français</a><a href="/es/features/import-export" hreflang="es" lang="es">Español</a><a href="/pt-br/features/import-export" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/it/features/import-export" hreflang="it" lang="it">Italiano</a><a href="/ja/features/import-export" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/ko/features/import-export" hreflang="ko" lang="ko">한국어</a><a href="/zh-hant/features/import-export" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
+        <p>Apple、Apple のロゴ、iPhone、iPad、Face ID は、米国およびその他の国や地域で登録された Apple Inc. の商標です。App Store は Apple Inc. のサービスマークです。</p>
+      </div>
+    </div>
+  </footer>
+  <!-- /build:footer -->
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

@@ -531,6 +531,28 @@
       "source": "2026-11-15",
       "published": "2026-12-07",
       "updated": "2026-12-07"
+    },
+    "/features/shared-vaults": {
+      "title": "共享照片保險庫 App：Noxium 共享保險庫",
+      "description": "透過 iCloud 與一個人共享加密的 Noxium 保險庫，用當面告知的密碼打開。設定方法與風險。",
+      "headline": "共享保險庫：給你和另一個人的加密保險庫",
+      "summary": "Noxium 共享保險庫如何運作、如何邀請一個人，以及共享無法保護的事。",
+      "crumb": "共享保險庫",
+      "keyword": "共享照片保險庫 app",
+      "source": "2026-11-17",
+      "published": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    "/features/import-export": {
+      "title": "從照片保險庫以原始畫質匯出照片：Noxium",
+      "description": "Noxium 匯入 HEIC、ProRAW 和原況照片，並以原始畫質和原始日期匯出。如何放進、拿出照片而不留下副本。",
+      "headline": "匯入與匯出：原始畫質進，原始畫質出",
+      "summary": "把照片加入 Noxium 的所有方式、如何以原始畫質匯出，以及不留下副本的方法。",
+      "crumb": "匯入與匯出",
+      "keyword": "照片保險庫 匯出 原始畫質",
+      "source": "2026-11-17",
+      "published": "2026-12-11",
+      "updated": "2026-12-11"
     }
   }
 }

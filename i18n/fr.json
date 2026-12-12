@@ -466,6 +466,28 @@
       "source": "2026-11-15",
       "published": "2026-12-07",
       "updated": "2026-12-07"
+    },
+    "/features/shared-vaults": {
+      "title": "Coffre photo partagé sur iPhone : le coffre partagé Noxium",
+      "description": "Partagez un coffre Noxium chiffré avec une personne par iCloud, ouvert avec un mot de passe donné en personne. Configuration et risques.",
+      "headline": "Coffres partagés : un coffre chiffré pour vous et une autre personne",
+      "summary": "Comment fonctionne le coffre partagé de Noxium, comment inviter une personne et ce que le partage ne peut pas protéger.",
+      "crumb": "Coffres partagés",
+      "keyword": "coffre photo partagé",
+      "source": "2026-11-17",
+      "published": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    "/features/import-export": {
+      "title": "Exporter les photos d’un coffre, qualité d’origine : Noxium",
+      "description": "Noxium importe HEIC, ProRAW et Live Photos et les exporte en qualité d’origine, avec la date d’origine. Entrer et sortir des photos sans laisser de copies.",
+      "headline": "Import et export : la qualité d’origine, à l’entrée comme à la sortie",
+      "summary": "Toutes les façons d’ajouter des photos à Noxium et de les exporter en qualité d’origine, sans laisser de copies derrière vous.",
+      "crumb": "Import et export",
+      "keyword": "exporter photos coffre photo qualité d’origine",
+      "source": "2026-11-17",
+      "published": "2026-12-11",
+      "updated": "2026-12-11"
     }
   },
   "facts": [
